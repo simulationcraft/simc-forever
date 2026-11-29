@@ -235,9 +235,6 @@ struct serpent_sting_t : public hunter_ranged_t
     : hunter_ranged_t( "serpent_sting", player, player->rank.serpent_sting.find_rank()->spell() )
   {
     parse_options( options_str );
-
-    // TODO Forever: Verify with ranks higher than 1. Only tested at low levels
-    attack_power_mod.tick = 0.03;
   }
 };
 
