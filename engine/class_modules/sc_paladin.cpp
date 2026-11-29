@@ -492,6 +492,15 @@ struct holy_light_t : public paladin_heal_t
   }
 };
 
+struct flash_of_light_t : public paladin_heal_t
+{
+  flash_of_light_t( paladin_t* player, util::string_view options_str )
+    : paladin_heal_t( "flash_of_light", player, player->rank.flash_of_light.find_rank()->spell() )
+  {
+    parse_options( options_str );
+  }
+};
+
 struct holy_strike_t : public paladin_attack_t
 {
   holy_strike_t( paladin_t* player, util::string_view options_str )
@@ -942,6 +951,8 @@ action_t* paladin_t::create_action( util::string_view name, util::string_view op
     return new hammer_of_justice_t( this, options_str );
 
   // heals
+  if ( name == "flash_of_light" )
+    return new flash_of_light_t( this, options_str );
   if ( name == "holy_light" )
     return new holy_light_t( this, options_str );
 

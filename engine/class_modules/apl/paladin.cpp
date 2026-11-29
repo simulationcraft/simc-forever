@@ -47,6 +47,7 @@ void paladin( player_t* p )
   default_->add_action( "exorcism" );
 
   default_->add_action( "holy_light,if=target.health.deficit>=crit_heal" );
+  default_->add_action( "flash_of_light,if=target.health.deficit>=crit_heal" );
 }
 // paladin_apl_end
 }  // namespace paladin_apl
