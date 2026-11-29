@@ -210,10 +210,6 @@ struct multi_shot_t : public hunter_ranged_t
     : hunter_ranged_t( "multi_shot", player, player->rank.multi_shot.find_rank()->spell() )
   {
     parse_options( options_str );
-
-    aoe = as<int>( data().effectN( 1 ).chain_target() );
-    if ( aoe < 1 )
-      aoe = 3;
   }
 };
 
@@ -223,10 +219,6 @@ struct rapid_fire_t : public hunter_spell_t
     : hunter_spell_t( "rapid_fire", player, player->find_spell( 3045 ) )
   {
     parse_options( options_str );
-
-    harmful  = false;
-    may_miss = false;
-    target   = player;
   }
 
   void execute() override
@@ -246,8 +238,6 @@ struct serpent_sting_t : public hunter_ranged_t
 
     // TODO Forever: Verify with ranks higher than 1. Only tested at low levels
     attack_power_mod.tick = 0.03;
-
-    // Forever remakes carry SX_ALWAYS_HIT; action_t already clears may_miss from that flag.
   }
 };
 
@@ -285,22 +275,10 @@ void hunter_t::init_spells()
     spell_container_t().set_spell( 20903 ),
     spell_container_t().set_spell( 20904 ),
   };
-  // Forever: Multi-Shot is a single spell (2643), not classic ranked IDs.
   rank.multi_shot = { this,
     spell_container_t().set_spell( 2643 ),
   };
-  // Classic ranks first; Forever remakes (Always Hit / No Active Defense) listed last so
-  // find_rank() prefers them when present in DBC at the player's level.
   rank.serpent_sting = { this,
-    spell_container_t().set_spell(  1978 ),
-    spell_container_t().set_spell( 13549 ),
-    spell_container_t().set_spell( 13550 ),
-    spell_container_t().set_spell( 13551 ),
-    spell_container_t().set_spell( 13552 ),
-    spell_container_t().set_spell( 13553 ),
-    spell_container_t().set_spell( 13554 ),
-    spell_container_t().set_spell( 13555 ),
-    spell_container_t().set_spell( 25295 ),
     spell_container_t().set_spell( 425728 ),
     spell_container_t().set_spell( 425729 ),
     spell_container_t().set_spell( 425730 ),
