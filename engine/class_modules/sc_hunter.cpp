@@ -285,12 +285,9 @@ void hunter_t::init_spells()
     spell_container_t().set_spell( 20903 ),
     spell_container_t().set_spell( 20904 ),
   };
+  // Forever: Multi-Shot is a single spell (2643), not classic ranked IDs.
   rank.multi_shot = { this,
-    spell_container_t().set_spell(  2643 ),
-    spell_container_t().set_spell( 14288 ),
-    spell_container_t().set_spell( 14289 ),
-    spell_container_t().set_spell( 14290 ),
-    spell_container_t().set_spell( 25294 ),
+    spell_container_t().set_spell( 2643 ),
   };
   // Classic ranks first; Forever remakes (Always Hit / No Active Defense) listed last so
   // find_rank() prefers them when present in DBC at the player's level.
