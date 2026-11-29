@@ -48,15 +48,42 @@ struct paladin_td_t final : public actor_target_data_t
     buff_t* judgement_of_fury         = nullptr;  // NYI - Taunt
   } debuffs;
 
+  struct dots_t
+  {
+  } dots;
+
   paladin_td_t( player_t* target, paladin_t& p );
 };
 
-// utility to create target_effect_t compatible functions from paladin_td_t member references
+// utility to create target_effect_t compatible functions from demon_hunter_td_t member references
 template <typename T>
-static std::function<int( actor_target_data_t* )> d_fn( T d )
+static std::function<int( actor_target_data_t* )> d_fn( T d, bool stack = true )
 {
-  return
-      [ d ]( actor_target_data_t* t ) { return std::invoke( d, static_cast<paladin_td_t*>( t )->debuffs )->check(); };
+  if constexpr ( std::is_invocable_v<T, paladin_td_t::debuffs_t> )
+  {
+    if ( stack )
+      return [ d ]( actor_target_data_t* t ) {
+        return std::invoke( d, static_cast<paladin_td_t*>( t )->debuffs )->check();
+      };
+    return [ d ]( actor_target_data_t* t ) {
+      return std::invoke( d, static_cast<paladin_td_t*>( t )->debuffs )->check() > 0;
+    };
+  }
+  else if constexpr ( std::is_invocable_v<T, paladin_td_t::dots_t> )
+  {
+    if ( stack )
+      return [ d ]( actor_target_data_t* t ) {
+        return std::invoke( d, static_cast<paladin_td_t*>( t )->dots )->current_stack();
+      };
+    return [ d ]( actor_target_data_t* t ) {
+      return std::invoke( d, static_cast<paladin_td_t*>( t )->dots )->is_ticking();
+    };
+  }
+  else
+  {
+    static_assert( static_false<T>, "Not a valid member of paladin_td_t" );
+    return nullptr;
+  }
 }
 
 struct paladin_t final : public parse_player_effects_t
