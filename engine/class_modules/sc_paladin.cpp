@@ -5,12 +5,14 @@
 /*
   TODO: reimplement Holy if anyone ever becomes interested in maintaining it
 */
-#include "simulationcraft.hpp"
 #include "action/dbc_proc_callback.hpp"
 #include "action/parse_effects.hpp"
-#include "item/special_effect.hpp"
 #include "class_modules/apl/paladin.hpp"
+#include "item/special_effect.hpp"
+
 #include <algorithm>
+
+#include "simulationcraft.hpp"
 
 // ==========================================================================
 // Paladin
@@ -42,8 +44,8 @@ struct paladin_td_t final : public actor_target_data_t
     buff_t* judgement_of_light        = nullptr;
     buff_t* judgement_of_wisdom       = nullptr;
     buff_t* judgement_of_the_crusader = nullptr;
-    buff_t* judgement_of_justice      = nullptr; // NYI
-    buff_t* judgement_of_fury         = nullptr; // NYI - Taunt
+    buff_t* judgement_of_justice      = nullptr;  // NYI
+    buff_t* judgement_of_fury         = nullptr;  // NYI - Taunt
   } debuffs;
 
   paladin_td_t( player_t* target, paladin_t& p );
@@ -53,7 +55,8 @@ struct paladin_td_t final : public actor_target_data_t
 template <typename T>
 static std::function<int( actor_target_data_t* )> d_fn( T d )
 {
-  return [ d ]( actor_target_data_t* t ) { return std::invoke( d, static_cast<paladin_td_t*>( t )->debuffs )->check(); };
+  return
+      [ d ]( actor_target_data_t* t ) { return std::invoke( d, static_cast<paladin_td_t*>( t )->debuffs )->check(); };
 }
 
 struct paladin_t final : public parse_player_effects_t
@@ -62,9 +65,10 @@ private:
   using base_t = parse_player_effects_t;
 
 public:
-  paladin_t( sim_t* sim, util::string_view name, race_e r = RACE_NONE ) :
-    parse_player_effects_t( sim, PALADIN, name, r ) {}
-
+  paladin_t( sim_t* sim, util::string_view name, race_e r = RACE_NONE )
+    : parse_player_effects_t( sim, PALADIN, name, r )
+  {
+  }
 
   resource_e primary_resource() const override
   {
@@ -221,9 +225,9 @@ public:
 
   struct spells_t
   {
-    const spell_data_t* lights_fury = spell_data_t::nil(); // Seal of Fury absorb
+    const spell_data_t* lights_fury         = spell_data_t::nil();  // Seal of Fury absorb
     const spell_data_t* consecration_debuff = spell_data_t::nil();
-    const spell_data_t* redoubt_buff = spell_data_t::nil();
+    const spell_data_t* redoubt_buff        = spell_data_t::nil();
   } spell;
 
   struct actives_t
@@ -279,10 +283,8 @@ private:
 public:
   using base_t = paladin_action_t<Base>;
 
-
   template <typename... Args>
-  paladin_action_t( Args&&... args )
-    : ab( std::forward<Args>( args )... )
+  paladin_action_t( Args&&... args ) : ab( std::forward<Args>( args )... )
   {
   }
 
@@ -303,15 +305,13 @@ public:
 
   static target_filter_callback_t undead_and_demons_only()
   {
-    return [ & ]( const action_t* action, player_t* target ) {
-      return is_undead_or_demon( target );
-    };
+    return [ & ]( const action_t* action, player_t* target ) { return is_undead_or_demon( target ); };
   }
 };
 
 using paladin_absorb_t = paladin_action_t<absorb_t>;
 using paladin_attack_t = paladin_action_t<melee_attack_t>;
-using paladin_heal_t = paladin_action_t<heal_t>;
+using paladin_heal_t   = paladin_action_t<heal_t>;
 using paladin_spell_t  = paladin_action_t<spell_t>;
 
 struct paladin_melee_t : public paladin_attack_t
@@ -368,7 +368,6 @@ struct paladin_auto_attack_t : public paladin_attack_t
     return player->main_hand_attack->execute_event == nullptr;
   }
 };
-
 
 struct exorcism_t : public paladin_spell_t
 {
@@ -550,9 +549,10 @@ struct seal_of_righteousness_t : public paladin_seal_t
   struct seal_of_righteousness_damage_t : public paladin_spell_t
   {
     seal_of_righteousness_damage_t( paladin_t* player )
-      : paladin_spell_t( "seal_of_righteousness_damage", player, player->rank.seal_of_righteousness_damage.find_rank()->spell() )
+      : paladin_spell_t( "seal_of_righteousness_damage", player,
+                         player->rank.seal_of_righteousness_damage.find_rank()->spell() )
     {
-      background        = true;
+      background = true;
 
       auto seal_spell = player->rank.seal_of_righteousness.find_rank()->spell();
 
@@ -598,14 +598,14 @@ struct seal_of_fury_t : public paladin_seal_t
   {
     double damage_percent_absorb;
     seal_of_fury_damage_t( paladin_t* player )
-      : paladin_spell_t( "seal_of_fury_damage", player,
-                         player->rank.seal_of_fury_damage.find_rank()->spell() ), damage_percent_absorb( player->rank.seal_of_fury.find_rank()->spell()->effectN( 2 ).percent() )
+      : paladin_spell_t( "seal_of_fury_damage", player, player->rank.seal_of_fury_damage.find_rank()->spell() ),
+        damage_percent_absorb( player->rank.seal_of_fury.find_rank()->spell()->effectN( 2 ).percent() )
     {
-      background = true;
+      background             = true;
       spell_power_mod.direct = 0.1;
     }
 
-    void impact(action_state_t* s) override
+    void impact( action_state_t* s ) override
     {
       paladin_spell_t::impact( s );
 
@@ -641,7 +641,8 @@ struct seal_of_fury_t : public paladin_seal_t
 
 struct devotion_aura_t : public paladin_spell_t
 {
-  devotion_aura_t( paladin_t* player, util::string_view options_str ) : paladin_spell_t( "devotion_aura", player, player->rank.devotion_aura.find_rank()->spell() )
+  devotion_aura_t( paladin_t* player, util::string_view options_str )
+    : paladin_spell_t( "devotion_aura", player, player->rank.devotion_aura.find_rank()->spell() )
   {
     parse_options( options_str );
     harmful = false;
@@ -664,7 +665,7 @@ struct retribution_aura_damage_t : public paladin_spell_t
     : paladin_spell_t( "retribution_aura_damage", player, player->rank.retribution_aura.find_rank()->spell() )
   {
     background = true;
-    may_miss = may_dodge = may_block = may_crit = may_glance = may_parry = false; // TOCHECK
+    may_miss = may_dodge = may_block = may_crit = may_glance = may_parry = false;  // TOCHECK
 
     if ( data().ok() )
       base_dd_min = base_dd_max = data().effectN( 1 ).base_value();
@@ -673,7 +674,8 @@ struct retribution_aura_damage_t : public paladin_spell_t
 
 struct retribution_aura_t : public paladin_spell_t
 {
-  retribution_aura_t( paladin_t* player, util::string_view options_str ) : paladin_spell_t( "retribution_aura", player, player->rank.retribution_aura.find_rank()->spell() )
+  retribution_aura_t( paladin_t* player, util::string_view options_str )
+    : paladin_spell_t( "retribution_aura", player, player->rank.retribution_aura.find_rank()->spell() )
   {
     parse_options( options_str );
     harmful = false;
@@ -698,7 +700,6 @@ struct consecration_t : public paladin_spell_t
   // add the flat damage after. For the remaining targets, we use the flat damage DA min + DA max + 0 SP coeff.
   struct consecration_damage_t : public paladin_spell_t
   {
-
     double flat_damage_dd_min;
     double flat_damage_dd_max;
     double flat_damage_spell_power_mod;
@@ -708,7 +709,8 @@ struct consecration_t : public paladin_spell_t
     int increased_damage_enemies;
 
     consecration_damage_t( paladin_t* player, int num_enemies )
-      : paladin_spell_t( "consecration_damage", player, player->rank.consecration_damage.find_rank()->spell() ), increased_damage_enemies( num_enemies )
+      : paladin_spell_t( "consecration_damage", player, player->rank.consecration_damage.find_rank()->spell() ),
+        increased_damage_enemies( num_enemies )
     {
       background = true;
 
@@ -720,13 +722,13 @@ struct consecration_t : public paladin_spell_t
       // we're going to override this in the functions
       base_dd_min = base_dd_max = spell_power_mod.direct = 0;
 
-      if (data().ok())
+      if ( data().ok() )
       {
-        flat_damage_dd_min = data().effectN( 1 ).min( player, player->level() );
-        flat_damage_dd_max = data().effectN( 1 ).max( player, player->level() );
-        flat_damage_spell_power_mod = data().effectN( 1 ).sp_coeff();
-        increased_damage_dd_min = data().effectN( 2 ).min( player, player->level() );
-        increased_damage_dd_max = data().effectN( 2 ).max( player, player->level() );
+        flat_damage_dd_min               = data().effectN( 1 ).min( player, player->level() );
+        flat_damage_dd_max               = data().effectN( 1 ).max( player, player->level() );
+        flat_damage_spell_power_mod      = data().effectN( 1 ).sp_coeff();
+        increased_damage_dd_min          = data().effectN( 2 ).min( player, player->level() );
+        increased_damage_dd_max          = data().effectN( 2 ).max( player, player->level() );
         increased_damage_spell_power_mod = data().effectN( 2 ).sp_coeff();
       }
     }
@@ -734,12 +736,12 @@ struct consecration_t : public paladin_spell_t
     void execute() override
     {
       std::vector<player_t*>& tl = target_list();
-      const int max_targets = as<int>( tl.size() );
-      const int num_targets = std::max(std::min(max_targets, increased_damage_enemies), 0);
+      const int max_targets      = as<int>( tl.size() );
+      const int num_targets      = std::max( std::min( max_targets, increased_damage_enemies ), 0 );
 
       for ( int t = 0; t < num_targets; t++ )
       {
-        p()->get_target_data( tl[t] )->debuffs.consecration->trigger();
+        p()->get_target_data( tl[ t ] )->debuffs.consecration->trigger();
       }
 
       paladin_spell_t::execute();
@@ -775,7 +777,7 @@ struct consecration_t : public paladin_spell_t
       return increased_damage_dd_max;
     }
 
-    double bonus_da(const action_state_t* s) const override
+    double bonus_da( const action_state_t* s ) const override
     {
       if ( !p()->get_target_data( s->target )->debuffs.consecration->check() )
       {
@@ -795,13 +797,13 @@ struct consecration_t : public paladin_spell_t
     parse_options( options_str );
 
     base_tick_time = dot_duration = 0_ms;
-    ground_aoe = true;
+    ground_aoe                    = true;
 
-    if (data().ok())
+    if ( data().ok() )
     {
-      radius     = data().effectN( 1 ).radius_max();
+      radius = data().effectN( 1 ).radius_max();
 
-      damage_action = new consecration_damage_t( player,  as<int>(data().effectN( 3 ).base_value()) );
+      damage_action = new consecration_damage_t( player, as<int>( data().effectN( 3 ).base_value() ) );
       add_child( damage_action );
     }
   }
@@ -846,10 +848,10 @@ void paladin_t::reset()
   base_t::reset();
 
   current_seal_judgement = nullptr;
-  previous_seal     = SEAL_NONE;
-  current_seal      = SEAL_NONE;
-  current_seal_buff = nullptr;
-  current_consecration = nullptr;
+  previous_seal          = SEAL_NONE;
+  current_seal           = SEAL_NONE;
+  current_seal_buff      = nullptr;
+  current_consecration   = nullptr;
 }
 
 void paladin_t::init_base_stats()
@@ -921,7 +923,7 @@ void paladin_t::create_buffs()
   buff.seal_expression_buffs[ SEAL_OF_THE_CRUSADER ] =
       make_buff( this, "seal_of_the_crusader", rank.seal_of_the_crusader.find_rank()->spell() );
 
-  buff.devotion_aura = make_buff( this, "devotion_aura", rank.devotion_aura.find_rank()->spell() );
+  buff.devotion_aura    = make_buff( this, "devotion_aura", rank.devotion_aura.find_rank()->spell() );
   buff.retribution_aura = make_buff( this, "retribution_aura", rank.retribution_aura.find_rank()->spell() );
 
   buff.lights_fury = make_buff<absorb_buff_t>( this, "lights_fury", spell.lights_fury );
@@ -988,7 +990,7 @@ void paladin_t::init_spells()
 
   auto CT = [ & ]( std::string_view n ) { return find_talent_spell( talent_tree::CLASS, n ); };
 
-    // Row 1 Holy
+  // Row 1 Holy
   talent.spiritual_focus = CT( "Spiritual Focus" );
   talent.divine_strength = CT( "Divine Strength" );
 
@@ -1317,14 +1319,11 @@ void paladin_t::init_spells()
       spell_container_t().set_spell( 20356 ),
       spell_container_t().set_spell( 20357 ),
   };
-  rank.seal_of_justice = {
-      this,
-      spell_container_t().set_spell( 20164 )
-  };
+  rank.seal_of_justice = { this, spell_container_t().set_spell( 20164 ) };
 
   spell.lights_fury = find_spell( 1310927 );
 
-  if (rank.consecration_cast.find_rank()->spell()->ok())
+  if ( rank.consecration_cast.find_rank()->spell()->ok() )
   {
     spell.consecration_debuff = find_spell( 1280353 );
   }
@@ -1338,7 +1337,7 @@ void paladin_t::init_spells()
   parse_all_passive_talents();
 }
 
-  void paladin_t::parse_action_effects( action_t* action )
+void paladin_t::parse_action_effects( action_t* action )
 {
   auto _a = dynamic_cast<parse_action_base_t*>( action );
   assert( _a );
@@ -1387,12 +1386,12 @@ void paladin_t::init_special_effects()
   if ( talent.redoubt->ok() )
   {
     const auto driver = new special_effect_t( this );
-    driver->name_str = "redoubt";
-    driver->spell_id = talent.redoubt->id();
+    driver->name_str  = "redoubt";
+    driver->spell_id  = talent.redoubt->id();
 
     special_effects.push_back( driver );
 
-    auto cb = new dbc_proc_callback_t( this, *driver );
+    auto cb       = new dbc_proc_callback_t( this, *driver );
     cb->proc_buff = buff.redoubt;
   }
 }
@@ -1410,7 +1409,9 @@ paladin_td_t::paladin_td_t( player_t* target, paladin_t& p ) : actor_target_data
 
 struct paladin_module_t : public module_t
 {
-  paladin_module_t() : module_t( PALADIN ) {}
+  paladin_module_t() : module_t( PALADIN )
+  {
+  }
 
   player_t* create_player( sim_t* sim, util::string_view name, race_e r = RACE_NONE ) const override
   {
@@ -1423,9 +1424,13 @@ struct paladin_module_t : public module_t
     return true;
   }
 
-  void register_actor_initializers( sim_t* ) const override {}
+  void register_actor_initializers( sim_t* ) const override
+  {
+  }
 
-  void register_hotfixes() const override {}
+  void register_hotfixes() const override
+  {
+  }
 };
 }  // end namespace paladin
 
