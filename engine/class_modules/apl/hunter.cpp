@@ -39,8 +39,12 @@ void hunter( player_t* p )
   precombat->add_action( "aspect_of_the_hawk" );
 
   default_->add_action( "auto_shot" );
+  default_->add_action( "aspect_of_the_hawk,if=!buff.aspect_of_the_hawk.up" );
+  default_->add_action( "rapid_fire" );
   default_->add_action( "serpent_sting,if=!ticking" );
-  default_->add_action( "arcane_shot,if=dot.serpent_sting.ticking" );
+  default_->add_action( "aimed_shot" );
+  default_->add_action( "multi_shot,if=spell_targets>=2" );
+  default_->add_action( "arcane_shot" );
 }
 //hunter_apl_end
 }  // namespace hunter_apl
