@@ -79,6 +79,7 @@ public:
   void init_spells() override;
   void create_buffs() override;
   void parse_action_effects( action_t* );
+  void parse_action_target_effects( action_t* );
   block_result_e target_block_resolution( const action_state_t* ) const override;
 
   void init_special_effects() override;
@@ -286,6 +287,20 @@ public:
   template <typename... Args>
   paladin_action_t( Args&&... args ) : ab( std::forward<Args>( args )... )
   {
+  }
+
+  void init() override
+  {
+    ab::init();
+
+    // WARNING: auto attacks will NOT get processed here since they have no spell data
+    if ( ab::data().ok() )
+    {
+      p()->parse_action_effects( this );
+
+      if ( ab::type == action_e::ACTION_SPELL || ab::type == action_e::ACTION_ATTACK )
+        p()->parse_action_target_effects( this );
+    }
   }
 
   paladin_t* p()
@@ -938,6 +953,23 @@ void paladin_t::create_buffs()
   parse_effects( buff.redoubt, IGNORE_STACKS );
 }
 
+void paladin_t::init_special_effects()
+{
+  base_t::init_special_effects();
+
+  if ( talent.redoubt->ok() )
+  {
+    const auto driver = new special_effect_t( this );
+    driver->name_str  = "redoubt";
+    driver->spell_id  = talent.redoubt->id();
+
+    special_effects.push_back( driver );
+
+    auto cb       = new dbc_proc_callback_t( this, *driver );
+    cb->proc_buff = buff.redoubt;
+  }
+}
+
 void paladin_t::create_actions()
 {
   base_t::create_actions();
@@ -1343,6 +1375,12 @@ void paladin_t::parse_action_effects( action_t* action )
   assert( _a );
 }
 
+void paladin_t::parse_action_target_effects( action_t* action )
+{
+  auto _a = dynamic_cast<parse_action_base_t*>( action );
+  assert( _a );
+}
+
 // TODO: Verify
 // This is mostly yoinked from Warrior in the Midnight branch of simc
 block_result_e paladin_t::target_block_resolution( const action_state_t* s ) const
@@ -1377,23 +1415,6 @@ paladin_td_t* paladin_t::find_target_data( player_t* target ) const
   paladin_td_t*& td = _target_data[ target ];
 
   return td;
-}
-
-void paladin_t::init_special_effects()
-{
-  base_t::init_special_effects();
-
-  if ( talent.redoubt->ok() )
-  {
-    const auto driver = new special_effect_t( this );
-    driver->name_str  = "redoubt";
-    driver->spell_id  = talent.redoubt->id();
-
-    special_effects.push_back( driver );
-
-    auto cb       = new dbc_proc_callback_t( this, *driver );
-    cb->proc_buff = buff.redoubt;
-  }
 }
 
 paladin_td_t::paladin_td_t( player_t* target, paladin_t& p ) : actor_target_data_t( target, &p )
