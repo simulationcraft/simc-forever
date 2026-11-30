@@ -154,6 +154,7 @@ public:
     buff_t* holy_shield;
     absorb_buff_t* lights_fury;
     buff_t* redoubt;
+    buff_t* shieldsworn;
 
     std::array<std::vector<buff_t*>, SEAL_MAX> seal_buffs;
     std::array<buff_t*, SEAL_MAX> seal_expression_buffs;
@@ -262,12 +263,15 @@ public:
     const spell_data_t* consecration_debuff            = spell_data_t::nil();
     const spell_data_t* redoubt_buff                   = spell_data_t::nil();
     const spell_data_t* shield_specialization_energize = spell_data_t::nil();
+    const spell_data_t* holy_shield_shieldsworn        = spell_data_t::nil();
+    const spell_data_t* shieldsworn_buff               = spell_data_t::nil();
   } spell;
 
   struct actives_t
   {
-    spell_t* holy_shield      = nullptr;
-    spell_t* retribution_aura = nullptr;
+    spell_t* holy_shield             = nullptr;
+    spell_t* holy_shield_shieldsworn = nullptr;
+    spell_t* retribution_aura        = nullptr;
   } active;
 
   struct
@@ -527,6 +531,16 @@ struct holy_strike_t : public paladin_attack_t
     parse_options( options_str );
   }
 
+  void execute() override
+  {
+    if ( p()->talent.shieldsworn->ok() )
+    {
+      p()->buff.shieldsworn->trigger();
+    }
+
+    paladin_attack_t::execute();
+  }
+
   void impact( action_state_t* s ) override
   {
     base_t::impact( s );
@@ -534,6 +548,19 @@ struct holy_strike_t : public paladin_attack_t
     if ( p()->talent.sacred_arbiter.enabled() )
     {
       // Refresh all judgement effects, kinda doesn't matter mostly except for command. (Procs)
+    }
+
+    if ( p()->talent.shieldsworn->ok() )
+    {
+      if ( p()->buff.holy_shield->up() )
+      {
+        p()->active.holy_shield_shieldsworn->execute_on_target( s->target );
+      }
+
+      p()->resource_gain( resource_e::RESOURCE_MANA,
+                          p()->spell.shield_specialization_energize->effectN( 1 ).percent() *
+                              p()->resources.max[ resource_e::RESOURCE_MANA ],
+                          p()->gain.shield_specialization );
     }
   }
 };
@@ -973,6 +1000,32 @@ struct judgement_t : public paladin_spell_t
   }
 };
 
+struct holy_shield_damage_shieldsworn_t : public paladin_spell_t
+{
+  holy_shield_damage_shieldsworn_t( paladin_t* player )
+    : paladin_spell_t( "holy_shield_damage_shieldsworn", player, player->spell.holy_shield_shieldsworn )
+  {
+    background = true;
+
+    // damage effect has no CD
+    cooldown->duration = 0_ms;
+
+    may_miss = may_dodge = may_block = may_crit = may_glance = may_parry = false;  // TOCHECK
+
+    // parse damage values off the ranked damage spell, use SP coeff/delta/radius from this in case they
+    // override in the spell
+    auto base_damage_spell = player->rank.holy_shield.find_rank()->spell();
+    if ( data().ok() && base_damage_spell->ok() )
+    {
+      base_dd_min            = base_damage_spell->effectN( 2 ).min( player, player->level() );
+      base_dd_max            = base_damage_spell->effectN( 2 ).max( player, player->level() );
+      spell_power_mod.direct = data().effectN( 1 ).sp_coeff();
+      amount_delta           = data().effectN( 1 ).m_delta();
+      radius                 = data().effectN( 1 ).radius_max();
+    }
+  }
+};
+
 struct holy_shield_damage_t : public paladin_spell_t
 {
   holy_shield_damage_t( paladin_t* player )
@@ -988,11 +1041,11 @@ struct holy_shield_damage_t : public paladin_spell_t
     // parse values off of effect 2 because it's a special damage effect type
     if ( data().ok() )
     {
-      base_dd_min = data().effectN( 2 ).min( player, player->level() );
-      base_dd_max = data().effectN( 2 ).max( player, player->level() );
+      base_dd_min            = data().effectN( 2 ).min( player, player->level() );
+      base_dd_max            = data().effectN( 2 ).max( player, player->level() );
       spell_power_mod.direct = data().effectN( 2 ).sp_coeff();
-      amount_delta = data().effectN( 2 ).m_delta();
-      radius = data().effectN( 2 ).radius_max();
+      amount_delta           = data().effectN( 2 ).m_delta();
+      radius                 = data().effectN( 2 ).radius_max();
     }
   }
 };
@@ -1119,6 +1172,8 @@ void paladin_t::create_buffs()
 
   buff.redoubt = make_buff( this, "redoubt", spell.redoubt_buff )->set_reverse( true );
 
+  buff.shieldsworn = make_buff( this, "shieldsworn", spell.shieldsworn_buff );
+
   parse_effects( buff.devotion_aura );
   parse_effects( buff.holy_shield, IGNORE_STACKS );
   parse_effects( buff.redoubt, IGNORE_STACKS );
@@ -1148,6 +1203,11 @@ void paladin_t::create_actions()
   if ( rank.holy_shield.find_rank()->spell()->ok() )
   {
     active.holy_shield = new holy_shield_damage_t( this );
+  }
+
+  if ( talent.shieldsworn->ok() )
+  {
+    active.holy_shield_shieldsworn = new holy_shield_damage_shieldsworn_t( this );
   }
 
   if ( rank.retribution_aura.find_rank()->spell()->ok() )
@@ -1553,6 +1613,12 @@ void paladin_t::init_spells()
   if ( talent.shield_specialization->ok() )
   {
     spell.shield_specialization_energize = talent.shield_specialization->effectN( 2 ).trigger();
+  }
+
+  if ( talent.shieldsworn->ok() )
+  {
+    spell.holy_shield_shieldsworn = find_spell( 456544 );
+    spell.shieldsworn_buff        = find_spell( 1328551 );
   }
 
   parse_all_class_passives();
