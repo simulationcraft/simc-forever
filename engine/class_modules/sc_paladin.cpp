@@ -104,6 +104,7 @@ public:
 
   void init_base_stats() override;
   void init_spells() override;
+  void init_gains() override;
   void create_buffs() override;
   void parse_action_effects( action_t* );
   void parse_action_target_effects( action_t* );
@@ -296,6 +297,11 @@ public:
     spell_ranks_t seal_of_wisdom;
     spell_ranks_t seal_of_justice;
   } rank;
+
+  struct gains_t
+  {
+    gain_t* sanctified_judgement     = nullptr;
+  } gain;
 
 private:
   target_specific_t<paladin_td_t> _target_data;
@@ -933,6 +939,14 @@ struct judgement_t : public paladin_spell_t
     paladin_spell_t::execute();
 
     p()->current_seal_judgement->execute_on_target( target );
+
+    if ( p()->talent.sanctified_judgement->ok() &&
+         rng().roll( p()->talent.sanctified_judgement->effectN( 1 ).percent() ) )
+    {
+      // 2026-11-29 -- This is based off what it _should_ do, not what it is doing. See: https://github.com/ClassicWoWCommunity/forever-bugs/issues/659
+      p()->resource_gain( RESOURCE_MANA, p()->talent.sanctified_judgement->effectN( 2 ).percent() *
+                                             p()->current_seal_buff->data().cost( POWER_MANA ), p()->gain.sanctified_judgement );
+    }
   }
 
   bool ready() override
@@ -1451,6 +1465,13 @@ void paladin_t::init_spells()
 
   parse_all_class_passives();
   parse_all_passive_talents();
+}
+
+void paladin_t::init_gains()
+{
+  base_t::init_gains();
+
+  gain.sanctified_judgement = get_gain( "sanctified_judgement" );
 }
 
 void paladin_t::parse_action_effects( action_t* action )
