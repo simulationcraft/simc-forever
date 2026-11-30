@@ -151,6 +151,7 @@ public:
     buff_t* devotion_aura;
     buff_t* retribution_aura;
 
+    buff_t* holy_shield;
     absorb_buff_t* lights_fury;
     buff_t* redoubt;
 
@@ -265,6 +266,7 @@ public:
 
   struct actives_t
   {
+    spell_t* holy_shield      = nullptr;
     spell_t* retribution_aura = nullptr;
   } active;
 
@@ -971,6 +973,46 @@ struct judgement_t : public paladin_spell_t
   }
 };
 
+struct holy_shield_damage_t : public paladin_spell_t
+{
+  holy_shield_damage_t( paladin_t* player )
+    : paladin_spell_t( "holy_shield_damage", player, player->rank.holy_shield.find_rank()->spell() )
+  {
+    background = true;
+
+    // damage effect has no CD
+    cooldown->duration = 0_ms;
+
+    may_miss = may_dodge = may_block = may_crit = may_glance = may_parry = false;  // TOCHECK
+
+    // parse values off of effect 2 because it's a special damage effect type
+    if ( data().ok() )
+    {
+      base_dd_min = data().effectN( 2 ).min( player, player->level() );
+      base_dd_max = data().effectN( 2 ).max( player, player->level() );
+      spell_power_mod.direct = data().effectN( 2 ).sp_coeff();
+      amount_delta = data().effectN( 2 ).m_delta();
+      radius = data().effectN( 2 ).radius_max();
+    }
+  }
+};
+
+struct holy_shield_t : public paladin_spell_t
+{
+  holy_shield_t( paladin_t* player, util::string_view options_str )
+    : paladin_spell_t( "holy_shield", player, player->rank.holy_shield.find_rank()->spell() )
+  {
+    parse_options( options_str );
+  }
+
+  void execute() override
+  {
+    paladin_spell_t::execute();
+
+    p()->buff.holy_shield->trigger();
+  }
+};
+
 void paladin_t::activate()
 {
   base_t::activate();
@@ -1013,6 +1055,8 @@ action_t* paladin_t::create_action( util::string_view name, util::string_view op
     return new consecration_t( this, options_str );
   if ( name == "judgement" )
     return new judgement_t( this, options_str );
+  if ( name == "holy_shield" )
+    return new holy_shield_t( this, options_str );
 
   if ( name == "exorcism" )
     return new exorcism_t( this, options_str );
@@ -1063,6 +1107,10 @@ void paladin_t::create_buffs()
   buff.devotion_aura    = make_buff( this, "devotion_aura", rank.devotion_aura.find_rank()->spell() );
   buff.retribution_aura = make_buff( this, "retribution_aura", rank.retribution_aura.find_rank()->spell() );
 
+  buff.holy_shield = make_buff( this, "holy_shield", rank.holy_shield.find_rank()->spell() )
+                         ->set_reverse( true )
+                         ->set_constant_behavior( buff_constant_behavior::NEVER_CONSTANT );
+
   buff.lights_fury = make_buff<absorb_buff_t>( this, "lights_fury", spell.lights_fury );
   buff.lights_fury->set_absorb_source( get_stats( "lights_fury" ) )
       ->set_absorb_gain( get_gain( "lights_fury" ) )
@@ -1072,6 +1120,7 @@ void paladin_t::create_buffs()
   buff.redoubt = make_buff( this, "redoubt", spell.redoubt_buff )->set_reverse( true );
 
   parse_effects( buff.devotion_aura );
+  parse_effects( buff.holy_shield, IGNORE_STACKS );
   parse_effects( buff.redoubt, IGNORE_STACKS );
 }
 
@@ -1096,6 +1145,11 @@ void paladin_t::create_actions()
 {
   base_t::create_actions();
 
+  if ( rank.holy_shield.find_rank()->spell()->ok() )
+  {
+    active.holy_shield = new holy_shield_damage_t( this );
+  }
+
   if ( rank.retribution_aura.find_rank()->spell()->ok() )
   {
     active.retribution_aura = new retribution_aura_damage_t( this );
@@ -1114,6 +1168,12 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
 
   if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.redoubt->check() )
     buff.redoubt->decrement();
+
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.holy_shield->check() )
+  {
+    buff.holy_shield->decrement();
+    active.holy_shield->execute_on_target( s->action->player );
+  }
 
   if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
        cooldown.shield_specialization_icd->up() && rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
@@ -1337,6 +1397,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shield = {
       this,
+      talent.holy_shield,
       spell_container_t().set_spell( 20925 ),
       spell_container_t().set_spell( 20927 ),
       spell_container_t().set_spell( 20928 ),
