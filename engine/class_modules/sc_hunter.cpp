@@ -40,12 +40,15 @@ struct hunter_t final : public parse_player_effects_t
   struct buffs_t
   {
     buff_t* aspect_of_the_hawk = nullptr;
+    buff_t* rapid_fire         = nullptr;
   } buff;
 
   struct
   {
     spell_ranks_t aspect_of_the_hawk;
     spell_ranks_t arcane_shot;
+    spell_ranks_t aimed_shot;
+    spell_ranks_t multi_shot;
     spell_ranks_t serpent_sting;
   } rank;
 };
@@ -192,15 +195,46 @@ struct arcane_shot_t : public hunter_ranged_t
   }
 };
 
+struct aimed_shot_t : public hunter_ranged_t
+{
+  aimed_shot_t( hunter_t* player, util::string_view options_str )
+    : hunter_ranged_t( "aimed_shot", player, player->rank.aimed_shot.find_rank()->spell() )
+  {
+    parse_options( options_str );
+  }
+};
+
+struct multi_shot_t : public hunter_ranged_t
+{
+  multi_shot_t( hunter_t* player, util::string_view options_str )
+    : hunter_ranged_t( "multi_shot", player, player->rank.multi_shot.find_rank()->spell() )
+  {
+    parse_options( options_str );
+  }
+};
+
+struct rapid_fire_t : public hunter_spell_t
+{
+  rapid_fire_t( hunter_t* player, util::string_view options_str )
+    : hunter_spell_t( "rapid_fire", player, player->find_spell( 3045 ) )
+  {
+    parse_options( options_str );
+  }
+
+  void execute() override
+  {
+    hunter_spell_t::execute();
+
+    p()->buff.rapid_fire->trigger();
+  }
+};
+
 struct serpent_sting_t : public hunter_ranged_t
 {
   serpent_sting_t( hunter_t* player, util::string_view options_str )
     : hunter_ranged_t( "serpent_sting", player, player->rank.serpent_sting.find_rank()->spell() )
   {
     parse_options( options_str );
-
-    // TODO Forever: Verify with ranks higher than 1. Only tested at low levels
-    attack_power_mod.tick = 0.03;
   }
 };
 
@@ -230,16 +264,27 @@ void hunter_t::init_spells()
     spell_container_t().set_spell( 14286 ),
     spell_container_t().set_spell( 14287 ),
   };
+  rank.aimed_shot = { this,
+    spell_container_t().set_spell( 19434 ),
+    spell_container_t().set_spell( 20900 ),
+    spell_container_t().set_spell( 20901 ),
+    spell_container_t().set_spell( 20902 ),
+    spell_container_t().set_spell( 20903 ),
+    spell_container_t().set_spell( 20904 ),
+  };
+  rank.multi_shot = { this,
+    spell_container_t().set_spell( 2643 ),
+  };
   rank.serpent_sting = { this,
-    spell_container_t().set_spell(  1978 ),
-    spell_container_t().set_spell( 13549 ),
-    spell_container_t().set_spell( 13550 ),
-    spell_container_t().set_spell( 13551 ),
-    spell_container_t().set_spell( 13552 ),
-    spell_container_t().set_spell( 13553 ),
-    spell_container_t().set_spell( 13554 ),
-    spell_container_t().set_spell( 13555 ),
-    spell_container_t().set_spell( 25295 ),
+    spell_container_t().set_spell( 425728 ),
+    spell_container_t().set_spell( 425729 ),
+    spell_container_t().set_spell( 425730 ),
+    spell_container_t().set_spell( 425732 ),
+    spell_container_t().set_spell( 425733 ),
+    spell_container_t().set_spell( 425734 ),
+    spell_container_t().set_spell( 425735 ),
+    spell_container_t().set_spell( 425736 ),
+    spell_container_t().set_spell( 425737 ),
   };
 }
 
@@ -293,8 +338,11 @@ action_t* hunter_t::create_action( util::string_view name, util::string_view opt
 {
   if ( name == "auto_shot" )          return new hunter_auto_shot_t( this, options_str );
   if ( name == "arcane_shot" )        return new arcane_shot_t( this, options_str );
+  if ( name == "aimed_shot" )         return new aimed_shot_t( this, options_str );
+  if ( name == "multi_shot" )         return new multi_shot_t( this, options_str );
   if ( name == "serpent_sting" )      return new serpent_sting_t( this, options_str );
   if ( name == "aspect_of_the_hawk" ) return new aspect_of_the_hawk_t( this, options_str );
+  if ( name == "rapid_fire" )         return new rapid_fire_t( this, options_str );
 
   return base_t::create_action( name, options_str );
 }
@@ -302,6 +350,12 @@ action_t* hunter_t::create_action( util::string_view name, util::string_view opt
 void hunter_t::create_buffs()
 {
   buff.aspect_of_the_hawk = make_buff<stat_buff_t>( this, "aspect_of_the_hawk", rank.aspect_of_the_hawk.find_rank()->spell() );
+
+  // Rapid Fire: +40% attack speed via haste pct (drives auto_attack_speed for Auto Shot).
+  buff.rapid_fire = make_buff( this, "rapid_fire", find_spell( 3045 ) )
+                        ->set_default_value_from_effect( 1 )
+                        ->set_pct_buff_type( STAT_PCT_BUFF_HASTE )
+                        ->add_invalidate( CACHE_AUTO_ATTACK_SPEED );
 
   base_t::create_buffs();
 }
