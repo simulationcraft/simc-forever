@@ -1125,6 +1125,8 @@ class SpellDataGenerator(DataGenerator):
             ( 1310927, 0 ), # Seal of Fury absorb
 
             ( 1280353, 0 ), # Consecration debuff
+
+            ( 456544, 0 ), # Holy Shield damage from Shieldsworn
         ),
 
         # Hunter:
