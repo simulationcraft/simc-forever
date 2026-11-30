@@ -5657,7 +5657,6 @@ Description      : Increases movement speed by $s1% for $d.  Does not break prow
 Tooltip          : Increases movement speed by $s1%.
 
 Name             : Vanish (desc=Rank 1) (id=1856) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -5682,7 +5681,6 @@ Description      : Allows the rogue to vanish from sight, entering an improved s
 Tooltip          : Improved stealth.
 
 Name             : Vanish (desc=Rank 2) (id=1857) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -7427,7 +7425,6 @@ Effects          :
 Description      : Permanently increase the Stamina value by $ec2 and armor value by $ec1 of an item worn on the chest, legs, hands or feet. Only usable on items level $ecim and above.
 
 Name             : Deadly Poison (desc=Rank 1) (id=2835) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -7461,7 +7458,6 @@ Description      : Greatly increased chance to detect traps.
 Tooltip          : Detecting traps.
 
 Name             : Deadly Poison II (desc=Rank 2) (id=2837) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -8505,7 +8501,6 @@ Description      : Movement slowed by $s1%.
 Tooltip          : Movement slowed by $s1%.
 
 Name             : Crippling Poison (desc=Rank 1) (id=3420) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -8523,7 +8518,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60} minutes.
 Each strike has a $3408h% chance of poisoning the enemy, slowing their movement speed by $3409s1% for $3409d.
 
 Name             : Crippling Poison II (desc=Rank 2) (id=3421) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -12067,7 +12061,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy, increasing their casting time by $5760s1% for $5760d.  $m2 charges.
 
 Name             : Mind-numbing Poison (desc=Rank 1) (id=5763) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -14328,7 +14321,6 @@ Description      : Coats a sword or dagger with poison that lasts for 30 minutes
 Each strike has a chance of poisoning the enemy which instantly inflicts 10-30 damage.
 
 Name             : Instant Toxin (desc=Rank 1) (id=6651) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Spell Level      : 24
@@ -21913,7 +21905,6 @@ Effects          :
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison (desc=Rank 1) (id=8681) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -21968,7 +21959,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy which instantly inflicts $8685s1 Nature damage.  $m2 charges.
 
 Name             : Instant Poison II (desc=Rank 2) (id=8687) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -22037,7 +22027,6 @@ Effects          :
 Description      : Returns you to $z.  Speak to an Innkeeper in a different place to change your home location.
 
 Name             : Instant Poison III (desc=Rank 3) (id=8691) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -22094,7 +22083,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy, increasing their casting time by $8692s1% for $8692d.  $m2 charges.
 
 Name             : Mind-numbing Poison II (desc=Rank 2) (id=8694) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33243,7 +33231,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy which instantly inflicts $11337s1 Nature damage.  $m2 charges.
 
 Name             : Instant Poison IV (desc=Rank 4) (id=11341) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33263,7 +33250,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60}  minutes.
 Each strike has a $11338h% chance of poisoning the enemy which instantly inflicts $11335s1 Nature damage.  $m2 charges.
 
 Name             : Instant Poison V (desc=Rank 5) (id=11342) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33283,7 +33269,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60} minutes.
 Each strike has a $11339h% chance of poisoning the enemy which instantly inflicts $11336s1 Nature damage.  $m3 charges.
 
 Name             : Instant Poison VI (desc=Rank 6) (id=11343) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33431,7 +33416,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy for $11354o1 Nature damage over $11354d.  Stacks up to $11354u times on a single target.  $m3 charges.
 
 Name             : Deadly Poison III (desc=Rank 3) (id=11357) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33451,7 +33435,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60} minutes.
 Each strike has a $11355h% chance of poisoning the enemy for $11353o1 Nature damage over $11353d.  Stacks up to $11353u times on a single target.  $m3 charges.
 
 Name             : Deadly Poison IV (desc=Rank 4) (id=11358) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -33647,7 +33630,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy, increasing their casting time by $11398s1% for $11398d.  $m2 charges.
 
 Name             : Mind-numbing Poison III (desc=Rank 3) (id=11400) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -39025,7 +39007,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy, reducing all healing effects used on them by $13218s1 for $13218d.  Stacks up to $13218u times on a single target.  $m2 charges.
 
 Name             : Wound Poison (desc=Rank 1) (id=13220) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -39159,7 +39140,6 @@ Description      : Coats a weapon with poison that lasts for ${$m1/60} minutes.
 Each strike has a $h% chance of poisoning the enemy, reducing all healing effects used on them by $13224s1 for $13224d.  Stacks up to $13224u times on a single target.  $m2 charges.
 
 Name             : Wound Poison II (desc=Rank 2) (id=13228) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -39179,7 +39159,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60} minutes.
 Each strike has a $13225h% chance of poisoning the enemy, reducing all healing effects used on them by $13222s1 for $13222d.  Stacks up to $13222u times on a single target.  $m3 charges.
 
 Name             : Wound Poison III (desc=Rank 3) (id=13229) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -39199,7 +39178,6 @@ Description      : Coats a weapon with poison that lasts for ${$m2/60} minutes.
 Each strike has a $13226h% chance of poisoning the enemy, reducing all healing effects used on them by $13223s1 for $13223d.  Stacks up to $13223u times on a single target.  $m3 charges.
 
 Name             : Wound Poison IV (desc=Rank 4) (id=13230) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -83978,7 +83956,6 @@ Effects          :
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Deadly Poison V (desc=Rank 5) (id=25347) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
