@@ -253,6 +253,7 @@ public:
 
   struct spells_t
   {
+    const spell_data_t* judgement           = spell_data_t::nil();
     const spell_data_t* lights_fury         = spell_data_t::nil();  // Seal of Fury absorb
     const spell_data_t* consecration_debuff = spell_data_t::nil();
     const spell_data_t* redoubt_buff        = spell_data_t::nil();
@@ -288,7 +289,6 @@ public:
     spell_ranks_t retribution_aura;
     spell_ranks_t seal_of_command;
     spell_ranks_t seal_of_fury;
-    spell_ranks_t seal_of_fury_damage;
     spell_ranks_t seal_of_light;
     spell_ranks_t seal_of_righteousness;
     spell_ranks_t seal_of_righteousness_damage;
@@ -524,9 +524,10 @@ struct paladin_seal_t : public paladin_spell_t
 {
   buff_t* seal_buff;
   paladin_seal_e seal_type;
+  action_t* judgement_action;
 
   paladin_seal_t( paladin_t* player, util::string_view name, spell_ranks_t rank, paladin_seal_e seal_type )
-    : paladin_spell_t( name, player, rank.find_rank()->spell() ), seal_type( seal_type )
+    : paladin_spell_t( name, player, rank.find_rank()->spell() ), seal_type( seal_type ), judgement_action( nullptr )
   {
   }
 
@@ -585,12 +586,22 @@ struct paladin_seal_t : public paladin_spell_t
         p()->current_seal_buff->expire();
         p()->current_seal_buff = nullptr;
       }
+
+      if ( p()->current_seal_judgement )
+      {
+        p()->current_seal_judgement = nullptr;
+      }
     }
 
     if ( seal_buff )
     {
       seal_buff->trigger();
       p()->current_seal_buff = seal_buff;
+    }
+
+    if ( judgement_action )
+    {
+      p()->current_seal_judgement = judgement_action;
     }
   }
 };
@@ -645,11 +656,20 @@ struct seal_of_righteousness_t : public paladin_seal_t
 
 struct seal_of_fury_t : public paladin_seal_t
 {
+  struct judgement_of_fury_t : public paladin_spell_t
+  {
+    judgement_of_fury_t( paladin_t* player )
+      : paladin_spell_t( "judgement_of_fury", player, player->find_spell(  as<int>(player->rank.seal_of_fury.find_rank()->spell()->effectN( 3 ).base_value() )))
+    {
+      background             = true;
+    }
+  };
+
   struct seal_of_fury_damage_t : public paladin_spell_t
   {
     double damage_percent_absorb;
     seal_of_fury_damage_t( paladin_t* player )
-      : paladin_spell_t( "seal_of_fury_damage", player, player->rank.seal_of_fury_damage.find_rank()->spell() ),
+      : paladin_spell_t( "seal_of_fury_damage", player, player->rank.seal_of_fury.find_rank()->spell()->effectN( 1 ).trigger() ),
         damage_percent_absorb( player->rank.seal_of_fury.find_rank()->spell()->effectN( 2 ).percent() )
     {
       background             = true;
@@ -673,6 +693,9 @@ struct seal_of_fury_t : public paladin_seal_t
 
     damage_action = new seal_of_fury_damage_t( player );
     add_child( damage_action );
+
+    judgement_action = new judgement_of_fury_t( player );
+    add_child( judgement_action );
   }
 
   void initialize_procs() override
@@ -687,6 +710,13 @@ struct seal_of_fury_t : public paladin_seal_t
     auto cb = new dbc_proc_callback_t( p(), *driver );
     cb->activate_with_buff( seal_buff, true );
     cb->proc_action = damage_action;
+  }
+
+  void execute() override
+  {
+    paladin_seal_t::execute();
+
+    p()->current_seal_judgement = judgement_action;
   }
 };
 
@@ -889,6 +919,27 @@ struct consecration_t : public paladin_spell_t
   }
 };
 
+struct judgement_t : public paladin_spell_t
+{
+  judgement_t( paladin_t* player, util::string_view options_str )
+    : paladin_spell_t( "judgement", player, player->spell.judgement )
+  {
+    parse_options( options_str );
+  }
+
+  void execute() override
+  {
+    paladin_spell_t::execute();
+
+    p()->current_seal_judgement->execute_on_target( target );
+  }
+
+  bool ready() override
+  {
+    return paladin_spell_t::ready() && p()->current_seal_judgement;
+  }
+};
+
 void paladin_t::activate()
 {
   base_t::activate();
@@ -929,6 +980,8 @@ action_t* paladin_t::create_action( util::string_view name, util::string_view op
 
   if ( name == "consecration" )
     return new consecration_t( this, options_str );
+  if ( name == "judgement" )
+    return new judgement_t( this, options_str );
 
   if ( name == "exorcism" )
     return new exorcism_t( this, options_str );
@@ -1335,16 +1388,6 @@ void paladin_t::init_spells()
       spell_container_t().set_spell( 20422 ),
       spell_container_t().set_spell( 20423 ),
   };
-  rank.seal_of_fury_damage = {
-      this,
-      spell_container_t().set_spell( 1311647 ),
-      spell_container_t().set_spell( 1311654 ),
-      spell_container_t().set_spell( 20231 ),
-      spell_container_t().set_spell( 20415 ),
-      spell_container_t().set_spell( 20416 ),
-      spell_container_t().set_spell( 20417 ),
-      spell_container_t().set_spell( 20418 ),
-  };
   rank.seal_of_light = {
       this,
       spell_container_t().set_spell( 20165 ),
@@ -1390,6 +1433,8 @@ void paladin_t::init_spells()
       spell_container_t().set_spell( 20357 ),
   };
   rank.seal_of_justice = { this, spell_container_t().set_spell( 20164 ) };
+
+  spell.judgement = find_spell( 20271 );
 
   spell.lights_fury = find_spell( 1310927 );
 
