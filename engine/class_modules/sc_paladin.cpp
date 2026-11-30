@@ -566,6 +566,7 @@ struct paladin_seal_t : public paladin_spell_t
       else
       {
         p()->buff.seal_expression_buffs[ seal_type ]->expire();
+        p()->current_seal_judgement = nullptr;
       }
     } );
 
