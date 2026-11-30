@@ -268,6 +268,7 @@ Description      : Cripples the target, reducing movement speed by $s3%, increas
 Tooltip          : Movement speed reduced by $s3%.  Time between melee attacks increased by $s1%.  Time between ranged attacks increased by $s2%.
 
 Name             : Demoralizing Roar (desc=Rank 1) (id=99) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -280,7 +281,7 @@ Proc Chance      : 101%
 Stance Mask      : 0x00000090
 Affecting Spells : Feral Aggression (16858 effect#1), Feral Aggression (16859 effect#1), Feral Aggression (16860 effect#1), Feral Aggression (16861 effect#1), Feral Aggression (16862 effect#1), Clearcasting (16870 effect#1)
 Family Flags     : 3
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Taps immediately (215), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=678986)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: -46 | Scaled Value: -56 | Points Per Level: -1 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
@@ -5030,6 +5031,7 @@ Description      : Throws a distraction, attracting the attention of all nearby 
 Tooltip          : Stealth detection reduced.
 
 Name             : Demoralizing Roar (desc=Rank 2) (id=1735) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -5042,7 +5044,7 @@ Proc Chance      : 101%
 Stance Mask      : 0x00000090
 Affecting Spells : Feral Aggression (16858 effect#1), Feral Aggression (16859 effect#1), Feral Aggression (16860 effect#1), Feral Aggression (16861 effect#1), Feral Aggression (16862 effect#1), Clearcasting (16870 effect#1)
 Family Flags     : 3
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Taps immediately (215), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679624)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: -74 | Scaled Value: -88 | Points Per Level: -1.4 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
@@ -24933,6 +24935,7 @@ Description      : Shackles the target undead enemy for up to $d.  The shackled 
 Tooltip          : Shackled.
 
 Name             : Demoralizing Roar (desc=Rank 3) (id=9490) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -24945,7 +24948,7 @@ Proc Chance      : 101%
 Stance Mask      : 0x00000090
 Affecting Spells : Feral Aggression (16858 effect#1), Feral Aggression (16859 effect#1), Feral Aggression (16860 effect#1), Feral Aggression (16861 effect#1), Feral Aggression (16862 effect#1), Clearcasting (16870 effect#1)
 Family Flags     : 3
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Taps immediately (215), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=682060)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: -95 | Scaled Value: -105 | Points Per Level: -1 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
@@ -25302,6 +25305,7 @@ Effects          :
 Description      : Increases the druid's next attack by $s1 damage.
 
 Name             : Demoralizing Roar (desc=Rank 4) (id=9747) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -25314,7 +25318,7 @@ Proc Chance      : 101%
 Stance Mask      : 0x00000090
 Affecting Spells : Feral Aggression (16858 effect#1), Feral Aggression (16859 effect#1), Feral Aggression (16860 effect#1), Feral Aggression (16861 effect#1), Feral Aggression (16862 effect#1), Clearcasting (16870 effect#1)
 Family Flags     : 3
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Taps immediately (215), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684272)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: -144 | Scaled Value: -158 | Points Per Level: -1.4 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
@@ -26480,6 +26484,7 @@ Description      : Finishing move that causes damage over time.  Damage increase
 Tooltip          : $w1 bleed damage every $t1 sec.
 
 Name             : Demoralizing Roar (desc=Rank 5) (id=9898) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -26492,7 +26497,7 @@ Proc Chance      : 101%
 Stance Mask      : 0x00000090
 Affecting Spells : Feral Aggression (16858 effect#1), Feral Aggression (16859 effect#1), Feral Aggression (16860 effect#1), Feral Aggression (16861 effect#1), Feral Aggression (16862 effect#1), Clearcasting (16870 effect#1)
 Family Flags     : 3
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Taps immediately (215), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687760)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: -193 | Scaled Value: -204.2 | Points Per Level: -1.4 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
