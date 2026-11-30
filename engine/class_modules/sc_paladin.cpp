@@ -95,6 +95,7 @@ public:
   paladin_t( sim_t* sim, util::string_view name, race_e r = RACE_NONE )
     : parse_player_effects_t( sim, PALADIN, name, r )
   {
+    create_cooldowns();
   }
 
   resource_e primary_resource() const override
@@ -106,6 +107,7 @@ public:
   void init_spells() override;
   void init_gains() override;
   void create_buffs() override;
+
   void parse_action_effects( action_t* );
   void parse_action_target_effects( action_t* );
   block_result_e target_block_resolution( const action_state_t* ) const override;
@@ -305,8 +307,14 @@ public:
     gain_t* shield_specialization = nullptr;
   } gain;
 
+  struct cooldowns_t
+  {
+    cooldown_t* shield_specialization_icd = nullptr;
+  } cooldown;
+
 private:
   target_specific_t<paladin_td_t> _target_data;
+  void create_cooldowns();
 };
 
 // Paladin Actions
@@ -1107,12 +1115,13 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
   if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.redoubt->check() )
     buff.redoubt->decrement();
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() && cooldown.shield_specialization_icd->up() &&
        rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
   {
     resource_gain( resource_e::RESOURCE_MANA,
                    spell.shield_specialization_energize->effectN( 1 ).percent() * resources.max[ resource_e::RESOURCE_MANA ],
                    gain.shield_specialization );
+    cooldown.shield_specialization_icd->start( talent.shield_specialization->internal_cooldown() );
   }
 }
 
@@ -1525,6 +1534,11 @@ block_result_e paladin_t::target_block_resolution( const action_state_t* s ) con
   }
 
   return block_result_e::BLOCK_RESULT_UNBLOCKED;
+}
+
+void paladin_t::create_cooldowns()
+{
+  cooldown.shield_specialization_icd = get_cooldown( "shield_specialization_icd" );
 }
 
 paladin_td_t* paladin_t::get_target_data( player_t* target ) const
