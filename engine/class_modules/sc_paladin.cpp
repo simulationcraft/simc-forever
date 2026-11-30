@@ -780,7 +780,7 @@ struct retribution_aura_t : public paladin_spell_t
   {
     parse_options( options_str );
     harmful = false;
-    target = player;
+    target  = player;
   }
 
   void execute() override
@@ -1115,12 +1115,13 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
   if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.redoubt->check() )
     buff.redoubt->decrement();
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() && cooldown.shield_specialization_icd->up() &&
-       rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
+       cooldown.shield_specialization_icd->up() && rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
   {
-    resource_gain( resource_e::RESOURCE_MANA,
-                   spell.shield_specialization_energize->effectN( 1 ).percent() * resources.max[ resource_e::RESOURCE_MANA ],
-                   gain.shield_specialization );
+    resource_gain(
+        resource_e::RESOURCE_MANA,
+        spell.shield_specialization_energize->effectN( 1 ).percent() * resources.max[ resource_e::RESOURCE_MANA ],
+        gain.shield_specialization );
     cooldown.shield_specialization_icd->start( talent.shield_specialization->internal_cooldown() );
   }
 }
@@ -1488,7 +1489,7 @@ void paladin_t::init_spells()
     spell.redoubt_buff = find_spell( 20128 );
   }
 
-  if (talent.shield_specialization->ok())
+  if ( talent.shield_specialization->ok() )
   {
     spell.shield_specialization_energize = talent.shield_specialization->effectN( 2 ).trigger();
   }
