@@ -254,10 +254,11 @@ public:
 
   struct spells_t
   {
-    const spell_data_t* judgement           = spell_data_t::nil();
-    const spell_data_t* lights_fury         = spell_data_t::nil();  // Seal of Fury absorb
-    const spell_data_t* consecration_debuff = spell_data_t::nil();
-    const spell_data_t* redoubt_buff        = spell_data_t::nil();
+    const spell_data_t* judgement                      = spell_data_t::nil();
+    const spell_data_t* lights_fury                    = spell_data_t::nil();  // Seal of Fury absorb
+    const spell_data_t* consecration_debuff            = spell_data_t::nil();
+    const spell_data_t* redoubt_buff                   = spell_data_t::nil();
+    const spell_data_t* shield_specialization_energize = spell_data_t::nil();
   } spell;
 
   struct actives_t
@@ -300,7 +301,8 @@ public:
 
   struct gains_t
   {
-    gain_t* sanctified_judgement     = nullptr;
+    gain_t* sanctified_judgement  = nullptr;
+    gain_t* shield_specialization = nullptr;
   } gain;
 
 private:
@@ -666,9 +668,11 @@ struct seal_of_fury_t : public paladin_seal_t
   struct judgement_of_fury_t : public paladin_spell_t
   {
     judgement_of_fury_t( paladin_t* player )
-      : paladin_spell_t( "judgement_of_fury", player, player->find_spell(  as<int>(player->rank.seal_of_fury.find_rank()->spell()->effectN( 3 ).base_value() )))
+      : paladin_spell_t(
+            "judgement_of_fury", player,
+            player->find_spell( as<int>( player->rank.seal_of_fury.find_rank()->spell()->effectN( 3 ).base_value() ) ) )
     {
-      background             = true;
+      background = true;
     }
   };
 
@@ -676,7 +680,8 @@ struct seal_of_fury_t : public paladin_seal_t
   {
     double damage_percent_absorb;
     seal_of_fury_damage_t( paladin_t* player )
-      : paladin_spell_t( "seal_of_fury_damage", player, player->rank.seal_of_fury.find_rank()->spell()->effectN( 1 ).trigger() ),
+      : paladin_spell_t( "seal_of_fury_damage", player,
+                         player->rank.seal_of_fury.find_rank()->spell()->effectN( 1 ).trigger() ),
         damage_percent_absorb( player->rank.seal_of_fury.find_rank()->spell()->effectN( 2 ).percent() )
     {
       background             = true;
@@ -767,7 +772,7 @@ struct retribution_aura_t : public paladin_spell_t
   {
     parse_options( options_str );
     harmful = false;
-    set_target( player );
+    target = player;
   }
 
   void execute() override
@@ -943,9 +948,12 @@ struct judgement_t : public paladin_spell_t
     if ( p()->talent.sanctified_judgement->ok() &&
          rng().roll( p()->talent.sanctified_judgement->effectN( 1 ).percent() ) )
     {
-      // 2026-11-29 -- This is based off what it _should_ do, not what it is doing. See: https://github.com/ClassicWoWCommunity/forever-bugs/issues/659
-      p()->resource_gain( RESOURCE_MANA, p()->talent.sanctified_judgement->effectN( 2 ).percent() *
-                                             p()->current_seal_buff->data().cost( POWER_MANA ), p()->gain.sanctified_judgement );
+      // 2026-11-29 -- This is based off what it _should_ do, not what it is doing. See:
+      // https://github.com/ClassicWoWCommunity/forever-bugs/issues/659
+      p()->resource_gain(
+          RESOURCE_MANA,
+          p()->talent.sanctified_judgement->effectN( 2 ).percent() * p()->current_seal_buff->data().cost( POWER_MANA ),
+          p()->gain.sanctified_judgement );
     }
   }
 
@@ -1098,6 +1106,14 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
 
   if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.redoubt->check() )
     buff.redoubt->decrement();
+
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
+       rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
+  {
+    resource_gain( resource_e::RESOURCE_MANA,
+                   spell.shield_specialization_energize->effectN( 1 ).percent() * resources.max[ resource_e::RESOURCE_MANA ],
+                   gain.shield_specialization );
+  }
 }
 
 void paladin_t::init_action_list()
@@ -1463,6 +1479,11 @@ void paladin_t::init_spells()
     spell.redoubt_buff = find_spell( 20128 );
   }
 
+  if (talent.shield_specialization->ok())
+  {
+    spell.shield_specialization_energize = talent.shield_specialization->effectN( 2 ).trigger();
+  }
+
   parse_all_class_passives();
   parse_all_passive_talents();
 }
@@ -1471,7 +1492,8 @@ void paladin_t::init_gains()
 {
   base_t::init_gains();
 
-  gain.sanctified_judgement = get_gain( "sanctified_judgement" );
+  gain.sanctified_judgement  = get_gain( "sanctified_judgement" );
+  gain.shield_specialization = get_gain( "shield_specialization" );
 }
 
 void paladin_t::parse_action_effects( action_t* action )
