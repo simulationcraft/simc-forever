@@ -157977,19 +157977,21 @@ Description      : Grants extra attacks after blocking or being critically hit.
 Tooltip          : $s1 additional attacks on next swing.
 
 Name             : Dark Inspiration (id=1326159) [Spell Family (6), Passive, Hidden] 
+Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=4, col=9, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Priest
 School           : Physical
 Spell Type       : None
 Labels           : 18: Priest Spells
-Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Include In Advanced Combat Log (72), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1363921)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $m1% for $1326168d.
 
 Name             : Dark Inspiration (id=1326168) [Spell Family (6)] 
+Hotfixed         : Tooltip
 Class            : Priest
 School           : Shadow
 Spell Type       : None
@@ -158002,7 +158004,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Stat: Spi | Radius: 100 yards | Target: Party in Area (20) -> Self (1)
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $1326159s1% for $d.
 
-Tooltip          : Spirit increased by $w1%.
+Tooltip          : Spirit increased by $1326159w1%.
 
 Name             : Flash Bundle (id=1326475) 
 School           : Fire
