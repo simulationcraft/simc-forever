@@ -9982,6 +9982,7 @@ Description      : Charms the target, preventing all actions for up to $d. Any d
 Tooltip          : Charmed.
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
+Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Warlock
 School           : Shadow
@@ -9994,7 +9995,7 @@ Duration         : 6 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Fel Concentration (17783 effect#1), Grim Reach (18218 effect#1), Shadow Mastery (18271 effect#2), Pandemic (427712 effect#1), Eureka! (1259821 effects: #1, #3), Malevolence (1310949 effect#1)
 Family Flags     : 50
-Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Channel (46), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Channel (46), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=1349556)  : Apply Aura (6) | Periodic Damage (3): shadow every 1 seconds
