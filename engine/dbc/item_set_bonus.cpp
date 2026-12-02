@@ -40,17 +40,6 @@ bool item_set_bonus_t::has_spec( specialization_e s ) const
   return has_spec( static_cast<int>( s ) );
 }
 
-bool item_set_bonus_t::has_trait_sub_tree( int trait_sub_tree_id ) const
-{
-  if ( trait_sub_tree > 0 && trait_sub_tree == trait_sub_tree_id )
-    return true;
-
-  if ( trait_sub_tree == -1 )
-    return true;
-
-  return false;
-}
-
 bool item_set_bonus_t::has_item( unsigned item_id ) const
 {
   for ( size_t i = 0; i < SET_BONUS_ITEM_ID_MAX; i++ )

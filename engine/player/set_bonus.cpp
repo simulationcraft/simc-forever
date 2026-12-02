@@ -53,7 +53,7 @@ set_bonus_t::set_bonus_t( player_t* player )
     // translate anything from the old set bonus options.
     //
     // All specs and trait sub trees share the same set bonus
-    if ( bonus.spec == -1 && bonus.trait_sub_tree == -1 )
+    if ( bonus.spec == -1 )
     {
       for ( size_t spec_idx = 0; spec_idx < set_bonus_spec_data[ bonus.enum_id ].size(); spec_idx++ )
       {
@@ -208,10 +208,7 @@ void set_bonus_t::initialize()
           is_in_range = set_bonus_spec_count[ idx ][ spec_idx ] > data.bonus->bonus && data.overridden == -1;
 
         bool is_allowed_spec = data.bonus->has_spec( actor->_spec );
-        bool is_allowed_trait_sub_tree = data.bonus->trait_sub_tree != -1
-                                           ? actor->player_sub_trees.count( as<unsigned>( data.bonus->trait_sub_tree ) )
-                                           : false;
-        bool is_equippable = is_allowed_spec || is_allowed_trait_sub_tree;
+        bool is_equippable = is_allowed_spec;
 
         bool enable_2_set = util::str_compare_ci( actor->sim->enable_2_set, data.bonus->tier );
         bool disable_2_set = util::str_compare_ci( actor->sim->disable_2_set, data.bonus->tier );
@@ -304,9 +301,8 @@ void set_bonus_t::enable_all_sets()
 
     bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
     bool has_spec  = bonus.spec == -1 || bonus.spec == static_cast<int>( actor->_spec );
-    bool has_trait_sub_tree = bonus.trait_sub_tree == -1;
 
-    if ( has_class && has_spec && has_trait_sub_tree )
+    if ( has_class && has_spec )
     {
       auto threshold = bonus.bonus == 0 ? 0 : bonus.bonus - 1;
 
@@ -388,8 +384,7 @@ std::string set_bonus_t::to_profile_string( const std::string& newline ) const
         if ( data.overridden == -1 && set_bonus_spec_count[ idx ][ spec_role_idx ] < data.bonus->bonus )
           continue;
 
-        if ( data.bonus->trait_sub_tree == -1 )
-          s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
+        s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
       }
     }
   }
@@ -560,14 +555,7 @@ std::string set_bonus_t::generate_set_bonus_options() const
   {
     std::string opt;
 
-    if ( bonus.trait_sub_tree == -1 )
-    {
-      opt = fmt::format( "{}_{}pc", bonus.set_opt_name, bonus.bonus );
-    }
-    else
-    {
-      continue;
-    }
+    opt = fmt::format( "{}_{}pc", bonus.set_opt_name, bonus.bonus );
 
     if ( std::find( opts.begin(), opts.end(), opt ) == opts.end() )
     {
