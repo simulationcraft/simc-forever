@@ -71,8 +71,9 @@ set_bonus_t::set_bonus_t( player_t* player )
     // bonus.trait_sub_tree == -1)
     else
     {
-      assert( bonus.spec > 0 || bonus.trait_sub_tree > 0 );
-      set_bonus_spec_data[ bonus.enum_id ][ composite_idx( bonus ) ][ threshold ].bonus = &bonus;
+      assert( bonus.spec > 0 );
+      specialization_e spec = static_cast<specialization_e>( bonus.spec );
+      set_bonus_spec_data[ bonus.enum_id ][ dbc::spec_idx( spec ) ][ threshold ].bonus = &bonus;
     }
   }
 }
@@ -82,34 +83,6 @@ int set_bonus_t::spec_idx( specialization_e spec ) const
   return dbc::spec_idx( spec, actor->dbc->ptr );
 }
 
-int set_bonus_t::composite_idx( const item_set_bonus_t& bonus ) const
-{
-  // only one spec or hero may be selected, or this does very dangerous things!
-  // a proposed rewrite of this subsystem to use the standard data-wrapper-and-cache-on-actor
-  // approach solves this :)
-
-  if ( ( bonus.spec != -1 ) != ( bonus.trait_sub_tree != -1 ) )
-  {
-    // sets with either tst xor spec based selection
-    int index = 0;
-
-    if ( bonus.spec == -1 )
-      index += actor->dbc->specialization_max_per_class();
-    else
-      index += spec_idx( static_cast<specialization_e>( bonus.spec ) );
-
-    if ( bonus.trait_sub_tree == -1 )
-      index += 0;
-
-    return index;
-  }
-  else
-  {
-    // sets without tst or spec based selection
-    // every spec/tst index should contain identical data but just to be safe
-    return spec_idx( actor->_spec );
-  }
-}
 
 // Initialize set bonus counts based on the items of the actor
 void set_bonus_t::initialize_items()
@@ -134,17 +107,15 @@ void set_bonus_t::initialize_items()
 
       bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
       bool has_spec = bonus.spec == static_cast<int>( actor->_spec );
-      bool has_trait_sub_tree =
-        bonus.trait_sub_tree == -1 ? false : actor->player_sub_trees.count( as<unsigned>( bonus.trait_sub_tree ) );
 
-      bool has_no_constraint = bonus.spec == -1 && bonus.trait_sub_tree == -1;
+      bool has_no_constraint = bonus.spec == -1;
 
       if ( range::find( item_ids, item.parsed.data.id ) != item_ids.end() )
         continue;
 
-      if ( has_class && ( has_spec || has_trait_sub_tree || has_no_constraint ) )
+      if ( has_class && ( has_spec || has_no_constraint ) )
       {
-        set_bonus_spec_count[ bonus.enum_id ][ composite_idx( bonus ) ]++;
+        set_bonus_spec_count[ bonus.enum_id ][ spec_idx( actor->_spec ) ]++;
         item_ids.push_back( item.parsed.data.id );
         break;
       }
@@ -191,7 +162,7 @@ const spell_data_t* set_bonus_t::set( specialization_e spec, set_bonus_type_e ti
 
 #ifndef NDEBUG
   assert( set_bonus_spec_data.size() > static_cast<unsigned>( tier ) );
-  assert( set_bonus_spec_data[ tier ].size() > as<unsigned>( composite_idx( spec, hero_tree_e::HERO_NONE ) ) );
+  assert( set_bonus_spec_data[ tier ].size() > as<unsigned>( spec_idx( spec ) ) );
   assert( set_bonus_spec_data[ tier ][ spec_idx( spec ) ].size() > static_cast<unsigned>( bonus ) );
 #endif
 
@@ -323,6 +294,7 @@ void set_bonus_t::parse_set_bonus_string()
 void set_bonus_t::enable_all_sets()
 {
   auto set_bonuses = item_set_bonus_t::data( actor->dbc->ptr );
+  auto spec = actor->specialization();
 
   // assume class & spec matching bonuses are tier or hero tree is available to spec
   for ( const auto& bonus : set_bonuses )
@@ -338,7 +310,7 @@ void set_bonus_t::enable_all_sets()
     {
       auto threshold = bonus.bonus == 0 ? 0 : bonus.bonus - 1;
 
-      set_bonus_spec_data[ bonus.enum_id ][ composite_idx( bonus ) ][ threshold ].overridden = 1;
+      set_bonus_spec_data[ bonus.enum_id ][ spec_idx( spec ) ][ threshold ].overridden = 1;
     }
   }
 }

@@ -94,5 +94,4 @@ struct set_bonus_t
 
 private:
   int spec_idx( specialization_e ) const;
-  int composite_idx( const item_set_bonus_t& ) const;
 };
