@@ -2299,7 +2299,9 @@ double mana_from_intellect( const player_t* p )
 double health_from_stamina( const player_t* p )
 {
   double stamina = std::floor( p->stamina() );
-  return std::min( stamina, 20.0 ) + ( p->current.health_per_stamina * std::max( stamina - 20.0, 0.0 ) );
+  // return std::min( stamina, 20.0 ) + ( p->current.health_per_stamina * std::max( stamina - 20.0, 0.0 ) );
+  // TODO: Revert this change once the health per stamina game files gets updated.
+  return std::min( stamina, 20.0 ) + ( 15 * std::max( stamina - 20.0, 0.0 ) );
 }
 /**
  * Compute max resource r for an actor, based on their set base resources
