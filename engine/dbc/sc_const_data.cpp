@@ -588,72 +588,6 @@ int dbc::spec_idx( specialization_e spec, [[maybe_unused]] bool ptr )
 #endif
 }
 
-namespace
-{
-struct hero_tree_index_map_t
-{
-  std::array<int8_t, hero_tree_e::HERO_MAX> data;
-
-private:
-  std::array<int8_t, MAX_SPEC_CLASS> classes;
-
-public:
-  constexpr hero_tree_index_map_t( [[maybe_unused]] bool ptr = false ) : data{}, classes{}
-  {
-    for ( int8_t& value : data )
-      value = -1;
-#if SC_USE_PTR
-    auto __data = ptr ? __ptr_trait_sub_tree_data : __trait_sub_tree_data;
-#else
-    auto __data = __trait_sub_tree_data;
-#endif
-    for ( size_t hero = 0; hero < __data.size(); hero++ )
-    {
-      size_t hero_index  = std::get<0>( __data[ hero ] );
-      size_t class_index = std::get<2>( __data[ hero ] );
-      data[ hero_index ] = classes[ class_index ];
-      classes[ class_index ]++;
-    }
-  }
-
-  constexpr int8_t operator[]( hero_tree_e hero_tree ) const
-  {
-    assert( hero_tree < std::size( data ) );
-    return data[ hero_tree ];
-  }
-};
-}  // namespace
-
-int dbc::hero_idx( hero_tree_e hero_talent, [[maybe_unused]] bool ptr )
-{
-#if SC_USE_PTR
-  static constexpr hero_tree_index_map_t hero_tree_index_map;
-  static constexpr hero_tree_index_map_t hero_tree_index_map_ptr = hero_tree_index_map_t( true );
-  return ptr ? hero_tree_index_map_ptr[ hero_talent ] : hero_tree_index_map[ hero_talent ];
-#else
-  static constexpr hero_tree_index_map_t hero_tree_index_map;
-  return hero_tree_index_map[ hero_talent ];
-#endif
-}
-
-int dbc::composite_idx( specialization_e spec, hero_tree_e hero, bool ptr )
-{
-  assert( ( spec != SPEC_NONE ) != ( hero != HERO_NONE ) );
-  int index = 0;
-
-  if ( spec == SPEC_NONE )
-    index += 4;
-  else
-    index += spec_idx( spec, ptr );
-
-  if ( hero == HERO_NONE )
-    index += 0;
-  else
-    index += hero_idx( hero, ptr );
-
-  return index;
-}
-
 uint32_t dbc::get_school_mask( school_e s )
 {
   switch ( s )
@@ -1085,15 +1019,6 @@ unsigned dbc_t::specialization_max_class() const
   return ptr ? PTR_MAX_SPEC_CLASS : MAX_SPEC_CLASS;
 #else
   return MAX_SPEC_CLASS;
-#endif
-}
-
-unsigned dbc_t::hero_trees_max_per_class() const
-{
-#if SC_USE_PTR
-  return ptr ? PTR_MAX_HERO_TREES_PER_CLASS : MAX_HERO_TREES_PER_CLASS;
-#else
-  return MAX_HERO_TREES_PER_CLASS;
 #endif
 }
 

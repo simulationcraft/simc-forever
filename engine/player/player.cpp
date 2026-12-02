@@ -2558,19 +2558,6 @@ static void allocate_trait( player_t* player, const trait_data_t* trait, talent_
     player->sim->print_debug( "{} adding {} talent {} (node={} entry={} rank={}/{})", *player,
                               util::talent_tree_string( tree ), trait->name, trait->id_node, trait->id_trait_node_entry,
                               ranks, trait->max_ranks );
-
-    if ( tree == talent_tree::HERO )
-    {
-      player->player_sub_traits.push_back( id_entry );
-
-      auto _ret = player->player_sub_trees.insert( trait->id_sub_tree );
-      if ( _ret.second )
-      {
-        player->sim->print_debug( "{} activating sub tree {} ({})", *player,
-                                  trait_data_t::get_hero_tree_name( trait->id_sub_tree, player->is_ptr() ),
-                                  trait->id_sub_tree );
-      }
-    }
   }
 }
 
@@ -2825,26 +2812,13 @@ static void parse_traits_hash( const std::string& talents_str, player_t* player 
                         : trait->max_ranks;
       size_t rank = max_rank;
       auto _tree = static_cast<talent_tree>( trait->tree_index );
-      bool throwaway = false;  // read bits but don't add to player_traits
 
-      // hero talents and selection talents don't seem to require a matching id_spec_set
-      // TODO: utilize logic in trait_data_t::is_granted() to check against id_spec_set of the subtree selection trait
-      if ( _tree != talent_tree::HERO &&
-           !std::all_of( trait->id_spec.begin(), trait->id_spec.end(), []( unsigned i ) { return i == 0; } ) &&
+      if ( !std::all_of( trait->id_spec.begin(), trait->id_spec.end(), []( unsigned i ) { return i == 0; } ) &&
            !range::contains( trait->id_spec, player->specialization() ) )
       {
-        if ( _tree == talent_tree::SELECTION )
-        {
-          throwaway = true;
-          do_error( fmt::format( "Hero tree selection node {} entry {} is not for the player's spec, ignoring.", id,
-                                 trait->id_trait_node_entry ) );
-        }
-        else
-        {
-          do_error( fmt::format( "Selected node {} entry {} is not available to player's spec.", id,
-                                 trait->id_trait_node_entry ) );
-          return;
-        }
+        do_error( fmt::format( "Selected node {} entry {} is not available to player's spec.", id,
+                               trait->id_trait_node_entry ) );
+        return;
       }
 
       if ( !get_bit( 1 ) )  // purchased
@@ -2895,9 +2869,6 @@ static void parse_traits_hash( const std::string& talents_str, player_t* player 
         }
       }
 
-      if ( throwaway )
-        continue;
-
       if ( trait->node_type == NODE_TIERED )
       {
         for ( const auto& n : node )
@@ -2913,15 +2884,6 @@ static void parse_traits_hash( const std::string& talents_str, player_t* player 
       else
       {
         player->player_traits.emplace_back( _tree, trait->id_trait_node_entry, as<unsigned>( rank ) );
-      }
-
-      if ( _tree == talent_tree::SELECTION )
-      {
-        player->player_sub_trees.insert( trait->id_sub_tree );
-
-        player->sim->print_debug( "{} activating sub tree {} (id={})", *player,
-                                  trait_data_t::get_hero_tree_name( trait->id_sub_tree, player->is_ptr() ),
-                                  trait->id_sub_tree );
       }
 
       player->sim->print_debug( "{} adding {} talent {} (node={} entry={} rank={}/{})", *player,
@@ -2951,26 +2913,15 @@ static void enable_all_talents( player_t* player, std::function<bool( const trai
         continue;
 
       if ( std::all_of( trait->id_spec.begin(), trait->id_spec.end(), []( unsigned i ) { return i == 0; } ) ||
-           range::contains( trait->id_spec, player->specialization() ) ||
-           trait_data_t::is_hero_trait_available( trait, player->type, player->specialization(), player->is_ptr() ) )
+           range::contains( trait->id_spec, player->specialization() ) )
       {
         auto _tree = static_cast<talent_tree>( trait->tree_index );
 
         player->player_traits.emplace_back( _tree, trait->id_trait_node_entry, trait->max_ranks );
 
-        if ( _tree == talent_tree::SELECTION )
-        {
-          player->player_sub_trees.insert( trait->id_sub_tree );
-          player->sim->print_debug( "{} activating sub tree {} ({})", *player,
-                                    trait_data_t::get_hero_tree_name( trait->id_sub_tree, player->is_ptr() ),
-                                    trait->id_sub_tree );
-        }
-        else
-        {
           player->sim->print_debug( "{} adding {} talent {} (node={} entry={} rank={}/{})", *player,
                                     util::talent_tree_string( _tree ), trait->name, trait->id_node,
                                     trait->id_trait_node_entry, trait->max_ranks, trait->max_ranks );
-        }
       }
     }
   }
@@ -3007,35 +2958,6 @@ static void enable_default_talents( player_t* player, std::function<bool( const 
                                 util::talent_tree_string( tree ), trait->name, trait->id_node,
                                 trait->id_trait_node_entry, ranks, trait->max_ranks );
     }
-  }
-}
-
-static void enable_hero_tree( player_t* player, unsigned hero_tree_id )
-{
-  player->sim->print_debug( "Loading all {} hero tree talents for {}.",
-                            trait_data_t::get_hero_tree_name( hero_tree_id ), *player );
-
-  auto traits = trait_data_t::data( util::class_id( player->type ), talent_tree::SELECTION, player->is_ptr() );
-  for ( const auto& trait : traits )
-  {
-    if ( trait.id_sub_tree == hero_tree_id && range::contains( trait.id_spec, player->specialization() ) )
-    {
-      player->player_traits.emplace_back( talent_tree::SELECTION, trait.id_trait_node_entry, trait.max_ranks );
-      player->player_sub_trees.insert( hero_tree_id );
-      player->sim->print_debug( "{} activating sub tree {} ({})", *player,
-                                trait_data_t::get_hero_tree_name( hero_tree_id, player->is_ptr() ), hero_tree_id );
-    }
-  }
-
-  traits = trait_data_t::data( util::class_id( player->type ), talent_tree::HERO, player->is_ptr() );
-  for ( const auto& trait : traits )
-  {
-    // assume 'off-screen' nodes are invalid
-    if ( trait.row <= 0 || trait.col <= 0 || trait.max_ranks <= 0 )
-      continue;
-
-    player->player_traits.emplace_back( talent_tree::HERO, trait.id_trait_node_entry, trait.max_ranks );
-    player->sim->print_debug( "{} adding hero talent {}", *player, trait.name );
   }
 }
 
@@ -3196,12 +3118,6 @@ void player_t::init_talents()
           return static_cast<talent_tree>( t->tree_index ) == talent_tree::SPECIALIZATION;
         } );
       }
-      else if ( auto _id = trait_data_t::get_hero_tree_id( split, is_ptr() );
-                trait_data_t::is_hero_tree_valid( static_cast<hero_tree_e>( _id ), specialization(), is_ptr() ) )
-      {
-        talents_str.clear();
-        enable_hero_tree( this, _id );
-      }
       else
       {
         // if no special tokens are found, parse as hash string
@@ -3239,61 +3155,7 @@ void player_t::init_talents()
     std::throw_with_nested( sc_invalid_talent_string( "Invalid 'spec_talents'" ) );
   }
 
-  if ( !hero_talents_str.empty() )
-  {
-    try
-    {
-      // enable all hero tree, tokenized name
-      if ( auto hero_tree_id = trait_data_t::get_hero_tree_id( hero_talents_str, is_ptr() );
-           trait_data_t::is_hero_tree_valid( static_cast<hero_tree_e>( hero_tree_id ), specialization(), is_ptr() ) )
-      {
-        enable_hero_tree( this, hero_tree_id );
-      }
-      // enable all hero tree, index (1 or 2)
-      else if ( util::is_number( hero_talents_str ) )
-      {
-        auto _id = util::to_unsigned( hero_talents_str );
-        auto hero_trees = trait_data_t::get_valid_hero_tree_ids( specialization(), is_ptr() );
-
-        if ( _id > hero_trees.size() )
-        {
-          throw std::invalid_argument(
-            fmt::format( "Invalid hero tree index '{}', {} has {} hero trees.", _id, *this, hero_trees.size() ) );
-        }
-
-        auto hero_id = trait_data_t::get_valid_hero_tree_ids( specialization(), is_ptr() ).at( _id - 1 );
-        enable_hero_tree( this, hero_id );
-      }
-      // standard talent:rank/ format
-      else
-      {
-        parse_traits( talent_tree::HERO, hero_talents_str, this );
-      }
-    }
-    catch ( const std::exception& )
-    {
-      std::throw_with_nested( sc_invalid_talent_string( "Invalid 'hero_talents'" ) );
-    }
-  }
-  else
-  {
-    // call with empty string to add freely granted traits
-    parse_traits( talent_tree::HERO, hero_talents_str, this );
-  }
-
-  // Add selection traits for any manually added hero traits from new trees
-  if ( player_sub_trees.size() > parsed_sub_trees.size() )
-  {
-    std::vector<unsigned> diff;
-    std::set_difference( player_sub_trees.begin(), player_sub_trees.end(),
-                        parsed_sub_trees.begin(), parsed_sub_trees.end(), std::back_inserter( diff ) );
-
-    for ( const auto& trait : trait_data_t::data( util::class_id( type ), talent_tree::SELECTION, is_ptr() ) )
-      if ( range::contains( trait.id_spec, specialization() ) && range::contains( diff, trait.id_sub_tree ) )
-        player_traits.emplace_back( talent_tree::SELECTION, trait.id_trait_node_entry, 1 );
-  }
-
-  if ( talents_str.empty() || !class_talents_str.empty() || !spec_talents_str.empty() || !hero_talents_str.empty() )
+  if ( talents_str.empty() || !class_talents_str.empty() || !spec_talents_str.empty() )
   {
     talents_str = generate_traits_hash( this );
   }
@@ -7099,11 +6961,6 @@ const char* player_t::primary_tree_name() const
   return dbc::specialization_string( specialization() );
 }
 
-bool player_t::has_hero_tree( hero_tree_e hero ) const
-{
-  return player_sub_trees.count( static_cast<unsigned>( hero ) );
-}
-
 bool player_t::has_shield_equipped() const
 {
   return items[ SLOT_OFF_HAND ].parsed.data.item_class == ITEM_CLASS_ARMOR &&
@@ -10797,14 +10654,6 @@ static player_talent_t create_talent_obj( const player_t* player, const trait_da
   auto _tree = static_cast<talent_tree>( trait->tree_index );
   auto rank = it == player->player_traits.end() ? 0U : std::get<2>( *it );
 
-  // all allocated hero talents are present but disabled if the control talent is not active unless it has been manually
-  // added to the profile or sim_t::enable_all_talents is set
-  if ( _tree == talent_tree::HERO && !player->player_sub_trees.count( trait->id_sub_tree ) &&
-       !range::contains( player->player_sub_traits, trait->id_trait_node_entry ) && !player->sim->enable_all_talents )
-  {
-    rank = 0U;
-  }
-
   if ( !rank )
   {
     return { player };  // Trait not found on player
@@ -10813,17 +10662,11 @@ static player_talent_t create_talent_obj( const player_t* player, const trait_da
   return { player, trait, rank };
 }
 
-player_talent_t player_t::find_talent_spell( hero_tree_e tree, std::string_view name, bool name_tokenized,
-                                             unsigned idx ) const
-{
-  return find_talent_spell( talent_tree::HERO, name, _spec, name_tokenized, idx, tree );
-}
-
 player_talent_t player_t::find_talent_spell( talent_tree tree, std::string_view name, specialization_e s,
-                                             bool name_tokenized, unsigned idx, hero_tree_e hero_tree ) const
+                                             bool name_tokenized, unsigned idx ) const
 {
   auto trait = trait_data_t::find( tree, name, util::class_id( type ), s == SPEC_NONE ? _spec : s, dbc->ptr,
-                                   name_tokenized, idx, static_cast<unsigned>( hero_tree ) );
+                                   name_tokenized, idx );
 
   if ( trait == &trait_data_t::nil() )
   {
@@ -10946,10 +10789,6 @@ const spell_data_t* player_t::find_spell( util::string_view name, specialization
     return sp;
 
   sp = find_talent_spell( talent_tree::SPECIALIZATION, name );
-  if ( sp->ok() )
-    return sp;
-
-  sp = find_talent_spell( talent_tree::HERO, name );
   if ( sp->ok() )
     return sp;
 
@@ -11535,28 +11374,6 @@ std::unique_ptr<expr_t> player_t::create_expression( util::string_view expressio
 
       throw sc_invalid_apl_argument( fmt::format( "Invalid 'movement' expression '{}'.", splits[ 1 ] ) );
     }
-
-    if ( splits[ 0 ] == "hero_tree" )
-    {
-      if ( auto id = trait_data_t::get_hero_tree_id( splits[ 1 ] ) )
-      {
-        // check hash-activated hero trees
-        if ( player_sub_trees.count( id ) )
-          return expr_t::create_constant( expression_str, 1 );
-
-        // check manually added hero talents
-        for ( auto trait_id : player_sub_traits )
-        {
-          auto trait = trait_data_t::find( trait_id, is_ptr() );
-          if ( trait->id_sub_tree == id )
-            return expr_t::create_constant( expression_str, 1 );
-        }
-
-        return expr_t::create_constant( expression_str, 0 );
-      }
-
-      throw sc_invalid_apl_argument( fmt::format( "Hero tree '{}' not found.", splits[ 1 ] ) );
-    }
   }
 
   if ( splits.size() == 3 )
@@ -11677,8 +11494,6 @@ std::unique_ptr<expr_t> player_t::create_expression( util::string_view expressio
       }
 
       _talent = find_talent_spell( talent_tree::SPECIALIZATION, _name, specialization(), true, _index );
-      if ( _talent.invalid() )
-        _talent = find_talent_spell( talent_tree::HERO, _name, specialization(), true, _index );
       if ( _talent.invalid() )
         _talent = find_talent_spell( talent_tree::CLASS, _name, specialization(), true, _index );
 
@@ -12108,11 +11923,6 @@ std::string player_t::create_profile( save_e stype )
       profile_str += "spec_talents=" + spec_talents_str + term;
     }
 
-    if ( !hero_talents_str.empty() )
-    {
-      profile_str += "hero_talents=" + hero_talents_str + term;
-    }
-
     if ( !omnium_talents_str.empty() )
     {
       profile_str += "omnium_talents=" + omnium_talents_str + term;
@@ -12358,7 +12168,6 @@ void player_t::copy_from( player_t* source )
   talents_str                       = source->talents_str;
   class_talents_str                 = source->class_talents_str;
   spec_talents_str                  = source->spec_talents_str;
-  hero_talents_str                  = source->hero_talents_str;
   omnium_talents_str                = source->omnium_talents_str;
   set_bonus_str                     = source->set_bonus_str;
   player_traits                     = source->player_traits;
@@ -12465,8 +12274,6 @@ void player_t::create_options()
   add_option( opt_append( "class_talents+", class_talents_str ) );
   add_option( opt_string( "spec_talents", spec_talents_str ) );
   add_option( opt_append( "spec_talents+", spec_talents_str ) );
-  add_option( opt_string( "hero_talents", hero_talents_str ) );
-  add_option( opt_append( "hero_talents+", hero_talents_str ) );
   add_option( opt_string( "omnium_talents", omnium_talents_str ) );
   add_option( opt_append( "omnium_talents+", omnium_talents_str ) );
   add_option( opt_bool( "load_default_talents", load_default_talents ) );
@@ -15468,7 +15275,7 @@ void player_t::parse_all_passive_talents()
 {
   for ( auto [ tree, entry_id, rank ] : player_traits )
   {
-    if ( !rank || tree == talent_tree::SELECTION )
+    if ( !rank )
       continue;
 
     auto obj = find_talent_spell( entry_id );

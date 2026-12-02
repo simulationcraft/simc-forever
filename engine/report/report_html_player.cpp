@@ -1885,13 +1885,10 @@ void print_html_talents( report::sc_html_stream& os, const player_t& p )
 
   static constexpr unsigned CLASS_TREE_ROWS = 10;
   static constexpr unsigned SPEC_TREE_ROWS = 11;
-  static constexpr unsigned HERO_TREE_ROWS = 5;
-  static constexpr short HERO_TREE_COLUMNS = 5;  // include the middle 'half' column for first & last rows
   using talentrank_t = std::pair<const trait_data_t*, unsigned>;
 
   std::array<std::vector<talentrank_t>, CLASS_TREE_ROWS> class_traits;
   std::array<std::vector<talentrank_t>, SPEC_TREE_ROWS> spec_traits;
-  std::map<unsigned, std::array<std::vector<talentrank_t>, HERO_TREE_ROWS>> hero_traits;
   size_t class_points = 0;
   size_t spec_points = 0;
   std::map<unsigned, size_t> hero_points;
@@ -1921,22 +1918,6 @@ void print_html_talents( report::sc_html_stream& os, const player_t& p )
         cell_ptr = &spec_traits.at( trait->row - 1 ).at( trait->col - 1 );
         points_ptr = &spec_points;
         break;
-
-      case talent_tree::HERO:
-      {
-        auto id = trait->id_sub_tree;
-        if ( p.player_sub_trees.count( id ) || range::contains( p.player_sub_traits, trait->id_trait_node_entry ) )
-        {
-          if ( !hero_traits.count( id ) )
-            range::for_each( hero_traits[ id ], []( auto& row ) { row.resize( HERO_TREE_COLUMNS ); } );
-
-          assert( as<short>( hero_traits[ id ].at( trait->row - 1 ).size() ) >= trait->col );
-          cell_ptr = &hero_traits[ id ].at( trait->row - 1 ).at( trait->col - 1 );
-          points_ptr = &hero_points[ id ];
-          break;
-        }
-        continue;
-      }
 
       default:
         continue;
@@ -1983,22 +1964,6 @@ void print_html_talents( report::sc_html_stream& os, const player_t& p )
   {
     print_html_talent_table( os, p, util::spec_string_no_class( p ), spec_points, spec_traits,
                              spec_columns( p.specialization(), p.is_ptr() ) );
-  }
-
-  if ( !hero_traits.empty() )
-  {
-    os << "<div class=\"flexwrap\">\n";
-
-    for ( const auto& [ id, traits ] : hero_traits )
-    {
-      if ( range::accumulate( traits, 0, &std::vector<talentrank_t>::size ) )
-      {
-        print_html_talent_table( os, p, trait_data_t::get_hero_tree_name( id ), hero_points[ id ], traits,
-                                 HERO_TREE_COLUMNS, true );
-      }
-    }
-
-    os << "</div>\n";
   }
 
   os << "</div>\n"
