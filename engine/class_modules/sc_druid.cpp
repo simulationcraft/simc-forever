@@ -78,6 +78,7 @@ struct druid_t final : public parse_player_effects_t
     player_talent_t blood_frenzy;
     player_talent_t predatory_discipline;
     player_talent_t leader_of_the_pack;
+    player_talent_t rend_and_tear;
   } talent;
 
   struct buffs_t
@@ -220,6 +221,7 @@ void druid_t::init_spells()
   talent.blood_frenzy              = find_talent_spell( talent_tree::CLASS, "Blood Frenzy" );
   talent.predatory_discipline      = find_talent_spell( talent_tree::CLASS, "Predatory Discipline" );
   talent.leader_of_the_pack        = find_talent_spell( talent_tree::CLASS, "Leader of the Pack" );
+  talent.rend_and_tear             = find_talent_spell( talent_tree::CLASS, "Rend and Tear" );
 
   register_passive_effect_override( talent.predatory_strikes->effectN( 2 ),
                                     talent.predatory_strikes->effectN( 1 ).base_value() / 100 * true_level );
@@ -499,7 +501,6 @@ struct druid_action_t : public parse_action_effects_t<Base>
 };
 
 using druid_spell_t        = druid_action_t<spell_t>;
-using druid_melee_attack_t = druid_action_t<melee_attack_t>;
 
 // ==========================================================================
 // Druid Spells
@@ -876,6 +877,32 @@ struct innervate_t : public druid_spell_t
 // ==========================================================================
 // Druid Attacks
 // ==========================================================================
+struct druid_melee_attack_t : public druid_action_t<melee_attack_t>
+{
+  druid_melee_attack_t( std::string_view n, druid_t* p, const spell_data_t* s )
+    : druid_action_t<melee_attack_t>( n, p, s )
+  {
+  }
+
+  double composite_da_multiplier( const action_state_t* s ) const override
+  {
+    auto m = druid_action_t<melee_attack_t>::composite_da_multiplier( s );
+    // TODO check if autos benefit once leveled more
+    if ( p()->talent.rend_and_tear->ok() && s->target->debuffs.bleeding->check() )
+      m *= 1.0 + p()->talent.rend_and_tear->effectN( 1 ).percent();
+    return m;
+  }
+
+  double composite_ta_multiplier( const action_state_t* s ) const override
+  {
+    auto m = druid_action_t<melee_attack_t>::composite_ta_multiplier( s );
+    // TODO get verification for all abilities after leveling
+    if ( p()->talent.rend_and_tear->ok() && s->target->debuffs.bleeding->check() )
+      m *= 1.0 + p()->talent.rend_and_tear->effectN( 1 ).percent();
+    return m;
+  }
+};
+
 struct shred_t : public druid_melee_attack_t
 {
   shred_t( druid_t* player, std::string_view options_str )
