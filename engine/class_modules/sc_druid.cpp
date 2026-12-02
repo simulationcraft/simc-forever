@@ -79,6 +79,7 @@ struct druid_t final : public parse_player_effects_t
     player_talent_t predatory_discipline;
     player_talent_t leader_of_the_pack;
     player_talent_t rend_and_tear;
+    player_talent_t shifting_power;
   } talent;
 
   struct buffs_t
@@ -222,6 +223,7 @@ void druid_t::init_spells()
   talent.predatory_discipline      = find_talent_spell( talent_tree::CLASS, "Predatory Discipline" );
   talent.leader_of_the_pack        = find_talent_spell( talent_tree::CLASS, "Leader of the Pack" );
   talent.rend_and_tear             = find_talent_spell( talent_tree::CLASS, "Rend and Tear" );
+  talent.shifting_power            = find_talent_spell( talent_tree::CLASS, "Shifting Power" );
 
   register_passive_effect_override( talent.predatory_strikes->effectN( 2 ),
                                     talent.predatory_strikes->effectN( 1 ).base_value() / 100 * true_level );
@@ -874,6 +876,16 @@ struct innervate_t : public druid_spell_t
   }
 };
 
+struct shifting_power_t : public druid_spell_t
+{
+  shifting_power_t( druid_t* player, std::string_view options_str )
+    : druid_spell_t( "shifting_power", player, player->talent.shifting_power )
+  {
+    parse_options( options_str );
+    harmful = false;
+  }
+};
+
 // ==========================================================================
 // Druid Attacks
 // ==========================================================================
@@ -1269,6 +1281,8 @@ action_t* druid_t::create_action( std::string_view name, std::string_view option
     return new rip_t( this, options_str );
   if ( name == "shred" )
     return new shred_t( this, options_str );
+  if ( name == "shifting_power" )
+    return new shifting_power_t( this, options_str );
 
   return parse_player_effects_t::create_action( name, options_str );
 }
