@@ -3289,15 +3289,15 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Self (1)
 Description      : Improves your chance to hit by $s1%.
 
-Name             : Hack and Slash (id=13706) [Hidden] 
+Name             : Hack and Slash (id=13706) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : Fist Weapon, Dagger
 Labels           : 20: Rogue Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=690973)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -3317,14 +3317,14 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases your chance to get a critical strike with Fist Weapons by $s1%.
 
-Name             : Hack and Slash (id=13709) [Hidden] 
+Name             : Hack and Slash (id=13709) [Passive, Hidden] 
+Hotfixed         : Item Subclass (48 -> 16), Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
-Requires weapon  : One-handed Mace, Two-handed Mace
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Requires weapon  : One-handed Mace
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=691300)   : Apply Aura (6) | Modify Target Armor% (280)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)

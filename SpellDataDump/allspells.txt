@@ -36728,18 +36728,18 @@ Effects          :
 Description      : Deals $s1 Fire every $12257t1 sec.
 Tooltip          : Deals $s1 Fire every $12257t1 sec.
 
-Name             : Weaponmaster (id=12281) [Hidden] 
+Name             : Weaponmaster (id=12281) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Sword, Two-handed Sword
 Labels           : 25: Warrior Spells
 Internal Cooldown: 0.2 seconds
 Proc Chance      : 5%
 Proc Flags       : White Melee, Yellow Melee
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Instant Target Procs (115), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Instant Target Procs (115), Unknown (493)
 Effects          :
 #1 (id=688843)   : Apply Aura (6) | Proc Trigger Spell (42): Sword Specialization
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1257049 | Target: Self (1)
@@ -36773,15 +36773,15 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 3084
 Description      : To be used at the makeshift helipad in Azshara. It will summon Pilot Xiggs Fuselighter to pick up the tablet rubbings.
 
-Name             : Weaponmaster (id=12284) [Hidden] 
+Name             : Weaponmaster (id=12284) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Mace, Two-handed Mace, Staff
 Labels           : 25: Warrior Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=689310)   : Apply Aura (6) | Modify Target Armor% (280)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
@@ -37889,15 +37889,15 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 8612 | Misc Value 2: 64 | Target: At Enemy (53)
 Description      : Summon a screecher spirit from the corpse of a vale screecher.
 
-Name             : Weaponmaster (id=12700) [Hidden] 
+Name             : Weaponmaster (id=12700) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Axe, Two-handed Axe, Polearm, Spear
 Labels           : 25: Warrior Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=689931)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
@@ -40856,15 +40856,15 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Self (1)
 Description      : Improves your chance to hit by $s1%.
 
-Name             : Hack and Slash (id=13706) [Hidden] 
+Name             : Hack and Slash (id=13706) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : Fist Weapon, Dagger
 Labels           : 20: Rogue Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=690973)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -40884,14 +40884,14 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases your chance to get a critical strike with Fist Weapons by $s1%.
 
-Name             : Hack and Slash (id=13709) [Hidden] 
+Name             : Hack and Slash (id=13709) [Passive, Hidden] 
+Hotfixed         : Item Subclass (48 -> 16), Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
-Requires weapon  : One-handed Mace, Two-handed Mace
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Requires weapon  : One-handed Mace
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=691300)   : Apply Aura (6) | Modify Target Armor% (280)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)

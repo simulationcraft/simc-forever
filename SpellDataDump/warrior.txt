@@ -2033,18 +2033,18 @@ Effects          :
                    Affected School(s): Physical
 Description      : Increases the damage you deal with two-handed melee weapons by $s1%.
 
-Name             : Weaponmaster (id=12281) [Hidden] 
+Name             : Weaponmaster (id=12281) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Sword, Two-handed Sword
 Labels           : 25: Warrior Spells
 Internal Cooldown: 0.2 seconds
 Proc Chance      : 5%
 Proc Flags       : White Melee, Yellow Melee
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Instant Target Procs (115), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Instant Target Procs (115), Unknown (493)
 Effects          :
 #1 (id=688843)   : Apply Aura (6) | Proc Trigger Spell (42): Sword Specialization
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1257049 | Target: Self (1)
@@ -2066,15 +2066,15 @@ Effects          :
                    Family Flags: 6
 Description      : Reduces the cost of your Heroic Strike ability by $/10;s1 Rage.
 
-Name             : Weaponmaster (id=12284) [Hidden] 
+Name             : Weaponmaster (id=12284) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Mace, Two-handed Mace, Staff
 Labels           : 25: Warrior Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=689310)   : Apply Aura (6) | Modify Target Armor% (280)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
@@ -2630,15 +2630,15 @@ Effects          :
 #1 (id=689676)   : Energize Power (30)
                    Base Value: 60 | Scaled Value: 60 | Resource: rage | Target: Self (1)
 
-Name             : Weaponmaster (id=12700) [Hidden] 
+Name             : Weaponmaster (id=12700) [Passive, Hidden] 
+Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Duration         : Aura (infinite)
 Requires weapon  : One-handed Axe, Two-handed Axe, Polearm, Spear
 Labels           : 25: Warrior Spells
-Attributes       : Is Ability (4), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), No Skill Increase (36), Unknown (493)
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), No Skill Increase (36), Unknown (493)
 Effects          :
 #1 (id=689931)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
