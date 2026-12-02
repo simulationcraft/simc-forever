@@ -30,23 +30,16 @@ struct trait_data_t
   const char* name;
   std::array<unsigned, 4> id_spec;
   std::array<unsigned, 4> id_spec_starter;
-  unsigned    id_sub_tree;  // hero talent tree
   unsigned    node_type;    // trait_node_type_e, 0 = normal, 1 = tiered,  2 = choice, 3 = sub tree selection
 
   // static functions
   static const trait_data_t* find( unsigned trait_node_entry_id, bool ptr = false );
   static const trait_data_t* find( talent_tree tree, std::string_view name, unsigned class_id, specialization_e spec,
-                                   bool ptr = false, bool tokenize = false, unsigned index = 0, unsigned sub_tree_id = 0 );
+                                   bool ptr = false, bool tokenize = false, unsigned index = 0 );
   static std::vector<const trait_data_t*> find_by_spell( talent_tree tree, unsigned spell_id, unsigned class_id = 0,
                                                          specialization_e spec = SPEC_NONE, bool ptr = false );
   static const trait_data_t* find_by_trait_definition( unsigned trait_definition_id, bool ptr = false );
-  static const std::string_view get_hero_tree_name( unsigned id_sub_tree, bool ptr = false );
-  static unsigned get_hero_tree_id( std::string_view name, bool ptr = false );
-  static bool is_hero_trait_available( const trait_data_t* trait, player_e type, specialization_e spec,
-                                       bool ptr = false );
   static bool is_granted( const trait_data_t* trait, specialization_e spec );
-  static std::vector<unsigned> get_valid_hero_tree_ids( specialization_e spec, bool ptr = false );
-  static bool is_hero_tree_valid( hero_tree_e hero, specialization_e spec, bool ptr = false );
   static util::span<const trait_data_t> data( bool ptr = false );
   static util::span<const trait_data_t> data( talent_tree tree, bool ptr = false );
   static util::span<const trait_data_t> data( unsigned class_id, talent_tree tree, bool ptr = false );

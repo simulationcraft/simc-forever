@@ -2237,20 +2237,8 @@ class SpellDataGenerator(DataGenerator):
 
             mask_class = 0
             spec_data = set_spell_data.ref('id_spec')
-            tst_data = set_spell_data.ref('id_trait_sub_tree')
-            class_id = 0
             if spec_data.id > 0:
-                class_id = spec_data.class_id
-            elif tst_data and tst_data.id > 0:
-                ttid = tst_data.id_trait_tree
-                class_id = 0
-                for ttl in self.db('TraitTreeLoadout').values():
-                    if ttl.id_trait_tree == ttid:
-                        class_id |= ttl.ref('id_spec').class_id
-
-
-            if class_id > 0:
-                mask_class = DataGenerator._class_masks[class_id] or 0
+                mask_class = DataGenerator._class_masks[class_id]
 
             self.process_spell(set_spell_data.id_spell, ids, mask_class, 0)
 
@@ -3067,18 +3055,6 @@ class SetBonusListGenerator(DataGenerator):
                     if item_data.class_mask & mask:
                         class_.add(idx)
 
-            tst = set_spell_data.ref('id_trait_sub_tree')
-            if tst is not None and tst.id > 0:
-                trait_sub_tree_ = tst.id
-            else:
-                trait_sub_tree_ = -1
-
-            if trait_sub_tree_ > 0:
-                ttid = tst.id_trait_tree
-                for ttl in self.db('TraitTreeLoadout').values():
-                    if ttl.id_trait_tree == ttid:
-                        class_.add(ttl.ref('id_spec').class_id)
-
 
             if len(class_) == 0:
                 logging.warning('Could not determine class information for required item set "%s" (id=%d)',
@@ -3089,7 +3065,6 @@ class SetBonusListGenerator(DataGenerator):
                 new_entry = dict(base_entry)
                 new_entry['class'] = cls
                 new_entry['spec'] = spec_
-                new_entry['trait_sub_tree'] = trait_sub_tree_
                 data.append(new_entry)
 
         return data
@@ -3804,18 +3779,9 @@ class TraitGenerator(DataGenerator):
             specs_list = sorted(entry["specs"]) + [0] * (constants.MAX_SPECIALIZATION - len(entry["specs"]))
             starter_list = sorted(entry["starter"]) + [0] * (constants.MAX_SPECIALIZATION - len(entry["starter"]))
 
-            # granted hero traits with no explicit starter spec are automatically given to all available specs
-            if entry["is_granted"] and entry["tree"] == 3 and all(x == 0 for x in starter_list):
-                starter_list = specs_list.copy()
-
             fields.append(f'{{ {", ".join(["{:4d}".format(x) for x in specs_list])} }}')
             fields.append(f'{{ {", ".join(["{:4d}".format(x) for x in starter_list])} }}')
 
-            _subtree = entry['entry'].id_trait_sub_tree if entry['tree'] == 4 else entry['node'].id_trait_sub_tree
-            if _subtree != 0:
-                subtrees.add(_subtree)
-
-            fields.append(f'{_subtree:3d}')
             fields += entry['node'].field('type')
 
             self.output_record(fields)
@@ -3864,12 +3830,6 @@ class TraitGenerator(DataGenerator):
         self.output_id_index(
             index = [ index for _, index in sorted(trait_spell_index) ],
             array = 'trait_spell')
-
-        self._out.write('#define {}MAX_HERO_TREES_PER_CLASS (0)// TODO (FOREVER) remove\n\n'.format(
-            self._options.prefix and ('%s_' % self._options.prefix.upper()) or ''))
-
-        self._out.write('// TODO (FOREVER) remove\n')
-        self._out.write('static constexpr std::array<std::tuple<unsigned, const char*, unsigned>, 0> __trait_sub_tree_data { { } };\n\n')
 
 class PermanentEnchantItemGenerator(DataGenerator):
     def filter(self):
