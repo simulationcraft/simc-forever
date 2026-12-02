@@ -3782,6 +3782,8 @@ class TraitGenerator(DataGenerator):
             fields.append(f'{{ {", ".join(["{:4d}".format(x) for x in specs_list])} }}')
             fields.append(f'{{ {", ".join(["{:4d}".format(x) for x in starter_list])} }}')
 
+            fields += entry['node'].field('type')
+
             self.output_record(fields)
 
     def generate(self, data=None):
