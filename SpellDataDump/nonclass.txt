@@ -126,7 +126,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679364)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 42 | Scaled Value: 42 | Target: Self (1)
+                   Base Value: 53 | Scaled Value: 53 | Target: Self (1)
+Hotfixed         : Base Value (42 -> 53)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -144,7 +145,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679365)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 104 | Scaled Value: 104 | Target: Self (1)
+                   Base Value: 130 | Scaled Value: 130 | Target: Self (1)
+Hotfixed         : Base Value (104 -> 130)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -162,7 +164,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679366)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 174 | Scaled Value: 174 | Target: Self (1)
+                   Base Value: 218 | Scaled Value: 218 | Target: Self (1)
+Hotfixed         : Base Value (174 -> 218)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -179,7 +182,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679026)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (17 -> 21)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -196,7 +200,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=686231)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 58 | Scaled Value: 58 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 73 | Scaled Value: 73 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (58 -> 73)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -213,7 +218,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679367)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 115 | Scaled Value: 115 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 144 | Scaled Value: 144 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (115 -> 144)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -249,11 +255,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679187)   : Direct Heal (10)
-                   Base Value: 80 | Scaled Value: 80 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 100 | Scaled Value: 100 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (80 -> 100)
 Description      : Restores $s1 health.
 
 Name             : Healing Potion (id=440) [Spell Family (13)] 
@@ -262,11 +268,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679188)   : Direct Heal (10)
-                   Base Value: 160 | Scaled Value: 160 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 200 | Scaled Value: 200 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (160 -> 200)
 Description      : Restores $s1 health.
 
 Name             : Healing Potion (id=441) [Spell Family (13)] 
@@ -275,11 +281,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679189)   : Direct Heal (10)
-                   Base Value: 320 | Scaled Value: 320 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 400 | Scaled Value: 400 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (320 -> 400)
 Description      : Restores $s1 health.
 
 Name             : Chains of Ice (desc=Rank 2) (id=512) 
@@ -350,14 +356,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 6 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=679350)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 11 | Scaled Value: 11 | Target: Targeted Ally (21)
+                   Base Value: 14 | Scaled Value: 14 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (11 -> 14)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -459,7 +465,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680342)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 162 | Scaled Value: 162 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 203 | Scaled Value: 203 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (162 -> 203)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -476,7 +483,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680493)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 232 | Scaled Value: 232 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 290 | Scaled Value: 290 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (232 -> 290)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -493,7 +501,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680261)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 358 | Scaled Value: 358 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (358 -> 448)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -511,7 +520,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680263)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 249 | Scaled Value: 249 | Target: Self (1)
+                   Base Value: 311 | Scaled Value: 311 | Target: Self (1)
+Hotfixed         : Base Value (249 -> 311)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -524,13 +534,13 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Nutritious Drink (1249918), Nutritious Drink (1249924)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680403)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 332 | Scaled Value: 332 | Target: Self (1)
+                   Base Value: 415 | Scaled Value: 415 | Target: Self (1)
+Hotfixed         : Base Value (332 -> 415)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -543,13 +553,13 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Nutritious Drink (1249919), Nutritious Drink (1249925)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=686347)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 489 | Scaled Value: 489 | Target: Self (1)
+                   Base Value: 611 | Scaled Value: 611 | Target: Self (1)
+Hotfixed         : Base Value (489 -> 611)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -590,14 +600,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 6 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=680060)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 19 | Scaled Value: 19 | Target: Targeted Ally (21)
+                   Base Value: 24 | Scaled Value: 24 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (19 -> 24)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -645,11 +655,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679999)   : Direct Heal (10)
-                   Base Value: 520 | Scaled Value: 520 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 650 | Scaled Value: 650 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (520 -> 650)
 Description      : Restores $s1 health.
 
 Name             : Light Winter Cloak (id=2156) 
@@ -750,13 +760,13 @@ Spell Type       : Magic
 Cooldown         : 60 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=692902)   : Energize Power (30)
                    Base Value: 120 | Scaled Value: 120 (delta=0.5) | Resource: mana | Target: Self (1)
 #2 (id=692903)   : Direct Heal (10)
-                   Base Value: 120 | Scaled Value: 120 (delta=0.5) | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 (delta=0.5) | Target: Self (1)
+Hotfixed         : Base Value (120 -> 150)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Lesser Agility (id=2374) [Spell Family (13)] 
@@ -1315,14 +1325,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 7 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=680639)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 23 | Scaled Value: 23 | Target: Targeted Ally (21)
+                   Base Value: 29 | Scaled Value: 29 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (23 -> 29)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -1331,14 +1341,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 7 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=682227)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 43 | Scaled Value: 43 | Target: Targeted Ally (21)
+                   Base Value: 54 | Scaled Value: 54 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (43 -> 54)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -2319,11 +2329,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=682787)   : Direct Heal (10)
-                   Base Value: 800 | Scaled Value: 800 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Detonation (id=4043) 
@@ -2960,7 +2970,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=683229)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (17 -> 21)
 #2 (id=683230)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 19705 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain $19705s1 Stamina and Spirit for $19705d.
@@ -5752,7 +5763,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=685872)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 10 | Scaled Value: 10 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 13 | Scaled Value: 13 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (10 -> 13)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -6181,14 +6193,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=685762)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
+                   Base Value: 63 | Scaled Value: 63 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (50 -> 63)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -6197,14 +6209,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=685763)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 80 | Scaled Value: 80 | Target: Targeted Ally (21)
+                   Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -9346,7 +9358,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=687979)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 232 | Scaled Value: 232 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 290 | Scaled Value: 290 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (232 -> 290)
 #2 (id=687980)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 19710 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain $19710s1 Stamina and Spirit for $19710d.
@@ -10184,14 +10197,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=689180)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
+                   Base Value: 125 | Scaled Value: 125 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (100 -> 125)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -10200,14 +10213,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=688971)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 138 | Scaled Value: 138 | Target: Targeted Ally (21)
+                   Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -10415,13 +10428,14 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=689469)   : Direct Heal (10)
-                   Base Value: 750 | Scaled Value: 750 (delta=1.998667) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 938 | Scaled Value: 938 (delta=1.998667) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (750 -> 938)
 #2 (id=689470)   : Energize Power (30)
-                   Base Value: 750 | Scaled Value: 750 (delta=1.998667) | Resource: mana | Target: Self (1)
+                   Base Value: 938 | Scaled Value: 938 (delta=1.998667) | Resource: mana | Target: Self (1)
+Hotfixed         : Base Value (750 -> 938)
 Description      : Restores $s1 health and $s2 mana.
 
 Name             : Arcane Elixir (id=11390) [Spell Family (13)] 
@@ -22492,11 +22506,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=695962)   : Direct Heal (10)
-                   Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1400 -> 1750)
 Description      : Restores $s1 health.
 
 Name             : Elixir of the Sages (id=17535) [Spell Family (13)] 
@@ -25873,14 +25887,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=696676)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 170 | Scaled Value: 170 | Target: Targeted Ally (21)
+                   Base Value: 213 | Scaled Value: 213 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (170 -> 213)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -25889,14 +25903,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=697093)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -28686,7 +28700,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=698375)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (17 -> 21)
 #2 (id=698376)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 19705 | Target: Self (1)
 #3 (id=698377)   : Inebriate (100)
@@ -29054,11 +29069,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Only Battlegrounds (107), Unknown (493)
 Effects          :
 #1 (id=698910)   : Direct Heal (10)
-                   Base Value: 1120 | Scaled Value: 1120 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1400 | Scaled Value: 1400 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1120 -> 1400)
 Description      : Restores $s1 health. This item may only be used in PvP Battlegrounds.
 
 Name             : Healing Draught (id=21394) [Spell Family (13)] 
@@ -29067,11 +29082,11 @@ Spell Type       : Magic
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Only Battlegrounds (107), Unknown (493)
 Effects          :
 #1 (id=698530)   : Direct Heal (10)
-                   Base Value: 640 | Scaled Value: 640 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 800 | Scaled Value: 800 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (640 -> 800)
 Description      : Restores $s1 health. This item may only be used in PvP Battlegrounds.
 
 Name             : Restore Mana (id=21395) [Spell Family (13)] 
@@ -31479,13 +31494,13 @@ Spell Type       : Magic
 Cooldown         : 60 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=699637)   : Energize Power (30)
                    Base Value: 1600 | Scaled Value: 1600 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=699638)   : Direct Heal (10)
-                   Base Value: 1600 | Scaled Value: 1600 (delta=0.2) | Target: Self (1)
+                   Base Value: 2000 | Scaled Value: 2000 (delta=0.2) | Target: Self (1)
+Hotfixed         : Base Value (1600 -> 2000)
 Description      : Restores $s1 mana and health.
 
 Name             : Major Rejuvenation Potion (id=22732) 
@@ -31506,12 +31521,12 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=700593)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 700 | Scaled Value: 700 | Target: Self (1)
+                   Base Value: 875 | Scaled Value: 875 | Target: Self (1)
+Hotfixed         : Base Value (700 -> 875)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -33033,14 +33048,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=701146)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -33049,14 +33064,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=698808)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 138 | Scaled Value: 138 | Target: Targeted Ally (21)
+                   Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -33065,14 +33080,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=699944)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 80 | Scaled Value: 80 | Target: Targeted Ally (21)
+                   Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -33427,14 +33442,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=700092)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -34719,14 +34734,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=701124)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 80 | Scaled Value: 80 | Target: Targeted Ally (21)
+                   Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -34735,14 +34750,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=701125)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 138 | Scaled Value: 138 | Target: Targeted Ally (21)
+                   Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -34751,14 +34766,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 8 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=701360)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -35992,7 +36007,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703643)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 425 | Scaled Value: 425 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 531 | Scaled Value: 531 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (425 -> 531)
 #2 (id=703644)   : Apply Aura (6) | Periodic Trigger Spell (23): Increased Stamina every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 25661 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain 25 Stamina for $24799d.
@@ -36545,7 +36561,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=683845)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 358 | Scaled Value: 358 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (358 -> 448)
 #2 (id=683846)   : Trigger Spell (64): Increased Stamina
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 18191 | Target: Self (1)
 Description      : Restores $o1 health over $d.   Must remain seated while eating.   Also increases your Stamina by $18191s for $18191d.
@@ -39173,12 +39190,12 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=704767)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 489 | Scaled Value: 489 | Target: Self (1)
+                   Base Value: 611 | Scaled Value: 611 | Target: Self (1)
+Hotfixed         : Base Value (489 -> 611)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -39194,7 +39211,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=705055)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 358 | Scaled Value: 358 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (358 -> 448)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -39239,13 +39257,13 @@ Spell Type       : None
 Spell Level      : 10
 Duration         : 21 seconds
 Labels           : 5360
-Proc Chance      : 101%
 Triggered By     : Fizzy Energy Drink (29029)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=704811)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 #2 (id=704812)   : Apply Aura (6) | Periodic Trigger Spell (23): Fizzy Energy Drink every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Trigger Spell: 29040 | Target: Self (1)
 Tooltip          : Restores $/5;s1 mana per second.
@@ -39316,7 +39334,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=705715)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 530 | Scaled Value: 530 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 663 | Scaled Value: 663 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (530 -> 663)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -39762,14 +39781,14 @@ School           : Physical
 Spell Type       : None
 Range            : 15 yards
 Duration         : 10 seconds
-Proc Chance      : 101%
 Mechanic         : Heal
 Attributes       : Is Ability (4), Is Channelled (34), Is Self Channelled (38), Track Target in Channel (46), Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=705692)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -46516,7 +46535,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1182694)  : Apply Aura (6) | Restore Power (85)
-                   Base Value: 850 | Scaled Value: 850 | Target: Self (1)
+                   Base Value: 1063 | Scaled Value: 1063 | Target: Self (1)
+Hotfixed         : Base Value (850 -> 1063)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -52954,7 +52974,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1223657)  : Direct Heal (10)
-                   Base Value: 2800 | Scaled Value: 2800 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 3500 | Scaled Value: 3500 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (2800 -> 3500)
 #2 (id=1223658)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly, however you also suffer $s2% of that amount over time.
@@ -53283,7 +53304,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245621)  : Direct Heal (10)
-                   Base Value: 160 | Scaled Value: 160 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 200 | Scaled Value: 200 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (160 -> 200)
 #2 (id=1245622)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -53301,7 +53323,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245623)  : Direct Heal (10)
-                   Base Value: 320 | Scaled Value: 320 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 400 | Scaled Value: 400 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (320 -> 400)
 #2 (id=1245624)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -53319,7 +53342,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245625)  : Direct Heal (10)
-                   Base Value: 640 | Scaled Value: 640 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 800 | Scaled Value: 800 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (640 -> 800)
 #2 (id=1245626)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -53337,7 +53361,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245627)  : Direct Heal (10)
-                   Base Value: 1040 | Scaled Value: 1040 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1300 | Scaled Value: 1300 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1040 -> 1300)
 #2 (id=1245628)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -53355,7 +53380,8 @@ Category Cooldown: 10 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245629)  : Direct Heal (10)
-                   Base Value: 1600 | Scaled Value: 1600 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 2000 | Scaled Value: 2000 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1600 -> 2000)
 #2 (id=1245630)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -63218,9 +63244,11 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1281133)  : Apply Aura (6) | Restore Health (84)
-                   Base Value: 735 | Scaled Value: 735 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 #2 (id=1281138)  : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Description      : Restores $o1 health and $o2 mana over $d. Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health and $/5;s2 mana per sec.
 
@@ -64692,7 +64720,8 @@ Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=1309982)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 138 | Scaled Value: 138 | Target: Targeted Ally (21)
+                   Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -64707,7 +64736,8 @@ Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=1309985)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 250 | Scaled Value: 250 | Target: Targeted Ally (21)
+                   Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -64722,7 +64752,8 @@ Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=1309987)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 80 | Scaled Value: 80 | Target: Targeted Ally (21)
+                   Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -64959,7 +64990,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1311393)  : Apply Aura (6) | Restore Power (85)
-                   Base Value: 174 | Scaled Value: 174 | Target: Self (1)
+                   Base Value: 218 | Scaled Value: 218 | Target: Self (1)
+Hotfixed         : Base Value (174 -> 218)
 Description      : Restores ${($s1/5)*$d} mana over $d. Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per sec.
 
@@ -72326,7 +72358,8 @@ Triggered By     : Satchel of Potions (1309685)
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1338787)  : Direct Heal (10)
-                   Base Value: 520 | Scaled Value: 520 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 650 | Scaled Value: 650 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (520 -> 650)
 Description      : Restores $s1 health.
 
 Name             : Restore Mana (id=1309726) 
