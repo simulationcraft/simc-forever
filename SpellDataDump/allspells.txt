@@ -2079,6 +2079,7 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 1) (id=687) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2089,7 +2090,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 68
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679301)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 40 | Scaled Value: 40 | Misc Value: 1 | Target: Self (1)
@@ -2222,6 +2223,7 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 2) (id=696) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2232,7 +2234,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 68
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679228)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 120 | Scaled Value: 120 | Misc Value: 1 | Target: Self (1)
@@ -2388,6 +2390,7 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Armor (desc=Rank 1) (id=706) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2398,7 +2401,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686133)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 210 | Scaled Value: 210 | Misc Value: 1 | Target: Self (1)
@@ -3894,6 +3897,7 @@ Effects          :
 Description      : Claw the enemy for $s2% normal damage plus $s1. Awards $s3 combo $lpoint:points;.
 
 Name             : Demon Armor (desc=Rank 2) (id=1086) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -3904,7 +3908,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680288)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 300 | Scaled Value: 300 | Misc Value: 1 | Target: Self (1)
@@ -35533,6 +35537,7 @@ Effects          :
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35543,7 +35548,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689078)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 390 | Scaled Value: 390 | Misc Value: 1 | Target: Self (1)
@@ -35558,6 +35563,7 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 4) (id=11734) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35568,7 +35574,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689710)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 480 | Scaled Value: 480 | Misc Value: 1 | Target: Self (1)
@@ -35583,6 +35589,7 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 5) (id=11735) [Spell Family (5)] 
+Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35593,7 +35600,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689713)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 570 | Scaled Value: 570 | Misc Value: 1 | Target: Self (1)
