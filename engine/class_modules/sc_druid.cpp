@@ -1024,7 +1024,7 @@ struct ferocious_bite_t : public druid_combo_attack_t
   {
     parse_options( options_str );
 
-    drain_energy = p->talent.predatory_strikes->ok();
+    drain_energy = !p->talent.predatory_discipline->ok();
 
     // The roll is applied to the base value in base_da_min/max, but amount_delta gets applied to the whole thing in
     // action_t when enabled
