@@ -164,7 +164,7 @@ public:
   struct talents_t
   {
     // Row 1 Holy
-    player_talent_t spiritual_focus;
+    player_talent_t spiritual_focus; // NYI
     player_talent_t divine_strength;
 
     // Row 1 Prot
@@ -177,7 +177,7 @@ public:
 
     // Row 2 Holy
     player_talent_t healing_light;
-    player_talent_t reverence;
+    player_talent_t reverence; // NYI
     player_talent_t improved_seals;
     player_talent_t purifying_power;
 
@@ -192,69 +192,69 @@ public:
     player_talent_t sanctified_judgement;
 
     // Row 3 Holy
-    player_talent_t divine_favor;
-    player_talent_t illumination;
+    player_talent_t divine_favor; // NYI
+    player_talent_t illumination; // NYI
     player_talent_t holy_conduit;
 
     // Row 3 Prot
-    player_talent_t templars_bulwark;
+    player_talent_t templars_bulwark; // NYI
     player_talent_t improved_hammer_of_justice;
     player_talent_t shield_specialization;
     player_talent_t toughness;
 
     // Row 3 Ret
-    player_talent_t vindication;
+    player_talent_t vindication; // NYI
     player_talent_t unyielding_faith;
-    player_talent_t seal_of_command;
+    player_talent_t seal_of_command; // NYI
     player_talent_t pursuit_of_justice;
 
     // Row 4 Holy
     player_talent_t divine_precision;
-    player_talent_t infusion_of_light;
-    player_talent_t oath_of_light;
+    player_talent_t infusion_of_light; // NYI
+    player_talent_t oath_of_light; // NYI
 
     // Row 4 Prot
     player_talent_t swift_judgement;
-    player_talent_t improved_righteous_fury;
+    player_talent_t improved_righteous_fury; // NYI - Righteous Fury isn't implemented and this will auto-implement
     player_talent_t anticipation;
 
     // Row 4 Ret
-    player_talent_t eye_for_an_eye;
-    player_talent_t sacred_arbiter;
+    player_talent_t eye_for_an_eye; // NYI
+    player_talent_t sacred_arbiter; // NYI
     player_talent_t two_handed_weapon_specialization;
 
     // Row 5 Holy
-    player_talent_t consecrated_ground;
-    player_talent_t holy_shock;
-    player_talent_t boundless_light;
+    player_talent_t consecrated_ground; // NYI
+    player_talent_t holy_shock; // NYI
+    player_talent_t boundless_light; // NYI
 
     // Row 5 Prot
     player_talent_t stoicism;
-    player_talent_t holy_shield;
+    player_talent_t holy_shield; // Partially implemented - no spell block
     player_talent_t reckoning;
 
     // Row 5 Ret
     player_talent_t turn_evil;
     player_talent_t repentance;
-    player_talent_t vengeance;
+    player_talent_t vengeance; // NYI
 
     // Row 6 Holy
     player_talent_t holy_power;
 
     // Row 6 Prot
-    player_talent_t iron_creed;
+    player_talent_t iron_creed; // NYI
 
     // Row 6 Ret
     player_talent_t champion_of_the_light;
 
     // Row 7 Holy
-    player_talent_t lights_vigil;
+    player_talent_t lights_vigil; // NYI
 
     // Row 7 Prot
     player_talent_t shieldsworn;
 
     // Row 7 Ret
-    player_talent_t unsealed_wrath;
+    player_talent_t unsealed_wrath; // NYI
   } talent;
 
   struct spells_t
