@@ -1049,6 +1049,10 @@ struct holy_shield_damage_t : public paladin_spell_t
   {
     background = true;
 
+    // Clear out the costs since the damage effect is the same as the cast
+    base_costs.fill( 0 );
+    max_base_costs.fill( 0 );
+
     // damage effect has no CD
     cooldown->duration = 0_ms;
 
