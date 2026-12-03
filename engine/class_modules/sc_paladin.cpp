@@ -155,6 +155,7 @@ public:
     absorb_buff_t* lights_fury;
     buff_t* redoubt;
     buff_t* shieldsworn;
+    buff_t* reckoning;
 
     std::array<std::vector<buff_t*>, SEAL_MAX> seal_buffs;
     std::array<buff_t*, SEAL_MAX> seal_expression_buffs;
@@ -265,6 +266,7 @@ public:
     const spell_data_t* shield_specialization_energize = spell_data_t::nil();
     const spell_data_t* holy_shield_shieldsworn        = spell_data_t::nil();
     const spell_data_t* shieldsworn_buff               = spell_data_t::nil();
+    const spell_data_t* reckoning_buff                 = spell_data_t::nil();
   } spell;
 
   struct actives_t
@@ -315,6 +317,7 @@ public:
 
   struct cooldowns_t
   {
+    cooldown_t* reckoning_icd             = nullptr;
     cooldown_t* shield_specialization_icd = nullptr;
   } cooldown;
 
@@ -970,7 +973,8 @@ struct consecration_t : public paladin_spell_t
 
 struct judgement_base_t : public paladin_spell_t
 {
-  judgement_base_t( util::string_view name, paladin_t* player, const spell_data_t* spell_data ) : paladin_spell_t( name, player, spell_data )
+  judgement_base_t( util::string_view name, paladin_t* player, const spell_data_t* spell_data )
+    : paladin_spell_t( name, player, spell_data )
   {
   }
 
@@ -1086,6 +1090,66 @@ struct holy_shield_t : public paladin_spell_t
   }
 };
 
+struct paladin_proc_callback_t : public dbc_proc_callback_t
+{
+  paladin_proc_callback_t( const special_effect_t& e ) : dbc_proc_callback_t( e.player, e )
+  {
+  }
+
+  paladin_t* paladin() const
+  {
+    return debug_cast<paladin_t*>( listener );
+  }
+  paladin_t* paladin()
+  {
+    return debug_cast<paladin_t*>( listener );
+  }
+};
+
+struct reckoning_extra_attacks_dbc_proc_callback_t : public paladin_proc_callback_t
+{
+  proc_t* proc;
+  bool extra_attack;
+
+  reckoning_extra_attacks_dbc_proc_callback_t( const special_effect_t& e ) : paladin_proc_callback_t( e ), proc( e.player->get_proc( "Reckoning" ) ), extra_attack( false )
+  {
+    activate_with_buff( paladin()->buff.reckoning );
+  }
+
+  void trigger( const proc_data_t& data, player_t* t, action_state_t* s, proc_trigger_type_e type ) override
+  {
+    if ( !s->action->weapon || s->action->weapon->slot != SLOT_MAIN_HAND )
+      return;
+
+    // the extra attack can't grant another one
+    if ( !extra_attack )
+      dbc_proc_callback_t::trigger( data, t, s, type );
+  }
+
+protected:
+  void execute( const spell_data_t*, player_t* t, action_state_t* s ) override
+  {
+    auto atk = listener->main_hand_attack;
+    if ( !atk )
+      return;
+
+    proc->occur();
+
+    if ( s->action == atk )
+      paladin()->buff.reckoning->decrement();
+
+    auto old_target = atk->target;
+
+    extra_attack   = true;
+    atk->repeating = false;
+    atk->set_target( t );
+    atk->execute();
+    atk->repeating = true;
+    atk->set_target( old_target );
+    extra_attack = false;
+  }
+};
+
 void paladin_t::activate()
 {
   base_t::activate();
@@ -1196,6 +1260,8 @@ void paladin_t::create_buffs()
 
   buff.shieldsworn = make_buff( this, "shieldsworn", spell.shieldsworn_buff );
 
+  buff.reckoning = make_buff( this, "reckoning", spell.reckoning_buff );
+
   parse_effects( buff.devotion_aura );
   parse_effects( buff.holy_shield, IGNORE_STACKS );
   parse_effects( buff.redoubt, IGNORE_STACKS );
@@ -1203,8 +1269,6 @@ void paladin_t::create_buffs()
 
 void paladin_t::init_special_effects()
 {
-  base_t::init_special_effects();
-
   if ( talent.redoubt->ok() )
   {
     const auto driver = new special_effect_t( this );
@@ -1216,6 +1280,29 @@ void paladin_t::init_special_effects()
     auto cb       = new dbc_proc_callback_t( this, *driver );
     cb->proc_buff = buff.redoubt;
   }
+
+  if ( talent.reckoning->ok() )
+  {
+    const auto buff_trigger_driver    = new special_effect_t( this );
+    buff_trigger_driver->name_str     = "reckoning_buff";
+    buff_trigger_driver->spell_id     = talent.reckoning->id();
+    buff_trigger_driver->proc_flags2_ = PF2_CRIT;
+    buff_trigger_driver->cooldown_    = 0_ms; // cooldown is only for blocks
+
+    const auto extra_attacks_driver = new special_effect_t( this );
+    extra_attacks_driver->name_str     = "reckoning_extra_attacks";
+    extra_attacks_driver->spell_id     = spell.reckoning_buff->id();
+
+    special_effects.push_back( buff_trigger_driver );
+    special_effects.push_back( extra_attacks_driver );
+
+    auto buff_trigger_cb       = new dbc_proc_callback_t( this, *buff_trigger_driver );
+    buff_trigger_cb->proc_buff = buff.reckoning;
+
+    new reckoning_extra_attacks_dbc_proc_callback_t( *extra_attacks_driver );
+  }
+
+  base_t::init_special_effects();
 }
 
 void paladin_t::create_actions()
@@ -1255,6 +1342,12 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
   {
     buff.holy_shield->decrement();
     active.holy_shield->execute_on_target( s->action->player );
+  }
+
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.reckoning->ok() && cooldown.reckoning_icd->up() )
+  {
+    buff.reckoning->trigger();
+    cooldown.reckoning_icd->start( talent.reckoning->internal_cooldown() );
   }
 
   if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
@@ -1643,6 +1736,11 @@ void paladin_t::init_spells()
     spell.shieldsworn_buff        = find_spell( 1328551 );
   }
 
+  if ( talent.reckoning->ok() )
+  {
+    spell.reckoning_buff = find_spell( 1326084 );
+  }
+
   parse_all_class_passives();
   parse_all_passive_talents();
 }
@@ -1688,6 +1786,7 @@ block_result_e paladin_t::target_block_resolution( const action_state_t* s ) con
 
 void paladin_t::create_cooldowns()
 {
+  cooldown.reckoning_icd             = get_cooldown( "reckoning_icd" );
   cooldown.shield_specialization_icd = get_cooldown( "shield_specialization_icd" );
 }
 
