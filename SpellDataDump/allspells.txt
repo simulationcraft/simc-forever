@@ -9744,7 +9744,6 @@ Spell Type       : Magic
 Spell Level      : 32 (max 32)
 Range            : 20 yards
 Duration         : 12 seconds
-Proc Chance      : 101%
 Mechanic         : Polymorph
 Attributes       : Show Mechanic as Combat Text (213), Unknown (493)
 Effects          :
@@ -9753,6 +9752,9 @@ Effects          :
 #3 (id=682890)   : Apply Aura (6) | Damage Done (13)
                    Base Value: -40 | Scaled Value: -40 | Misc Value: 0x7f | Target: Targeted Enemy (6)
                    Affected School(s): All
+#4 (id=1377416)  : Dispel Mechanic (108)
+                   Base Value: 100 | Scaled Value: 100 | Misc Value: 21 | Target: Targeted Enemy (6)
+Hotfixed         : NEW EFFECT
 Description      : Transforms the target into a Leper Gnome, reducing its melee and spell damage by $s3 and its movement rate by $s2% for $d.
 Tooltip          : Transformed into a Leper Gnome, reducing melee and spell damage by $s3 and its movement rate by $s2%.
 
