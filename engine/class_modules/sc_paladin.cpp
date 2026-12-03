@@ -968,12 +968,10 @@ struct consecration_t : public paladin_spell_t
   }
 };
 
-struct judgement_t : public paladin_spell_t
+struct judgement_base_t : public paladin_spell_t
 {
-  judgement_t( paladin_t* player, util::string_view options_str )
-    : paladin_spell_t( "judgement", player, player->spell.judgement )
+  judgement_base_t( util::string_view name, paladin_t* player, const spell_data_t* spell_data ) : paladin_spell_t( name, player, spell_data )
   {
-    parse_options( options_str );
   }
 
   void execute() override
@@ -997,6 +995,24 @@ struct judgement_t : public paladin_spell_t
   bool ready() override
   {
     return paladin_spell_t::ready() && p()->current_seal_judgement;
+  }
+};
+
+struct judgement_t : public judgement_base_t
+{
+  judgement_t( paladin_t* player, util::string_view options_str )
+    : judgement_base_t( "judgement", player, player->spell.judgement )
+  {
+    parse_options( options_str );
+  }
+};
+
+struct swift_judgement_t : public judgement_base_t
+{
+  swift_judgement_t( paladin_t* player, util::string_view options_str )
+    : judgement_base_t( "swift_judgement", player, player->talent.swift_judgement )
+  {
+    parse_options( options_str );
   }
 };
 
@@ -1108,6 +1124,8 @@ action_t* paladin_t::create_action( util::string_view name, util::string_view op
     return new consecration_t( this, options_str );
   if ( name == "judgement" )
     return new judgement_t( this, options_str );
+  if ( name == "swift_judgement" )
+    return new swift_judgement_t( this, options_str );
   if ( name == "holy_shield" )
     return new holy_shield_t( this, options_str );
 
