@@ -31740,6 +31740,7 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 
 Name             : Fengus' Ferocity (id=22817) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31749,7 +31750,7 @@ Duration         : 7200 seconds
 Labels           : 1299
 Proc Chance      : 101%
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700462)   : Apply Aura (6) | Dummy (4)
                    Base Value: 200 | Scaled Value: 200 | Value Multiplier: 1 | Target: Targeted Ally (21)
@@ -31763,6 +31764,7 @@ Description      : Attack power increased by $s1 and spell damage and healing in
 Tooltip          : Attack power increased by $s1 and spell damage and healing increased by up to $s3. No effect while in a raid instance.
 
 Name             : Mol'dar's Moxie (id=22818) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31773,7 +31775,7 @@ Labels           : 1299
 Proc Chance      : 101%
 Proc Flags       : Heartbeat
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700537)   : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Value Multiplier: 1 | Misc Value: 2 | Target: Targeted Ally (21)
@@ -31781,6 +31783,7 @@ Description      : Overall Stamina increased by $s1%.
 Tooltip          : Overall Stamina increased by $s1%. Lasts $d. No effect while in a raid instance.
 
 Name             : Slip'kik's Savvy (id=22820) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31790,7 +31793,7 @@ Duration         : 7200 seconds
 Labels           : 1299
 Proc Chance      : 101%
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Allow While Stunned (163), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow While Stunned (163), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700351)   : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Value Multiplier: 1 | Target: Targeted Ally (21)
