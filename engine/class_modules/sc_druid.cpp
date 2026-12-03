@@ -820,7 +820,7 @@ struct faerie_fire_t : public druid_spell_t
     auto g = druid_spell_t::gcd();
 
     if ( p()->buff.cat_form->check() )
-      g -= cat_gcd_mod;
+      g += cat_gcd_mod;
 
     return g;
   }
