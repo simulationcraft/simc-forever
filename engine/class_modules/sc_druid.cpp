@@ -899,8 +899,8 @@ struct druid_melee_attack_t : public druid_action_t<melee_attack_t>
   double composite_da_multiplier( const action_state_t* s ) const override
   {
     auto m = druid_action_t<melee_attack_t>::composite_da_multiplier( s );
-    // TODO check if autos benefit once leveled more
-    if ( p()->talent.rend_and_tear->ok() && s->target->debuffs.bleeding->check() )
+    // auto attacks do not benefit from rend and tear
+    if ( special && p()->talent.rend_and_tear->ok() && s->target->debuffs.bleeding->check() )
       m *= 1.0 + p()->talent.rend_and_tear->effectN( 1 ).percent();
     return m;
   }
