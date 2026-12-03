@@ -164,7 +164,7 @@ public:
   struct talents_t
   {
     // Row 1 Holy
-    player_talent_t spiritual_focus; // NYI
+    player_talent_t spiritual_focus;  // NYI
     player_talent_t divine_strength;
 
     // Row 1 Prot
@@ -177,7 +177,7 @@ public:
 
     // Row 2 Holy
     player_talent_t healing_light;
-    player_talent_t reverence; // NYI
+    player_talent_t reverence;  // NYI
     player_talent_t improved_seals;
     player_talent_t purifying_power;
 
@@ -192,69 +192,69 @@ public:
     player_talent_t sanctified_judgement;
 
     // Row 3 Holy
-    player_talent_t divine_favor; // NYI
-    player_talent_t illumination; // NYI
+    player_talent_t divine_favor;  // NYI
+    player_talent_t illumination;  // NYI
     player_talent_t holy_conduit;
 
     // Row 3 Prot
-    player_talent_t templars_bulwark; // NYI
+    player_talent_t templars_bulwark;  // NYI
     player_talent_t improved_hammer_of_justice;
     player_talent_t shield_specialization;
     player_talent_t toughness;
 
     // Row 3 Ret
-    player_talent_t vindication; // NYI
+    player_talent_t vindication;  // NYI
     player_talent_t unyielding_faith;
-    player_talent_t seal_of_command; // NYI
+    player_talent_t seal_of_command;  // NYI
     player_talent_t pursuit_of_justice;
 
     // Row 4 Holy
     player_talent_t divine_precision;
-    player_talent_t infusion_of_light; // NYI
-    player_talent_t oath_of_light; // NYI
+    player_talent_t infusion_of_light;  // NYI
+    player_talent_t oath_of_light;      // NYI
 
     // Row 4 Prot
     player_talent_t swift_judgement;
-    player_talent_t improved_righteous_fury; // NYI - Righteous Fury isn't implemented and this will auto-implement
+    player_talent_t improved_righteous_fury;  // NYI - Righteous Fury isn't implemented and this will auto-implement
     player_talent_t anticipation;
 
     // Row 4 Ret
-    player_talent_t eye_for_an_eye; // NYI
-    player_talent_t sacred_arbiter; // NYI
+    player_talent_t eye_for_an_eye;  // NYI
+    player_talent_t sacred_arbiter;  // NYI
     player_talent_t two_handed_weapon_specialization;
 
     // Row 5 Holy
-    player_talent_t consecrated_ground; // NYI
-    player_talent_t holy_shock; // NYI
-    player_talent_t boundless_light; // NYI
+    player_talent_t consecrated_ground;  // NYI
+    player_talent_t holy_shock;          // NYI
+    player_talent_t boundless_light;     // NYI
 
     // Row 5 Prot
     player_talent_t stoicism;
-    player_talent_t holy_shield; // Partially implemented - no spell block
+    player_talent_t holy_shield;  // Partially implemented - no spell block
     player_talent_t reckoning;
 
     // Row 5 Ret
     player_talent_t turn_evil;
     player_talent_t repentance;
-    player_talent_t vengeance; // NYI
+    player_talent_t vengeance;  // NYI
 
     // Row 6 Holy
     player_talent_t holy_power;
 
     // Row 6 Prot
-    player_talent_t iron_creed; // NYI
+    player_talent_t iron_creed;  // NYI
 
     // Row 6 Ret
     player_talent_t champion_of_the_light;
 
     // Row 7 Holy
-    player_talent_t lights_vigil; // NYI
+    player_talent_t lights_vigil;  // NYI
 
     // Row 7 Prot
     player_talent_t shieldsworn;
 
     // Row 7 Ret
-    player_talent_t unsealed_wrath; // NYI
+    player_talent_t unsealed_wrath;  // NYI
   } talent;
 
   struct spells_t
@@ -1111,7 +1111,8 @@ struct reckoning_extra_attacks_dbc_proc_callback_t : public paladin_proc_callbac
   proc_t* proc;
   bool extra_attack;
 
-  reckoning_extra_attacks_dbc_proc_callback_t( const special_effect_t& e ) : paladin_proc_callback_t( e ), proc( e.player->get_proc( "Reckoning" ) ), extra_attack( false )
+  reckoning_extra_attacks_dbc_proc_callback_t( const special_effect_t& e )
+    : paladin_proc_callback_t( e ), proc( e.player->get_proc( "Reckoning" ) ), extra_attack( false )
   {
     activate_with_buff( paladin()->buff.reckoning );
   }
@@ -1287,11 +1288,11 @@ void paladin_t::init_special_effects()
     buff_trigger_driver->name_str     = "reckoning_buff";
     buff_trigger_driver->spell_id     = talent.reckoning->id();
     buff_trigger_driver->proc_flags2_ = PF2_CRIT;
-    buff_trigger_driver->cooldown_    = 0_ms; // cooldown is only for blocks
+    buff_trigger_driver->cooldown_    = 0_ms;  // cooldown is only for blocks
 
     const auto extra_attacks_driver = new special_effect_t( this );
-    extra_attacks_driver->name_str     = "reckoning_extra_attacks";
-    extra_attacks_driver->spell_id     = spell.reckoning_buff->id();
+    extra_attacks_driver->name_str  = "reckoning_extra_attacks";
+    extra_attacks_driver->spell_id  = spell.reckoning_buff->id();
 
     special_effects.push_back( buff_trigger_driver );
     special_effects.push_back( extra_attacks_driver );
@@ -1580,6 +1581,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_cast = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311606 ),
       spell_container_t().set_spell( 20473 ),
       spell_container_t().set_spell( 20929 ),
@@ -1587,6 +1589,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_damage = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311604 ),
       spell_container_t().set_spell( 25912 ),
       spell_container_t().set_spell( 25911 ),
@@ -1594,6 +1597,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_heal = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311605 ),
       spell_container_t().set_spell( 25914 ),
       spell_container_t().set_spell( 25913 ),
@@ -1623,18 +1627,21 @@ void paladin_t::init_spells()
   };
   rank.lights_vigil_buff = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310909 ),
       spell_container_t().set_spell( 1311593 ),
       spell_container_t().set_spell( 1311597 ),
   };
   rank.lights_vigil_cast = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310911 ),
       spell_container_t().set_spell( 1311590 ),
       spell_container_t().set_spell( 1311595 ),
   };
   rank.lights_vigil_heal = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310912 ),
       spell_container_t().set_spell( 1311591 ),
       spell_container_t().set_spell( 1311596 ),
@@ -1649,6 +1656,7 @@ void paladin_t::init_spells()
   };
   rank.seal_of_command = {
       this,
+      talent.seal_of_command,
       spell_container_t().set_spell( 20375 ),
       spell_container_t().set_spell( 20915 ),
       spell_container_t().set_spell( 20918 ),
