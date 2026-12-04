@@ -7288,7 +7288,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Stat: Spi | Radius: 100 yards | Target: Party in Area (20) -> Self (1)
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $1326159s1% for $d.
 
-Tooltip          : Spirit increased by $1326159w1%.
+Tooltip          : Spirit increased by $w1%.
 
 Name             : Holy Binding (id=1328569) [Spell Family (6), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=8, max_rank=1, req_points=0]
