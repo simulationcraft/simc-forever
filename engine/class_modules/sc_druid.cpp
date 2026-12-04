@@ -1442,9 +1442,8 @@ void druid_t::create_buffs()
       talent.leader_of_the_pack->ok() && !sim->overrides.moonkin_aura && !sim->overrides.leader_of_the_pack, this,
       "leader_of_the_pack", leader_of_the_pack_buff );
 
-  auto const dreamstate_buff = find_spell( 408261 );
-  buff.dreamstate = make_buff_fallback( talent.dreamstate->ok() && rank.innervate.find_rank()->spell()->ok(), this,
-                                        "dreamstate", dreamstate_buff )->set_default_value( talent.dreamstate->effectN( 1 ).percent());
+  auto const dreamstate_buff = rank.innervate.find_rank()->spell();
+  buff.dreamstate            = make_buff_fallback( dreamstate_buff->ok(), this, "dreamstate", dreamstate_buff )->set_default_value_from_effect_type( A_MOD_POWER_REGEN_PERCENT );
 };
 
 void druid_t::init_special_effects()
@@ -1483,7 +1482,8 @@ void druid_t::parse_player_effects()
   parse_effects( buff.natures_grace );  // buffs spell haste and gcd, confirm the double dip on gcd speed
   parse_effects( buff.cat_form );
   parse_effects( buff.leader_of_the_pack );
-  parse_effects( buff.dreamstate, USE_DEFAULT );
+  parse_effects( buff.dreamstate, 0b00001U, buff.dreamstate->default_value * talent.dreamstate->effectN( 1 ).percent() );
+  parse_effects( buff.dreamstate, 0b00010U );
 };
 
 void druid_t::apply_action_effects( action_t* a )
