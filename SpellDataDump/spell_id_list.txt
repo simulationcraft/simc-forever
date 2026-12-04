@@ -666,8 +666,8 @@ Druid
 1300970 *1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense
 1300975 *1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp
 1300999 *1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate
-1301005 *1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Rebirth
-1301006 *1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Barkskin
+1301005 *1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar
+1301006 *1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth
 1301073 *1.60.0 - Item - Tier 1 - Druid - Balance 4P Bonus - SP vs. Demons
 1301075 *1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons
 1301076 *1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise
@@ -675,7 +675,7 @@ Druid
 1301084 *1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead
 1301242 *1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm
 1301247 *1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power
-1301249 *1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Berserk
+1301249 *1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin
 1301250 *1.60.0 - Item - Tier 1 - Druid - Restoration 5P Bonus - Swiftmend
 1306459 *Thick Hide
 1306483  Lacerate Mangle Reset Chance
@@ -1416,7 +1416,7 @@ Hunter
 1299446  Aspect of the Beast
 1299447  Aspect of the Beast
 1300945 *1.60.0 - Item - Tier 1 - Hunter 2P Bonus - Haste
-1301012 *1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Frost and Freezing Trap
+1301012 *1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
 1301078 *1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
 1301252 *1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot
 1306284 *Shoot
@@ -2157,7 +2157,7 @@ Mage
 1300947 *1.60.0 - Item - Tier 1 - Mage 2P Bonus - Hit
 1301013 *1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell
 1301079 *1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals
-1301488 *1.60.0 - Item - Tier 1 - Mage 5P Bonus - Frostfire Bolt
+1301488 *1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost
 1302360  Forbidden Magic
 1308651 *Chill
 1308652 *Teleport: Dalaran
@@ -4588,7 +4588,7 @@ Shaman
 1301092 *1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals
 1301093 *1.60.0 - Item - Tier 1 - Shaman - Restoration 4P Bonus - Healing/Damage
 1301709 *1.60.0 - Item - Tier 1 - Shaman - Enhancement 5P Bonus - Stormstrike
-1301711 *1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lava Burst
+1301711 *1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
 1301713 *1.60.0 - Item - Tier 1 - Shaman - Restoration 5P Bonus - Riptide
 1306448  Lesser Healing Wave Crit Chance
 1307208 *Totem of The Undergrove
@@ -5720,11 +5720,11 @@ Warrior
 1289682  Bloodthrill
 1300968 *1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 2P Bonus - Haste
 1301069 *1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout
-1301071 *1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Intervene
+1301071 *1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout
 1301095 *1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids
 1301096 *1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise
-1301721 *1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Recklessness
-1301722 *1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Shield Wall
+1301721 *1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
+1301722 *1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
 1306686 *Greathelm of the Colossus
 1310185  Tactical Mastery
 1310196  Slam
