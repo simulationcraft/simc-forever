@@ -80,6 +80,7 @@ struct druid_t final : public parse_player_effects_t
     player_talent_t leader_of_the_pack;
     player_talent_t rend_and_tear;
     player_talent_t shifting_power;
+    player_talent_t dreamstate;
   } talent;
 
   struct buffs_t
@@ -90,10 +91,12 @@ struct druid_t final : public parse_player_effects_t
     buff_t* natures_grace;
     buff_t* eclipse;
     buff_t* moonkin_aura;
+    buff_t* moonkin_form_passive;
     buff_t* prowl;
     buff_t* poised;
     buff_t* mark_of_the_wild;
     buff_t* leader_of_the_pack;
+    buff_t* dreamstate;
   } buff;
 
   struct
@@ -126,6 +129,11 @@ struct druid_t final : public parse_player_effects_t
     action_t* cat_melee;
   } background_actions;
 
+  struct options_t
+  {
+    bool innervate_ally = false;  
+  } options;
+
   form_e form                  = CASTER_FORM;
   weapon_t caster_form_weapon  = equipped_weapons[ SLOT_MAIN_HAND ];
   weapon_t caster_form_offhand = equipped_weapons[ SLOT_OFF_HAND ];
@@ -145,6 +153,7 @@ struct druid_t final : public parse_player_effects_t
   void create_actions() override;
   double resource_loss( resource_e resource_type, double amount, gain_t* g = nullptr, action_t* a = nullptr ) override;
   std::unique_ptr<expr_t> create_expression( util::string_view name ) override;
+  void create_options() override;
 
   static constexpr int max_combo_points = 5;
   // Target that currently holds the player's combo points
@@ -225,6 +234,7 @@ void druid_t::init_spells()
   talent.leader_of_the_pack        = find_talent_spell( talent_tree::CLASS, "Leader of the Pack" );
   talent.rend_and_tear             = find_talent_spell( talent_tree::CLASS, "Rend and Tear" );
   talent.shifting_power            = find_talent_spell( talent_tree::CLASS, "Shifting Power" );
+  talent.dreamstate                = find_talent_spell( talent_tree::CLASS, "Dreamstate" );
 
   register_passive_effect_override( talent.predatory_strikes->effectN( 2 ),
                                     talent.predatory_strikes->effectN( 1 ).base_value() / 100 * true_level );
@@ -879,7 +889,11 @@ struct innervate_t : public druid_spell_t
   {
     druid_spell_t::execute();
 
-    p()->buffs.innervate->trigger();
+    if ( p()->options.innervate_ally )    
+      p()->buff.dreamstate->trigger();
+    
+    else
+      p()->buffs.innervate->trigger();
   }
 };
 
@@ -1378,7 +1392,7 @@ void druid_t::create_buffs()
   buff.clearcasting = make_buff_fallback( omen_of_clarity_buff->ok(), this, "clearcasting", omen_of_clarity_buff );
 
   auto const natures_grace_buff = talent.natures_grace->ok()
-                                      ? find_spell( talent.natures_grace->effectN( 1 ).trigger_spell_id() )
+                                      ?  talent.natures_grace->effectN( 1 ).trigger() 
                                       : spell_data_t::not_found();
   buff.natures_grace = make_buff_fallback( natures_grace_buff->ok(), this, "natures_grace", natures_grace_buff );
 
@@ -1404,11 +1418,20 @@ void druid_t::create_buffs()
                                     poised_buff );
   register_precombat_begin( buff.poised );
 
-  buff.moonkin_form =
-      make_buff_fallback( talent.moonkin_form->ok(), this, "moonkin_form", talent.moonkin_form )
-          ->set_period( 0_ms )
-          ->set_expire_callback( [ this ]( buff_t*, int, timespan_t ) { buff.moonkin_aura->expire(); } )
-          ->set_stack_change_callback( [ this ]( buff_t*, int, int ) { buff.moonkin_aura->trigger(); } );
+  buff.moonkin_form = make_buff_fallback( talent.moonkin_form->ok(), this, "moonkin_form", talent.moonkin_form )
+                          ->set_period( 0_ms )
+                          ->set_expire_callback( [ this ]( buff_t*, int, timespan_t ) {
+                            buff.moonkin_aura->expire();
+                            buff.moonkin_form_passive->expire();
+                          } )
+                          ->set_stack_change_callback( [ this ]( buff_t*, int, int ) {
+                            buff.moonkin_aura->trigger();
+                            buff.moonkin_form_passive->trigger();
+                          } );
+
+  auto const moonkin_form_passive = find_spell( 24905 );
+  buff.moonkin_form_passive =
+      make_buff_fallback( talent.moonkin_form->ok(), this, "moonkin_form_passive", moonkin_form_passive );
 
   buff.moonkin_aura =
       make_buff_fallback( talent.moonkin_form->ok() && !sim->overrides.moonkin_aura && !sim->overrides.leader_of_the_pack,
@@ -1418,6 +1441,10 @@ void druid_t::create_buffs()
   buff.leader_of_the_pack = make_buff_fallback(
       talent.leader_of_the_pack->ok() && !sim->overrides.moonkin_aura && !sim->overrides.leader_of_the_pack, this,
       "leader_of_the_pack", leader_of_the_pack_buff );
+
+  auto const dreamstate_buff = find_spell( 408261 );
+  buff.dreamstate = make_buff_fallback( talent.dreamstate->ok() && rank.innervate.find_rank()->spell()->ok(), this,
+                                        "dreamstate", dreamstate_buff )->set_default_value( talent.dreamstate->effectN( 1 ).percent());
 };
 
 void druid_t::init_special_effects()
@@ -1452,9 +1479,11 @@ void druid_t::init_finished()
 void druid_t::parse_player_effects()
 {
   parse_effects( buff.moonkin_aura );
+  parse_effects( buff.moonkin_form_passive );
   parse_effects( buff.natures_grace );  // buffs spell haste and gcd, confirm the double dip on gcd speed
   parse_effects( buff.cat_form );
   parse_effects( buff.leader_of_the_pack );
+  parse_effects( buff.dreamstate, USE_DEFAULT );
 };
 
 void druid_t::apply_action_effects( action_t* a )
@@ -1475,6 +1504,13 @@ void druid_t::create_actions()
   background_actions.cat_melee      = get_action<cat_melee_t>( "paw_attack", this );
 
   parse_player_effects_t::create_actions();
+}
+
+void druid_t::create_options()
+{
+  parse_player_effects_t::create_options();
+
+  add_option( opt_bool( "druid.innervate_ally", options.innervate_ally ) );
 }
 
 }  // UNNAMED NAMESPACE
