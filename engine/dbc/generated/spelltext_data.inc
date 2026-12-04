@@ -8707,7 +8707,7 @@ static constexpr std::array<spelltext_data_t, 8757> __spelltext_data { {
   { 1326082, "Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.", 0, "Rank 4" },
   { 1326084, "Grants extra attacks after blocking or being critically hit.", "$s1 additional attacks on next swing.", 0 },
   { 1326159, "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $m1% for $1326168d.", 0, 0 },
-  { 1326168, "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $1326159s1% for $d.\r\n", "Spirit increased by $1326159w1%.", 0 },
+  { 1326168, "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $1326159s1% for $d.\r\n", "Spirit increased by $w1%.", 0 },
   { 1326475, "Call down a pillar of fire, burning all enemies within the area for $s1 Fire damage and an additional $s2 Fire damage every $t2 for $d.", "Suffering $w2 Fire damage every $t2.", 0 },
   { 1326891, "Increases the damage done by your Frost spells by $s1%.", "Increases the damage done by your Frost spells by $w1%.", 0 },
   { 1327736, "Increases Intellect by $s1% for $d. This effect stacks up to $u times.", "Intellect increased by $s1%.", 0 },
@@ -8769,7 +8769,7 @@ static constexpr std::array<hotfix::client_hotfix_entry_t, 9> __spelltext_hotfix
   {   29166,  1, "Mana regeneration increased by $s2%.  $s1% Mana regeneration may continue while casting.", "Mana regeneration increased by $w2%.  $w1% Mana regeneration may continue while casting." },
   {  408248,  0, "Your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d.", "Increases the critical strike chance of your Wrath spell by $s5%, and your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d." },
   {  408258,  0, "Your damaging non-periodic spell critical strikes grant you $m1% of your mana regeneration while casting for $408261d.", "When you cast Innervate on a target other than yourself, you gain $s1% of the effect as well." },
-  { 1326168,  1, "Spirit increased by $w1%.", "Spirit increased by $1326159w1%." },
+  { 1326168,  1, "Spirit increased by $1326159w1%.", "Spirit increased by $w1%." },
 } };
 
 // Spell description variables, wow build 1.60.1.71139
