@@ -2419,7 +2419,6 @@ Spell Type       : Magic
 Spell Level      : 32 (max 32)
 Range            : 20 yards
 Duration         : 12 seconds
-Proc Chance      : 101%
 Mechanic         : Polymorph
 Attributes       : Show Mechanic as Combat Text (213), Unknown (493)
 Effects          :
@@ -2428,6 +2427,9 @@ Effects          :
 #3 (id=682890)   : Apply Aura (6) | Damage Done (13)
                    Base Value: -40 | Scaled Value: -40 | Misc Value: 0x7f | Target: Targeted Enemy (6)
                    Affected School(s): All
+#4 (id=1377416)  : Dispel Mechanic (108)
+                   Base Value: 100 | Scaled Value: 100 | Misc Value: 21 | Target: Targeted Enemy (6)
+Hotfixed         : NEW EFFECT
 Description      : Transforms the target into a Leper Gnome, reducing its melee and spell damage by $s3 and its movement rate by $s2% for $d.
 Tooltip          : Transformed into a Leper Gnome, reducing melee and spell damage by $s3 and its movement rate by $s2%.
 
@@ -31740,6 +31742,7 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 
 Name             : Fengus' Ferocity (id=22817) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31749,7 +31752,7 @@ Duration         : 7200 seconds
 Labels           : 1299
 Proc Chance      : 101%
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700462)   : Apply Aura (6) | Dummy (4)
                    Base Value: 200 | Scaled Value: 200 | Value Multiplier: 1 | Target: Targeted Ally (21)
@@ -31763,6 +31766,7 @@ Description      : Attack power increased by $s1 and spell damage and healing in
 Tooltip          : Attack power increased by $s1 and spell damage and healing increased by up to $s3. No effect while in a raid instance.
 
 Name             : Mol'dar's Moxie (id=22818) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31773,7 +31777,7 @@ Labels           : 1299
 Proc Chance      : 101%
 Proc Flags       : Heartbeat
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700537)   : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Value Multiplier: 1 | Misc Value: 2 | Target: Targeted Ally (21)
@@ -31781,6 +31785,7 @@ Description      : Overall Stamina increased by $s1%.
 Tooltip          : Overall Stamina increased by $s1%. Lasts $d. No effect while in a raid instance.
 
 Name             : Slip'kik's Savvy (id=22820) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -31790,7 +31795,7 @@ Duration         : 7200 seconds
 Labels           : 1299
 Proc Chance      : 101%
 Triggered By     : [DNT] Power Overwhelming (461520)
-Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Allow While Stunned (163), Not In Raid Instances (203), Unknown (493)
+Attributes       : Aura Unique (43), Include In Advanced Combat Log (72), Allow While Stunned (163), Not In Raid Instances (203), Unknown (493)
 Effects          :
 #1 (id=700351)   : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Value Multiplier: 1 | Target: Targeted Ally (21)
