@@ -125,7 +125,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Current Target (25)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=680260)   : Apply Aura (6) | Unknown(127)
-                   Base Value: 26 | Scaled Value: 26 | Target: Targeted Enemy (6)
+                   Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (26 -> 15)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -206,6 +207,7 @@ Effects          :
 Description      : Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $3355d.  Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Volley (desc=Rank 1) (id=1510) [Spell Family (9)] 
+Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -216,7 +218,10 @@ GCD              : 1.5 seconds
 Velocity         : 45 yards/sec
 Duration         : 6 seconds
 Requires weapon  : Bow, Gun, Crossbow
+Cooldown         : 30 seconds
+Category         : 2521 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 30 seconds
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
 Attributes       : Not Shapeshifted (16), Is Self Channelled (38), No Aura Icon (60), Do Not Reset Combat Timers (81), No Initial Threat (86), Suppress Weapon Procs (151), Uses Ranged Slot (Cosmetic Only) (322), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
@@ -658,7 +663,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680797)   : School Damage (2): arcane
-                   Base Value: 25 | Scaled Value: 25 | Target: Targeted Enemy (6)
+                   Base Value: 18 | Scaled Value: 18 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (25 -> 18)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Rapid Fire (id=3045) [Spell Family (9)] 
@@ -2181,7 +2187,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691213)   : School Damage (2): arcane
-                   Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
+                   Base Value: 25 | Scaled Value: 25 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (35 -> 25)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 3) (id=14282) [Spell Family (9)] 
@@ -2204,7 +2211,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691984)   : School Damage (2): arcane
-                   Base Value: 50 | Scaled Value: 50 | Target: Targeted Enemy (6)
+                   Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (50 -> 35)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 4) (id=14283) [Spell Family (9)] 
@@ -2227,7 +2235,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=692127)   : School Damage (2): arcane
-                   Base Value: 85 | Scaled Value: 85 | Target: Targeted Enemy (6)
+                   Base Value: 60 | Scaled Value: 60 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (85 -> 60)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 5) (id=14284) [Spell Family (9)] 
@@ -2250,7 +2259,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=690859)   : School Damage (2): arcane
-                   Base Value: 120 | Scaled Value: 120 | Target: Targeted Enemy (6)
+                   Base Value: 84 | Scaled Value: 84 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (120 -> 84)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 6) (id=14285) [Spell Family (9)] 
@@ -2273,7 +2283,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=690933)   : School Damage (2): arcane
-                   Base Value: 175 | Scaled Value: 175 | Target: Targeted Enemy (6)
+                   Base Value: 122 | Scaled Value: 122 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (175 -> 122)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 7) (id=14286) [Spell Family (9)] 
@@ -2296,7 +2307,8 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=690976)   : School Damage (2): arcane
-                   Base Value: 220 | Scaled Value: 220 | Target: Targeted Enemy (6)
+                   Base Value: 154 | Scaled Value: 154 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (220 -> 154)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 8) (id=14287) [Spell Family (9)] 
@@ -2319,10 +2331,12 @@ Family Flags     : 11
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691069)   : School Damage (2): arcane
-                   Base Value: 280 | Scaled Value: 280 | Target: Targeted Enemy (6)
+                   Base Value: 196 | Scaled Value: 196 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (280 -> 196)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Volley (desc=Rank 2) (id=14294) [Spell Family (9)] 
+Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -2333,7 +2347,10 @@ GCD              : 1.5 seconds
 Velocity         : 45 yards/sec
 Duration         : 6 seconds
 Requires weapon  : Bow, Gun, Crossbow
+Cooldown         : 30 seconds
+Category         : 2521 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 30 seconds
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
 Attributes       : Not Shapeshifted (16), Is Self Channelled (38), No Aura Icon (60), Do Not Reset Combat Timers (81), No Initial Threat (86), Suppress Weapon Procs (151), Uses Ranged Slot (Cosmetic Only) (322), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
@@ -2349,6 +2366,7 @@ Effects          :
 Description      : Continuously fires a volley of ammo at the target area, causing $1279719s1 Arcane damage to enemy targets within $a1 yards every $t3 sec for $d.
 
 Name             : Volley (desc=Rank 3) (id=14295) [Spell Family (9)] 
+Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -2359,7 +2377,10 @@ GCD              : 1.5 seconds
 Velocity         : 45 yards/sec
 Duration         : 6 seconds
 Requires weapon  : Bow, Gun, Crossbow
+Cooldown         : 30 seconds
+Category         : 2521 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 30 seconds
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
 Attributes       : Not Shapeshifted (16), Is Self Channelled (38), No Aura Icon (60), Do Not Reset Combat Timers (81), No Initial Threat (86), Suppress Weapon Procs (151), Uses Ranged Slot (Cosmetic Only) (322), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
@@ -2829,7 +2850,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Current Target (25)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=691651)   : Apply Aura (6) | Unknown(127)
-                   Base Value: 59 | Scaled Value: 59 | Target: Targeted Enemy (6)
+                   Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (59 -> 35)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -2853,7 +2875,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Current Target (25)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=691973)   : Apply Aura (6) | Unknown(127)
-                   Base Value: 98 | Scaled Value: 98 | Target: Targeted Enemy (6)
+                   Base Value: 60 | Scaled Value: 60 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (98 -> 60)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -2877,7 +2900,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Current Target (25)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=690991)   : Apply Aura (6) | Unknown(127)
-                   Base Value: 143 | Scaled Value: 143 | Target: Targeted Enemy (6)
+                   Base Value: 90 | Scaled Value: 90 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (143 -> 90)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -4100,7 +4124,8 @@ Family Flags     : 53
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697417)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
-                   Base Value: 50 | Scaled Value: 50 | Radius: 45 yards | Target: Self (1)
+                   Base Value: 45 | Scaled Value: 45 | Radius: 45 yards | Target: Self (1)
+Hotfixed         : Base Value (50 -> 45)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -4748,7 +4773,8 @@ Family Flags     : 53
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=698474)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
-                   Base Value: 75 | Scaled Value: 75 | Radius: 45 yards | Target: Self (1)
+                   Base Value: 65 | Scaled Value: 65 | Radius: 45 yards | Target: Self (1)
+Hotfixed         : Base Value (75 -> 65)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -4765,7 +4791,8 @@ Family Flags     : 53
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697683)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
-                   Base Value: 100 | Scaled Value: 100 | Radius: 45 yards | Target: Self (1)
+                   Base Value: 90 | Scaled Value: 90 | Radius: 45 yards | Target: Self (1)
+Hotfixed         : Base Value (100 -> 90)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -7546,10 +7573,12 @@ Family Flags     : 93
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Ignore Line of Sight (66), Include In Advanced Combat Log (72), Not In Spellbook (143), Update Passives on Apply/Remove (344), Unknown (493)
 Effects          :
 #1 (id=1085262)  : Apply Aura (6) | Modify Damage Done% (79)
-                   Base Value: 20 | Scaled Value: 20 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (20 -> 15)
 #2 (id=1242020)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
+                   Base Value: 15 | Scaled Value: 15 | Target: Self (1)
+Hotfixed         : Base Value (20 -> 15)
 Description      : You deal $s2% increased damage with all attacks while you do not have an active pet.
 
 Name             : Sniper Training (id=415399) [Spell Family (9), Passive, Hidden] 
@@ -10847,14 +10876,16 @@ Family Flags     : 77
 Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (114), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1313789)  : School Damage (2): physical
-                   Base Value: 32 | Scaled Value: 32 | Target: Targeted Enemy (6)
+                   Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (32 -> 24)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1313790)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
 #3 (id=1313801)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314336)  : Dummy (3)
-                   Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
+                   Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (id=1293248) 
@@ -10889,14 +10920,16 @@ Family Flags     : 77
 Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (114), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1314233)  : School Damage (2): physical
-                   Base Value: 47 | Scaled Value: 47 | Target: Targeted Enemy (6)
+                   Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (47 -> 35)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314234)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
 #3 (id=1314235)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314337)  : Dummy (3)
-                   Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
+                   Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (desc=Rank 3) (id=1293526) [Spell Family (9)] 
@@ -10919,14 +10952,16 @@ Family Flags     : 77
 Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (114), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1314236)  : School Damage (2): physical
-                   Base Value: 85 | Scaled Value: 85 | Target: Targeted Enemy (6)
+                   Base Value: 64 | Scaled Value: 64 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (85 -> 64)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314237)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
 #3 (id=1314238)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314338)  : Dummy (3)
-                   Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
+                   Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (desc=Rank 4) (id=1293527) [Spell Family (9)] 
@@ -10949,14 +10984,16 @@ Family Flags     : 77
 Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (114), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1314239)  : School Damage (2): physical
-                   Base Value: 108 | Scaled Value: 108 | Target: Targeted Enemy (6)
+                   Base Value: 81 | Scaled Value: 81 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (108 -> 81)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314240)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
 #3 (id=1314241)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314335)  : Dummy (3)
-                   Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
+                   Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Lacerate (desc=Rank 4) (id=1299332) [Spell Family (9)] 
@@ -10993,7 +11030,8 @@ Family Flags     : 53
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1323534)  : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
-                   Base Value: 20 | Scaled Value: 20 | Radius: 45 yards | Target: Self (1)
+                   Base Value: 15 | Scaled Value: 15 | Radius: 45 yards | Target: Self (1)
+Hotfixed         : Base Value (20 -> 15)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -11010,7 +11048,8 @@ Family Flags     : 53
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1323538)  : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
-                   Base Value: 35 | Scaled Value: 35 | Radius: 45 yards | Target: Self (1)
+                   Base Value: 30 | Scaled Value: 30 | Radius: 45 yards | Target: Self (1)
+Hotfixed         : Base Value (35 -> 30)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -11334,6 +11373,7 @@ Effects          :
 Description      : Summons a hawk.
 
 Name             : Strider Kick (id=1317257) [Spell Family (9)] 
+Hotfixed         : Cooldown (0 -> 8000), Category Cooldown (0 -> 8000), Category (0 -> 2)
 Talent Entry     : Generic [tree=class, row=5, col=12, max_rank=1, req_points=0]
 Class            : Hunter
 School           : Physical
@@ -11344,7 +11384,9 @@ Range            : 5 yards
 GCD              : 1.5 seconds
 Duration         : 3 seconds
 Cooldown         : 8 seconds
+Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 8 seconds
 Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Aura Points On Client (268), Unknown (493)
