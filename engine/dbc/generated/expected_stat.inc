@@ -136,7 +136,7 @@ static constexpr std::array<expected_stat_t, 133> __expected_stat_data { {
 } };
 
 // Expected stat mods, wow build 1.60.1.71139
-static constexpr std::array<expected_stat_mod_t, 8> __expected_stat_mod_data { {
+static constexpr std::array<expected_stat_mod_t, 9> __expected_stat_mod_data { {
   {   1, 1.000000f, 0.730000f, 0.510000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 0 },
   {   2, 1.000000f, 0.930000f, 0.810000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 0 },
   {   3, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 0 },
@@ -144,6 +144,7 @@ static constexpr std::array<expected_stat_mod_t, 8> __expected_stat_mod_data { {
   { 489, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 0 },
   { 535, 1.500000f, 1.500000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.500000f, 0 },
   { 536, 1.300000f, 1.150000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.150000f, 0 },
+  { 537, 1.000000f, 1.400000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.100000f, 0 },
   { 538, 1.000000f, 1.100000f, 1.000000f, 1.000000f, 1.000000f, 1.000000f, 1.100000f, 0 },
 } };
 
