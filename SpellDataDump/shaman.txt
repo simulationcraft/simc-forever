@@ -118,7 +118,7 @@ Cast Time        : 1.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -139,7 +139,7 @@ Cooldown         : 6 seconds
 Category         : 85 (Type 0x0)
 Labels           : 24: Shaman Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -174,7 +174,7 @@ Cast Time        : 2 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -211,7 +211,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -281,7 +281,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -302,7 +302,7 @@ Cooldown         : 6 seconds
 Category         : 85 (Type 0x0)
 Labels           : 24: Shaman Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -339,7 +339,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -478,7 +478,7 @@ Cooldown         : 6 seconds
 Category         : 85 (Type 0x0)
 Labels           : 24: Shaman Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -656,7 +656,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -2220,7 +2220,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -2239,7 +2239,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -3515,7 +3515,7 @@ Cooldown         : 6 seconds
 Category         : 85 (Type 0x0)
 Labels           : 24: Shaman Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -3825,7 +3825,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -3844,7 +3844,7 @@ Cast Time        : 2.5 seconds
 GCD              : 1.5 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -4040,6 +4040,7 @@ Effects          :
 Description      : Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by $m1%.
 
 Name             : Call of Thunder (id=16120) [Spell Family (11), Passive, Hidden] 
+Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=5, col=2, max_rank=1, req_points=0]
 Class            : Shaman
 School           : Physical
@@ -4051,7 +4052,12 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | SP Coefficient: 1 | Misc Value: 7 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Chain Lightning (421), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Chain Lightning (930), Lightning Bolt (943), Chain Lightning (2860), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Chain Lightning (10605), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477), Chain Lightning (408479), Chain Lightning (408481), Chain Lightning (408482), Chain Lightning (408484)
                    Family Flags: 0, 1
-Description      : Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.
+#2 (id=1377281)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
+                   Base Value: -50 | Scaled Value: -50 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
+                   Affected Spells: Lightning Bolt (403), Chain Lightning (421), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Chain Lightning (930), Lightning Bolt (943), Chain Lightning (2860), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Chain Lightning (10605), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477), Chain Lightning (408479), Chain Lightning (408481), Chain Lightning (408482), Chain Lightning (408484)
+                   Family Flags: 0, 1
+Hotfixed         : NEW EFFECT
+Description      : Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.
 
 Name             : Elemental Focus (id=16164) [Spell Family (11), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=3, col=1, max_rank=1, req_points=0]
@@ -4071,13 +4077,14 @@ Effects          :
 Description      : Gives you a $s1% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by $16246s1%.
 
 Name             : Lightning Mastery (id=16166) [Spell Family (11)] 
+Hotfixed         : Cooldown (180000 -> 120000)
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 1
 Duration         : 15 seconds
-Cooldown         : 180 seconds
+Cooldown         : 120 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : Yellow Melee, White Ranged, Yellow Ranged, Generic Helpful, Generic Hostile Spell, Magic Heal, Magic Hostile Spell
@@ -6143,7 +6150,7 @@ Spell Level      : 1 (max 6)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6159,7 +6166,7 @@ Spell Level      : 8 (max 13)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6175,7 +6182,7 @@ Spell Level      : 14 (max 19)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6191,7 +6198,7 @@ Spell Level      : 20 (max 25)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6207,7 +6214,7 @@ Spell Level      : 26 (max 31)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6223,7 +6230,7 @@ Spell Level      : 32 (max 37)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6239,7 +6246,7 @@ Spell Level      : 38 (max 43)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6256,7 +6263,7 @@ Range            : 30 yards
 Cast Time        : 3 seconds
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6272,7 +6279,7 @@ Spell Level      : 50 (max 55)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6288,7 +6295,7 @@ Spell Level      : 56 (max 61)
 Range            : 30 yards
 Velocity         : 20 yards/sec
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#1), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Maelstrom Weapon (408505 effects: #1, #2, #3), Way of Earth (408680 effect#13), Totem of Thunder (461295 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1), Flame Charged (1270478 effect#1), Storm's Grasp (1309442 effect#1)
 Family Flags     : 0
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6303,7 +6310,7 @@ Spell Type       : Magic
 Spell Level      : 32 (max 37)
 Range            : 30 yards
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6318,7 +6325,7 @@ Spell Type       : Magic
 Spell Level      : 40 (max 45)
 Range            : 30 yards
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6333,7 +6340,7 @@ Spell Type       : Magic
 Spell Level      : 48 (max 53)
 Range            : 30 yards
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6348,7 +6355,7 @@ Spell Type       : Magic
 Spell Level      : 56 (max 61)
 Range            : 30 yards
 Labels           : 24: Shaman Spells
-Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effect#1), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
+Affecting Spells : Concussion (16035 effect#1), Convection (16039 effect#1), Elemental Fury (16089 effect#1), Call of Thunder (16120 effects: #1, #2), Lightning Mastery (16166 effect#2), Nature's Swiftness (16188 effect#1), Clearcasting (16246 effect#1), Elemental Alacrity (16578 effect#1), Lightning Mastery (16579 effect#1), Lightning Mastery (16580 effect#1), Lightning Mastery (16581 effect#1), Lightning Mastery (16582 effect#1), Stormstrike (17364 effect#2), Increased Lightning Damage (28857 effect#1), Elemental Reach (28999 effect#1), Eye of the Storm (29062 effect#1), Way of Earth (408680 effect#13), Coherence (415096 effects: #3, #5), Power Surge (415105 effect#1), Storm, Earth, and Fire (440569 effect#1), S03 - Item - T2 - Shaman - Restoration 6P Bonus (467814 effect#1), S03 - Item - TAQ - Shaman - Elemental 2P Bonus (1213900 effect#1), S03 - Item - TAQ - Shaman - Elemental 4P Bonus (1213902 effect#1)
 Family Flags     : 1
 Attributes       : Not Shapeshifted (16), No Threat (42), Unknown (493)
 Effects          :
@@ -6395,9 +6402,13 @@ Effects          :
 Description      : Increases your chance to hit with both spells and melee attacks by $s1% while dual wielding, your Stormstrike ability now hits with both weapons while dual wielding, and increases the damage done by your offhand weapon by $s3%.
 
 Name             : Maelstrom Weapon (id=408498) [Spell Family (11), Passive, Hidden] 
+Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=7, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(-20, -20, -20, -20, -20)]
                  : Effect#2 [op=set, values=(6, 7, 8, 9, 10)]
+                 : Effect#3 [op=set, values=(5, 5, 5, 5, 5)]
+                 : Effect#4 [op=set, values=(1, 3, 5, 7, 9)]
+                 : Effect#5 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Shaman
 School           : Nature
 Spell Type       : None
@@ -6414,9 +6425,16 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #3 (id=1217277)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.
+#4 (id=1377255)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 9 | Scaled Value: 9 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#5 (id=1377256)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 15 | Scaled Value: 15 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+Description      : Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.
 
 Name             : Maelstrom Weapon (id=408505) [Spell Family (11)] 
+Hotfixed         : Tooltip
 Class            : Shaman
 School           : Physical
 Spell Type       : Magic
@@ -6437,8 +6455,13 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Lightning Bolt (943), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477)
                    Family Flags: 0
+#3 (id=1377257)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
+                   Base Value: 15 | Scaled Value: 15 | Target: Self (1)
+                   Affected Spells: Lightning Bolt (403), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Lightning Bolt (943), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477)
+                   Family Flags: 0
+Hotfixed         : NEW EFFECT
 Description      : Reduces the cast time and Mana cost of your next Lightning Bolt spell.
-Tooltip          : Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.
+Tooltip          : Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.
 
 Name             : Lava Lash (id=408507) [Spell Family (11)] 
 Class            : Shaman
