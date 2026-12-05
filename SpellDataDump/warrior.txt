@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Defensive Stance (id=71) [Spell Family (4)] 
 Class            : Warrior
 School           : Physical
@@ -2034,7 +2034,6 @@ Effects          :
 Description      : Increases the damage you deal with two-handed melee weapons by $s1%.
 
 Name             : Weaponmaster (id=12281) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -2067,7 +2066,6 @@ Effects          :
 Description      : Reduces the cost of your Heroic Strike ability by $/10;s1 Rage.
 
 Name             : Weaponmaster (id=12284) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -2631,7 +2629,6 @@ Effects          :
                    Base Value: 60 | Scaled Value: 60 | Resource: rage | Target: Self (1)
 
 Name             : Weaponmaster (id=12700) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None

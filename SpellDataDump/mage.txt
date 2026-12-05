@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Blizzard (desc=Rank 1) (id=10) [Spell Family (3)] 
 Class            : Mage
 School           : Frost
@@ -3536,7 +3536,6 @@ Effects          :
 Description      : Increases the damage done by your Fire spells by $s1% per your Fire effects on the target, up to a maximum increase of ${$s1*4}%. Effects which mix multiple schools of magic do not qualify.
 
 Name             : Combustion (id=11129) [Spell Family (3)] 
-Hotfixed         : Affecting Spells
 Talent Entry     : Generic [tree=class, row=7, col=6, max_rank=1, req_points=0]
 Class            : Mage
 School           : Fire
@@ -5854,7 +5853,6 @@ Effects          :
 Description      : Deals $s1 Frost damage to an enemy target. Deals $s2% increased damage to Frozen targets.
 
 Name             : Fingers of Frost (id=400647) [Spell Family (3), Passive] 
-Hotfixed         : Affecting Spells
 Talent Entry     : Generic [tree=class, row=5, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(1, 2)]
 Class            : Mage

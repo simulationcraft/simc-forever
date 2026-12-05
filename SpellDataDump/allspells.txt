@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -268,7 +268,6 @@ Description      : Cripples the target, reducing movement speed by $s3%, increas
 Tooltip          : Movement speed reduced by $s3%.  Time between melee attacks increased by $s1%.  Time between ranged attacks increased by $s2%.
 
 Name             : Demoralizing Roar (desc=Rank 1) (id=99) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -996,7 +995,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679364)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 53 | Scaled Value: 53 | Target: Self (1)
-Hotfixed         : Base Value (42 -> 53)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -1015,7 +1013,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679365)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 130 | Scaled Value: 130 | Target: Self (1)
-Hotfixed         : Base Value (104 -> 130)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -1034,7 +1031,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679366)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 218 | Scaled Value: 218 | Target: Self (1)
-Hotfixed         : Base Value (174 -> 218)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -1052,7 +1048,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679026)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (17 -> 21)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -1070,7 +1065,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=686231)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 73 | Scaled Value: 73 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (58 -> 73)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -1088,7 +1082,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=679367)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 144 | Scaled Value: 144 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (115 -> 144)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -1128,7 +1121,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679187)   : Direct Heal (10)
                    Base Value: 100 | Scaled Value: 100 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (80 -> 100)
 Description      : Restores $s1 health.
 
 Name             : Healing Potion (id=440) [Spell Family (13)] 
@@ -1141,7 +1133,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679188)   : Direct Heal (10)
                    Base Value: 200 | Scaled Value: 200 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (160 -> 200)
 Description      : Restores $s1 health.
 
 Name             : Healing Potion (id=441) [Spell Family (13)] 
@@ -1154,7 +1145,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679189)   : Direct Heal (10)
                    Base Value: 400 | Scaled Value: 400 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (320 -> 400)
 Description      : Restores $s1 health.
 
 Name             : Devotion Aura (desc=Rank 1) (id=465) [Spell Family (10)] 
@@ -2079,7 +2069,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 1) (id=687) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2223,7 +2212,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 2) (id=696) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2390,7 +2378,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Armor (desc=Rank 1) (id=706) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2562,7 +2549,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=679350)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (11 -> 14)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -3897,7 +3883,6 @@ Effects          :
 Description      : Claw the enemy for $s2% normal damage plus $s1. Awards $s3 combo $lpoint:points;.
 
 Name             : Demon Armor (desc=Rank 2) (id=1086) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -4139,7 +4124,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680342)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 203 | Scaled Value: 203 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (162 -> 203)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -4157,7 +4141,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680493)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 290 | Scaled Value: 290 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (232 -> 290)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -4200,7 +4183,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680261)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (358 -> 448)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -4219,7 +4201,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680263)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 311 | Scaled Value: 311 | Target: Self (1)
-Hotfixed         : Base Value (249 -> 311)
 Description      : Restores ${($s1/5)*$d} mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -4238,7 +4219,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=680403)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 415 | Scaled Value: 415 | Target: Self (1)
-Hotfixed         : Base Value (332 -> 415)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -4257,7 +4237,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=686347)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 611 | Scaled Value: 611 | Target: Self (1)
-Hotfixed         : Base Value (489 -> 611)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -4324,7 +4303,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=680060)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (19 -> 24)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -5050,7 +5028,6 @@ Description      : Throws a distraction, attracting the attention of all nearby 
 Tooltip          : Stealth detection reduced.
 
 Name             : Demoralizing Roar (desc=Rank 2) (id=1735) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -5977,7 +5954,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=679999)   : Direct Heal (10)
                    Base Value: 650 | Scaled Value: 650 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (520 -> 650)
 Description      : Restores $s1 health.
 
 Name             : Lesser Heal (desc=Rank 1) (id=2050) [Spell Family (6)] 
@@ -6114,7 +6090,6 @@ Effects          :
 Description      : Heals a friendly target for $s1.
 
 Name             : Sap (desc=Rank 2) (id=2070) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -6514,7 +6489,6 @@ Effects          :
                    Base Value: 120 | Scaled Value: 120 (delta=0.5) | Resource: mana | Target: Self (1)
 #2 (id=692903)   : Direct Heal (10)
                    Base Value: 150 | Scaled Value: 150 (delta=0.5) | Target: Self (1)
-Hotfixed         : Base Value (120 -> 150)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Lesser Agility (id=2374) [Spell Family (13)] 
@@ -8273,7 +8247,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=680639)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 29 | Scaled Value: 29 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (23 -> 29)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -8289,7 +8262,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=682227)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 54 | Scaled Value: 54 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (43 -> 54)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -9664,7 +9636,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=682787)   : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Detonation (id=4043) 
@@ -9760,7 +9731,6 @@ Effects          :
                    Affected School(s): All
 #4 (id=1377416)  : Dispel Mechanic (108)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 21 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : Transforms the target into a Leper Gnome, reducing its melee and spell damage by $s3 and its movement rate by $s2% for $d.
 Tooltip          : Transformed into a Leper Gnome, reducing melee and spell damage by $s3 and its movement rate by $s2%.
 
@@ -10428,7 +10398,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=683229)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (17 -> 21)
 #2 (id=683230)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 19705 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain $19705s1 Stamina and Spirit for $19705d.
@@ -14687,7 +14656,6 @@ Effects          :
 Description      : Performs a feint, causing no damage but lowering your threat by a medium amount, making the enemy less likely to attack you.
 
 Name             : Sap (desc=Rank 1) (id=6770) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -17590,7 +17558,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=685872)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 13 | Scaled Value: 13 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (10 -> 13)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -18406,7 +18373,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=685762)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 63 | Scaled Value: 63 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (50 -> 63)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -18422,7 +18388,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=685763)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -24959,7 +24924,6 @@ Description      : Shackles the target undead enemy for up to $d.  The shackled 
 Tooltip          : Shackled.
 
 Name             : Demoralizing Roar (desc=Rank 3) (id=9490) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -25329,7 +25293,6 @@ Effects          :
 Description      : Increases the druid's next attack by $s1 damage.
 
 Name             : Demoralizing Roar (desc=Rank 4) (id=9747) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -25595,7 +25558,6 @@ Description      : Diseases a target for $s1 Nature damage and an additional $o2
 Tooltip          : Diseased.  $s2 nature damage every $t2 seconds.
 
 Name             : Eye for an Eye (id=9799) [Passive, Hidden] 
-Hotfixed         : Proc Flags 1 (2148147880 -> 664232)
 Talent Entry     : Generic [tree=class, row=4, col=9, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(5, 10)]
 Class            : Paladin
@@ -26509,7 +26471,6 @@ Description      : Finishing move that causes damage over time.  Damage increase
 Tooltip          : $w1 bleed damage every $t1 sec.
 
 Name             : Demoralizing Roar (desc=Rank 5) (id=9898) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : Magic
@@ -28030,7 +27991,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=687979)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 290 | Scaled Value: 290 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (232 -> 290)
 #2 (id=687980)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 19710 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain $19710s1 Stamina and Spirit for $19710d.
@@ -30884,7 +30844,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=689180)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 125 | Scaled Value: 125 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (100 -> 125)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -30900,7 +30859,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=688971)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -32122,7 +32080,6 @@ Effects          :
 Description      : Increases the damage done by your Fire spells by $s1% per your Fire effects on the target, up to a maximum increase of ${$s1*4}%. Effects which mix multiple schools of magic do not qualify.
 
 Name             : Combustion (id=11129) [Spell Family (3)] 
-Hotfixed         : Affecting Spells
 Talent Entry     : Generic [tree=class, row=7, col=6, max_rank=1, req_points=0]
 Class            : Mage
 School           : Fire
@@ -32972,7 +32929,6 @@ Effects          :
 Description      : An instant strike that causes $s1 damage in addition to your normal weapon damage.  Awards $s2 combo $lpoint:points;.
 
 Name             : Sap (desc=Rank 3) (id=11297) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -33580,10 +33536,8 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=689469)   : Direct Heal (10)
                    Base Value: 938 | Scaled Value: 938 (delta=1.998667) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (750 -> 938)
 #2 (id=689470)   : Energize Power (30)
                    Base Value: 938 | Scaled Value: 938 (delta=1.998667) | Resource: mana | Target: Self (1)
-Hotfixed         : Base Value (750 -> 938)
 Description      : Restores $s1 health and $s2 mana.
 
 Name             : Arcane Elixir (id=11390) [Spell Family (13)] 
@@ -35547,7 +35501,6 @@ Effects          :
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35573,7 +35526,6 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 4) (id=11734) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35599,7 +35551,6 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 5) (id=11735) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -36747,7 +36698,6 @@ Description      : Deals $s1 Fire every $12257t1 sec.
 Tooltip          : Deals $s1 Fire every $12257t1 sec.
 
 Name             : Weaponmaster (id=12281) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -36792,7 +36742,6 @@ Effects          :
 Description      : To be used at the makeshift helipad in Azshara. It will summon Pilot Xiggs Fuselighter to pick up the tablet rubbings.
 
 Name             : Weaponmaster (id=12284) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -37908,7 +37857,6 @@ Effects          :
 Description      : Summon a screecher spirit from the corpse of a vale screecher.
 
 Name             : Weaponmaster (id=12700) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -40875,7 +40823,6 @@ Effects          :
 Description      : Improves your chance to hit by $s1%.
 
 Name             : Hack and Slash (id=13706) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -40903,7 +40850,6 @@ Effects          :
 Description      : Increases your chance to get a critical strike with Fist Weapons by $s1%.
 
 Name             : Hack and Slash (id=13709) [Passive, Hidden] 
-Hotfixed         : Item Subclass (48 -> 16), Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -42525,7 +42471,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=691761)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Points Per Combo Point: 20 | Trigger Spell: 14181 | Target: Self (1)
-Hotfixed         : Sub Type (109 -> 4), Affects Spells
 Description      : Your finishing moves have a $m1% chance per Combo Point to restore $14181s1 Energy.
 
 Name             : Relentless Strikes Effect (id=14181) 
@@ -49316,7 +49261,6 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Shadow Word: Pain (589), Shadow Word: Pain (594), Mind Control (605), Shadow Word: Pain (970), Shadow Word: Pain (992), Mind Vision (2096), Touch of Weakness (2652), Shadow Word: Pain (2767), Touch of Weakness (2943), Devouring Plague (2944), Mind Blast (8092), Mind Blast (8102), Mind Blast (8103), Mind Blast (8104), Mind Blast (8105), Mind Blast (8106), Psychic Scream (8122), Psychic Scream (8124), Mana Burn (8129), Mana Burn (8131), Hex of Weakness (9035), Mana Burn (10874), Mana Burn (10875), Mana Burn (10876), Psychic Scream (10888), Psychic Scream (10890), Shadow Word: Pain (10892), Shadow Word: Pain (10893), Shadow Word: Pain (10894), Mind Vision (10909), Mind Control (10911), Mind Control (10912), Mind Blast (10945), Mind Blast (10946), Mind Blast (10947), Vampiric Embrace (15286), Mind Flay (15407), Silence (15487), Dominion of Soul (16053), Mind Flay (17311), Mind Flay (17312), Mind Flay (17313), Mind Flay (17314), Shadowguard (18137), Mind Flay (18807), Touch of Weakness (19249), Touch of Weakness (19251), Touch of Weakness (19252), Touch of Weakness (19253), Touch of Weakness (19254), Touch of Weakness (19261), Touch of Weakness (19262), Touch of Weakness (19264), Touch of Weakness (19265), Touch of Weakness (19266), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280), Hex of Weakness (19281), Hex of Weakness (19282), Hex of Weakness (19283), Hex of Weakness (19284), Hex of Weakness (19285), Shadowguard (19308), Shadowguard (19309), Shadowguard (19310), Shadowguard (19311), Shadowguard (19312), Shadowguard (28377), Shadowguard (28378), Shadowguard (28379), Shadowguard (28380), Shadowguard (28381), Shadowguard (28382), Shadow Word: Death (401955), Vampiric Touch (402668), Mind Sear (413259), Mind Sear (413260), Void Plague (425204), Mind Spike (431655), Void Zone (431681), Void Zone (431690), Interrupted (1241057), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
                    Family Flags: 2, 4, 13, 15, 16, 17, 19, 23, 25, 26, 33, 42, 51, 52, 80, 106, 124
-Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Shadow spells by $s1%.
 
 Name             : Holy Fire (desc=Rank 8) (id=15261) [Spell Family (6)] 
@@ -51722,7 +51666,6 @@ Effects          :
 Description      : Gives you a $s1% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by $16246s1%.
 
 Name             : Lightning Mastery (id=16166) [Spell Family (11)] 
-Hotfixed         : Affecting Spells
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
@@ -54168,7 +54111,6 @@ Description      : The next $n melee $Lattack:attacks; that $Lstrikes:strike; th
 Tooltip          : Melee damage you take will entangle the enemy.
 
 Name             : Starlight Wrath (id=16814) [Spell Family (7), Passive, Hidden] 
-Hotfixed         : Name, Description
 Talent Entry     : Generic [tree=class, row=1, col=2, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(-100, -200, -300, -400, -500)]
                  : Effect#2 [op=set, values=(-10, -20, -30, -40, -50)]
@@ -54182,7 +54124,6 @@ Effects          :
                    Base Value: -100 | Scaled Value: -100 | SP Coefficient: 1 | Misc Value: 10 | Target: Self (1)
                    Affected Spells: Starfire (2912), Wrath (5176), Wrath (5177), Wrath (5178), Wrath (5179), Wrath (5180), Wrath (6780), Wrath (8905), Starfire (8949), Starfire (8950), Starfire (8951), Starfire (9875), Starfire (9876), Wrath (9912), Starfire (25298)
                    Family Flags: 0, 2
-Hotfixed         : Affects Spells
 #2 (id=1338352)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -50 | Scaled Value: -50 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Wrath (5176), Wrath (5177), Wrath (5178), Wrath (5179), Wrath (5180), Wrath (6780), Wrath (8905), Wrath (9912)
@@ -54211,7 +54152,6 @@ Effects          :
 Description      : Increases the range of your offensive Balance spells by $m1% and improves your chance to hit by $m2%.
 
 Name             : Moon and Stars (id=16821) [Spell Family (7), Passive, Hidden] 
-Hotfixed         : Name, Description
 Talent Entry     : Generic [tree=class, row=2, col=2, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(5, 10)]
                  : Effect#2 [op=set, values=(5, 10)]
@@ -54239,7 +54179,6 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 9 | Target: Self (1)
                    Affected Spells: Starfire (2912), Starfire (8949), Starfire (8950), Starfire (8951), Starfire (9875), Starfire (9876), Starfire (25298)
                    Family Flags: 2
-Hotfixed         : NEW EFFECT
 Description      : Increases the damage and critical strike chance of your Moonfire spell by $s1% and gives your Starfire spell a $s4% chance not to lose casting time from taking damage.
 
 Name             : Claw (desc=Rank 1) (id=16827) [Spell Family (9)] 
@@ -54414,7 +54353,6 @@ Effects          :
 Description      : Reduces the Mana cost of your damaging spells by $s1%.
 
 Name             : Improved Starfire (id=16850) [Spell Family (7), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=4, col=3, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-100, -200, -300, -400, -500)]
                  : Effect#2 [op=set, values=(8, 15)]
@@ -54428,7 +54366,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=695079)   : Apply Aura (6) | Dummy (4)
                    Base Value: -500 | Scaled Value: -500 | SP Coefficient: 1 | Target: Self (1)
-Hotfixed         : Sub Type (107 -> 4), Misc Value (10 -> 0), Affects Spells
 #2 (id=1339135)  : Apply Aura (6) | Proc Trigger Spell (42): Starfire Stun
                    Base Value: 15 | Scaled Value: 15 | SP Coefficient: 1 | Trigger Spell: 16922 | Target: Self (1)
 Description      : Your Starfire spell has a $s2% chance to stun its target for $16922d.
@@ -56843,7 +56780,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=695962)   : Direct Heal (10)
                    Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1400 -> 1750)
 Description      : Restores $s1 health.
 
 Name             : Elixir of the Sages (id=17535) [Spell Family (13)] 
@@ -61919,7 +61855,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=696676)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 213 | Scaled Value: 213 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (170 -> 213)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -61935,7 +61870,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=697093)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -70736,7 +70670,6 @@ Effects          :
                    Base Value: 70 | Scaled Value: 0.7 | SP Coefficient: 0.29 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 1) (id=20425) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -72785,7 +72718,6 @@ Effects          :
 Description      : Restores $s1 mana per 5 sec.
 
 Name             : Judgement of Command (desc=Rank 3) (id=20961) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -72799,7 +72731,6 @@ Effects          :
                    Base Value: 20964 | Scaled Value: 20964 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 2) (id=20962) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -72869,7 +72800,6 @@ Effects          :
                    Base Value: 356 | Scaled Value: 356 (delta=0.095506) | Points Per Level: 6.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 4) (id=20967) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -72883,7 +72813,6 @@ Effects          :
                    Base Value: 20965 | Scaled Value: 20965 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 5) (id=20968) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -73039,7 +72968,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=698375)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 21 | Scaled Value: 21 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (17 -> 21)
 #2 (id=698376)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 19705 | Target: Self (1)
 #3 (id=698377)   : Inebriate (100)
@@ -73505,7 +73433,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Only Battlegrou
 Effects          :
 #1 (id=698910)   : Direct Heal (10)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1120 -> 1400)
 Description      : Restores $s1 health. This item may only be used in PvP Battlegrounds.
 
 Name             : Healing Draught (id=21394) [Spell Family (13)] 
@@ -73518,7 +73445,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Only Battlegrou
 Effects          :
 #1 (id=698530)   : Direct Heal (10)
                    Base Value: 800 | Scaled Value: 800 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (640 -> 800)
 Description      : Restores $s1 health. This item may only be used in PvP Battlegrounds.
 
 Name             : Restore Mana (id=21395) [Spell Family (13)] 
@@ -76184,7 +76110,6 @@ Effects          :
                    Base Value: 1600 | Scaled Value: 1600 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=699638)   : Direct Heal (10)
                    Base Value: 2000 | Scaled Value: 2000 (delta=0.2) | Target: Self (1)
-Hotfixed         : Base Value (1600 -> 2000)
 Description      : Restores $s1 mana and health.
 
 Name             : Major Rejuvenation Potion (id=22732) 
@@ -76210,7 +76135,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=700593)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 875 | Scaled Value: 875 | Target: Self (1)
-Hotfixed         : Base Value (700 -> 875)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -76514,7 +76438,6 @@ Description      : Your skin becomes as tough as bark. Physical damage taken is 
 Tooltip          : Physical damage taken is reduced by $s2%. While protected, damaging attacks will not cause spellcasting delays.
 
 Name             : Fengus' Ferocity (id=22817) 
-Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -76538,7 +76461,6 @@ Description      : Attack power increased by $s1 and spell damage and healing in
 Tooltip          : Attack power increased by $s1 and spell damage and healing increased by up to $s3. No effect while in a raid instance.
 
 Name             : Mol'dar's Moxie (id=22818) 
-Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -76557,7 +76479,6 @@ Description      : Overall Stamina increased by $s1%.
 Tooltip          : Overall Stamina increased by $s1%. Lasts $d. No effect while in a raid instance.
 
 Name             : Slip'kik's Savvy (id=22820) 
-Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Spell Level      : 50
@@ -78506,7 +78427,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=701146)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -78522,7 +78442,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=698808)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -78538,7 +78457,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=699944)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.  Usable only inside Warsong Gulch.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -78964,7 +78882,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=700092)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -80943,7 +80860,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=701124)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -80959,7 +80875,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=701125)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -80975,7 +80890,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=701360)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.  Usable only inside Arathi Basin.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -82401,7 +82315,6 @@ Effects          :
 Description      : Summons a Mana Spring Totem for $d, restoring $24853s1 Mana every $24853t1 sec to party members within $24853a1 yards.
 
 Name             : Moonkin Form (desc=Shapeshift) (id=24858) [Spell Family (7)] 
-Hotfixed         : Description, Tooltip
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=30]
 Class            : Druid
 School           : Physical
@@ -82667,7 +82580,6 @@ Effects          :
 #4 (id=1375519)  : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x48 | Target: Self (1)
                    Affected School(s): Arcane, Nature
-Hotfixed         : NEW EFFECT
 
 Name             : Moonkin Aura (id=24907) [Spell Family (7)] 
 Class            : Druid
@@ -84199,7 +84111,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703643)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 531 | Scaled Value: 531 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (425 -> 531)
 #2 (id=703644)   : Apply Aura (6) | Periodic Trigger Spell (23): Increased Stamina every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 25661 | Target: Self (1)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.  If you spend at least 10 seconds eating you will become well fed and gain 25 Stamina for $24799d.
@@ -85162,7 +85073,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=683845)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (358 -> 448)
 #2 (id=683846)   : Trigger Spell (64): Increased Stamina
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 18191 | Target: Self (1)
 Description      : Restores $o1 health over $d.   Must remain seated while eating.   Also increases your Stamina by $18191s for $18191d.
@@ -89006,7 +88916,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=704767)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 611 | Scaled Value: 611 | Target: Self (1)
-Hotfixed         : Base Value (489 -> 611)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -89023,7 +88932,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=705055)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (358 -> 448)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -89074,7 +88982,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=704811)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 375 | Scaled Value: 375 | Target: Self (1)
-Hotfixed         : Base Value (300 -> 375)
 #2 (id=704812)   : Apply Aura (6) | Periodic Trigger Spell (23): Fizzy Energy Drink every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Trigger Spell: 29040 | Target: Self (1)
 Tooltip          : Restores $/5;s1 mana per second.
@@ -89161,7 +89068,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=705715)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 663 | Scaled Value: 663 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (530 -> 663)
 Description      : Restores $o1 health over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health per second.
 
@@ -89303,7 +89209,6 @@ Effects          :
 Tooltip          : Generating $/10;s1 Rage per second.
 
 Name             : Innervate (id=29166) [Spell Family (7)] 
-Hotfixed         : Attributes, Tooltip
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -90099,7 +90004,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=705692)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -92188,7 +92092,6 @@ Effects          :
 Description      : Deals $s1 Frost damage to an enemy target. Deals $s2% increased damage to Frozen targets.
 
 Name             : Fingers of Frost (id=400647) [Spell Family (3), Passive] 
-Hotfixed         : Affecting Spells
 Talent Entry     : Generic [tree=class, row=5, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(1, 2)]
 Class            : Mage
@@ -95505,7 +95408,6 @@ Variables        : $damagepower=${9.183105+0.616405*$PL+0.028608*$PL*$PL}
 $healpower=${38.949830+0.606705*$PL+0.167780*$PL*$PL}
 
 Name             : Eclipse (id=408248) [Spell Family (7), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=5, col=3, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(0, 0, 0)]
                  : Effect#2 [op=set, values=(-170, -330, -500)]
@@ -95533,7 +95435,6 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 7 | Target: Self (1)
                    Affected Spells: Wrath (5176), Wrath (5177), Wrath (5178), Wrath (5179), Wrath (5180), Wrath (6780), Wrath (8905), Wrath (9912)
                    Family Flags: 0
-Hotfixed         : NEW EFFECT
 Description      : Increases the critical strike chance of your Wrath spell by $s5%, and your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d.
 
 Name             : Eclipse (id=408255) [Spell Family (7)] 
@@ -95555,7 +95456,6 @@ Effects          :
 Tooltip          : Your next $m2 Starfire $Lcast has:casts have; ${$w1/$w2/1000}.1 sec reduced cast time.
 
 Name             : Dreamstate (id=408258) [Spell Family (7), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=2, max_rank=5, req_points=25]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Druid
@@ -95567,7 +95467,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=1072250)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Hotfixed         : Base Value (50 -> 100)
 Description      : When you cast Innervate on a target other than yourself, you gain $s1% of the effect as well.
 
 Name             : Dreamstate (id=408261) [Spell Family (7)] 
@@ -100205,7 +100104,6 @@ Effects          :
 Tooltip          : In a bestial rage
 
 Name             : Feral Charge (Cat) (id=414924) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Physical
 Spell Type       : None
@@ -120211,7 +120109,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1182694)  : Apply Aura (6) | Restore Power (85)
                    Base Value: 1063 | Scaled Value: 1063 | Target: Self (1)
-Hotfixed         : Base Value (850 -> 1063)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -126311,12 +126208,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Entangling Roots (339), Tranquility (740), Rejuvenation (774), Rejuvenation (1058), Entangling Roots (1062), Rip (1079), Rejuvenation (1430), Rake (1822), Rake (1823), Rake (1824), Rejuvenation (2090), Rejuvenation (2091), Rejuvenation (3627), Entangling Roots (5195), Entangling Roots (5196), Insect Swarm (5570), Rejuvenation (8910), Tranquility (8918), Moonfire (8921), Moonfire (8924), Moonfire (8925), Moonfire (8926), Moonfire (8927), Moonfire (8928), Moonfire (8929), Regrowth (8936), Regrowth (8938), Regrowth (8939), Regrowth (8940), Regrowth (8941), Pounce (9005), Pounce Bleed (9007), Rip (9492), Rip (9493), Regrowth (9750), Rip (9752), Pounce (9823), Pounce Bleed (9824), Pounce Bleed (9826), Pounce (9827), Moonfire (9833), Moonfire (9834), Moonfire (9835), Rejuvenation (9839), Rejuvenation (9840), Rejuvenation (9841), Entangling Roots (9852), Entangling Roots (9853), Regrowth (9856), Regrowth (9857), Regrowth (9858), Tranquility (9862), Tranquility (9863), Rip (9894), Rip (9896), Rake (9904), Entangling Roots (19970), Entangling Roots (19971), Entangling Roots (19972), Entangling Roots (19973), Entangling Roots (19974), Entangling Roots (19975), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977), Rejuvenation (25299), Blessed Recovery (27813), Wild Growth (408120), Lacerate (414644), Rejuvenation (417057), Rejuvenation (417058), Rejuvenation (417059), Rejuvenation (417060), Rejuvenation (417061), Rejuvenation (417062), Rejuvenation (417063), Rejuvenation (417064), Rejuvenation (417065), Rejuvenation (417066), Rejuvenation (417068), Regrowth (436937), Regrowth (436938), Regrowth (436939), Regrowth (436940), Regrowth (436942), Regrowth (436943), Regrowth (436944), Regrowth (436945), Regrowth (436946), Lacerate (1235826), Lacerate (1235827), Wild Growth (1238214), Wild Growth (1238215), Lacerate (1328616), Lacerate (1328617)
                    Family Flags: 1, 4, 6, 7, 9, 17, 21, 40, 58, 85, 103, 126
-Hotfixed         : Affects Spells
 #2 (id=1291838)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
                    Affected Spells: Hurricane (16914), Hurricane (17401), Hurricane (17402), Swiftmend (18562), Hurricane (1278759), Hurricane (1278965), Hurricane (1278968)
                    Family Flags: 22, 33
-Hotfixed         : Affects Spells
 Description      : Increases the periodic damage and healing done by your spells and abilities by $s1%.
 
 Name             : Nature's Majesty (id=1223082) [Spell Family (7), Passive, Hidden] 
@@ -128152,7 +128047,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1223657)  : Direct Heal (10)
                    Base Value: 3500 | Scaled Value: 3500 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (2800 -> 3500)
 #2 (id=1223658)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly, however you also suffer $s2% of that amount over time.
@@ -129795,7 +129689,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245621)  : Direct Heal (10)
                    Base Value: 200 | Scaled Value: 200 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (160 -> 200)
 #2 (id=1245622)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -129814,7 +129707,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245623)  : Direct Heal (10)
                    Base Value: 400 | Scaled Value: 400 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (320 -> 400)
 #2 (id=1245624)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -129833,7 +129725,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245625)  : Direct Heal (10)
                    Base Value: 800 | Scaled Value: 800 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (640 -> 800)
 #2 (id=1245626)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -129852,7 +129743,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245627)  : Direct Heal (10)
                    Base Value: 1300 | Scaled Value: 1300 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1040 -> 1300)
 #2 (id=1245628)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -129871,7 +129761,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1245629)  : Direct Heal (10)
                    Base Value: 2000 | Scaled Value: 2000 (delta=0.125) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1600 -> 2000)
 #2 (id=1245630)  : Dummy (3)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 Description      : Restores $s1 health instantly; however you also suffer $s2% of that amount over time.
@@ -141196,10 +141085,8 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1281133)  : Apply Aura (6) | Restore Health (84)
                    Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (735 -> 919)
 #2 (id=1281138)  : Apply Aura (6) | Restore Power (85)
                    Base Value: 919 | Scaled Value: 919 | Target: Self (1)
-Hotfixed         : Base Value (735 -> 919)
 Description      : Restores $o1 health and $o2 mana over $d. Must remain seated while eating.
 Tooltip          : Restores $/5;s1 health and $/5;s2 mana per sec.
 
@@ -144015,7 +143902,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=1309982)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 173 | Scaled Value: 173 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (138 -> 173)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -144031,7 +143917,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=1309985)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 313 | Scaled Value: 313 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (250 -> 313)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -144047,7 +143932,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=1309987)  : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (80 -> 100)
 Description      : Heals $o1 damage over $d. Usable only inside Darkspear Islands.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -144169,7 +144053,6 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
                    Affected Spells: Judgement of Fury (20183), Judgement of Righteousness (20187), Judgement of Righteousness (20280), Judgement of Righteousness (20281), Judgement of Righteousness (20282), Judgement of Righteousness (20283), Judgement of Righteousness (20284), Judgement of Righteousness (20285), Judgement of Righteousness (20286), Judgement of Fury (20411), Judgement of Fury (20412), Judgement of Fury (20413), Judgement of Fury (20414), Judgement of Command (20467), Judgement of Command (20963), Judgement of Command (20964), Judgement of Command (20965), Judgement of Command (20966), Judgement of Fury (1311650), Judgement of Fury (1311655)
                    Family Flags: 10, 35, 41, 70
-Hotfixed         : Affects Spells
 Description      : Increases the damage of your Judgement ability by $s1%.
 
 Name             : Holy Light Mana Cost Reduction (id=1291089) [Spell Family (10), Passive, Hidden] 
@@ -144402,7 +144285,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1311393)  : Apply Aura (6) | Restore Power (85)
                    Base Value: 218 | Scaled Value: 218 | Target: Self (1)
-Hotfixed         : Base Value (174 -> 218)
 Description      : Restores ${($s1/5)*$d} mana over $d. Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per sec.
 
@@ -148622,7 +148504,6 @@ Effects          :
 Description      : Bludgeon the target, dealing $s1 Physical damage. Canines and Hyaenidae are stunned and sit for $1293483d.
 
 Name             : Cloud of Chained Essence (id=1300240) 
-Hotfixed         : Attributes
 School           : Nature
 Spell Type       : None
 Range            : 100 yards
@@ -152366,7 +152247,6 @@ Description      : Increases movement speed by $s1% in Silverpine Forest and Hil
 Tooltip          : Movement speed increased by $s1%.
 
 Name             : Night Watchman's Torch (id=1309410) 
-Hotfixed         : Aura Interrupt
 School           : Physical
 Spell Type       : None
 Range            : 10 yards
@@ -152658,7 +152538,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=1338787)  : Direct Heal (10)
                    Base Value: 650 | Scaled Value: 650 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (520 -> 650)
 Description      : Restores $s1 health.
 
 Name             : Restore Mana (id=1309726) 
@@ -155189,7 +155068,6 @@ Effects          :
 Description      : $@spelldesc1247442
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Warlock
 School           : Shadow
@@ -156344,7 +156222,6 @@ Effects          :
 Description      : +$s1 Attack Power, doubled against Mechanical units.
 
 Name             : Blackhand's Breadth (id=1318944) 
-Hotfixed         : School (32 -> 1), Spell Type (1 -> 0)
 School           : Physical
 Spell Type       : None
 Range            : 100 yards
@@ -156519,7 +156396,6 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), No Immunities (29),
 Effects          :
 #1 (id=1353206)  : Apply Aura (6) | Modify Armor (674)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Sub Type (465 -> 674), Misc Value (0 -> 1)
 Description      : A nutritious meal has made you Well Fed, increasing your Armor.
 Tooltip          : Your Armor is increased by $w1. $?a1243969[Experience gained from kills increased by $1243969w1%.][]
 
@@ -157959,7 +157835,6 @@ Effects          :
 #1 (id=1363758)  : Apply Aura (6) | Damage Taken (14)
                    Base Value: -100 | Scaled Value: -100 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Sub Type (13 -> 14)
 Tooltip          : Reduces damage taken.
 
 Name             : Arcane Wrath (desc=Rank 1) (id=1326079) [Spell Family (3)] 
@@ -158072,7 +157947,6 @@ Description      : Grants extra attacks after blocking or being critically hit.
 Tooltip          : $s1 additional attacks on next swing.
 
 Name             : Dark Inspiration (id=1326159) [Spell Family (6), Passive, Hidden] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=4, col=9, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Priest
@@ -158086,7 +157960,6 @@ Effects          :
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $m1% for $1326168d.
 
 Name             : Dark Inspiration (id=1326168) [Spell Family (6)] 
-Hotfixed         : Tooltip
 Class            : Priest
 School           : Shadow
 Spell Type       : None

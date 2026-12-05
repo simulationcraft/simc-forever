@@ -1,4 +1,4 @@
-// Spell text, wow build 1.60.1.71139
+// Spell text, wow build 1.60.1.71309
 static constexpr std::array<spelltext_data_t, 8757> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
@@ -8759,20 +8759,11 @@ static constexpr std::array<spelltext_data_t, 8757> __spelltext_data { {
   { 1331725, "When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.", 0, 0 },
 } };
 
-// spelltext hotfix entries, wow build 1.60.1.71139
-static constexpr std::array<hotfix::client_hotfix_entry_t, 9> __spelltext_hotfix_data { {
-  {   16814,  0, "Reduces the cast time of your Wrath spell by $/1000;S1 sec and its Mana cost by $s2%.", "Reduces the cast time of your Wrath and Starfire spells by $/1000;S1 sec and the Mana cost of your Wrath spell by $s2%." },
-  {   16821,  0, "Increases the damage and critical strike chance of your Moonfire spell by $s1%.", "Increases the damage and critical strike chance of your Moonfire spell by $s1% and gives your Starfire spell a $s4% chance not to lose casting time from taking damage." },
-  {   16850,  0, "Reduces the cast time of Starfire by $/1000;S1 sec and Starfire has a $s2% chance to stun its target for $16922d.\r\n", "Your Starfire spell has a $s2% chance to stun its target for $16922d.\r\n" },
-  {   24858,  0, "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by $s5%, Armor contribution from items by $24905s1%, and all party or raid members within $24907a1 yards have their Critical Strike chance increased by $24907s1%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.", "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by $24905s4%, Omen of Clarity's chance to trigger by $s5%, Armor contribution from items by $24905s1%, and all party or raid members within $24907a1 yards have their Critical Strike chance increased by $24907s1%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects." },
-  {   24858,  1, "Immune to Polymorph effects. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%.", "Immune to Polymorph effects. Arcane and Nature damage done increased by $24905s4%. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%." },
-  {   29166,  1, "Mana regeneration increased by $s2%.  $s1% Mana regeneration may continue while casting.", "Mana regeneration increased by $w2%.  $w1% Mana regeneration may continue while casting." },
-  {  408248,  0, "Your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d.", "Increases the critical strike chance of your Wrath spell by $s5%, and your Wrath spell reduces the cast time of your next $s3 Starfire spells by ${$m2/-1000}.2 sec. Stores up to $408255u charges. Lasts $408255d." },
-  {  408258,  0, "Your damaging non-periodic spell critical strikes grant you $m1% of your mana regeneration while casting for $408261d.", "When you cast Innervate on a target other than yourself, you gain $s1% of the effect as well." },
-  { 1326168,  1, "Spirit increased by $1326159w1%.", "Spirit increased by $w1%." },
+// spelltext hotfix entries, wow build 1.60.1.71309
+static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
 } };
 
-// Spell description variables, wow build 1.60.1.71139
+// Spell description variables, wow build 1.60.1.71309
 static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { {
   {      10, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
   {     116, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
@@ -8917,7 +8908,7 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]" },
 } };
 
-// spelldesc_vars hotfix entries, wow build 1.60.1.71139
+// spelldesc_vars hotfix entries, wow build 1.60.1.71309
 static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
 } };
 

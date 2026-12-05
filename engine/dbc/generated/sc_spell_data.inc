@@ -1,4 +1,4 @@
-// 11064 spells, wow build level 1.60.1.71139
+// 11064 spells, wow build level 1.60.1.71309
 static spell_data_t __spell_data[11064] = {
   { "Death Touch"                       ,       5, 2, 0.000000, 0.000000, 0.000000, 0x0000000000000000, 0x00000000, 0, 0, 0, 0, 0, 0, 0.000000, 100.000000,       0, 0, 0, 0, 0, 0, 0,    0, 0, 0, 0.000000, 0.000000, 0, 0, 0, 0, 0x0000000000000000, 0, 0.000000,  0, 0x00000000, 0x00000000, 0, { 150994944, 131072, 67108868, 268435456, 0, 393224, 0, 0, 32, 0, 0, 0, 0, 0, 0, 8192, 0 }, { 0, 0, 0, 0 }, 0, { 0, 0 }, { 0, 0 }, 0x00000000, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0 }, /* 679075 */
   { "Blizzard"                          ,      10, 16, 0.000000, 0.000000, 0.000000, 0x0000000000000000, 0x00000080, 0, 0, 0, 20, 25, 0, 0.000000, 30.000000,       0, 1500, 0, 0, 0, 0, 0, 2518, 1, 0, 0.000000, 0.000000, 8000, 0, 100, 0, 0x0000000000000000, 0, 0.000000,  0, 0x00000000, 0x00000000, 0, { 65536, 268435520, 4325376, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 1, 64, 8192, 0 }, { 524416, 0, 0, 0 }, 3, { 0, 0 }, { 31756, 0 }, 0x00000000, 0, 0, 0, 0, 0, 0, 0, 3, 1, 0, 1 }, /* 678988, 1292631, 1292632 */
@@ -11066,7 +11066,7 @@ static spell_data_t __spell_data[11064] = {
   { "Camper's Lure"                     , 1331725, 1, 0.000000, 0.000000, 0.000000, 0x0000000000000000, 0x00000000, 0, 0, 0, 0, 0, 0, 0.000000, 0.000000,       0, 0, 0, 0, 0, 0, 0,    0, 0, 0, 0.000000, 0.000000, 0, 0, 0, 0, 0x0000000000000000, 0, 0.000000,  2, 0x00000000, 0x00100000, 5000, { 65664, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8192, 0 }, { 0, 0, 0, 0 }, 0, { 0, 0 }, { 0, 0 }, 0x00000000, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0 }, /* 1372437 */
 };
 
-// 14960 effects, wow build level 1.60.1.71139
+// 14960 effects, wow build level 1.60.1.71309
 static spelleffect_data_t __spelleffect_data[14960] = {
   {  679075,       5,  0,   1,   0, 0, 0x00000000, 0.000000, 1.666667, 0.000000, 0.000000, 0.000000, 0, 0.000000, 0.000000,      3.0000, 0, 0, { 0, 0, 0, 0 }, 0, 1.000000, 0.000000, 0.000000, 0,   0, 25, 0, 1.000000, 1.000000, 0, 0 },
   {  678988,      10,  0,   3,   0, 0, 0x00000000, 0.000000, 0.000000, 0.000000, 0.030000, 0.000000, 0, 8.000000, 8.000000,      0.0000, 0, 0, { 0, 0, 0, 0 }, 0, 1.000000, 0.000000, 0.300000, 0,   0, 87, 16, 0.000000, 1.000000, 0, 0 },
@@ -27877,7 +27877,7 @@ static const std::array<uint16_t, 14751> __spelleffect_id_index { {
    5300, 14959,  4172,  4639,  7244,  8435,   787,
 } };
 
-// Spell powers, wow build 1.60.1.71139
+// Spell powers, wow build 1.60.1.71309
 static constexpr std::array<spellpower_data_t, 1918> __spellpower_data { {
   { 169192,      10,       0,   0,   320,    0, 0,   0.000,   0.000,   0.000 },
   { 176617,      17,       0,   0,    45,    0, 0,   0.000,   0.000,   0.000 },
@@ -30042,7 +30042,7 @@ static const std::array<uint16_t, 1918> __spellpower_id_index { {
    1912,  1913,  1914,  1915,  1916,  1917,
 } };
 
-// Spell labels, wow build 1.60.1.71139
+// Spell labels, wow build 1.60.1.71309
 static constexpr std::array<spelllabel_data_t, 3927> __spelllabel_data { {
   {      10,   17 },
   {      17,   18 },
@@ -33973,101 +33973,27 @@ static constexpr std::array<spelllabel_data_t, 3927> __spelllabel_data { {
   { 1330763,   21 },
 } };
 
-// spell hotfix entries, wow build 1.60.1.71139
-static constexpr std::array<hotfix::client_hotfix_entry_t, 56> __spell_hotfix_data { {
-  {      99, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {     687, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {     696, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {     706, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    1086, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
+// spell hotfix entries, wow build 1.60.1.71309
+static constexpr std::array<hotfix::client_hotfix_entry_t, 13> __spell_hotfix_data { {
   {    1510, 13, 0, 30000 },
   {    1510, 15, 0, 30000 },
   {    1510, 18, 0, 2521 },
-  {    1735, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    2070, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    6770, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    9490, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    9747, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {    9799, 23, 2148147880U, 664232U },
-  {    9898, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   11129, 36, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   11297, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   11733, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   11734, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   11735, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   12281, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   12284, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   12700, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   13706, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   13709, 28, 48, 16 },
-  {   13709, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
   {   14294, 13, 0, 30000 },
   {   14294, 15, 0, 30000 },
   {   14294, 18, 0, 2521 },
   {   14295, 13, 0, 30000 },
   {   14295, 15, 0, 30000 },
   {   14295, 18, 0, 2521 },
-  {   16166, 36, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   16814,  0, "Improved Wrath", "Starlight Wrath" },
-  {   16821,  0, "Improved Moonfire", "Moon and Stars" },
-  {   20425, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   20961, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   20962, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   20967, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   20968, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   22817, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   22818, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   22820, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {   29166, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {  400647, 36, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {  414924, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  { 1300240, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  { 1309410, 55, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
   { 1309967, 4294967295, 0, 0 },
-  { 1316697, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
   { 1317257, 13, 0, 8000 },
   { 1317257, 15, 0, 8000 },
   { 1317257, 18, 0, 2 },
-  { 1318944,  4, 32U, 1U },
-  { 1318944, 47, 1, 0 },
-  { 1326159, 35, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
 } };
 
-// effect hotfix entries, wow build 1.60.1.71139
-static constexpr std::array<hotfix::client_hotfix_entry_t, 113> __effect_hotfix_data { {
-  {  679026, 14, 17.000000, 21.000000 },
-  {  679187, 14, 80.000000, 100.000000 },
-  {  679188, 14, 160.000000, 200.000000 },
-  {  679189, 14, 320.000000, 400.000000 },
-  {  679350, 14, 11.000000, 14.000000 },
-  {  679364, 14, 42.000000, 53.000000 },
-  {  679365, 14, 104.000000, 130.000000 },
-  {  679366, 14, 174.000000, 218.000000 },
-  {  679367, 14, 115.000000, 144.000000 },
-  {  679999, 14, 520.000000, 650.000000 },
-  {  680060, 14, 19.000000, 24.000000 },
+// effect hotfix entries, wow build 1.60.1.71309
+static constexpr std::array<hotfix::client_hotfix_entry_t, 28> __effect_hotfix_data { {
   {  680260, 14, 26.000000, 15.000000 },
-  {  680261, 14, 358.000000, 448.000000 },
-  {  680263, 14, 249.000000, 311.000000 },
-  {  680342, 14, 162.000000, 203.000000 },
-  {  680403, 14, 332.000000, 415.000000 },
-  {  680493, 14, 232.000000, 290.000000 },
-  {  680639, 14, 23.000000, 29.000000 },
   {  680797, 14, 25.000000, 18.000000 },
-  {  682227, 14, 43.000000, 54.000000 },
-  {  682787, 14, 800.000000, 1000.000000 },
-  {  683229, 14, 17.000000, 21.000000 },
-  {  683845, 14, 358.000000, 448.000000 },
-  {  685762, 14, 50.000000, 63.000000 },
-  {  685763, 14, 80.000000, 100.000000 },
-  {  685872, 14, 10.000000, 13.000000 },
-  {  686231, 14, 58.000000, 73.000000 },
-  {  686347, 14, 489.000000, 611.000000 },
-  {  687979, 14, 232.000000, 290.000000 },
-  {  688971, 14, 138.000000, 173.000000 },
-  {  689180, 14, 100.000000, 125.000000 },
-  {  689469, 14, 750.000000, 938.000000 },
-  {  689470, 14, 750.000000, 938.000000 },
   {  690859, 14, 120.000000, 84.000000 },
   {  690933, 14, 175.000000, 122.000000 },
   {  690976, 14, 220.000000, 154.000000 },
@@ -34075,60 +34001,14 @@ static constexpr std::array<hotfix::client_hotfix_entry_t, 113> __effect_hotfix_
   {  691069, 14, 280.000000, 196.000000 },
   {  691213, 14, 35.000000, 25.000000 },
   {  691651, 14, 59.000000, 35.000000 },
-  {  691761,  5, 109, 4 },
-  {  691761, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
   {  691973, 14, 98.000000, 60.000000 },
   {  691984, 14, 50.000000, 35.000000 },
   {  692127, 14, 85.000000, 60.000000 },
-  {  692724, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {  692903, 14, 120.000000, 150.000000 },
-  {  695079,  5, 107, 4 },
-  {  695079, 15, 10, 0 },
-  {  695079, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {  695185, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  {  695962, 14, 1400.000000, 1750.000000 },
-  {  696676, 14, 170.000000, 213.000000 },
-  {  697093, 14, 250.000000, 313.000000 },
   {  697417, 14, 50.000000, 45.000000 },
   {  697683, 14, 100.000000, 90.000000 },
-  {  698375, 14, 17.000000, 21.000000 },
   {  698474, 14, 75.000000, 65.000000 },
-  {  698530, 14, 640.000000, 800.000000 },
-  {  698808, 14, 138.000000, 173.000000 },
-  {  698910, 14, 1120.000000, 1400.000000 },
-  {  699638, 14, 1600.000000, 2000.000000 },
-  {  699944, 14, 80.000000, 100.000000 },
-  {  700092, 14, 250.000000, 313.000000 },
-  {  700593, 14, 700.000000, 875.000000 },
-  {  701124, 14, 80.000000, 100.000000 },
-  {  701125, 14, 138.000000, 173.000000 },
-  {  701146, 14, 250.000000, 313.000000 },
-  {  701360, 14, 250.000000, 313.000000 },
-  {  703643, 14, 425.000000, 531.000000 },
-  {  704767, 14, 489.000000, 611.000000 },
-  {  704811, 14, 300.000000, 375.000000 },
-  {  705055, 14, 358.000000, 448.000000 },
-  {  705692, 14, 250.000000, 313.000000 },
-  {  705715, 14, 530.000000, 663.000000 },
-  { 1072250, 14, 50.000000, 100.000000 },
   { 1085262, 14, 20.000000, 15.000000 },
-  { 1182694, 14, 850.000000, 1063.000000 },
-  { 1210794, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  { 1223657, 14, 2800.000000, 3500.000000 },
   { 1242020, 14, 20.000000, 15.000000 },
-  { 1245621, 14, 160.000000, 200.000000 },
-  { 1245623, 14, 320.000000, 400.000000 },
-  { 1245625, 14, 640.000000, 800.000000 },
-  { 1245627, 14, 1040.000000, 1300.000000 },
-  { 1245629, 14, 1600.000000, 2000.000000 },
-  { 1281133, 14, 735.000000, 919.000000 },
-  { 1281138, 14, 735.000000, 919.000000 },
-  { 1291838, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  { 1309982, 14, 138.000000, 173.000000 },
-  { 1309985, 14, 250.000000, 313.000000 },
-  { 1309987, 14, 80.000000, 100.000000 },
-  { 1310269, 17, hotfix::client_hotfix_entry_t::flags_value_t{}, hotfix::client_hotfix_entry_t::flags_value_t{} },
-  { 1311393, 14, 174.000000, 218.000000 },
   { 1313789, 14, 32.000000, 24.000000 },
   { 1314233, 14, 47.000000, 35.000000 },
   { 1314236, 14, 85.000000, 64.000000 },
@@ -34139,18 +34019,10 @@ static constexpr std::array<hotfix::client_hotfix_entry_t, 113> __effect_hotfix_
   { 1314338, 14, 5.000000, 4.000000 },
   { 1323534, 14, 20.000000, 15.000000 },
   { 1323538, 14, 35.000000, 30.000000 },
-  { 1338787, 14, 520.000000, 650.000000 },
   { 1339152, 4294967295, 0, 0 },
-  { 1353206,  5, 465, 674 },
-  { 1353206, 15, 0, 1 },
-  { 1363758,  5, 13, 14 },
-  { 1375503, 4294967295, 0, 0 },
-  { 1375519, 4294967295, 0, 0 },
-  { 1375522, 4294967295, 0, 0 },
-  { 1377416, 4294967295, 0, 0 },
 } };
 
-// power hotfix entries, wow build 1.60.1.71139
+// power hotfix entries, wow build 1.60.1.71309
 static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __power_hotfix_data { {
 } };
 

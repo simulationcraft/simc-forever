@@ -1,4 +1,4 @@
-// Item effects, wow build 1.60.1.71139
+// Item effects, wow build 1.60.1.71309
 static constexpr std::array<item_effect_t, 1433> __item_effect_data { {
   {      0,      0,      0,   0,   0,    0,       0,       0 },
   { 212548, 1241821,      0,   0,   0,    0,      -1,      -1 }, // Stock Ore

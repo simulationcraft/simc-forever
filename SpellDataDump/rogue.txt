@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Backstab (desc=Rank 1) (id=53) [Spell Family (8)] 
 Class            : Rogue
 School           : Physical
@@ -636,7 +636,6 @@ Effects          :
 Description      : Performs a feint, causing no damage but lowering your threat by a small amount, making the enemy less likely to attack you.
 
 Name             : Sap (desc=Rank 2) (id=2070) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -1297,7 +1296,6 @@ Effects          :
 Description      : Performs a feint, causing no damage but lowering your threat by a medium amount, making the enemy less likely to attack you.
 
 Name             : Sap (desc=Rank 1) (id=6770) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -2540,7 +2538,6 @@ Effects          :
 Description      : An instant strike that causes $s1 damage in addition to your normal weapon damage.  Awards $s2 combo $lpoint:points;.
 
 Name             : Sap (desc=Rank 3) (id=11297) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -3290,7 +3287,6 @@ Effects          :
 Description      : Improves your chance to hit by $s1%.
 
 Name             : Hack and Slash (id=13706) [Passive, Hidden] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -3318,7 +3314,6 @@ Effects          :
 Description      : Increases your chance to get a critical strike with Fist Weapons by $s1%.
 
 Name             : Hack and Slash (id=13709) [Passive, Hidden] 
-Hotfixed         : Item Subclass (48 -> 16), Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -4014,7 +4009,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=691761)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Points Per Combo Point: 20 | Trigger Spell: 14181 | Target: Self (1)
-Hotfixed         : Sub Type (109 -> 4), Affects Spells
 Description      : Your finishing moves have a $m1% chance per Combo Point to restore $14181s1 Energy.
 
 Name             : Relentless Strikes Effect (id=14181) 

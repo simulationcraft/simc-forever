@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Eye of Kilrogg (desc=Summon) (id=126) 
 Class            : Warlock
 School           : Shadow
@@ -138,7 +138,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 1) (id=687) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -255,7 +254,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Skin (desc=Rank 2) (id=696) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -378,7 +376,6 @@ Effects          :
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Demon Armor (desc=Rank 1) (id=706) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -619,7 +616,6 @@ Description      : Afflicts the target with agony, causing $o1 Shadow damage ove
 Tooltip          : $?$w3>0[${$o1*($w3/100+1)}][$o1] Shadow damage over $d.
 
 Name             : Demon Armor (desc=Rank 2) (id=1086) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -3055,7 +3051,6 @@ Effects          :
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -3081,7 +3076,6 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 4) (id=11734) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -3107,7 +3101,6 @@ Description      : Protects the caster, increasing armor by $s1, Shadow resistan
 Tooltip          : Increases armor by $s1, Shadow resistance by $s2 and increases health regeneration by $s3 health per 5 sec.
 
 Name             : Demon Armor (desc=Rank 5) (id=11735) [Spell Family (5)] 
-Hotfixed         : Attributes
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -9989,7 +9982,6 @@ Description      : Charms the target, preventing all actions for up to $d. Any d
 Tooltip          : Charmed.
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Warlock
 School           : Shadow
