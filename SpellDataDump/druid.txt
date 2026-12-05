@@ -4238,7 +4238,7 @@ Tooltip          : Stunned.
 
 Name             : Thick Hide (id=16929) [Spell Family (7), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=2, col=8, max_rank=3, req_points=0]
-                 : Effect#1 [op=set, values=(67, 133, 200)]
+                 : Effect#1 [op=set, values=(100, 200, 300)]
                  : Effect#2 [op=set, values=(1, 2, 3)]
 Class            : Druid
 School           : Physical
@@ -6690,7 +6690,8 @@ Effects          :
 #1 (id=1083926)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 #2 (id=1083927)  : Dummy (3)
-                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -7094,7 +7095,7 @@ Description      : Tiger's Fury now instantly grants you $s1 Energy.
 
 Name             : Natural Reaction (id=417051) [Spell Family (7), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=6, col=8, max_rank=5, req_points=0]
-                 : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
+                 : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
                  : Effect#2 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Druid
 School           : Physical
@@ -9669,7 +9670,8 @@ Effects          :
 #1 (id=1231459)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 #2 (id=1231460)  : Dummy (3)
-                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -9694,7 +9696,8 @@ Effects          :
 #1 (id=1231461)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 #2 (id=1231462)  : Dummy (3)
-                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10203,7 +10206,8 @@ Effects          :
 #1 (id=1367718)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 #2 (id=1367719)  : Dummy (3)
-                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10229,7 +10233,8 @@ Effects          :
 #1 (id=1367720)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 #2 (id=1367721)  : Dummy (3)
-                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 

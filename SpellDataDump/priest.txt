@@ -2968,8 +2968,9 @@ Triggered By     : Shadow Weaving (15257)
 Attributes       : DoT Stacking Rule (103), Always Hit (114), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=692763)   : Apply Aura (6) | Modify Damage Taken% from Caster (270)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 0x20 | Target: Targeted Enemy (6)
+                   Base Value: 3 | Scaled Value: 3 | Misc Value: 0x20 | Target: Targeted Enemy (6)
                    Affected School(s): Shadow
+Hotfixed         : Base Value (2 -> 3)
 Tooltip          : Taking $w1% increased Shadow damage from the caster.
 
 Name             : Darkness (id=15259) [Spell Family (6), Passive, Hidden] 
@@ -6597,7 +6598,7 @@ Description      : Increases the damage and healing of your instant cast spells 
 
 Name             : Improved Mind Flay (id=1225139) [Spell Family (6), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=3, col=13, max_rank=2, req_points=0]
-                 : Effect#1 [op=set, values=(10, 20)]
+                 : Effect#1 [op=set, values=(18, 35)]
 Class            : Priest
 School           : Physical
 Spell Type       : None
