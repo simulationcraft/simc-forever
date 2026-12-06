@@ -37,7 +37,7 @@ Labels           : 20: Rogue Spells
 Category Cooldown: 20 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Improved Kidney Shot (14174 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Kidney Shot (14174 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), 1.60.0 - Item - Tier 1 - Rogue 3P Bonus - Kidney Shot (1301047 effect#1), Poised (1328826 effect#1)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Prevents Anim (50), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -85,8 +85,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679355)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 28 | Scaled Value: 28 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (24 -> 28)
+                   Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
 #2 (id=679356)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -596,13 +595,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681139)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 6 | Scaled Value: 6 | Points Per Combo Point: 1.39 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 6), Points per Combo Points (1.18 -> 1.39)
+                   Base Value: 5 | Scaled Value: 5 | Points Per Combo Point: 1.18 | Target: Targeted Enemy (6)
 #2 (id=681140)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294585)  : Apply Aura (6) | Dummy (4)
@@ -696,13 +694,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679923)   : School Damage (2): physical
-                   Base Value: 3 | Scaled Value: 3 (delta=1.333333) | SP Coefficient: 1 | Points Per Combo Point: 6 | Target: Targeted Enemy (6)
-Hotfixed         : Points per Combo Points (5 -> 6)
+                   Base Value: 3 | Scaled Value: 3 (delta=1.333333) | SP Coefficient: 1 | Points Per Combo Point: 5 | Target: Targeted Enemy (6)
 #2 (id=679924)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -835,8 +832,7 @@ Family Flags     : 16
 Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49), DoT Stacking Rule (103), Do Not Display Range (126), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=680800)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 8 | Scaled Value: 8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (6 -> 8)
+                   Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -855,8 +851,7 @@ Family Flags     : 16
 Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49), DoT Stacking Rule (103), Do Not Display Range (126), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=680165)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (9 -> 12)
+                   Base Value: 9 | Scaled Value: 9 | Target: Targeted Enemy (6)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -1070,7 +1065,7 @@ Range            : 100 yards
 GCD              : 1 seconds
 Duration         : 6 seconds
 Labels           : 20: Rogue Spells
-Affecting Spells : Improved Slice and Dice (14165 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Slice and Dice (14165 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 18
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Immunities (29), No Threat (42), Discount Power On Miss (59), Ignore Line of Sight (66), Always Hit (114), Casting Cancels Autorepeat (Mainline: Do Not Trigger Target Stand) (118), Ignore Caster & Target Restrictions (124), Do Not Display Range (126), No Harmful Threat (132), Unknown (454), Unknown (493)
 Effects          :
@@ -1203,13 +1198,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684898)   : School Damage (2): physical
-                   Base Value: 8 | Scaled Value: 8 (delta=1.142857) | SP Coefficient: 1 | Points Per Combo Point: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (11 -> 12)
+                   Base Value: 7 | Scaled Value: 7 (delta=1.142857) | SP Coefficient: 1 | Points Per Combo Point: 11 | Target: Targeted Enemy (6)
 #2 (id=684899)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1233,13 +1227,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685144)   : School Damage (2): physical
-                   Base Value: 14 | Scaled Value: 14 (delta=1.076923) | SP Coefficient: 1 | Points Per Combo Point: 21 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (13 -> 14), Points per Combo Points (19 -> 21)
+                   Base Value: 13 | Scaled Value: 13 (delta=1.076923) | SP Coefficient: 1 | Points Per Combo Point: 19 | Target: Targeted Enemy (6)
 #2 (id=685145)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1263,13 +1256,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685146)   : School Damage (2): physical
-                   Base Value: 22 | Scaled Value: 22 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 34 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (20 -> 22), Points per Combo Points (31 -> 34)
+                   Base Value: 20 | Scaled Value: 20 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 31 | Target: Targeted Enemy (6)
 #2 (id=685147)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1339,7 +1331,7 @@ Range            : 100 yards
 GCD              : 1 seconds
 Duration         : 6 seconds
 Labels           : 20: Rogue Spells
-Affecting Spells : Improved Slice and Dice (14165 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Slice and Dice (14165 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 18
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Immunities (29), No Threat (42), Discount Power On Miss (59), Ignore Line of Sight (66), Always Hit (114), Casting Cancels Autorepeat (Mainline: Do Not Trigger Target Stand) (118), Ignore Caster & Target Restrictions (124), Do Not Display Range (126), No Harmful Threat (132), Unknown (454), Unknown (493)
 Effects          :
@@ -1388,13 +1380,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686340)   : School Damage (2): physical
-                   Base Value: 33 | Scaled Value: 33 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 50 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (30 -> 33), Points per Combo Points (45 -> 50)
+                   Base Value: 30 | Scaled Value: 30 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 45 | Target: Targeted Enemy (6)
 #2 (id=686341)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1418,13 +1409,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687549)   : School Damage (2): physical
-                   Base Value: 49 | Scaled Value: 49 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 79 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (44 -> 49), Points per Combo Points (71 -> 79)
+                   Base Value: 44 | Scaled Value: 44 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 71 | Target: Targeted Enemy (6)
 #2 (id=687550)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1484,8 +1474,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686233)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (34 -> 40)
+                   Base Value: 34 | Scaled Value: 34 | Target: Targeted Enemy (6)
 #2 (id=686234)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1508,8 +1497,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686321)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 55 | Scaled Value: 55 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (47 -> 55)
+                   Base Value: 47 | Scaled Value: 47 | Target: Targeted Enemy (6)
 #2 (id=686322)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1532,8 +1520,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687351)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 70 | Scaled Value: 70 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (59 -> 70)
+                   Base Value: 59 | Scaled Value: 59 | Target: Targeted Enemy (6)
 #2 (id=687352)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1573,13 +1560,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686338)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 8 | Scaled Value: 8 | Points Per Combo Point: 2.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (1.78 -> 2.1)
+                   Base Value: 7 | Scaled Value: 7 | Points Per Combo Point: 1.78 | Target: Targeted Enemy (6)
 #2 (id=686339)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294584)  : Apply Aura (6) | Dummy (4)
@@ -1606,13 +1592,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686443)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 13 | Scaled Value: 13 | Points Per Combo Point: 2.8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (11 -> 13), Points per Combo Points (2.37 -> 2.8)
+                   Base Value: 11 | Scaled Value: 11 | Points Per Combo Point: 2.37 | Target: Targeted Enemy (6)
 #2 (id=686444)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294583)  : Apply Aura (6) | Dummy (4)
@@ -1643,7 +1628,7 @@ Labels           : 20: Rogue Spells
 Category Cooldown: 20 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Improved Kidney Shot (14174 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Kidney Shot (14174 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), 1.60.0 - Item - Tier 1 - Rogue 3P Bonus - Kidney Shot (1301047 effect#1), Poised (1328826 effect#1)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Prevents Anim (50), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1676,7 +1661,7 @@ Duration         : 30 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Proc Chance      : 101%
-Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Aura Never Bounces (148), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1705,7 +1690,7 @@ Duration         : 30 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Proc Chance      : 101%
-Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Aura Never Bounces (148), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1734,7 +1719,7 @@ Duration         : 30 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Proc Chance      : 101%
-Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Aura Never Bounces (148), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1805,8 +1790,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=686460)   : School Damage (2): nature
-                   Base Value: 18 | Scaled Value: 18 (delta=0.272727) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (15 -> 18)
+                   Base Value: 15 | Scaled Value: 15 (delta=0.272727) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison (desc=Rank 1) (id=8681) [Spell Family (8)] 
@@ -1840,8 +1824,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=686846)   : School Damage (2): nature
-                   Base Value: 28 | Scaled Value: 28 (delta=0.235294) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 28)
+                   Base Value: 23 | Scaled Value: 23 (delta=0.235294) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison II (desc=Rank 2) (id=8686) [Spell Family (8)] 
@@ -1915,8 +1898,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=686683)   : School Damage (2): nature
-                   Base Value: 40 | Scaled Value: 40 (delta=0.24) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (33 -> 40)
+                   Base Value: 33 | Scaled Value: 33 (delta=0.24) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison III (desc=Rank 3) (id=8691) [Spell Family (8)] 
@@ -2095,7 +2077,7 @@ Duration         : 30 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Proc Chance      : 101%
-Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Aura Never Bounces (148), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -2124,7 +2106,7 @@ Duration         : 30 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Proc Chance      : 101%
-Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Improved Expose Armor (14168 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Aura Never Bounces (148), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -2258,13 +2240,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687807)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 19 | Scaled Value: 19 | Points Per Combo Point: 3.49 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (16 -> 19), Points per Combo Points (2.96 -> 3.49)
+                   Base Value: 16 | Scaled Value: 16 | Points Per Combo Point: 2.96 | Target: Targeted Enemy (6)
 #2 (id=687808)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294582)  : Apply Aura (6) | Dummy (4)
@@ -2291,13 +2272,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687903)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 26 | Scaled Value: 26 | Points Per Combo Point: 4.89 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (22 -> 26), Points per Combo Points (4.14 -> 4.89)
+                   Base Value: 22 | Scaled Value: 22 | Points Per Combo Point: 4.14 | Target: Targeted Enemy (6)
 #2 (id=687904)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294581)  : Apply Aura (6) | Dummy (4)
@@ -2324,13 +2304,12 @@ Duration         : 6 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
 Mechanic         : Bleed
-Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Serrated Blades (14171 effect#2), Hemorrhage (16511 effect#3), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#1)
 Family Flags     : 20
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687822)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
-                   Base Value: 41 | Scaled Value: 41 | Points Per Combo Point: 5.58 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (35 -> 41), Points per Combo Points (4.73 -> 5.58)
+                   Base Value: 35 | Scaled Value: 35 | Points Per Combo Point: 4.73 | Target: Targeted Enemy (6)
 #2 (id=687823)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294574)  : Apply Aura (6) | Dummy (4)
@@ -2487,8 +2466,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689763)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 87 | Scaled Value: 87 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (74 -> 87)
+                   Base Value: 74 | Scaled Value: 74 | Target: Targeted Enemy (6)
 #2 (id=689764)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -2511,8 +2489,7 @@ Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689794)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
-                   Base Value: 109 | Scaled Value: 109 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (92 -> 109)
+                   Base Value: 92 | Scaled Value: 92 | Target: Targeted Enemy (6)
 #2 (id=689795)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -2596,13 +2573,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689292)   : School Damage (2): physical
-                   Base Value: 75 | Scaled Value: 75 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 122 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (68 -> 75), Points per Combo Points (110 -> 122)
+                   Base Value: 68 | Scaled Value: 68 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 110 | Target: Targeted Enemy (6)
 #2 (id=689293)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -2626,13 +2602,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689090)   : School Damage (2): physical
-                   Base Value: 107 | Scaled Value: 107 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 168 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (96 -> 107), Points per Combo Points (151 -> 168)
+                   Base Value: 96 | Scaled Value: 96 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 151 | Target: Targeted Enemy (6)
 #2 (id=689091)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -2740,8 +2715,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=689034)   : School Damage (2): nature
-                   Base Value: 61 | Scaled Value: 61 (delta=0.236842) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (51 -> 61)
+                   Base Value: 51 | Scaled Value: 51 (delta=0.236842) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison V (desc=Rank 5) (id=11336) [Spell Family (8)] 
@@ -2756,8 +2730,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=688714)   : School Damage (2): nature
-                   Base Value: 85 | Scaled Value: 85 (delta=0.247619) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (71 -> 85)
+                   Base Value: 71 | Scaled Value: 71 (delta=0.247619) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison VI (desc=Rank 6) (id=11337) [Spell Family (8)] 
@@ -2772,8 +2745,7 @@ Family Flags     : 13
 Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range (126), Unknown (493)
 Effects          :
 #1 (id=688955)   : School Damage (2): nature
-                   Base Value: 106 | Scaled Value: 106 (delta=0.276923) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (88 -> 106)
+                   Base Value: 88 | Scaled Value: 88 (delta=0.276923) | Target: Targeted Enemy (6)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison IV (desc=Rank 4) (id=11338) [Spell Family (8)] 
@@ -2908,8 +2880,7 @@ Family Flags     : 16
 Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49), DoT Stacking Rule (103), Do Not Display Range (126), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=689918)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 19 | Scaled Value: 19 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (14 -> 19)
+                   Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -2928,8 +2899,7 @@ Family Flags     : 16
 Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49), DoT Stacking Rule (103), Do Not Display Range (126), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=689744)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (18 -> 24)
+                   Base Value: 18 | Scaled Value: 18 | Target: Targeted Enemy (6)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -3383,7 +3353,7 @@ Description      : Increases your Parry chance by $s1%.
 
 Name             : Dual Wield Specialization (id=13715) [Spell Family (8), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=5, max_rank=2, req_points=0]
-                 : Effect#1 [op=set, values=(50, 100)]
+                 : Effect#1 [op=set, values=(25, 50)]
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -4254,16 +4224,13 @@ Effects          :
 #2 (id=693308)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 #3 (id=693309)   : Apply Aura (6) | Modify Damage Taken% from Caster's Spells (271)
-                   Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
+                   Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
                    Affected Spells: Garrote (703), Rupture (1943), Garrote (8631), Garrote (8632), Garrote (8633), Rupture (8639), Rupture (8640), Rupture (11273), Rupture (11274), Rupture (11275), Garrote (11289), Garrote (11290)
                    Family Flags: 8, 20
-Hotfixed         : Base Value (15 -> 40)
 #4 (id=1231002)  : Weapon Damage% (31)
-                   Base Value: 145 | Scaled Value: 1.45 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (100 -> 145)
+                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #5 (id=1231003)  : Dummy (3)
-                   Base Value: 210 | Scaled Value: 210 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (145 -> 210)
+                   Base Value: 145 | Scaled Value: 145 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 Description      : An instant strike that deals $m4% weapon damage ($m5% if a Dagger is equipped) and causes the target to take $m3% increased Rupture and Garrote damage from the Rogue. Lasts $d. Awards $s2 Combo $lPoint:Points;.
 Tooltip          : Taking $w3% increased Rupture and Garrote damage from the caster.
 
@@ -4312,7 +4279,7 @@ Tooltip          : Silenced.
 
 Name             : Aggression (id=18427) [Spell Family (8), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=8, max_rank=3, req_points=0]
-                 : Effect#1 [op=set, values=(10, 20, 30)]
+                 : Effect#1 [op=set, values=(5, 10, 15)]
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -4485,8 +4452,7 @@ Family Flags     : 16
 Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49), DoT Stacking Rule (103), Do Not Display Range (126), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=701630)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 31 | Scaled Value: 31 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 31)
+                   Base Value: 23 | Scaled Value: 23 | Target: Targeted Enemy (6)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -4595,13 +4561,12 @@ Range            : 5 yards
 GCD              : 1 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 20: Rogue Spells
-Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#1), Cold Blood (14177 effect#1), Aggression (18427 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), S03 - Item - T1 - Rogue - Damage 6P Bonus (457344 effect#1), S03 - Item - T1 - Rogue - Tank 6P Bonus (457464 effect#1), Main Gauche (462752 effect#3), Clearcasting (467735 effect#1), S03 - Item - RAQ - Rogue - Damage 3P Bonus (1213763 effect#1), Eureka! (1259812 effects: #1, #2), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1), Flawless Execution (1310711 effect#1), Poised (1328826 effect#1)
 Family Flags     : 17, 23
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Helpful Threat (131), No Partial Immunity (139), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=705836)   : School Damage (2): physical
-                   Base Value: 120 | Scaled Value: 120 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 189 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (108 -> 120), Points per Combo Points (170 -> 189)
+                   Base Value: 108 | Scaled Value: 108 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 170 | Target: Targeted Enemy (6)
 #2 (id=705837)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -4693,8 +4658,7 @@ Effects          :
 #3 (id=1044478)  : Trigger Spell (64): Mutilate
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 399961 | Target: Targeted Enemy (6)
 #4 (id=1240629)  : Dummy (3)
-                   Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 Description      : Instantly attacks with both weapons for $399960s2% weapon damage plus an additional ${$399960m1*$399960m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 1) (id=399960) [Spell Family (8)] 
@@ -4713,8 +4677,7 @@ Effects          :
 #1 (id=1044484)  : Normalized Weapon Damage (121)
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173799)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Mutilate (desc=Rank 1) (id=399961) [Spell Family (8)] 
 Class            : Rogue
@@ -4732,8 +4695,7 @@ Effects          :
 #1 (id=1044485)  : Normalized Weapon Damage (121)
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173800)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Mutilate (id=399962) [Spell Family (8), Passive] 
 School           : Physical
@@ -7195,8 +7157,7 @@ Effects          :
 #3 (id=1240643)  : Trigger Spell (64): Mutilate
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241588 | Target: Targeted Enemy (6)
 #4 (id=1240644)  : Dummy (3)
-                   Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 Description      : Instantly attacks with both weapons for $1241585s2% weapon damage plus an additional ${$1241585m1*$1241585m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 3) (id=1241584) [Spell Family (8)] 
@@ -7220,8 +7181,7 @@ Effects          :
 #3 (id=1240649)  : Trigger Spell (64): Mutilate
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241590 | Target: Targeted Enemy (6)
 #4 (id=1240650)  : Dummy (3)
-                   Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 Description      : Instantly attacks with both weapons for $1241586s2% weapon damage plus an additional ${$1241586m1*$1241586m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 2) (id=1241585) [Spell Family (8)] 
@@ -7240,8 +7200,7 @@ Effects          :
 #1 (id=1240651)  : Normalized Weapon Damage (121)
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240652)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Mutilate (desc=Rank 3) (id=1241586) [Spell Family (8)] 
 Class            : Rogue
@@ -7259,8 +7218,7 @@ Effects          :
 #1 (id=1240653)  : Normalized Weapon Damage (121)
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240654)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Mutilate (desc=Rank 2) (id=1241588) [Spell Family (8)] 
 Class            : Rogue
@@ -7278,8 +7236,7 @@ Effects          :
 #1 (id=1240657)  : Normalized Weapon Damage (121)
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240658)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Mutilate (desc=Rank 3) (id=1241590) [Spell Family (8)] 
 Class            : Rogue
@@ -7297,8 +7254,7 @@ Effects          :
 #1 (id=1240660)  : Normalized Weapon Damage (121)
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240661)  : Weapon Damage% (31)
-                   Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
+                   Base Value: 90 | Scaled Value: 0.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Sword Specialization (id=1257049) 
 Class            : Warrior
@@ -7340,6 +7296,52 @@ Effects          :
 #1 (id=1325419)  : Apply Aura (6) | Reduce Fall Damage (144)
                    Base Value: 8 | Scaled Value: 8 | Target: Self (1)
 Description      : Reduces damage from falling.
+
+Name             : 1.60.0 - Item - Tier 1 - Rogue 2P Bonus - Hit (id=1300956) [Spell Family (8), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325834)  : Apply Aura (6) | Modify Hit% (54)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1349376)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Improves your chance to hit by ${$s1}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Rogue 3P Bonus - Kidney Shot (id=1301047) [Spell Family (8), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325973)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Kidney Shot (408), Kidney Shot (8643)
+                   Family Flags: 21
+Description      : Reduces the cooldown of your Kidney Shot ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids (id=1301088) [Spell Family (8), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326037)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Description      : Increases Attack Power against Humanoids by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (id=1301708) [Spell Family (8), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326934)  : Apply Aura (6) | Add Flat Modifier (107): Spell Resource Cost 1 (14)
+                   Base Value: -5 | Scaled Value: -5 | Misc Value: 14 | Target: Self (1)
+                   Affected Spells: Eviscerate (2098), Eviscerate (6760), Eviscerate (6761), Eviscerate (6762), Eviscerate (8623), Eviscerate (8624), Eviscerate (11299), Eviscerate (11300), Eviscerate (31016), Death Mark (1316709), Death Mark (1325756), Death Mark (1325757), Death Mark (1325758)
+                   Family Flags: 17, 66
+Description      : Reduces the cost of your Eviscerate and Death Mark abilities by $s1 Energy.
 
 Name             : Improved Pick Pocket and Distract 02 (id=1302345) [Spell Family (8), Passive, Hidden] 
 School           : Physical
@@ -7442,7 +7444,6 @@ Effects          :
 Description      : Increases the maximum number of targets you may have Sapped by $s1, and increases your movement speed by $s2% for $1329282d after Sapping a target.
 
 Name             : Death Mark (desc=Rank 1) (id=1316709) [Spell Family (8)] 
-Hotfixed         : Variables
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(3, 2)]
 Class            : Rogue
@@ -7458,7 +7459,7 @@ Cooldown         : 10 seconds
 Labels           : 20: Rogue Spells
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Helpful Taken, Generic Hostile Spell Taken, Magic Heal Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1)
 Family Flags     : 66
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Allow While Stealthed (37), Finishing Move - Damage (52), Discount Power On Miss (59), No Initial Threat (86), Can't Crit (93), Always Hit (114), Ignore Damage Taken Modifiers (136), No Partial Immunity (139), Suppress Weapon Procs (151), No Partial Resists (183), Ignore Caster Damage Modifiers (221), Aura Points On Client (268), Ignore Positive Damage Taken Modifiers (321), Unknown (493)
 Effects          :
@@ -7476,7 +7477,7 @@ Tooltip          : Marked for Death. Taking $w1 damage after $d.
 Variables        : $ratio=${12}
 $maxAP=${0.04}
 $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+$coup=$?s14162[${$14162s1/100+1}][${1}]
 
 Name             : Kidney Shot (id=1324475) 
 Class            : Rogue
@@ -7565,7 +7566,6 @@ Description      : $@spelldesc18425
 Tooltip          : $@spellaura18425
 
 Name             : Death Mark (desc=Rank 2) (id=1325756) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7579,7 +7579,7 @@ Cooldown         : 10 seconds
 Labels           : 20: Rogue Spells
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Helpful Taken, Generic Hostile Spell Taken, Magic Heal Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1)
 Family Flags     : 66
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Allow While Stealthed (37), Finishing Move - Damage (52), Discount Power On Miss (59), No Initial Threat (86), Can't Crit (93), Always Hit (114), Ignore Damage Taken Modifiers (136), No Partial Immunity (139), Suppress Weapon Procs (151), No Partial Resists (183), Ignore Caster Damage Modifiers (221), Aura Points On Client (268), Ignore Positive Damage Taken Modifiers (321), Unknown (493)
 Effects          :
@@ -7597,10 +7597,9 @@ Tooltip          : Marked for Death. Taking $w1 damage after $d.
 Variables        : $ratio=${12}
 $maxAP=${0.04}
 $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+$coup=$?s14162[${$14162s1/100+1}][${1}]
 
 Name             : Death Mark (desc=Rank 3) (id=1325757) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7614,7 +7613,7 @@ Cooldown         : 10 seconds
 Labels           : 20: Rogue Spells
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Helpful Taken, Generic Hostile Spell Taken, Magic Heal Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1)
 Family Flags     : 66
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Allow While Stealthed (37), Finishing Move - Damage (52), Discount Power On Miss (59), No Initial Threat (86), Can't Crit (93), Always Hit (114), Ignore Damage Taken Modifiers (136), No Partial Immunity (139), Suppress Weapon Procs (151), No Partial Resists (183), Ignore Caster Damage Modifiers (221), Aura Points On Client (268), Ignore Positive Damage Taken Modifiers (321), Unknown (493)
 Effects          :
@@ -7632,10 +7631,9 @@ Tooltip          : Marked for Death. Taking $w1 damage after $d.
 Variables        : $ratio=${12}
 $maxAP=${0.04}
 $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+$coup=$?s14162[${$14162s1/100+1}][${1}]
 
 Name             : Death Mark (desc=Rank 4) (id=1325758) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7649,7 +7647,7 @@ Cooldown         : 10 seconds
 Labels           : 20: Rogue Spells
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Helpful Taken, Generic Hostile Spell Taken, Magic Heal Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), Boot Knife (1329285 effect#3)
+Affecting Spells : Coup de Grace (14162 effect#2), Carnage (432275 effect#1), Eureka! (1259812 effect#1), 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (1301708 effect#1)
 Family Flags     : 66
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Allow While Stealthed (37), Finishing Move - Damage (52), Discount Power On Miss (59), No Initial Threat (86), Can't Crit (93), Always Hit (114), Ignore Damage Taken Modifiers (136), No Partial Immunity (139), Suppress Weapon Procs (151), No Partial Resists (183), Ignore Caster Damage Modifiers (221), Aura Points On Client (268), Ignore Positive Damage Taken Modifiers (321), Unknown (493)
 Effects          :
@@ -7667,7 +7665,7 @@ Tooltip          : Marked for Death. Taking $w1 damage after $d.
 Variables        : $ratio=${12}
 $maxAP=${0.04}
 $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
-$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
+$coup=$?s14162[${$14162s1/100+1}][${1}]
 
 Name             : Poised (desc=Passive) (id=1328825) [Spell Family (8), Passive] 
 Class            : Rogue
@@ -7798,33 +7796,21 @@ Effects          :
                    Family Flags: 29
 Description      : Increases the Energy generated by your Shank ability by $s1 and reduces its cooldown by ${$s2/-1000}.1 sec.
 
-Name             : Boot Knife (id=1329285) [Spell Family (8)] 
-Hotfixed         : Attributes, Affecting Spells, Tooltip
+Name             : Boot Knife (id=1329285) 
 Class            : Rogue
 School           : Physical
 Spell Type       : None
 Range            : 50000 yards
-Duration         : 10 seconds
 Labels           : 20: Rogue Spells
-Stacks           : 1 initial, 1 maximum
-Proc Chance      : 100%
-Proc Flags       : Yellow Melee, Generic Helpful, Generic Hostile Spell
 Triggered By     : Boot Knife (1329286)
-Attributes       : Is Ability (4), No Threat (42), Casting Cancels Autorepeat (Mainline: Do Not Trigger Target Stand) (118), Do Not Display Range (126), Aura Points On Client (268), Unknown (493)
+Attributes       : Is Ability (4), No Threat (42), Casting Cancels Autorepeat (Mainline: Do Not Trigger Target Stand) (118), Unknown (493)
 Effects          :
 #1 (id=1368713)  : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: combo_points | Target: Self (1)
 #2 (id=1368714)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-#3 (id=1377290)  : Apply Aura (6) | Add Flat Modifier (107): Spell Resource Cost 1 (14)
-                   Base Value: -10 | Scaled Value: -10 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Kidney Shot (408), Rupture (1943), Eviscerate (2098), Slice and Dice (5171), Eviscerate (6760), Eviscerate (6761), Eviscerate (6762), Slice and Dice (6774), Eviscerate (8623), Eviscerate (8624), Rupture (8639), Rupture (8640), Kidney Shot (8643), Expose Armor (8647), Expose Armor (8649), Expose Armor (8650), Expose Armor (11197), Expose Armor (11198), Rupture (11273), Rupture (11274), Rupture (11275), Eviscerate (11299), Eviscerate (11300), Eviscerate (31016), Death Mark (1316709), Death Mark (1325756), Death Mark (1325757), Death Mark (1325758)
-                   Family Flags: 17, 18, 19, 20, 21, 66
-Hotfixed         : NEW EFFECT
-Tooltip          : Energy cost of next Finishing Move reduced by $w3.
 
 Name             : Boot Knife (id=1329286) [Spell Family (8), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Rogue
@@ -7839,10 +7825,7 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
 #2 (id=1371756)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
-#3 (id=1377291)  : Apply Aura (6) | Dummy (4)
-                   Base Value: -10 | Scaled Value: -10 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
-Description      : Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.
+Description      : Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.
 
 Name             : Ghostly Strike (id=1329326) [Spell Family (8)] 
 Class            : Rogue

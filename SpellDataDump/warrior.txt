@@ -321,7 +321,7 @@ Duration         : 6 seconds
 Cooldown         : 600 seconds
 Labels           : 25: Warrior Spells
 Proc Chance      : 101%
-Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Challenging Shout (12327 effect#1), Improved Challenging Shout (12886 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Challenging Shout (12327 effect#1), Improved Challenging Shout (12886 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout (1301071 effect#1)
 Family Flags     : 19
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No School Immunities (90), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -582,7 +582,7 @@ Resource         : 20% Health (-2) (id=169871)
 Spell Level      : 10
 Cooldown         : 60 seconds
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Bloodrage (12301 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Bloodrage (12301 effect#1), Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage (1301721 effect#1)
 Family Flags     : 8
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -661,7 +661,7 @@ Labels           : 25: Warrior Spells
 Proc Chance      : 100%
 Mechanic         : Flee
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Intimidating Shout (19870 effect#1), Improved Intimidating Shout (19871 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Intimidating Shout (19870 effect#1), Improved Intimidating Shout (19871 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout (1301069 effect#1)
 Family Flags     : 18
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Redirection (35), No Reflection (39), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3069,7 +3069,7 @@ Spell Type       : None
 Spell Level      : 1
 Cooldown         : 180 seconds
 Labels           : 25: Warrior Spells
-Affecting Spells : Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand (1301722 effect#1)
 Family Flags     : 51
 Attributes       : Is Ability (4), Do Not Sheath (18), Unknown (493)
 Effects          :
@@ -3440,7 +3440,7 @@ Range            : 10 yards
 Duration         : 8 seconds
 Labels           : 25: Warrior Spells
 Mechanic         : Flee
-Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Intimidating Shout (19870 effect#1), Improved Intimidating Shout (19871 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Booming Voice (12321 effects: #1, #2), Improved Intimidating Shout (19870 effect#1), Improved Intimidating Shout (19871 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout (1301069 effect#1)
 Triggered By     : Intimidating Shout (5246)
 Family Flags     : 18
 Attributes       : Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
@@ -4172,7 +4172,7 @@ Resource         : 0% Health (-2) (id=190675)
 Spell Level      : 10
 Duration         : 10 seconds
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Bloodrage (12301 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Bloodrage (12301 effect#1), Gladiator Stance Shield Passive (413479 effect#3), 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage (1301721 effect#1)
 Triggered By     : Bloodrage (2687)
 Family Flags     : 8, 49
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (493)
@@ -6374,6 +6374,86 @@ Description      : Gives your melee weapon attacks a benefit depending on the we
     attacks have a $s3% chance to 
     trigger an extra attack on the 
     target.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 2P Bonus - Haste (id=1300968) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325848)  : Apply Aura (6) | Modify Ranged and Melee Auto Attack Speed% (342)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1353976)  : Apply Aura (6) | Modify Spell Haste (65)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Increases your attack speed and casting speed by $s1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout (id=1301069) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326012)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -30000 | Scaled Value: -30000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Intimidating Shout (5246), Intimidating Shout (20511)
+                   Family Flags: 18
+Description      : Reduces the cooldown of your Intimidating Shout ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout (id=1301071) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326014)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -300000 | Scaled Value: -300000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Challenging Shout (1161)
+                   Family Flags: 19
+Description      : Reduces the cooldown of your Challenging Shout ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids (id=1301095) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326046)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Description      : Increases Attack Power against Humanoids by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise (id=1301096) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326047)  : Apply Aura (6) | Modify Rating (189)
+                   Base Value: 12 | Scaled Value: 12 | Rating: Exp | Target: Self (1)
+Description      : Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage (id=1301721) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326960)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -30000 | Scaled Value: -30000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Bloodrage (2687), Bloodrage (29131)
+                   Family Flags: 8
+Description      : Reduces the cooldown of your Bloodrage ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand (id=1301722) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326962)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Last Stand (12975)
+                   Family Flags: 51
+Description      : Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.
 
 Name             : Tactical Mastery (id=1310185) [Spell Family (4), Passive] 
 Class            : Warrior

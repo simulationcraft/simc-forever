@@ -701,7 +701,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
 Mechanic         : Sleep
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), 1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate (1300999 effects: #1, #2, #3)
 Family Flags     : 24, 79
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -1142,6 +1142,7 @@ Cooldown         : 600 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x00000090
+Affecting Spells : 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar (1301005 effect#1)
 Family Flags     : 64
 Attributes       : Is Ability (4), Do Not Sheath (18), No AutoCast (AI) (49), No School Immunities (90), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1403,7 +1404,7 @@ Duration         : 12 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
-Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1)
+Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1), 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (1301242 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Bounce Fails Spell (157), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3645,7 +3646,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -3669,7 +3670,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -3693,7 +3694,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -3717,7 +3718,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -3741,7 +3742,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -4238,7 +4239,7 @@ Tooltip          : Stunned.
 
 Name             : Thick Hide (id=16929) [Spell Family (7), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=2, col=8, max_rank=3, req_points=0]
-                 : Effect#1 [op=set, values=(100, 200, 300)]
+                 : Effect#1 [op=set, values=(67, 133, 200)]
                  : Effect#2 [op=set, values=(1, 2, 3)]
 Class            : Druid
 School           : Physical
@@ -4829,7 +4830,7 @@ Category Cooldown: 60 seconds
 Stacks           : 1 initial, 1 maximum
 Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2)
+Affecting Spells : Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (1300975 effect#1)
 Family Flags     : 20
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -4942,7 +4943,7 @@ GCD              : 1.5 seconds
 Cooldown         : 15 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000002
-Affecting Spells : Clearcasting (16870 effect#1), Gift of Nature (17104 effect#1), Gift of the Earthmother (414673 effect#1), Efflorescence (417149 effect#1), Genesis (1223081 effect#2), Swiftmend Cooldown Reduction (1306488 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Gift of Nature (17104 effect#1), Gift of the Earthmother (414673 effect#1), Efflorescence (417149 effect#1), Genesis (1223081 effect#2), 1.60.0 - Item - Tier 1 - Druid - Restoration 5P Bonus - Swiftmend (1301250 effect#1), Swiftmend Cooldown Reduction (1306488 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Unknown (493)
 Effects          :
@@ -4965,7 +4966,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
 Mechanic         : Sleep
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), 1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate (1300999 effects: #1, #2, #3)
 Family Flags     : 24, 79
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -4990,7 +4991,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
 Mechanic         : Sleep
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), 1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate (1300999 effects: #1, #2, #3)
 Family Flags     : 24, 79
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -5197,7 +5198,7 @@ Labels           : 21: Druid Spells
                  : 6316
 Category Cooldown: 1800 seconds
 Stance Mask      : 0x40000002
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1), 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (1301006 effects: #1, #2)
 Family Flags     : 24, 28
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), No Res Timer (100), Unknown (454), Unknown (493)
 Effects          :
@@ -5233,7 +5234,7 @@ Labels           : 21: Druid Spells
                  : 6316
 Category Cooldown: 1800 seconds
 Stance Mask      : 0x40000002
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1), 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (1301006 effects: #1, #2)
 Family Flags     : 24, 28
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), No Res Timer (100), Unknown (454), Unknown (493)
 Effects          :
@@ -5256,7 +5257,7 @@ Labels           : 21: Druid Spells
                  : 6316
 Category Cooldown: 1800 seconds
 Stance Mask      : 0x40000002
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1), 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (1301006 effects: #1, #2)
 Family Flags     : 24, 28
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), No Res Timer (100), Unknown (454), Unknown (493)
 Effects          :
@@ -5279,7 +5280,7 @@ Labels           : 21: Druid Spells
                  : 6316
 Category Cooldown: 1800 seconds
 Stance Mask      : 0x40000002
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1), 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (1301006 effects: #1, #2)
 Family Flags     : 24, 28
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), No Res Timer (100), Unknown (454), Unknown (493)
 Effects          :
@@ -5302,7 +5303,7 @@ Labels           : 21: Druid Spells
                  : 6316
 Category Cooldown: 1800 seconds
 Stance Mask      : 0x40000002
-Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1)
+Affecting Spells : Nature's Focus (17063 effect#1), Nature's Swiftness (17116 effect#1), Metamorphosis Rune (23724 effect#1), Unstable Power (29275 effect#1), Brittle Armor (29284 effect#1), Mercurial Shield (29286 effect#1), S03 - Item - T1 - Druid - Guardian 2P Bonus (456325 effect#1), S03 - Item - TAQ - Druid - Restoration 2P Bonus (1213159 effect#1), 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (1301006 effects: #1, #2)
 Family Flags     : 24, 28
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), No Res Timer (100), Unknown (454), Unknown (493)
 Effects          :
@@ -5442,6 +5443,7 @@ GCD              : 1.5 seconds
 Duration         : 15 seconds
 Cooldown         : 60 seconds
 Labels           : 21: Druid Spells
+Affecting Spells : 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin (1301249 effect#1)
 Family Flags     : 50
 Attributes       : Unknown (454), Unknown (493)
 Effects          :
@@ -5726,7 +5728,7 @@ Duration         : 12 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
-Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1)
+Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1), 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (1301242 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Bounce Fails Spell (157), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -5749,7 +5751,7 @@ Duration         : 12 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
-Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1)
+Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1), 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (1301242 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Bounce Fails Spell (157), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -5772,7 +5774,7 @@ Duration         : 12 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
-Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1)
+Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1), 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (1301242 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Bounce Fails Spell (157), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -5795,7 +5797,7 @@ Duration         : 12 seconds
 Labels           : 21: Druid Spells
 Proc Chance      : 101%
 Stance Mask      : 0x40000000
-Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1)
+Affecting Spells : Nature's Reach (16819 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), Vengeance (16909 effect#1), Genesis (1223081 effect#1), Nature's Splendor (1223083 effect#3), Increased Insect Swarm Duration (1291061 effect#1), 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (1301242 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Bounce Fails Spell (157), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -6690,8 +6692,7 @@ Effects          :
 #1 (id=1083926)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 #2 (id=1083927)  : Dummy (3)
-                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
+                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -7095,7 +7096,7 @@ Description      : Tiger's Fury now instantly grants you $s1 Energy.
 
 Name             : Natural Reaction (id=417051) [Spell Family (7), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=6, col=8, max_rank=5, req_points=0]
-                 : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
+                 : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
                  : Effect#2 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Druid
 School           : Physical
@@ -7776,6 +7777,7 @@ Duration         : 15 seconds
 Cooldown         : 60 seconds
 Labels           : 3096
                  : 3100
+Affecting Spells : 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin (1301249 effect#1)
 Family Flags     : 50
 Attributes       : Unknown (493)
 Effects          :
@@ -9670,8 +9672,7 @@ Effects          :
 #1 (id=1231459)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 #2 (id=1231460)  : Dummy (3)
-                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
+                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -9696,8 +9697,7 @@ Effects          :
 #1 (id=1231461)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 #2 (id=1231462)  : Dummy (3)
-                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
+                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10074,6 +10074,204 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000 | SP Coefficient: 1 | Target: Self (1)
 Description      : Each of your heal over time effects on the target reduces the remaining cooldown on Swiftmend by ${$m1/1000} sec when you cast it.
 
+Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 2P Bonus - Haste (id=1300934) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325810)  : Apply Aura (6) | Modify Ranged and Melee Auto Attack Speed% (342)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1353972)  : Apply Aura (6) | Modify Spell Haste (65)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Increases your attack speed and casting speed by $s1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 2P Bonus - Hit (id=1300940) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325816)  : Apply Aura (6) | Modify Hit% (54)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1349373)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Improves your chance to hit by ${$s1}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit (id=1300943) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325820)  : Apply Aura (6) | Attribute (29)
+                   Base Value: 10 | Scaled Value: 10 | Stat: Spi | Target: Self (1)
+Description      : Increases Spirit by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp (id=1300975) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325856)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -15000 | Scaled Value: -15000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Nature's Grasp (16689), Nature's Grasp (16810), Nature's Grasp (16811), Nature's Grasp (16812), Nature's Grasp (16813), Nature's Grasp (17329)
+                   Family Flags: 20
+Description      : Reduces the cooldown of your Nature's Grasp spell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate (id=1300999) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Stance Mask      : 0x00000001
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325886)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cast Time (10)
+                   Base Value: -1500 | Scaled Value: -1500 | Misc Value: 10 | Target: Self (1)
+                   Affected Spells: Hibernate (2637), Hibernate (18657), Hibernate (18658)
+                   Family Flags: 79
+#2 (id=1325887)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: 15000 | Scaled Value: 15000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Hibernate (2637), Hibernate (18657), Hibernate (18658)
+                   Family Flags: 79
+#3 (id=1325888)  : Apply Aura (6) | Modify Stance Mask (275)
+                   Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+                   Affected Spells: Hibernate (2637), Hibernate (18657), Hibernate (18658)
+                   Family Flags: 79
+Description      : Your Hibernate spell is now castable in Cat Form and its cast time is reduced by ${$m1/-1000}.1 sec while you are in Cat Form, but Hibernate gains a cooldown of ${$m2/1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar (id=1301005) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325896)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -300000 | Scaled Value: -300000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Challenging Roar (5209)
+                   Family Flags: 64
+Description      : Reduces the cooldown on your Challenging Roar ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth (id=1301006) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325898)  : Apply Aura (6) | Add Flat Modifier (107): Spell Range (5)
+                   Base Value: 15 | Scaled Value: 15 | Misc Value: 5 | Target: Self (1)
+                   Affected Spells: Rebirth (20484), Rebirth (20739), Rebirth (20742), Rebirth (20747), Rebirth (20748)
+                   Family Flags: 28
+#2 (id=1373417)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
+                   Base Value: -50 | Scaled Value: -50 | Misc Value: 14 | Target: Self (1)
+                   Affected Spells: Rebirth (20484), Rebirth (20739), Rebirth (20742), Rebirth (20747), Rebirth (20748)
+                   Family Flags: 28
+Description      : Increases the range of your Rebirth spell by $s1 yards and reduces its Mana cost by $s2%.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 4P Bonus - SP vs. Demons (id=1301073) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326017)  : Apply Aura (6) | Modify Damage done to Creature Type (59)
+                   Base Value: 21 | Scaled Value: 21 | Misc Value: 4 | Target: Self (1)
+Description      : Increases damage done by your spells and effects by up to $s1 when fighting Demons.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons (id=1301075) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326020)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+Description      : Increases Attack Power against Demons by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326021)  : Apply Aura (6) | Modify Rating (189)
+                   Base Value: 12 | Scaled Value: 12 | Rating: Exp | Target: Self (1)
+Description      : Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Restoration 4P Bonus - Healing/Damage (id=1301077) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326022)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 26 | Scaled Value: 26 | Misc Value: 126 | Target: Self (1)
+#2 (id=1326023)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 9 | Scaled Value: 9 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead (id=1301084) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326032)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+Description      : Increases Attack Power against Undead by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (id=1301242) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
+                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
+                   Family Flags: 21
+Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Stance Mask      : 0x00000001
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326284)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Shifting Power (1322605)
+                   Family Flags: 63
+Description      : Reduces the cooldown of your Shifting Power ability by ${$m1/-1000}.1 sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin (id=1301249) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326288)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -20000 | Scaled Value: -20000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Barkskin (22812), Barkskin (428713)
+                   Family Flags: 50
+Description      : Reduces the cooldown of your Barkskin ability by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Druid - Restoration 5P Bonus - Swiftmend (id=1301250) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Stance Mask      : 0x00000001
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326291)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Swiftmend (18562)
+                   Family Flags: 33
+Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.
+
 Name             : Lacerate Mangle Reset Chance (id=1306483) [Spell Family (7), Passive, Hidden] 
 School           : Physical
 Spell Type       : None
@@ -10122,7 +10320,7 @@ GCD              : 1 seconds
 Cooldown         : 8 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Natural Shapeshifter (16833 effect#1), Metamorphosis Rune (23724 effect#1), Clever Shapeshifter (1270470 effect#1), Shifting Power Cooldown Reduction (1291059 effect#1)
+Affecting Spells : Natural Shapeshifter (16833 effect#1), Metamorphosis Rune (23724 effect#1), Clever Shapeshifter (1270470 effect#1), Shifting Power Cooldown Reduction (1291059 effect#1), 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (1301247 effect#1)
 Family Flags     : 29, 63
 Attributes       : Is Ability (4), Include In Advanced Combat Log (72), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -10206,8 +10404,7 @@ Effects          :
 #1 (id=1367718)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 #2 (id=1367719)  : Dummy (3)
-                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
+                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10233,8 +10430,7 @@ Effects          :
 #1 (id=1367720)  : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 #2 (id=1367721)  : Dummy (3)
-                   Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
+                   Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 

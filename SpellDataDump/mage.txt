@@ -826,7 +826,7 @@ Category         : 88 (Type 0x0)
 Labels           : 17: Mage Spells
 Category Cooldown: 30 seconds
 Mechanic         : Interrupt
-Affecting Spells : Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Geometry (11247 effect#1), Improved Counterspell (24429 effect#1), Arcane Potency (24544 effects: #1, #2)
+Affecting Spells : Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Geometry (11247 effect#1), Improved Counterspell (24429 effect#1), Arcane Potency (24544 effects: #1, #2), 1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell (1301013 effect#1)
 Family Flags     : 14, 18
 Attributes       : Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -3549,6 +3549,7 @@ Category Cooldown: 180 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : Magic Hostile Spell
+Affecting Spells : 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost (1301488 effect#2)
 Family Flags     : 58
 Attributes       : Do Not Log (8), Do Not Sheath (18), Cooldown On Event (25), No Aura Icon (60), Unknown (493)
 Effects          :
@@ -3998,6 +3999,7 @@ Spell Level      : 1
 Duration         : 15 seconds
 Cooldown         : 180 seconds
 Labels           : 17: Mage Spells
+Affecting Spells : 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost (1301488 effect#1)
 Family Flags     : 51
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (493)
 Effects          :
@@ -5861,6 +5863,7 @@ Spell Type       : None
 Spell Level      : 1
 Proc Chance      : 100%
 Proc Flags       : Magic Hostile Spell
+Affecting Spells : 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost (1301488 effect#3)
 Family Flags     : 126
 Attributes       : Is Ability (4), Passive (6), Do Not Sheath (18), Include In Advanced Combat Log (72), Can Proc From Procs (122), Not In Spellbook (143), Unknown (493)
 Effects          :
@@ -5868,6 +5871,7 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #2 (id=1316948)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
+                   Modified By: 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost (1301488 effect#3)
 Description      : Gives your Chill effects a $s2% chance to grant you the Fingers of Frost effect, which treats your next $m1 $lspell:spells; cast as if the target were Frozen. Lasts $400669d.
 
 Name             : Fingers of Frost (id=400669) [Spell Family (3), Hidden] 
@@ -9913,6 +9917,60 @@ Effects          :
                    Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Spellfrost Bolt (412532), Arcane Surge (425124), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44, 47, 49, 70, 82, 92, 110, 115
 Tooltip          : Your next damage spell has its mana cost reduced by $/10;s1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Mage 2P Bonus - Hit (id=1300947) [Spell Family (3), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325824)  : Apply Aura (6) | Modify Hit% (54)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1349375)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Improves your chance to hit by ${$s1}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell (id=1301013) [Spell Family (3), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325910)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -5000 | Scaled Value: -5000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Counterspell (2139)
+                   Family Flags: 14
+Description      : Reduces the cooldown of your Counterspell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals (id=1301079) [Spell Family (3), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326025)  : Apply Aura (6) | Modify Damage done to Creature Type (59)
+                   Base Value: 21 | Scaled Value: 21 | Misc Value: 8 | Target: Self (1)
+Description      : Increases damage done by your spells and effects by up to $s1 when fighting Elementals.
+
+Name             : 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost (id=1301488) [Spell Family (3), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326612)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Arcane Power (12042)
+                   Family Flags: 51
+#2 (id=1326613)  : Apply Aura (6) | Add Flat Modifier (107): Spell Initial Stacks (4)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 4 | Target: Self (1)
+                   Affected Spells: Combustion (11129)
+                   Family Flags: 58
+#3 (id=1326614)  : Apply Aura (6) | Add Flat Modifier (107): Spell Effect 2 (12)
+                   Base Value: 5 | Scaled Value: 5 | Misc Value: 12 | Target: Self (1)
+                   Affected Spells: Fingers of Frost (400647)
+                   Family Flags: 126
+Description      : Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.
 
 Name             : Forbidden Magic (id=1302360) [Spell Family (3)] 
 School           : Arcane
