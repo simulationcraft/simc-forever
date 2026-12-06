@@ -18,9 +18,8 @@ set_bonus_t::set_bonus_t( player_t* player )
 {
   for ( size_t i = 0; i < set_bonus_spec_data.size(); i++ )
   {
-    unsigned index_count = actor->dbc->specialization_max_per_class() + actor->dbc->hero_trees_max_per_class();
-    set_bonus_spec_data[ i ].resize( index_count );
-    set_bonus_spec_count[ i ].resize( index_count );
+    set_bonus_spec_data[ i ].resize( actor->dbc->specialization_max_per_class() );
+    set_bonus_spec_count[ i ].resize( actor->dbc->specialization_max_per_class() );
     // For now only 2, and 4 set bonuses
     for ( size_t j = 0; j < set_bonus_spec_data[ i ].size(); j++ )
     {
@@ -54,7 +53,7 @@ set_bonus_t::set_bonus_t( player_t* player )
     // translate anything from the old set bonus options.
     //
     // All specs and trait sub trees share the same set bonus
-    if ( bonus.spec == -1 && bonus.trait_sub_tree == -1 )
+    if ( bonus.spec == -1 )
     {
       for ( size_t spec_idx = 0; spec_idx < set_bonus_spec_data[ bonus.enum_id ].size(); spec_idx++ )
       {
@@ -72,8 +71,9 @@ set_bonus_t::set_bonus_t( player_t* player )
     // bonus.trait_sub_tree == -1)
     else
     {
-      assert( bonus.spec > 0 || bonus.trait_sub_tree > 0 );
-      set_bonus_spec_data[ bonus.enum_id ][ composite_idx( bonus ) ][ threshold ].bonus = &bonus;
+      assert( bonus.spec > 0 );
+      specialization_e spec = static_cast<specialization_e>( bonus.spec );
+      set_bonus_spec_data[ bonus.enum_id ][ dbc::spec_idx( spec ) ][ threshold ].bonus = &bonus;
     }
   }
 }
@@ -83,46 +83,6 @@ int set_bonus_t::spec_idx( specialization_e spec ) const
   return dbc::spec_idx( spec, actor->dbc->ptr );
 }
 
-int set_bonus_t::hero_idx( hero_tree_e hero ) const
-{
-  return dbc::hero_idx( hero, actor->dbc->ptr );
-}
-
-int set_bonus_t::composite_idx( specialization_e spec, hero_tree_e hero ) const
-{
-  return dbc::composite_idx( spec, hero, actor->dbc->ptr );
-}
-
-int set_bonus_t::composite_idx( const item_set_bonus_t& bonus ) const
-{
-  // only one spec or hero may be selected, or this does very dangerous things!
-  // a proposed rewrite of this subsystem to use the standard data-wrapper-and-cache-on-actor
-  // approach solves this :)
-
-  if ( ( bonus.spec != -1 ) != ( bonus.trait_sub_tree != -1 ) )
-  {
-    // sets with either tst xor spec based selection
-    int index = 0;
-
-    if ( bonus.spec == -1 )
-      index += actor->dbc->specialization_max_per_class();
-    else
-      index += spec_idx( static_cast<specialization_e>( bonus.spec ) );
-
-    if ( bonus.trait_sub_tree == -1 )
-      index += 0;
-    else
-      index += hero_idx( static_cast<hero_tree_e>( bonus.trait_sub_tree ) );
-
-    return index;
-  }
-  else
-  {
-    // sets without tst or spec based selection
-    // every spec/tst index should contain identical data but just to be safe
-    return spec_idx( actor->_spec );
-  }
-}
 
 // Initialize set bonus counts based on the items of the actor
 void set_bonus_t::initialize_items()
@@ -147,17 +107,15 @@ void set_bonus_t::initialize_items()
 
       bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
       bool has_spec = bonus.spec == static_cast<int>( actor->_spec );
-      bool has_trait_sub_tree =
-        bonus.trait_sub_tree == -1 ? false : actor->player_sub_trees.count( as<unsigned>( bonus.trait_sub_tree ) );
 
-      bool has_no_constraint = bonus.spec == -1 && bonus.trait_sub_tree == -1;
+      bool has_no_constraint = bonus.spec == -1;
 
       if ( range::find( item_ids, item.parsed.data.id ) != item_ids.end() )
         continue;
 
-      if ( has_class && ( has_spec || has_trait_sub_tree || has_no_constraint ) )
+      if ( has_class && ( has_spec || has_no_constraint ) )
       {
-        set_bonus_spec_count[ bonus.enum_id ][ composite_idx( bonus ) ]++;
+        set_bonus_spec_count[ bonus.enum_id ][ spec_idx( actor->_spec ) ]++;
         item_ids.push_back( item.parsed.data.id );
         break;
       }
@@ -204,27 +162,11 @@ const spell_data_t* set_bonus_t::set( specialization_e spec, set_bonus_type_e ti
 
 #ifndef NDEBUG
   assert( set_bonus_spec_data.size() > static_cast<unsigned>( tier ) );
-  assert( set_bonus_spec_data[ tier ].size() > as<unsigned>( composite_idx( spec, hero_tree_e::HERO_NONE ) ) );
+  assert( set_bonus_spec_data[ tier ].size() > as<unsigned>( spec_idx( spec ) ) );
   assert( set_bonus_spec_data[ tier ][ spec_idx( spec ) ].size() > static_cast<unsigned>( bonus ) );
 #endif
 
   return set_bonus_spec_data[ tier ][ spec_idx( spec ) ][ bonus ].spell;
-}
-
-const spell_data_t* set_bonus_t::set( hero_tree_e hero, set_bonus_type_e tier, set_bonus_e bonus ) const
-{
-  if ( hero_idx( hero ) < 0 )
-    return spell_data_t::nil();
-
-#ifndef NDEBUG
-  assert( set_bonus_spec_data.size() > static_cast<unsigned>( tier ) );
-  assert( set_bonus_spec_data[ tier ].size() >
-          as<unsigned>( actor->dbc->specialization_max_per_class() + hero_idx( hero ) ) );
-  assert( set_bonus_spec_data[ tier ][ actor->dbc->specialization_max_per_class() + hero_idx( hero ) ].size() >
-          static_cast<unsigned>( bonus ) );
-#endif
-
-  return set_bonus_spec_data[ tier ][ actor->dbc->specialization_max_per_class() + hero_idx( hero ) ][ bonus ].spell;
 }
 
 void set_bonus_t::initialize()
@@ -266,10 +208,7 @@ void set_bonus_t::initialize()
           is_in_range = set_bonus_spec_count[ idx ][ spec_idx ] > data.bonus->bonus && data.overridden == -1;
 
         bool is_allowed_spec = data.bonus->has_spec( actor->_spec );
-        bool is_allowed_trait_sub_tree = data.bonus->trait_sub_tree != -1
-                                           ? actor->player_sub_trees.count( as<unsigned>( data.bonus->trait_sub_tree ) )
-                                           : false;
-        bool is_equippable = is_allowed_spec || is_allowed_trait_sub_tree;
+        bool is_equippable = is_allowed_spec;
 
         bool enable_2_set = util::str_compare_ci( actor->sim->enable_2_set, data.bonus->tier );
         bool disable_2_set = util::str_compare_ci( actor->sim->disable_2_set, data.bonus->tier );
@@ -315,11 +254,10 @@ void set_bonus_t::parse_set_bonus_string()
     set_bonus_e bonus = B_NONE;
     bool enabled = false;
     specialization_e spec = SPEC_NONE;
-    hero_tree_e hero = HERO_NONE;
 
-    if ( parse_set_bonus_option_verbose( value, tier, bonus, enabled, spec, hero ) )
+    if ( parse_set_bonus_option_verbose( value, tier, bonus, enabled, spec ) )
     {
-      set_bonus_spec_data[ tier ][ dbc::composite_idx( spec, hero, actor->dbc->ptr ) ][ bonus ].overridden = enabled;
+      set_bonus_spec_data[ tier ][ dbc::spec_idx( spec, actor->dbc->ptr ) ][ bonus ].overridden = enabled;
       continue;
     }
 
@@ -338,18 +276,13 @@ void set_bonus_t::parse_set_bonus_string()
       return;
     }
 
-    if ( !parse_set_bonus_option( set_bonus_split[ 0 ], tier, bonus, hero ) )
+    if ( !parse_set_bonus_option( set_bonus_split[ 0 ], tier, bonus ) )
     {
       do_error( value );
       return;
     }
 
-    int _idx = 0;
-
-    if ( hero != HERO_NONE )
-      _idx = dbc::composite_idx( spec, hero, actor->dbc->ptr );
-    else
-      _idx = dbc::spec_idx( actor->specialization(), actor->dbc->ptr );
+    int _idx = dbc::spec_idx( actor->specialization(), actor->dbc->ptr );
 
     set_bonus_spec_data[ tier ][ _idx ][ bonus ].overridden = opt_val;
   }
@@ -358,7 +291,7 @@ void set_bonus_t::parse_set_bonus_string()
 void set_bonus_t::enable_all_sets()
 {
   auto set_bonuses = item_set_bonus_t::data( actor->dbc->ptr );
-  auto hero_tree_ids = trait_data_t::get_valid_hero_tree_ids( actor->_spec, actor->dbc->ptr );
+  auto spec = actor->specialization();
 
   // assume class & spec matching bonuses are tier or hero tree is available to spec
   for ( const auto& bonus : set_bonuses )
@@ -368,14 +301,12 @@ void set_bonus_t::enable_all_sets()
 
     bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
     bool has_spec  = bonus.spec == -1 || bonus.spec == static_cast<int>( actor->_spec );
-    bool has_trait_sub_tree =
-      bonus.trait_sub_tree == -1 || range::contains( hero_tree_ids, as<unsigned>( bonus.trait_sub_tree ) );
 
-    if ( has_class && has_spec && has_trait_sub_tree )
+    if ( has_class && has_spec )
     {
       auto threshold = bonus.bonus == 0 ? 0 : bonus.bonus - 1;
 
-      set_bonus_spec_data[ bonus.enum_id ][ composite_idx( bonus ) ][ threshold ].overridden = 1;
+      set_bonus_spec_data[ bonus.enum_id ][ spec_idx( spec ) ][ threshold ].overridden = 1;
     }
   }
 }
@@ -392,32 +323,12 @@ void set_bonus_t::enable_set_bonus( specialization_e spec, set_bonus_type_e tier
   entry.quiet = quiet;
 }
 
-void set_bonus_t::enable_set_bonus( hero_tree_e hero, set_bonus_type_e tier, set_bonus_e bonus, bool quiet )
-{
-  if ( hero_idx( hero ) < 0 )
-    return;
-
-  auto& entry = set_bonus_spec_data[ tier ][ actor->dbc->specialization_max_per_class() + hero_idx( hero ) ][ bonus ];
-
-  entry.enabled = true;
-  entry.spell = actor->find_spell( entry.bonus->spell_id );
-  entry.quiet = quiet;
-}
-
 bool set_bonus_t::has_set_bonus( specialization_e spec, set_bonus_type_e tier, set_bonus_e bonus ) const
 {
   if ( spec_idx( spec ) < 0 )
     return false;
 
   return set_bonus_spec_data[ tier ][ spec_idx( spec ) ][ bonus ].enabled;
-}
-
-bool set_bonus_t::has_set_bonus( hero_tree_e hero, set_bonus_type_e tier, set_bonus_e bonus ) const
-{
-  if ( hero_idx( hero ) < 0 )
-    return false;
-
-  return set_bonus_spec_data[ tier ][ actor->dbc->specialization_max_per_class() + hero_idx( hero ) ][ bonus ].enabled;
 }
 
 std::string set_bonus_t::to_string() const
@@ -473,16 +384,7 @@ std::string set_bonus_t::to_profile_string( const std::string& newline ) const
         if ( data.overridden == -1 && set_bonus_spec_count[ idx ][ spec_role_idx ] < data.bonus->bonus )
           continue;
 
-        if ( data.bonus->trait_sub_tree == -1 )
-          s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
-        else
-        {
-          std::string ht =
-            util::tokenize_fn( trait_data_t::get_hero_tree_name( data.bonus->trait_sub_tree, actor->dbc->ptr ) );
-
-          s += fmt::format( "# set_bonus=name={},pc={},hero_tree={},enable=1{}", data.bonus->set_opt_name,
-                            data.bonus->bonus, ht, newline );
-        }
+        s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
       }
     }
   }
@@ -498,9 +400,8 @@ std::unique_ptr<expr_t> set_bonus_t::create_expression( const player_t*, util::s
 
   set_bonus_type_e tier = SET_BONUS_NONE;
   set_bonus_e bonus = B_NONE;
-  hero_tree_e hero = HERO_NONE;
 
-  if ( !parse_set_bonus_option( type, tier, bonus, hero ) )
+  if ( !parse_set_bonus_option( type, tier, bonus ) )
   {
     throw std::invalid_argument( fmt::format( "Cannot parse set bonus '{}'.", type ) );
   }
@@ -511,8 +412,7 @@ std::unique_ptr<expr_t> set_bonus_t::create_expression( const player_t*, util::s
   {
     for ( const auto& bonus_type : set_bonus_spec_data[ tier ] )
     {
-      if ( bonus_type[ bonus ].spell->id() > 0 &&
-           ( hero == HERO_NONE || bonus_type[ bonus ].bonus->trait_sub_tree == static_cast<int>( hero ) ) )
+      if ( bonus_type[ bonus ].spell->id() > 0 )
       {
         state = true;
         break;
@@ -523,12 +423,10 @@ std::unique_ptr<expr_t> set_bonus_t::create_expression( const player_t*, util::s
   return expr_t::create_constant( type, static_cast<double>( state ) );
 }
 
-bool set_bonus_t::parse_set_bonus_option( util::string_view opt_str, set_bonus_type_e& tier, set_bonus_e& bonus,
-                                          hero_tree_e& hero )
+bool set_bonus_t::parse_set_bonus_option( util::string_view opt_str, set_bonus_type_e& tier, set_bonus_e& bonus )
 {
   tier = SET_BONUS_NONE;
   bonus = B_NONE;
-  hero = HERO_NONE;
 
   auto split = util::string_split<util::string_view>( opt_str, "_" );
   if ( split.size() < 2 )
@@ -577,36 +475,7 @@ bool set_bonus_t::parse_set_bonus_option( util::string_view opt_str, set_bonus_t
     if ( bonus_.class_id != -1 && bonus_.class_id != util::class_id( actor->type ) )
       continue;
 
-    // process hero sets
-    if ( bonus_.trait_sub_tree != -1 && util::str_compare_ci( set_name_short, bonus_.tier ) )
-    {
-      // we at least have the correct tier name, so it is a valid set_bonus expresssion
-      tier = static_cast<set_bonus_type_e>( bonus_.enum_id );
-
-      // check standard syntax `<tier>_#pc` against player's hero tree
-      if ( split.size() == 2 && actor->player_sub_trees.count( bonus_.trait_sub_tree ) )
-      {
-        hero = static_cast<hero_tree_e>( bonus_.trait_sub_tree );
-        return true;
-      }
-      // check hero set syntax `<tier>_<tokenized hero tree>_#pc`
-      else if ( split.size() >= 3 &&
-                trait_data_t::is_hero_tree_valid( static_cast<hero_tree_e>( bonus_.trait_sub_tree ), actor->_spec,
-                                                  actor->dbc->ptr ) )
-      {
-        auto hero_name =
-          opt_str.substr( set_name_short.size() + 1, opt_str.size() - split.back().size() - set_name_short.size() - 2 );
-        int hero_tree_id = trait_data_t::get_hero_tree_id( hero_name, actor->dbc->ptr );
-
-        if ( bonus_.trait_sub_tree == hero_tree_id )
-        {
-          hero = static_cast<hero_tree_e>( hero_tree_id );
-          return true;
-        }
-      }
-    }
-    // process normal sets
-    else if ( util::str_compare_ci( set_name_long, bonus_.set_opt_name ) ||
+    if ( util::str_compare_ci( set_name_long, bonus_.set_opt_name ) ||
               util::str_compare_ci( set_name_long, bonus_.tier ) )
     {
       tier = static_cast<set_bonus_type_e>( bonus_.enum_id );
@@ -614,28 +483,17 @@ bool set_bonus_t::parse_set_bonus_option( util::string_view opt_str, set_bonus_t
     }
   }
 
-  // Exception for if you have a valid tier, the tier requires hero talents, but you have no hero trees at all. This
-  // will handle set_bonus.<Tier>_#pc apl expressions when the actor has no hero tree.
-  if ( split.size() == 2 && tier != SET_BONUS_NONE && bonus != B_NONE && hero == HERO_NONE &&
-       actor->player_sub_trees.empty() )
-  {
-    // return true as it is a valid set, but unset tier
-    tier = SET_BONUS_NONE;
-    return true;
-  }
-
   tier = SET_BONUS_NONE;
   return false;
 }
 
 bool set_bonus_t::parse_set_bonus_option_verbose( util::string_view opt_str, set_bonus_type_e& tier, set_bonus_e& bonus,
-                                                  bool& enabled, specialization_e& spec, hero_tree_e& hero )
+                                                  bool& enabled, specialization_e& spec )
 {
   tier = SET_BONUS_NONE;
   bonus     = B_NONE;
   enabled   = false;
   spec      = SPEC_NONE;
-  hero      = HERO_NONE;
 
   auto params = util::string_split<util::string_view>( opt_str, "," );
 
@@ -661,23 +519,6 @@ bool set_bonus_t::parse_set_bonus_option_verbose( util::string_view opt_str, set
       spec = util::parse_specialization_type( value_pair[ 1 ] );
       if ( spec == SPEC_NONE )
         return false;
-      continue;
-    }
-    if ( util::str_compare_ci( value_pair[ 0 ], "hero_tree" ) )
-    {
-      hero = static_cast<hero_tree_e>( trait_data_t::get_hero_tree_id( value_pair[ 1 ], actor->dbc->ptr ) );
-      bool is_valid = false;
-
-      if ( hero != HERO_NONE )
-        is_valid = trait_data_t::is_hero_tree_valid( hero, actor->_spec, actor->dbc->ptr );
-
-      if ( !is_valid && hero != HERO_NONE )
-        actor->sim->error( "Invalid hero tree set bonus '{}' for '{}'.", value_pair[ 1 ],
-                           util::specialization_string( actor->_spec ) );
-
-      if ( hero == HERO_NONE || !is_valid )
-        return false;
-
       continue;
     }
     if ( util::str_compare_ci( value_pair[ 0 ], "0" ) || util::str_compare_ci( value_pair[ 0 ], "1" ) )
@@ -714,21 +555,7 @@ std::string set_bonus_t::generate_set_bonus_options() const
   {
     std::string opt;
 
-    if ( bonus.trait_sub_tree == -1 )
-    {
-      opt = fmt::format( "{}_{}pc", bonus.set_opt_name, bonus.bonus );
-    }
-    else if ( trait_data_t::is_hero_tree_valid( static_cast<hero_tree_e>( bonus.trait_sub_tree ), actor->_spec,
-                                                actor->dbc->ptr ) )
-    {
-      opt = util::tokenize_fn( fmt::format( "{}_{}_{}pc", bonus.tier,
-                                            trait_data_t::get_hero_tree_name( bonus.trait_sub_tree, actor->dbc->ptr ),
-                                            bonus.bonus ) );
-    }
-    else
-    {
-      continue;
-    }
+    opt = fmt::format( "{}_{}pc", bonus.set_opt_name, bonus.bonus );
 
     if ( std::find( opts.begin(), opts.end(), opt ) == opts.end() )
     {

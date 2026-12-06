@@ -23,13 +23,11 @@ struct item_set_bonus_t
   unsigned    bonus;
   int         class_id;
   int         spec; // -1 "all"
-  int         trait_sub_tree;
   unsigned    spell_id;
   unsigned    item_ids[SET_BONUS_ITEM_ID_MAX];
 
   bool has_spec( int spec_id ) const;
   bool has_spec( specialization_e ) const;
-  bool has_trait_sub_tree( int trait_sub_tree_id ) const;
   bool has_item( unsigned item_id ) const;
 
   static util::span<const item_set_bonus_t> data( bool ptr );

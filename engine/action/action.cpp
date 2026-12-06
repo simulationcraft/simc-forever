@@ -738,8 +738,6 @@ void action_t::parse_spell_data( const spell_data_t& spell_data )
       if ( !aura_spell->ok() || !aura_spell->flags( SX_PASSIVE ) )
         aura_spell = player->find_talent_spell( talent_tree::SPECIALIZATION, pd.aura_id() );
       if ( !aura_spell->ok() || !aura_spell->flags( SX_PASSIVE ) )
-        aura_spell = player->find_talent_spell( talent_tree::HERO, pd.aura_id() );
-      if ( !aura_spell->ok() || !aura_spell->flags( SX_PASSIVE ) )
         continue;
     }
 

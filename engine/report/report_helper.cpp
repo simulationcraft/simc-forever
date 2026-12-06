@@ -757,8 +757,6 @@ const spell_data_t* report_helper::find_talent_spell( std::string_view name, con
   auto _trait = trait_data_t::find( talent_tree::CLASS, name, class_id, spec, p.is_ptr(), true );
   if ( _trait == &trait_data_t::nil() )
     _trait = trait_data_t::find( talent_tree::SPECIALIZATION, name, class_id, spec, p.is_ptr(), true );
-  if ( _trait == &trait_data_t::nil() )
-    _trait = trait_data_t::find( talent_tree::HERO, name, class_id, spec, p.is_ptr(), true );
 
   if ( _trait->id_spell )
     return p.find_spell( _trait->id_spell );

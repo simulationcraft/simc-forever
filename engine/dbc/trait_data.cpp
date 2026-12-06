@@ -60,7 +60,7 @@ const trait_data_t* trait_data_t::find( unsigned trait_node_entry_id, bool ptr )
 }
 
 const trait_data_t* trait_data_t::find( talent_tree tree, std::string_view name, unsigned class_id,
-                                        specialization_e spec, bool ptr, bool tokenize, unsigned index, unsigned sub_tree_id )
+                                        specialization_e spec, bool ptr, bool tokenize, unsigned index )
 {
   std::vector<const trait_data_t*> _traits;
 
@@ -68,16 +68,10 @@ const trait_data_t* trait_data_t::find( talent_tree tree, std::string_view name,
 
   for ( const auto& entry : _data )
   {
-    if ( sub_tree_id != 0 && entry.id_sub_tree != 0 && entry.id_sub_tree != sub_tree_id )
-    {
-      continue;
-    }
 
     if ( util::str_compare_ci( name, tokenize ? util::tokenize_fn( entry.name ) : entry.name ) )
     {
-      // hero talents seem to ignore id_spec requirement
-      if ( tree == talent_tree::HERO || entry.id_spec[ 0 ] == 0 ||
-           range::contains( entry.id_spec, static_cast<unsigned>( spec ) ) )
+      if ( entry.id_spec[ 0 ] == 0 || range::contains( entry.id_spec, static_cast<unsigned>( spec ) ) )
       {
         _traits.push_back( &entry );
       }
@@ -207,87 +201,9 @@ const trait_data_t* trait_data_t::find_by_trait_definition( unsigned trait_defin
   return &( nil() );
 }
 
-const std::string_view trait_data_t::get_hero_tree_name( unsigned id_sub_tree, bool ptr )
-{
-  auto _data = SC_DBC_GET_DATA( __trait_sub_tree_data, __ptr_trait_sub_tree_data, ptr );
-  auto _it = range::find_if( _data, [ id_sub_tree ]( const std::tuple<unsigned, std::string, unsigned>& entry ){
-    return id_sub_tree == std::get<0>( entry );
-  });
-
-  if ( _it != _data.end() )
-  {
-    return std::get<1>(*_it);
-  }
-
-  return {};
-}
-
-unsigned trait_data_t::get_hero_tree_id( std::string_view name, bool ptr )
-{
-  auto _data = SC_DBC_GET_DATA( __trait_sub_tree_data, __ptr_trait_sub_tree_data, ptr );
-  auto _it = range::find_if( _data, [ name ]( const std::tuple<unsigned, std::string, unsigned>& entry ) {
-    return util::str_compare_ci( name, util::tokenize_fn( std::get<1>( entry ) ) );
-  } );
-
-  if ( _it != _data.end() )
-  {
-    return std::get<0>(*_it);
-  }
-
-  return 0;
-}
-
-bool trait_data_t::is_hero_trait_available( const trait_data_t* trait, player_e type, specialization_e spec, bool ptr )
-{
-  if ( static_cast<talent_tree>( trait->tree_index ) != talent_tree::HERO || !trait->id_sub_tree )
-  {
-    return false;
-  }
-
-  // as hero traits can be missing proper id_spec, check the id_spec of the sub tree's selection talent
-  for ( const auto& entry : data( util::class_id( type ), talent_tree::SELECTION, ptr ) )
-  {
-    if ( entry.id_sub_tree == trait->id_sub_tree && range::contains( entry.id_spec, static_cast<unsigned>( spec ) ) )
-    {
-      return true;
-    }
-  }
-
-  return false;
-}
-
 bool trait_data_t::is_granted( const trait_data_t* trait, specialization_e spec )
 {
   return trait->id_spec_starter[ 0 ] && range::contains( trait->id_spec_starter, spec );
-}
-
-std::vector<unsigned> trait_data_t::get_valid_hero_tree_ids( specialization_e spec, bool ptr )
-{
-  auto class_id = util::class_id( dbc::get_class_from_spec( spec ) );
-  auto _data = data( class_id, talent_tree::SELECTION, ptr );
-
-  std::vector<unsigned> id_list;
-
-  for ( const auto& entry : _data )
-  {
-    for ( const auto& spec_entry : entry.id_spec )
-    {
-      if ( spec_entry == static_cast<unsigned>( spec ) )
-      {
-        id_list.push_back( entry.id_sub_tree );
-      }
-    }
-  }
-
-  auto it = range::unique( id_list );
-  id_list.erase( it, id_list.end() );
-
-  return id_list;
-}
-
-bool trait_data_t::is_hero_tree_valid( hero_tree_e hero, specialization_e spec, bool ptr )
-{
-  return range::contains( get_valid_hero_tree_ids( spec, ptr ), static_cast<unsigned>( hero ) );
 }
 
 util::span<const trait_definition_effect_entry_t> trait_definition_effect_entry_t::data( bool ptr )

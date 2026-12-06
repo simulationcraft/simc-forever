@@ -137,7 +137,7 @@ struct player_t : public actor_t
   std::string talents_str, id_str, target_str;
   std::string region_str, server_str, origin_str;
   std::string race_str, professions_str, position_str;
-  std::string class_talents_str, spec_talents_str, hero_talents_str;
+  std::string class_talents_str, spec_talents_str;
   std::string omnium_talents_str;
   // Specify in-game time of day to determine Night Elf racial
   enum timeofday_e { NIGHT_TIME, DAY_TIME, } timeofday;
@@ -697,7 +697,6 @@ public:
   specialization_e specialization() const
   { return _spec; }
   const char* primary_tree_name() const;
-  bool has_hero_tree( hero_tree_e ) const;
   timespan_t total_reaction_time();
   double avg_item_level() const;
   double get_attribute( attribute_e a ) const;
@@ -731,10 +730,8 @@ public:
   const spell_data_t* find_rank_spell( util::string_view name, util::string_view rank,
                                        specialization_e s = SPEC_NONE ) const;
   const spell_data_t* find_pet_spell( util::string_view name ) const;
-  player_talent_t find_talent_spell( hero_tree_e tree, std::string_view name, bool name_tokenized = false,
-                                     unsigned index = 0 ) const;
   player_talent_t find_talent_spell( talent_tree tree, std::string_view name, specialization_e s = SPEC_NONE,
-                                     bool name_tokenized = false, unsigned index = 0, hero_tree_e hero_tree = HERO_NONE ) const;
+                                     bool name_tokenized = false, unsigned index = 0 ) const;
   player_talent_t find_talent_spell( talent_tree tree, std::string_view name, unsigned index ) const;
   player_talent_t find_talent_spell( talent_tree tree, unsigned spell_id, specialization_e s = SPEC_NONE  ) const;
   player_talent_t find_talent_spell( unsigned talent_entry_id ) const;

@@ -2496,19 +2496,8 @@ static std::string trait_data_to_str( const dbc_t& dbc, const spell_data_t* spel
       }
     }
 
-    if ( tree == talent_tree::HERO )
-    {
-      strings.emplace_back( fmt::format( "{} ({}) [{}]",
-                                         trait_data_t::get_hero_tree_name( trait->id_sub_tree, dbc.ptr ),
-                                         !spec_strs.empty() ? util::string_join( spec_strs, ", " ) : "Generic",
-                                         util::string_join( nibbles, ", " ) ) );
-    }
-    else
-    {
-      strings.emplace_back( fmt::format( "{} [{}]",
-                                         !spec_strs.empty() ? util::string_join( spec_strs, ", " ) : "Generic",
-                                         util::string_join( nibbles, ", " ) ) );
-    }
+    strings.emplace_back( fmt::format( "{} [{}]", !spec_strs.empty() ? util::string_join( spec_strs, ", " ) : "Generic",
+                                       util::string_join( nibbles, ", " ) ) );
 
     const auto trait_effects = trait_definition_effect_entry_t::find( trait->id_trait_definition, dbc.ptr );
 
@@ -3225,7 +3214,6 @@ std::string spell_info::talent_to_str( const dbc_t& /* dbc */, const trait_data_
   {
     s << "Overriden by : " << talent->id_override_spell << std::endl;
   }
-  s << "Subtree      : " << talent->id_sub_tree << std::endl;
   s << "Sel. Index   : " << talent->selection_index << std::endl;
   s << std::endl;
 

@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71309
-static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -2838,7 +2838,7 @@ static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
   {   16073, "Fill with moonwell water to prepare the bowl to cleanse food placed in it.", 0, 0 },
   {   16086, "Increases the damage done by your Fire Nova spell by $m1% and reduces its cooldown by ${$m2/-1000} sec, and increases the duration of your Magma Totem by ${$m3/1000} sec.", 0, 0 },
   {   16089, "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by $m1%.", 0, 0 },
-  {   16120, "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.", 0, 0 },
+  {   16120, "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.", 0, 0 },
   {   16138, "Increase sharp weapon damage by 8 for 30 minutes.", 0, 0 },
   {   16164, "Gives you a $s1% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by $16246s1%.", 0, 0 },
   {   16166, "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by ${$m1/-1000}.1 sec, and removing the cooldown from your Chain Lightning spell. Lasts $d.", "Lightning Bolt cast time reduced by ${$m1/-1000}.1 sec and Chain Lightning has no cooldown.", 0 },
@@ -5419,8 +5419,8 @@ static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
   {  408484, "Hurls a lightning bolt at the enemy, dealing $s1 Nature damage and then jumping to additional nearby enemies.  Each jump reduces the damage by 30%.  Affects $x1 total targets.", 0, "Rank 4" },
   {  408490, "You hurl molten lava at the target, dealing $s1 Fire damage. If your Flame Shock is on the target, Lava Burst deals $s2% increased damage.", 0, "Rank 1" },
   {  408496, "Increases your chance to hit with both spells and melee attacks by $s1% while dual wielding, your Stormstrike ability now hits with both weapons while dual wielding, and increases the damage done by your offhand weapon by $s3%.", 0, 0 },
-  {  408498, "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.", 0, 0 },
-  {  408505, "Reduces the cast time and Mana cost of your next Lightning Bolt spell.", "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.", 0 },
+  {  408498, "Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.", 0, 0 },
+  {  408505, "Reduces the cast time and Mana cost of your next Lightning Bolt spell.", "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.", 0 },
   {  408507, "You charge your off-hand weapon with lava, instantly dealing $s1% off-hand Weapon damage. Damage is increased by $s2% if your off-hand weapon is enchanted with Flametongue.", 0, 0 },
   {  408510, "The caster is surrounded by $n globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, $408511s1% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts $d.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.", "Attacks and spells used against you and your critical spells restore ${$408511m1/$s2}% of your maximum mana. $s2 charges.", 0 },
   {  408511, "Gaining mana when hit while Water Shield is active.", 0, 0 },
@@ -8612,7 +8612,7 @@ static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
   { 1316994, "Deals Holy damage every $t2 sec.", 0, "Rank 4" },
   { 1316995, "Launches a volley of holy light at the target, causing $1316993s1 Holy damage to an enemy, or $1316991s1 healing to an ally, instantly and every $402261t2 sec for $402261d.", 0, "Rank 4" },
   { 1317006, "When you cast a healing spell, gain Mana equal to $m1% of the base cost of the spell if your previous heal was a different spell.", 0, 0 },
-  { 1317257, "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.", "Movement speed increased by $w3%.", 0 },
+  { 1317257, "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n", "Movement speed increased by $w3%.", 0 },
   { 1317268, "Inflicts $s1 Holy damage to targets in a $a1 yds radius. May occasionally backfire and imbue targets with the power of the Light.", 0, 0 },
   { 1317269, "Bless the grenade with the Light.", 0, 0 },
   { 1317279, "Transmutes a bar of Heavy Thorium and a Fel Crystal into a Legionite Bar.", 0, 0 },
@@ -8816,7 +8816,8 @@ static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
   { 1329282, "Increases the rogue's movement speed by $s1% for $d.  Does not break stealth.", "Movement speed increased by $w1%.", 0 },
   { 1329283, "Instantly strike with your off-hand weapon, dealing $s1% weapon damage$?s1329328[, increasing your Poison damage dealt by $1310703s1% and your chance to apply Poisons by $1310703s3% for $1310703d, ][ ]and generating $s2 Energy.$?s1329286[ $1329286s1% chance to award $1329285s1 Combo Points.][] Shank cannot Miss.", 0, "Rank 1" },
   { 1329284, "Increases the Energy generated by your Shank ability by $s1 and reduces its cooldown by ${$s2/-1000}.1 sec.", 0, 0 },
-  { 1329286, "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.", 0, 0 },
+  { 1329285, 0, "Energy cost of next Finishing Move reduced by $w3.", 0 },
+  { 1329286, "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.", 0, 0 },
   { 1329326, "Next Ambush or Garrote does not require Stealth.", "Next Ambush or Garrote does not require Stealth.", 0 },
   { 1329328, "Causes your Shank ability to increase your Poison damage by $1310703s1% and your chance to apply Poisons by $1310703s3% for $1310703d.", 0, 0 },
   { 1329549, "Instantly strike with your off-hand weapon, dealing $s1% weapon damage$?s1329328[, increasing your Poison damage dealt by $1310703s1% and your chance to apply Poisons by $1310703s3% for $1310703d, ][ ]and generating $s2 Energy.$?s1329286[ $1329286s1% chance to award $1329285s1 Combo Points.][] Shank cannot Miss.", 0, "Rank 2" },
@@ -8829,7 +8830,13 @@ static constexpr std::array<spelltext_data_t, 8826> __spelltext_data { {
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71309
-static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 6> __spelltext_hotfix_data { {
+  {   16120,  0, "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.", "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%." },
+  {  408498,  0, "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.", "Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d." },
+  {  408505,  1, "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.", "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%." },
+  { 1317257,  0, "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.", "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n" },
+  { 1329285,  1, nullptr, "Energy cost of next Finishing Move reduced by $w3." },
+  { 1329286,  0, "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.", "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy." },
 } };
 
 // Spell description variables, wow build 1.60.1.71309
@@ -8971,13 +8978,17 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1240827, "$twinD=$?s1225132[${$1225132m1/100+1)}][${1}]\r\n$spiritualH=$?s14898[${$14898m1/100+1)}][${1}]\r\n$mult=${$<twinD>*$<spiritualH>}" },
   { 1293695, "$shadowMult=$?a23761[${$23785m1/100+1}][${1}]\r\n$fireMult=$?a23759[${$23785m1/100+1}][${1}]\r\n$petMult=$?a18769[${$18769m1/100+1}][${1}]\r\n$mult=${$<fireMult>*$<petMult>*$<shadowMult>}\r\n$sps=${$SPS}\r\n$spfi=${$SPFI}\r\n$which=${$cond($gt($<spfi>,$<sps>), $<spfi>,$<sps>)}\r\n$minDam=${((($pl-26)*1.5)+14+(0.078*$<which>))*$<mult>}\r\n$maxDam=${((($pl-26)*1.5)+17+(0.078*$<which>))*$<mult>}" },
   { 1293696, "$shadowMult=$?a23761[${1.1}][${1}]\r\n$fireMult=$?a23759[${1.1}][${1}]\r\n$petMult=$?a18769[${1.1}][${1}]\r\n$mult=${$<fireMult>*$<petMult>*$<shadowMult>}\r\n$sps=${$SPS}\r\n$spfi=${$SPFI}\r\n$which=${$cond($gt($<spfi>,$<sps>), $<spfi>,$<sps>)}\r\n$minDam=${((($pl-26)*1.5)+14+(0.078*$<which>))}\r\n$maxDam=${((($pl-26)*1.5)+17+(0.078*$<which>))}" },
-  { 1316709, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]" },
-  { 1325756, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]" },
-  { 1325757, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]" },
-  { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]" },
+  { 1316709, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325756, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325757, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
 // spelldesc_vars hotfix entries, wow build 1.60.1.71309
-static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 4> __spelldesc_vars_hotfix_data { {
+  { 1316709,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325756,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325757,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+  { 1325758,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
