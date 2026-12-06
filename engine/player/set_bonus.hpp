@@ -26,7 +26,7 @@ struct set_bonus_t
 {
   // Some magic constants
   static constexpr unsigned N_BONUSES = 8;  // Number of set bonuses in tier gear
-  static constexpr int current_sets[] = { SET_BONUS_NONE };
+  static constexpr int current_sets[] = { BD_HS };
 
   struct set_bonus_data_t
   {
