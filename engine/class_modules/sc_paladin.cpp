@@ -155,6 +155,7 @@ public:
     absorb_buff_t* lights_fury;
     buff_t* redoubt;
     buff_t* shieldsworn;
+    buff_t* reckoning;
 
     std::array<std::vector<buff_t*>, SEAL_MAX> seal_buffs;
     std::array<buff_t*, SEAL_MAX> seal_expression_buffs;
@@ -163,7 +164,7 @@ public:
   struct talents_t
   {
     // Row 1 Holy
-    player_talent_t spiritual_focus;
+    player_talent_t spiritual_focus;  // NYI
     player_talent_t divine_strength;
 
     // Row 1 Prot
@@ -176,7 +177,7 @@ public:
 
     // Row 2 Holy
     player_talent_t healing_light;
-    player_talent_t reverence;
+    player_talent_t reverence;  // NYI
     player_talent_t improved_seals;
     player_talent_t purifying_power;
 
@@ -191,69 +192,69 @@ public:
     player_talent_t sanctified_judgement;
 
     // Row 3 Holy
-    player_talent_t divine_favor;
-    player_talent_t illumination;
+    player_talent_t divine_favor;  // NYI
+    player_talent_t illumination;  // NYI
     player_talent_t holy_conduit;
 
     // Row 3 Prot
-    player_talent_t templars_bulwark;
+    player_talent_t templars_bulwark;  // NYI
     player_talent_t improved_hammer_of_justice;
     player_talent_t shield_specialization;
     player_talent_t toughness;
 
     // Row 3 Ret
-    player_talent_t vindication;
+    player_talent_t vindication;  // NYI
     player_talent_t unyielding_faith;
-    player_talent_t seal_of_command;
+    player_talent_t seal_of_command;  // NYI
     player_talent_t pursuit_of_justice;
 
     // Row 4 Holy
     player_talent_t divine_precision;
-    player_talent_t infusion_of_light;
-    player_talent_t oath_of_light;
+    player_talent_t infusion_of_light;  // NYI
+    player_talent_t oath_of_light;      // NYI
 
     // Row 4 Prot
     player_talent_t swift_judgement;
-    player_talent_t improved_righteous_fury;
+    player_talent_t improved_righteous_fury;  // NYI - Righteous Fury isn't implemented and this will auto-implement
     player_talent_t anticipation;
 
     // Row 4 Ret
-    player_talent_t eye_for_an_eye;
-    player_talent_t sacred_arbiter;
+    player_talent_t eye_for_an_eye;  // NYI
+    player_talent_t sacred_arbiter;  // NYI
     player_talent_t two_handed_weapon_specialization;
 
     // Row 5 Holy
-    player_talent_t consecrated_ground;
-    player_talent_t holy_shock;
-    player_talent_t boundless_light;
+    player_talent_t consecrated_ground;  // NYI
+    player_talent_t holy_shock;          // NYI
+    player_talent_t boundless_light;     // NYI
 
     // Row 5 Prot
     player_talent_t stoicism;
-    player_talent_t holy_shield;
+    player_talent_t holy_shield;  // Partially implemented - no spell block
     player_talent_t reckoning;
 
     // Row 5 Ret
     player_talent_t turn_evil;
     player_talent_t repentance;
-    player_talent_t vengeance;
+    player_talent_t vengeance;  // NYI
 
     // Row 6 Holy
     player_talent_t holy_power;
 
     // Row 6 Prot
-    player_talent_t iron_creed;
+    player_talent_t iron_creed;  // NYI
 
     // Row 6 Ret
     player_talent_t champion_of_the_light;
 
     // Row 7 Holy
-    player_talent_t lights_vigil;
+    player_talent_t lights_vigil;  // NYI
 
     // Row 7 Prot
     player_talent_t shieldsworn;
 
     // Row 7 Ret
-    player_talent_t unsealed_wrath;
+    player_talent_t unsealed_wrath;  // NYI
   } talent;
 
   struct spells_t
@@ -265,6 +266,7 @@ public:
     const spell_data_t* shield_specialization_energize = spell_data_t::nil();
     const spell_data_t* holy_shield_shieldsworn        = spell_data_t::nil();
     const spell_data_t* shieldsworn_buff               = spell_data_t::nil();
+    const spell_data_t* reckoning_buff                 = spell_data_t::nil();
   } spell;
 
   struct actives_t
@@ -315,6 +317,7 @@ public:
 
   struct cooldowns_t
   {
+    cooldown_t* reckoning_icd             = nullptr;
     cooldown_t* shield_specialization_icd = nullptr;
   } cooldown;
 
@@ -968,12 +971,11 @@ struct consecration_t : public paladin_spell_t
   }
 };
 
-struct judgement_t : public paladin_spell_t
+struct judgement_base_t : public paladin_spell_t
 {
-  judgement_t( paladin_t* player, util::string_view options_str )
-    : paladin_spell_t( "judgement", player, player->spell.judgement )
+  judgement_base_t( util::string_view name, paladin_t* player, const spell_data_t* spell_data )
+    : paladin_spell_t( name, player, spell_data )
   {
-    parse_options( options_str );
   }
 
   void execute() override
@@ -997,6 +999,24 @@ struct judgement_t : public paladin_spell_t
   bool ready() override
   {
     return paladin_spell_t::ready() && p()->current_seal_judgement;
+  }
+};
+
+struct judgement_t : public judgement_base_t
+{
+  judgement_t( paladin_t* player, util::string_view options_str )
+    : judgement_base_t( "judgement", player, player->spell.judgement )
+  {
+    parse_options( options_str );
+  }
+};
+
+struct swift_judgement_t : public judgement_base_t
+{
+  swift_judgement_t( paladin_t* player, util::string_view options_str )
+    : judgement_base_t( "swift_judgement", player, player->talent.swift_judgement )
+  {
+    parse_options( options_str );
   }
 };
 
@@ -1033,6 +1053,10 @@ struct holy_shield_damage_t : public paladin_spell_t
   {
     background = true;
 
+    // Clear out the costs since the damage effect is the same as the cast
+    base_costs.fill( 0 );
+    max_base_costs.fill( 0 );
+
     // damage effect has no CD
     cooldown->duration = 0_ms;
 
@@ -1063,6 +1087,67 @@ struct holy_shield_t : public paladin_spell_t
     paladin_spell_t::execute();
 
     p()->buff.holy_shield->trigger();
+  }
+};
+
+struct paladin_proc_callback_t : public dbc_proc_callback_t
+{
+  paladin_proc_callback_t( const special_effect_t& e ) : dbc_proc_callback_t( e.player, e )
+  {
+  }
+
+  paladin_t* paladin() const
+  {
+    return debug_cast<paladin_t*>( listener );
+  }
+  paladin_t* paladin()
+  {
+    return debug_cast<paladin_t*>( listener );
+  }
+};
+
+struct reckoning_extra_attacks_dbc_proc_callback_t : public paladin_proc_callback_t
+{
+  proc_t* proc;
+  bool extra_attack;
+
+  reckoning_extra_attacks_dbc_proc_callback_t( const special_effect_t& e )
+    : paladin_proc_callback_t( e ), proc( e.player->get_proc( "Reckoning" ) ), extra_attack( false )
+  {
+    activate_with_buff( paladin()->buff.reckoning );
+  }
+
+  void trigger( const proc_data_t& data, player_t* t, action_state_t* s, proc_trigger_type_e type ) override
+  {
+    if ( !s->action->weapon || s->action->weapon->slot != SLOT_MAIN_HAND )
+      return;
+
+    // the extra attack can't grant another one
+    if ( !extra_attack )
+      dbc_proc_callback_t::trigger( data, t, s, type );
+  }
+
+protected:
+  void execute( const spell_data_t*, player_t* t, action_state_t* s ) override
+  {
+    auto atk = listener->main_hand_attack;
+    if ( !atk )
+      return;
+
+    proc->occur();
+
+    if ( s->action == atk )
+      paladin()->buff.reckoning->decrement();
+
+    auto old_target = atk->target;
+
+    extra_attack   = true;
+    atk->repeating = false;
+    atk->set_target( t );
+    atk->execute();
+    atk->repeating = true;
+    atk->set_target( old_target );
+    extra_attack = false;
   }
 };
 
@@ -1108,6 +1193,8 @@ action_t* paladin_t::create_action( util::string_view name, util::string_view op
     return new consecration_t( this, options_str );
   if ( name == "judgement" )
     return new judgement_t( this, options_str );
+  if ( name == "swift_judgement" )
+    return new swift_judgement_t( this, options_str );
   if ( name == "holy_shield" )
     return new holy_shield_t( this, options_str );
 
@@ -1174,6 +1261,8 @@ void paladin_t::create_buffs()
 
   buff.shieldsworn = make_buff( this, "shieldsworn", spell.shieldsworn_buff );
 
+  buff.reckoning = make_buff( this, "reckoning", spell.reckoning_buff );
+
   parse_effects( buff.devotion_aura );
   parse_effects( buff.holy_shield, IGNORE_STACKS );
   parse_effects( buff.redoubt, IGNORE_STACKS );
@@ -1181,8 +1270,6 @@ void paladin_t::create_buffs()
 
 void paladin_t::init_special_effects()
 {
-  base_t::init_special_effects();
-
   if ( talent.redoubt->ok() )
   {
     const auto driver = new special_effect_t( this );
@@ -1194,6 +1281,29 @@ void paladin_t::init_special_effects()
     auto cb       = new dbc_proc_callback_t( this, *driver );
     cb->proc_buff = buff.redoubt;
   }
+
+  if ( talent.reckoning->ok() )
+  {
+    const auto buff_trigger_driver    = new special_effect_t( this );
+    buff_trigger_driver->name_str     = "reckoning_buff";
+    buff_trigger_driver->spell_id     = talent.reckoning->id();
+    buff_trigger_driver->proc_flags2_ = PF2_CRIT;
+    buff_trigger_driver->cooldown_    = 0_ms;  // cooldown is only for blocks
+
+    const auto extra_attacks_driver = new special_effect_t( this );
+    extra_attacks_driver->name_str  = "reckoning_extra_attacks";
+    extra_attacks_driver->spell_id  = spell.reckoning_buff->id();
+
+    special_effects.push_back( buff_trigger_driver );
+    special_effects.push_back( extra_attacks_driver );
+
+    auto buff_trigger_cb       = new dbc_proc_callback_t( this, *buff_trigger_driver );
+    buff_trigger_cb->proc_buff = buff.reckoning;
+
+    new reckoning_extra_attacks_dbc_proc_callback_t( *extra_attacks_driver );
+  }
+
+  base_t::init_special_effects();
 }
 
 void paladin_t::create_actions()
@@ -1233,6 +1343,12 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
   {
     buff.holy_shield->decrement();
     active.holy_shield->execute_on_target( s->action->player );
+  }
+
+  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.reckoning->ok() && cooldown.reckoning_icd->up() )
+  {
+    buff.reckoning->trigger();
+    cooldown.reckoning_icd->start( talent.reckoning->internal_cooldown() );
   }
 
   if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
@@ -1465,6 +1581,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_cast = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311606 ),
       spell_container_t().set_spell( 20473 ),
       spell_container_t().set_spell( 20929 ),
@@ -1472,6 +1589,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_damage = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311604 ),
       spell_container_t().set_spell( 25912 ),
       spell_container_t().set_spell( 25911 ),
@@ -1479,6 +1597,7 @@ void paladin_t::init_spells()
   };
   rank.holy_shock_heal = {
       this,
+      talent.holy_shock,
       spell_container_t().set_spell( 1311605 ),
       spell_container_t().set_spell( 25914 ),
       spell_container_t().set_spell( 25913 ),
@@ -1508,18 +1627,21 @@ void paladin_t::init_spells()
   };
   rank.lights_vigil_buff = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310909 ),
       spell_container_t().set_spell( 1311593 ),
       spell_container_t().set_spell( 1311597 ),
   };
   rank.lights_vigil_cast = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310911 ),
       spell_container_t().set_spell( 1311590 ),
       spell_container_t().set_spell( 1311595 ),
   };
   rank.lights_vigil_heal = {
       this,
+      talent.lights_vigil,
       spell_container_t().set_spell( 1310912 ),
       spell_container_t().set_spell( 1311591 ),
       spell_container_t().set_spell( 1311596 ),
@@ -1534,6 +1656,7 @@ void paladin_t::init_spells()
   };
   rank.seal_of_command = {
       this,
+      talent.seal_of_command,
       spell_container_t().set_spell( 20375 ),
       spell_container_t().set_spell( 20915 ),
       spell_container_t().set_spell( 20918 ),
@@ -1621,6 +1744,11 @@ void paladin_t::init_spells()
     spell.shieldsworn_buff        = find_spell( 1328551 );
   }
 
+  if ( talent.reckoning->ok() )
+  {
+    spell.reckoning_buff = find_spell( 1326084 );
+  }
+
   parse_all_class_passives();
   parse_all_passive_talents();
 }
@@ -1666,6 +1794,7 @@ block_result_e paladin_t::target_block_resolution( const action_state_t* s ) con
 
 void paladin_t::create_cooldowns()
 {
+  cooldown.reckoning_icd             = get_cooldown( "reckoning_icd" );
   cooldown.shield_specialization_icd = get_cooldown( "shield_specialization_icd" );
 }
 

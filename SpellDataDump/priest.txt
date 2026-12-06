@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -1439,7 +1439,7 @@ Labels           : 18: Priest Spells
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Shackle
-Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), Holy Precision (1309957 effect#1)
+Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead (1301045 effect#1), Holy Precision (1309957 effect#1)
 Family Flags     : 30, 58
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -1464,7 +1464,7 @@ Labels           : 18: Priest Spells
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Shackle
-Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), Holy Precision (1309957 effect#1)
+Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead (1301045 effect#1), Holy Precision (1309957 effect#1)
 Family Flags     : 30, 58
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -2334,7 +2334,7 @@ Labels           : 18: Priest Spells
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Shackle
-Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), Holy Precision (1309957 effect#1)
+Affecting Spells : Inner Focus (14751 effects: #1, #2), Focused Casting (27828 effect#1), Deliverance (467543 effect#1), 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead (1301045 effect#1), Holy Precision (1309957 effect#1)
 Family Flags     : 30, 58
 Attributes       : Not Shapeshifted (16), Cancels Auto Attack Combat (20), Heartbeat Resist (30), Prevents Anim (50), Allow While Not Shapeshifted (caster form) (83), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Damage (1)
@@ -2999,7 +2999,6 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Shadow Word: Pain (589), Shadow Word: Pain (594), Mind Control (605), Shadow Word: Pain (970), Shadow Word: Pain (992), Mind Vision (2096), Touch of Weakness (2652), Shadow Word: Pain (2767), Touch of Weakness (2943), Devouring Plague (2944), Mind Blast (8092), Mind Blast (8102), Mind Blast (8103), Mind Blast (8104), Mind Blast (8105), Mind Blast (8106), Psychic Scream (8122), Psychic Scream (8124), Mana Burn (8129), Mana Burn (8131), Hex of Weakness (9035), Mana Burn (10874), Mana Burn (10875), Mana Burn (10876), Psychic Scream (10888), Psychic Scream (10890), Shadow Word: Pain (10892), Shadow Word: Pain (10893), Shadow Word: Pain (10894), Mind Vision (10909), Mind Control (10911), Mind Control (10912), Mind Blast (10945), Mind Blast (10946), Mind Blast (10947), Vampiric Embrace (15286), Mind Flay (15407), Silence (15487), Dominion of Soul (16053), Mind Flay (17311), Mind Flay (17312), Mind Flay (17313), Mind Flay (17314), Shadowguard (18137), Mind Flay (18807), Touch of Weakness (19249), Touch of Weakness (19251), Touch of Weakness (19252), Touch of Weakness (19253), Touch of Weakness (19254), Touch of Weakness (19261), Touch of Weakness (19262), Touch of Weakness (19264), Touch of Weakness (19265), Touch of Weakness (19266), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280), Hex of Weakness (19281), Hex of Weakness (19282), Hex of Weakness (19283), Hex of Weakness (19284), Hex of Weakness (19285), Shadowguard (19308), Shadowguard (19309), Shadowguard (19310), Shadowguard (19311), Shadowguard (19312), Shadowguard (28377), Shadowguard (28378), Shadowguard (28379), Shadowguard (28380), Shadowguard (28381), Shadowguard (28382), Shadow Word: Death (401955), Vampiric Touch (402668), Mind Sear (413259), Mind Sear (413260), Void Plague (425204), Mind Spike (431655), Void Zone (431681), Void Zone (431690), Interrupted (1241057), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
                    Family Flags: 2, 4, 13, 15, 16, 17, 19, 23, 25, 26, 33, 42, 51, 52, 80, 106, 124
-Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Shadow spells by $s1%.
 
 Name             : Holy Fire (desc=Rank 8) (id=15261) [Spell Family (6)] 
@@ -4424,7 +4423,7 @@ Category         : 1181 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x80000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 37, 74
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Can Proc From Procs (122), Aura Never Bounces (148), Can Proc From Suppressed Target Procs (254), Aura Points On Client (268), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
 Effects          :
@@ -4482,7 +4481,7 @@ Spell Type       : None
 Spell Level      : 40
 Range            : 50000 yards
 Labels           : 18: Priest Spells
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 37
 Attributes       : Allow While Mounted (24), Allow While Sitting (27), No Immunities (29), Allow While Stealthed (37), No Threat (42), Exclude Caster (51), Ignore Line of Sight (66), Allow While Invisible (78), Allow While Not Shapeshifted (caster form) (83), Allow Cast While Casting (135), Allow Proc While Sitting (147), Allow While Stunned (163), Allow While Fleeing (177), Allow While Confused (178), Allow While Riding Vehicle (204), Allow While Charmed (261), Allow Cast While Channeling (308), Allow While Stunned by Stun Mechanic (378), Allow Class Ability Procs (416), Allow While Feared By Fear Mechanic (417), Unknown (493)
 Effects          :
@@ -4652,7 +4651,7 @@ Cooldown         : 12 seconds
 Category         : 2414 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 12 seconds
-Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 55
 Attributes       : Do Not Log (8), Not Shapeshifted (16), No Immunities (29), Is Channelled (34), No Reflection (39), No Threat (42), Track Target in Channel (46), No Aura Icon (60), Include In Advanced Combat Log (72), Force Display Castbar (155), Extra Initial Period (169), Unknown (454), Unknown (493)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
@@ -6622,7 +6621,7 @@ Cooldown         : 12 seconds
 Category         : 2414 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 12 seconds
-Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 55
 Attributes       : Do Not Log (8), Not Shapeshifted (16), No Immunities (29), Is Channelled (34), No Reflection (39), No Threat (42), Track Target in Channel (46), No Aura Icon (60), Include In Advanced Combat Log (72), Force Display Castbar (155), Extra Initial Period (169), Unknown (454), Unknown (493)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
@@ -6643,7 +6642,7 @@ Cooldown         : 12 seconds
 Category         : 2414 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 12 seconds
-Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 55
 Attributes       : Do Not Log (8), Not Shapeshifted (16), No Immunities (29), Is Channelled (34), No Reflection (39), No Threat (42), Track Target in Channel (46), No Aura Icon (60), Include In Advanced Combat Log (72), Force Display Castbar (155), Extra Initial Period (169), Unknown (454), Unknown (493)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
@@ -6810,7 +6809,7 @@ Category         : 1181 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x80000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 37, 74
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Can Proc From Procs (122), Aura Never Bounces (148), Can Proc From Suppressed Target Procs (254), Aura Points On Client (268), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
 Effects          :
@@ -6838,7 +6837,7 @@ Category         : 1181 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x80000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#1), Improved Healing (14912 effect#1), S03 - Item - TAQ - Priest - Healer 2P Bonus (1213624 effect#1), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 37, 74
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Can Proc From Procs (122), Aura Never Bounces (148), Can Proc From Suppressed Target Procs (254), Aura Points On Client (268), Allow Class Ability Procs (416), Unknown (454), Unknown (493)
 Effects          :
@@ -6919,6 +6918,99 @@ Effects          :
                    Affected Spells: Flash Heal (2061), Flash Heal (9472), Flash Heal (9473), Flash Heal (9474), Flash Heal (10915), Flash Heal (10916), Flash Heal (10917)
                    Family Flags: 11
 Description      : Gives you a $s1% chance to avoid interruption caused by damage while casting Flash Heal.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 2P Bonus - Spirit (id=1300954) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325831)  : Apply Aura (6) | Attribute (29)
+                   Base Value: 10 | Scaled Value: 10 | Stat: Spi | Target: Self (1)
+Description      : Increases Spirit by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 2P Bonus - Hit (id=1300955) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325833)  : Apply Aura (6) | Modify Hit% (54)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1349374)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Improves your chance to hit by ${$s1}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 3P Bonus - Fear Ward (id=1301041) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325963)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Fear Ward (6346)
+                   Family Flags: 57
+Description      : Reduces the cooldown of your Fear Ward spell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead (id=1301045) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325969)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
+                   Base Value: 10000 | Scaled Value: 10000 | Misc Value: 1 | Target: Self (1)
+                   Affected Spells: Shackle Undead (9484), Shackle Undead (9485), Shackle Undead (10955)
+                   Family Flags: 58
+Description      : Increases the duration of your Shackle Undead spell by ${$m1/1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 4P Bonus - Healing/Damage (id=1301085) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326033)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 26 | Scaled Value: 26 | Misc Value: 126 | Target: Self (1)
+#2 (id=1326034)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 9 | Scaled Value: 9 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 4P Bonus - SP vs. Undead (id=1301087) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326036)  : Apply Aura (6) | Modify Damage done to Creature Type (59)
+                   Base Value: 21 | Scaled Value: 21 | Misc Value: 32 | Target: Self (1)
+Description      : Increases damage done by your spells and effects by up to $s1 when fighting Undead.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (id=1301703) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326930)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Prayer of Mending (401859), Prayer of Mending (401880), Penance (402174), Penance (1240720), Penance (1240721), Prayer of Mending (1240826), Prayer of Mending (1240827), Penance (1316995)
+                   Family Flags: 37, 55
+Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (id=1301706) [Spell Family (6), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326932)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Devouring Plague (2944), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280)
+                   Family Flags: 100
+Description      : Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
 
 Name             : Shadow Word: Death (desc=Rank 1) (id=1309595) [Spell Family (6)] 
 Class            : Priest
@@ -7173,7 +7265,7 @@ Cooldown         : 12 seconds
 Category         : 2414 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 12 seconds
-Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Improved Healing (14912 effect#1), Twilight Focus (14913 effect#1), S03 - Item - ZG - Priest - Discipline 3P Bonus (468433 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending (1301703 effect#1)
 Family Flags     : 55
 Attributes       : Do Not Log (8), Not Shapeshifted (16), No Immunities (29), Is Channelled (34), No Reflection (39), No Threat (42), Track Target in Channel (46), No Aura Icon (60), Include In Advanced Combat Log (72), Force Display Castbar (155), Extra Initial Period (169), Unknown (454), Unknown (493)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
@@ -7261,7 +7353,6 @@ Description      : $@spelldesc15487
 Tooltip          : $@spellaura15487
 
 Name             : Dark Inspiration (id=1326159) [Spell Family (6), Passive, Hidden] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=4, col=9, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Priest
@@ -7275,7 +7366,6 @@ Effects          :
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $m1% for $1326168d.
 
 Name             : Dark Inspiration (id=1326168) [Spell Family (6)] 
-Hotfixed         : Tooltip
 Class            : Priest
 School           : Shadow
 Spell Type       : None
@@ -7288,7 +7378,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Stat: Spi | Radius: 100 yards | Target: Party in Area (20) -> Self (1)
 Description      : Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by $1326159s1% for $d.
 
-Tooltip          : Spirit increased by $1326159w1%.
+Tooltip          : Spirit increased by $w1%.
 
 Name             : Holy Binding (id=1328569) [Spell Family (6), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=8, max_rank=1, req_points=0]

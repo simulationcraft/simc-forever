@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Eye of Kilrogg (desc=Summon) (id=126) 
 Class            : Warlock
 School           : Shadow
@@ -148,7 +148,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 68
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679301)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 40 | Scaled Value: 40 | Misc Value: 1 | Target: Self (1)
@@ -264,7 +264,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 68
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679228)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 120 | Scaled Value: 120 | Misc Value: 1 | Target: Self (1)
@@ -386,7 +386,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686133)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 210 | Scaled Value: 210 | Misc Value: 1 | Target: Self (1)
@@ -464,7 +464,7 @@ Duration         : 20 seconds
 Labels           : 19: Warlock Spells
 Proc Chance      : 101%
 Mechanic         : Banish
-Affecting Spells : S03 - Item - T1 - Warlock - Tank 4P Bonus (457572 effect#1)
+Affecting Spells : S03 - Item - T1 - Warlock - Tank 4P Bonus (457572 effect#1), 1.60.0 - Item - Tier 1 - Warlock 3P Bonus - Banish (1301068 effect#1)
 Family Flags     : 59
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Immunity to Hostile & Friendly Effects (48), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -626,7 +626,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680288)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 300 | Scaled Value: 300 | Misc Value: 1 | Target: Self (1)
@@ -3061,7 +3061,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689078)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 390 | Scaled Value: 390 | Misc Value: 1 | Target: Self (1)
@@ -3086,7 +3086,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689710)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 480 | Scaled Value: 480 | Misc Value: 1 | Target: Self (1)
@@ -3111,7 +3111,7 @@ Duration         : 1800 seconds
 Labels           : 19: Warlock Spells
 Affecting Spells : Demonic Aegis (1235316 effect#1)
 Family Flags     : 37
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Aura Never Bounces (148), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689713)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 570 | Scaled Value: 570 | Misc Value: 1 | Target: Self (1)
@@ -4696,7 +4696,7 @@ Duration         : 30 seconds
 Labels           : 19: Warlock Spells
 Proc Chance      : 101%
 Mechanic         : Banish
-Affecting Spells : S03 - Item - T1 - Warlock - Tank 4P Bonus (457572 effect#1)
+Affecting Spells : S03 - Item - T1 - Warlock - Tank 4P Bonus (457572 effect#1), 1.60.0 - Item - Tier 1 - Warlock 3P Bonus - Banish (1301068 effect#1)
 Family Flags     : 59
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Immunity to Hostile & Friendly Effects (48), Limit N (165), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -9874,6 +9874,50 @@ Effects          :
                    Base Value: 122 | Scaled Value: 127.4 (delta=0.241758) | Points Per Level: 0.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
 Description      : Ignites a target that is already afflicted by your Immolate spell, dealing $s1 Fire damage and consuming your Immolate effect.
 
+Name             : 1.60.0 - Item - Tier 1 - Warlock 2P Bonus - Hit (id=1300966) [Spell Family (5), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325846)  : Apply Aura (6) | Modify Hit% (54)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1349378)  : Apply Aura (6) | Modify Spell Hit% (55)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Improves your chance to hit by ${$s1}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Warlock 3P Bonus - Banish (id=1301068) [Spell Family (5), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326011)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cast Time (10)
+                   Base Value: -1500 | Scaled Value: -1500 | Misc Value: 10 | Target: Self (1)
+                   Affected Spells: Banish (710), Banish (18647)
+                   Family Flags: 59
+Description      : Reduces the cast time of your Banish spell by ${$m1/-1000}.1 sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Warlock 4P Bonus - SP vs. Demons (id=1301094) [Spell Family (5), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326045)  : Apply Aura (6) | Modify Damage done to Creature Type (59)
+                   Base Value: 21 | Scaled Value: 21 | Misc Value: 4 | Target: Self (1)
+Description      : Increases damage done by your spells and effects by up to $s1 when fighting Demons.
+
+Name             : 1.60.0 - Item - Tier 1 - Warlock 5P Bonus - Life Tap (id=1301715) [Spell Family (5), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326949)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
+Description      : Your Life Tap generates $s1% more Mana at no additional Health cost.
+
 Name             : Malevolence (id=1310949) [Spell Family (5), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=1, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
@@ -9982,7 +10026,6 @@ Description      : Charms the target, preventing all actions for up to $d. Any d
 Tooltip          : Charmed.
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Warlock
 School           : Shadow

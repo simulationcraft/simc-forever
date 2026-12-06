@@ -775,6 +775,7 @@ enum set_bonus_type_e
   SET_BONUS_NONE = -1,
 
   // Actual tier support in SIMC
+  BD_HS, // Barrow Deeps and Hyjal Summit
   SET_BONUS_MAX
 };
 

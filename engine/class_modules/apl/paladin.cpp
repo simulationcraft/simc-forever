@@ -42,6 +42,7 @@ void paladin( player_t* p )
   default_->add_action( "holy_shield" );
   default_->add_action( "consecration" );
   default_->add_action( "seal_of_fury,if=!buff.seal_of_fury.up" );
+  default_->add_action( "swift_judgement" );
   default_->add_action( "judgement" );
   default_->add_action( "holy_strike" );
   // default_->add_action( "hammer_of_justice" );

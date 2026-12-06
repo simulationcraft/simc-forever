@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71139 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
 Name             : Vindication (desc=Rank 1) (id=67) 
 Class            : Paladin
 School           : Holy
@@ -270,7 +270,7 @@ Labels           : 26: Paladin Spells
 Category Cooldown: 60 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice (1301036 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 11
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Prevents Anim (50), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -343,7 +343,7 @@ Category         : 20 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 300 seconds
 Mechanic         : Invulnerable 2
-Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 3P Bonus - Blessing of Protection (1301014 effect#1)
 Family Flags     : 7, 28
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Immunity Purges Effect (47), Fail on all targets immune (85), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -573,7 +573,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -714,7 +714,7 @@ Labels           : 26: Paladin Spells
 Category Cooldown: 60 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice (1301036 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 11
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Prevents Anim (50), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -738,7 +738,7 @@ Labels           : 26: Paladin Spells
 Category Cooldown: 60 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice (1301036 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 11
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Prevents Anim (50), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -761,7 +761,7 @@ Category         : 20 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 300 seconds
 Mechanic         : Invulnerable 2
-Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 3P Bonus - Blessing of Protection (1301014 effect#1)
 Family Flags     : 7, 28
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Immunity Purges Effect (47), Fail on all targets immune (85), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -828,7 +828,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -950,7 +950,7 @@ School           : Physical
 Spell Type       : None
 Labels           : 26: Paladin Spells
 Proc Chance      : 100%
-Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
+Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=688463)   : Apply Aura (6) | Dummy (4)
@@ -972,7 +972,7 @@ Labels           : 26: Paladin Spells
 Category Cooldown: 300 seconds
 Proc Chance      : 101%
 Mechanic         : Invulnerable 2
-Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Guardian's Favor (20174 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 3P Bonus - Blessing of Protection (1301014 effect#1)
 Family Flags     : 7, 28
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Immunity Purges Effect (47), Fail on all targets immune (85), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -1165,7 +1165,7 @@ Labels           : 26: Paladin Spells
 Category Cooldown: 60 seconds
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Improved Hammer of Justice (20487 effect#1), Improved Hammer of Justice (24188 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice (1301036 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 11
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Prevents Anim (50), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1328,7 +1328,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3100,7 +3100,7 @@ Spell Level      : 4
 Range            : 10 yards
 Cooldown         : 10 seconds
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Improved Judgement (25956 effect#1), S03 - Item - T2 - Paladin - Retribution 4P Bonus (467526 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Improved Judgement (25956 effect#1), S03 - Item - T2 - Paladin - Retribution 4P Bonus (467526 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Retribution 5P Bonus - Judgement (1301702 effect#1)
 Family Flags     : 23
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Not a Proc (105), Suppress Weapon Procs (151), Taps immediately (215), Unknown (454), Unknown (493)
 Effects          :
@@ -4320,7 +4320,6 @@ Effects          :
                    Base Value: 70 | Scaled Value: 0.7 | SP Coefficient: 0.29 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 1) (id=20425) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -4374,7 +4373,7 @@ Cooldown         : 10 seconds
 Category         : 892 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -4732,7 +4731,7 @@ Cooldown         : 10 seconds
 Category         : 892 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -4752,7 +4751,7 @@ Cooldown         : 10 seconds
 Category         : 892 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -4761,7 +4760,6 @@ Effects          :
 Description      : Blasts the target with Holy energy, causing $25902s1 Holy damage to an enemy, or $25903s1 healing to an ally.
 
 Name             : Judgement of Command (desc=Rank 3) (id=20961) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -4775,7 +4773,6 @@ Effects          :
                    Base Value: 20964 | Scaled Value: 20964 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 2) (id=20962) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -4845,7 +4842,6 @@ Effects          :
                    Base Value: 356 | Scaled Value: 356 (delta=0.095506) | Points Per Level: 6.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 4) (id=20967) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -4859,7 +4855,6 @@ Effects          :
                    Base Value: 20965 | Scaled Value: 20965 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 
 Name             : Judgement of Command (desc=Rank 5) (id=20968) [Spell Family (10)] 
-Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Melee
@@ -5333,7 +5328,7 @@ Spell Type       : Magic
 Spell Level      : 56
 Range            : 20 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 93
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493)
 Effects          :
@@ -5348,7 +5343,7 @@ Spell Type       : Magic
 Spell Level      : 56 (max 60)
 Range            : 40 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
@@ -5363,7 +5358,7 @@ Spell Type       : Magic
 Spell Level      : 48
 Range            : 20 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 93
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493)
 Effects          :
@@ -5378,7 +5373,7 @@ Spell Type       : Magic
 Spell Level      : 40
 Range            : 20 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 93
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493)
 Effects          :
@@ -5393,7 +5388,7 @@ Spell Type       : Magic
 Spell Level      : 48 (max 55)
 Range            : 40 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
@@ -5408,7 +5403,7 @@ Spell Type       : Magic
 Spell Level      : 40 (max 47)
 Range            : 40 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
@@ -8457,7 +8452,6 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
                    Affected Spells: Judgement of Fury (20183), Judgement of Righteousness (20187), Judgement of Righteousness (20280), Judgement of Righteousness (20281), Judgement of Righteousness (20282), Judgement of Righteousness (20283), Judgement of Righteousness (20284), Judgement of Righteousness (20285), Judgement of Righteousness (20286), Judgement of Fury (20411), Judgement of Fury (20412), Judgement of Fury (20413), Judgement of Fury (20414), Judgement of Command (20467), Judgement of Command (20963), Judgement of Command (20964), Judgement of Command (20965), Judgement of Command (20966), Judgement of Fury (1311650), Judgement of Fury (1311655)
                    Family Flags: 10, 35, 41, 70
-Hotfixed         : Affects Spells
 Description      : Increases the damage of your Judgement ability by $s1%.
 
 Name             : Holy Light Mana Cost Reduction (id=1291089) [Spell Family (10), Passive, Hidden] 
@@ -8483,6 +8477,121 @@ Effects          :
                    Family Flags: 13
 Description      : Increases the critical strike chance of your Flash of Light by $s1%.
 
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Holy 2P Bonus - Spirit (id=1300948) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325825)  : Apply Aura (6) | Attribute (29)
+                   Base Value: 10 | Scaled Value: 10 | Stat: Spi | Target: Self (1)
+Description      : Increases Spirit by $s1.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Retribution 2P Bonus - Haste (id=1300951) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325828)  : Apply Aura (6) | Modify Ranged and Melee Auto Attack Speed% (342)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#2 (id=1353974)  : Apply Aura (6) | Modify Spell Haste (65)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Description      : Increases your attack speed and casting speed by $s1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Holy 3P Bonus - Blessing of Protection (id=1301014) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325911)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -30000 | Scaled Value: -30000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Blessing of Protection (1022), Blessing of Protection (5599), Blessing of Protection (10278)
+                   Family Flags: 7
+Description      : Reduces the cooldown of your Blessing of Protection spell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (id=1301015) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325912)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cast Time (10)
+                   Base Value: -1500 | Scaled Value: -1500 | Misc Value: 10 | Target: Self (1)
+                   Affected Spells: Turn Undead (2878), Turn Undead (5627), Turn Undead (10326), Turn Evil (1328372), Turn Evil (1328373), Turn Evil (1328374)
+                   Family Flags: 84
+Description      : Reduces the cast time on your Turn Undead spell by ${$m1/-1000}.1 sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice (id=1301036) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1325952)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -5000 | Scaled Value: -5000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Hammer of Justice (853), Hammer of Justice (5588), Hammer of Justice (5589), Hammer of Justice (10308)
+                   Family Flags: 11
+Description      : Reduces the cooldown of your Hammer of Justice spell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Holy 4P Bonus - Healing/Damage (id=1301080) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326026)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 26 | Scaled Value: 26 | Misc Value: 126 | Target: Self (1)
+#2 (id=1326027)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 9 | Scaled Value: 9 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Protection 4P Bonus - Expertise (id=1301083) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326031)  : Apply Aura (6) | Modify Rating (189)
+                   Base Value: 12 | Scaled Value: 12 | Rating: Exp | Target: Self (1)
+Description      : Reduces the chance for your melee attacks to be Dodged or Parried by ${$m1/10}.1%.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (id=1301694) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326923)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Holy Shock (20473), Holy Shock (20929), Holy Shock (20930), Holy Shock (25902), Holy Shock (25903), Holy Shock (25911), Holy Shock (25912), Holy Shock (25913), Holy Shock (25914), Holy Shock (1311604), Holy Shock (1311605), Holy Shock (1311606)
+                   Family Flags: 21
+Description      : Reduces the cooldown of your Holy Shock spell by ${$m1/-1000} sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Protection 5P Bonus - Forbearance (id=1301697) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326926)  : Apply Aura (6) | Dummy (4)
+                   Base Value: -10000 | Scaled Value: -10000 | Target: Self (1)
+Description      : Reduces the duration of Forbearance any time you gain it by ${$m1/-1000}.1 sec.
+
+Name             : 1.60.0 - Item - Tier 1 - Paladin - Retribution 5P Bonus - Judgement (id=1301702) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1326929)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
+                   Base Value: -500 | Scaled Value: -500 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Judgement (20271)
+                   Family Flags: 23
+Description      : Reduces the cooldown of your Judgement spell by ${$m1/-1000}.1 sec.
 
 Name             : Libram of Divinity (id=1302540) [Spell Family (10)] 
 School           : Holy
@@ -8978,7 +9087,7 @@ Spell Type       : Magic
 Spell Level      : 30
 Range            : 20 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 93
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493)
 Effects          :
@@ -8993,7 +9102,7 @@ Spell Type       : Magic
 Spell Level      : 30 (max 37)
 Range            : 40 yards
 Labels           : 26: Paladin Spells
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), Healing Light (20237 effect#1), Divine Sacrifice (407804 effects: #2, #3), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
@@ -9014,7 +9123,7 @@ Cooldown         : 10 seconds
 Category         : 892 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Divine Favor (20216 effect#1), S03 - Item - T2 - Paladin - Holy 2P Bonus (467506 effect#1), 1.60.0 - Item - Tier 1 - Paladin - Holy 5P Bonus - Holy Shock (1301694 effect#1), Holy Shock Critical Chance Increase (1306429 effect#1), Divine Precision (1310904 effect#1)
 Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -9519,7 +9628,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
@@ -9545,7 +9654,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
@@ -9571,7 +9680,7 @@ Category Cooldown: 30 seconds
 Proc Chance      : 100%
 Mechanic         : Turn
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
-Affecting Spells : Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
+Affecting Spells : 1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead (1301015 effect#1), Divine Precision (1310904 effect#1), Turn Evil (1328370 effects: #1, #2)
 Family Flags     : 84
 Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
