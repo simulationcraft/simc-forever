@@ -11419,7 +11419,7 @@ Effects          :
 Description      : Summons a hawk.
 
 Name             : Strider Kick (id=1317257) [Spell Family (9)] 
-Hotfixed         : Cooldown (0 -> 8000), Category Cooldown (0 -> 8000), Category (0 -> 2)
+Hotfixed         : Cooldown (0 -> 8000), Category Cooldown (0 -> 8000), Category (0 -> 2), Description
 Talent Entry     : Generic [tree=class, row=5, col=12, max_rank=1, req_points=0]
 Class            : Hunter
 School           : Physical
@@ -11443,7 +11443,8 @@ Effects          :
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1357611)  : Apply Aura (6) | Increase Speed% (31)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
-Description      : A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.
+Description      : A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.
+
 Tooltip          : Movement speed increased by $w3%.
 
 Name             : Intimidation (id=1324494) 
