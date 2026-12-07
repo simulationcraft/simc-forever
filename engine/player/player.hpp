@@ -135,7 +135,7 @@ struct player_t : public actor_t
   double      leech_pool;  // for leech batching
 
   std::string talents_str, id_str, target_str;
-  std::string region_str, server_str, origin_str;
+  std::string region_str, origin_str;
   std::string race_str, professions_str, position_str;
   std::string class_talents_str, spec_talents_str;
   // Specify in-game time of day to determine Night Elf racial
@@ -1073,7 +1073,7 @@ public:
 
   virtual pet_t*    create_pet( util::string_view name,  util::string_view type = {} );
 
-  virtual void armory_extensions( const std::string& /* region */, const std::string& /* server */, const std::string& /* character */,
+  virtual void armory_extensions( const std::string& /* region */, const std::string& /* character */,
                                   cache::behavior_e /* behavior */ = cache::players() )
   {}
 

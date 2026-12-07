@@ -211,7 +211,7 @@ item_subclass_armor parse_armor_type( util::string_view name );
 weapon_e parse_weapon_type       ( util::string_view name );
 
 int parse_item_quality                ( util::string_view quality );
-bool parse_origin( std::string& region, std::string& server, std::string& name, util::string_view origin );
+bool parse_origin( std::string& region, std::string& name, util::string_view origin );
 int class_id_mask( player_e type );
 int class_id( player_e type );
 uint64_t race_mask( race_e race );

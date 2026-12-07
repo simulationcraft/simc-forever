@@ -344,10 +344,9 @@ std::array<std::string, SCALE_METRIC_MAX> gear_weights::askmrrobot(
       ss << "http://www.askmrrobot.com/wow";
 
       // Use valid names if we are provided those
-      if ( !p.region_str.empty() && !p.server_str.empty() &&
+      if ( !p.region_str.empty() &&
            !p.name_str.empty() )
-        ss << "/optimize/" << p.region_str << '/' << p.server_str << '/'
-           << p.name_str;
+        ss << "/optimize/" << p.region_str << '/' << p.name_str;
 
       // otherwise try to reconstruct it from the origin string
       else
@@ -355,10 +354,9 @@ std::array<std::string, SCALE_METRIC_MAX> gear_weights::askmrrobot(
         std::string region_str;
         std::string server_str;
         std::string name_str;
-        if ( util::parse_origin( region_str, server_str, name_str,
+        if ( util::parse_origin( region_str, name_str,
                                  p.origin_str ) )
-          ss << "/optimize/" << region_str << '/' << server_str << '/'
-             << name_str;
+          ss << "/optimize/" << region_str << '/' << name_str;
         // if we can't reconstruct, default to a generic character
         // this uses the base followed by /[spec]#[weightsHash]
         else

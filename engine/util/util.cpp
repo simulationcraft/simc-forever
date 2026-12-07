@@ -1810,7 +1810,6 @@ scale_metric_e util::parse_scale_metric( util::string_view name )
 // parse_origin =============================================================
 
 bool util::parse_origin( std::string& region,
-                         std::string& server,
                          std::string& name,
                          util::string_view origin )
 {
@@ -1825,7 +1824,6 @@ bool util::parse_origin( std::string& region,
     std::vector<std::string>::const_iterator pos = range::find( tokens, "character" );
     if ( pos == tokens.end() || ++pos == tokens.end() || pos -> empty() )
       return false;
-    server = *pos;
 
     if ( ++pos == tokens.end() || pos -> empty() )
       return false;
@@ -1846,7 +1844,6 @@ bool util::parse_origin( std::string& region,
     pos = range::find( tokens, "character" );
     if ( pos == tokens.end() || ++pos == tokens.end() || pos -> empty() )
       return false;
-    server = *pos;
 
     if ( ++pos == tokens.end() || pos -> empty() )
       return false;

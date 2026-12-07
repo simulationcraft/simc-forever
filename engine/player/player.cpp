@@ -810,11 +810,10 @@ bool parse_origin( sim_t* sim, std::string_view, std::string_view origin )
 
   p.origin_str = std::string( origin );
 
-  std::string region, server, name;
-  if ( util::parse_origin( region, server, name, origin ) )
+  std::string region, name;
+  if ( util::parse_origin( region, name, origin ) )
   {
     p.region_str = region;
-    p.server_str = server;
   }
 
   return true;
@@ -994,7 +993,6 @@ player_t::player_t( sim_t* s, player_e t, util::string_view n, race_e r )
     potion_used( false ),
     leech_pool( 0 ),
     region_str( s->default_region_str ),
-    server_str( s->default_server_str ),
     origin_str(),
     timeofday( NIGHT_TIME ),  // Depends on server time, default to night that's more common for raid hours
     zandalari_loa( PAKU ),  // Default to Paku as it has some non-zero dps benefit for all specs
@@ -12191,7 +12189,6 @@ void player_t::create_options()
   add_option( opt_func( "origin", parse_origin ) );
   add_option( opt_func( "source", parse_source ) );
   add_option( opt_string( "region", region_str ) );
-  add_option( opt_string( "server", server_str ) );
   add_option( opt_string( "thumbnail", report_information.thumbnail_url ) );
   add_option( opt_string( "id", id_str ) );
   add_option( opt_func( "talents", parse_talent_string ) );

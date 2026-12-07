@@ -453,7 +453,6 @@ private:
 public:
   std::vector<std::string> names;
   std::string region;
-  std::string server;
   cache::behavior_e cache;
 
   names_and_options_t( sim_t* sim, util::string_view context,
@@ -465,7 +464,6 @@ public:
     options = std::move(client_options);
     //options.insert( options.begin(), client_options.begin(), client_options.end() );
     options.push_back( opt_string( "region", region ) );
-    options.push_back( opt_string( "server", server ) );
     options.push_back( opt_bool( "cache", use_cache ) );
 
     names = util::string_split( input, "," );
@@ -489,13 +487,12 @@ public:
 
     if ( region.empty() )
     {
-      if ( names.size() > 2 )
+      if ( names.size() > 1 )
       {
         region = names[ 0 ];
         // Lowercase regions, always
         std::transform( region.begin(), region.end(), region.begin(), tolower );
-        server = names[ 1 ];
-        names.erase( names.begin(), names.begin() + 2 );
+        names.erase( names.begin(), names.begin() + 1 );
       }
       else
       {
@@ -506,19 +503,6 @@ public:
     {
       throw std::invalid_argument(
         fmt::format( "Invalid region '{}', available regions: us, eu, kr, tw, cn", region ) );
-    }
-
-    if ( server.empty() )
-    {
-      if ( names.size() > 1 )
-      {
-        server = names[ 0 ];
-        names.erase( names.begin(), names.begin() + 1 );
-      }
-      else
-      {
-        server = sim -> default_server_str;
-      }
     }
 
     cache = use_cache ? cache::ANY : cache::players();
@@ -566,7 +550,7 @@ bool parse_armory( sim_t* sim, std::string_view name, std::string_view value )
       if ( name == "local_json" )
         p = bcp_api::from_local_json( sim, player_name, std::string( value ), description );
       else
-        p = bcp_api::download_player( sim, stuff.region, stuff.server, player_name, description, stuff.cache );
+        p = bcp_api::download_player( sim, stuff.region, player_name, description, stuff.cache );
 
       if ( !p )
         throw std::runtime_error( "Could not download player." );
@@ -621,7 +605,7 @@ bool parse_guild( sim_t* sim, std::string_view name, std::string_view value )
 
     try
     {
-      if ( !bcp_api::download_guild( sim, stuff.region, stuff.server, guild_name, ranks_list, pt, max_rank,
+      if ( !bcp_api::download_guild( sim, stuff.region, guild_name, ranks_list, pt, max_rank,
                                      stuff.cache ) )
       {
         return false;
@@ -3842,7 +3826,6 @@ void sim_t::create_options()
   add_option( opt_func( "cache_items", parse_cache ) );
   add_option( opt_func( "cache_players", parse_cache ) );
   add_option( opt_string( "default_region", default_region_str ) );
-  add_option( opt_string( "default_server", default_server_str ) );
   add_option( opt_string( "save_prefix", save_prefix_str ) );
   add_option( opt_string( "save_suffix", save_suffix_str ) );
   add_option( opt_bool( "save_talent_str", save_talent_str ) );

@@ -19,11 +19,11 @@ struct sim_t;
 // Blizzard Community Platform API
 namespace bcp_api
 {
-bool download_guild( sim_t* sim, const std::string& region, const std::string& server, const std::string& name,
+bool download_guild( sim_t* sim, const std::string& region, const std::string& name,
                      const std::vector<int>& ranks, int player_type_filter = PLAYER_NONE, int max_rank = 0,
                      cache::behavior_e cache_behavior = cache::players() );
 
-player_t* download_player( sim_t*, const std::string& region, const std::string& server, const std::string& name,
+player_t* download_player( sim_t*, const std::string& region, const std::string& name,
                            const std::string& talents       = std::string( "active" ),
                            cache::behavior_e cache_behavior = cache::players(), bool allow_failures = false );
 

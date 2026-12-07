@@ -136,7 +136,7 @@ struct sim_t : private sc_thread_t
   int         optimal_raid, log, debug_each;
   std::vector<uint64_t> debug_seed;
   stat_e      normalized_stat;
-  std::string current_name, default_region_str, default_server_str, save_prefix_str, save_suffix_str;
+  std::string current_name, default_region_str, save_prefix_str, save_suffix_str;
   bool         save_talent_str;
   auto_dispose< std::vector<player_t*> > actor_list;
   std::string main_target_str;

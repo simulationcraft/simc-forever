@@ -48,7 +48,7 @@ static constexpr auto __ILEVEL_OVERRIDE_MAP = util::make_static_set<unsigned>( {
 
 struct player_spec_t
 {
-  std::string region, server, name, url, origin, talent_spec;
+  std::string region, name, url, origin, talent_spec;
 
   std::string local_json;
   std::string local_json_spec;
@@ -57,17 +57,17 @@ struct player_spec_t
 };
 
 
-static constexpr util::string_view GLOBAL_GUILD_ENDPOINT_URI = "https://{}.api.blizzard.com/data/wow/guild/{}/{}/roster?namespace=profile-{}&locale={}";
-static constexpr util::string_view CHINA_GUILD_ENDPOINT_URI = "https://gateway.battlenet.com.cn/data/wow/guild/{}/{}/roster?namespace=profile-{}&locale={}";
+static constexpr util::string_view GLOBAL_GUILD_ENDPOINT_URI = "https://{}.api.blizzard.com/data/wow/guild/{}/roster?namespace=profile-forever-{}&locale={}";
+static constexpr util::string_view CHINA_GUILD_ENDPOINT_URI = "https://gateway.battlenet.com.cn/data/wow/guild/{}/roster?namespace=profile-forever-{}&locale={}";
 
-static constexpr util::string_view GLOBAL_PLAYER_ENDPOINT_URI = "https://{}.api.blizzard.com/profile/wow/character/{}/{}?namespace=profile-{}&locale={}";
-static constexpr util::string_view CHINA_PLAYER_ENDPOINT_URI = "https://gateway.battlenet.com.cn/profile/wow/character/{}/{}?namespace=profile-cn";
+static constexpr util::string_view GLOBAL_PLAYER_ENDPOINT_URI = "https://{}.api.blizzard.com/profile/wow/character/{}?namespace=profile-forever-{}&locale={}";
+static constexpr util::string_view CHINA_PLAYER_ENDPOINT_URI = "https://gateway.battlenet.com.cn/profile/wow/character/{}?namespace=profile-forever-cn";
 
 static constexpr util::string_view GLOBAL_ITEM_ENDPOINT_URI = "https://{}.api.blizzard.com/wow/item/{}?locale={}";
 static constexpr util::string_view CHINA_ITEM_ENDPOINT_URI = "https://gateway.battlenet.com.cn/wow/item/{}";
 
-static constexpr util::string_view GLOBAL_ORIGIN_URI = "https://worldofwarcraft.com/{}/character/{}/{}";
-static constexpr util::string_view CHINA_ORIGIN_URI = "https://www.wowchina.com/zh-cn/character/{}/{}";
+static constexpr util::string_view GLOBAL_ORIGIN_URI = "https://worldofwarcraft.com/{}/character/{}";
+static constexpr util::string_view CHINA_ORIGIN_URI = "https://www.wowchina.com/zh-cn/character/{}";
 
 static constexpr auto LOCALES_DATA = util::make_static_map<util::string_view, std::array<util::string_view, 2>>( {
   { "us", {{ "en_US", "en-us" }} },
@@ -421,46 +421,56 @@ void parse_talents( player_t* p, const player_spec_t& spec_info, const std::stri
     return;
   }
 
-  if ( !spec.HasMember( "active_specialization" ) ||
-       !spec[ "active_specialization" ].HasMember( "id" ) )
+  if ( !spec.HasMember( "specialization_groups" ) )
   {
     throw std::runtime_error( fmt::format( "Unable to determine active spec for talent parsing" ) );
   }
 
-  unsigned spec_id = spec[ "active_specialization" ][ "id" ].GetUint();
-
-  // Iterate over talent specs, choosing the correct one
-  for ( auto idx = 0U, end = spec[ "specializations" ].Size(); idx < end; ++idx )
+  for ( auto g_idx = 0U, g_end = spec[ "specialization_groups" ].Size(); g_idx < g_end; ++g_idx )
   {
-    const auto& spec_data = spec[ "specializations" ][ idx ];
-    if ( !spec_data.HasMember( "specialization" ) ||
-         !spec_data[ "specialization" ].HasMember( "id" ) )
+    const auto& spec_group_data = spec[ "specialization_groups" ][ g_idx ];
+    if ( !spec_group_data.HasMember( "is_active" ) || !spec_group_data.HasMember( "specializations" ) ||
+         !spec_group_data[ "specializations" ].IsArray() )
     {
       throw std::runtime_error( fmt::format( "Unable to determine talent spec for talent parsing" ) );
     }
 
-    if ( spec_data[ "specialization" ][ "id" ].GetUint() != spec_id )
+    if ( !spec_group_data[ "is_active" ].GetBool() )
     {
       continue;
     }
 
-    for ( auto loadoutIdx = 0U, loadoutsEnd = spec_data[ "loadouts" ].Size(); loadoutIdx < loadoutsEnd; ++loadoutIdx )
+    std::vector<std::string> talent_list;
+
+    for ( auto s_idx = 0U, s_end = spec_group_data[ "specializations" ].Size(); s_idx < s_end; ++s_idx )
     {
-      const auto& loadout = spec_data[ "loadouts" ][ loadoutIdx ];
-
-      if ( !loadout[ "is_active" ].GetBool() )
+      const auto& spec_data = spec_group_data[ "specializations" ][ s_idx ];
+      if (!spec_data.HasMember( "specialization" ) || !spec_data["specialization"].HasMember( "id" ) || !spec_data.HasMember( "talents" ) || !spec_data[ "talents" ].IsArray() )
       {
-        continue;
+        throw std::runtime_error( fmt::format( "Unable to determine talents for talent parsing" ) );
       }
 
-      if ( !loadout.HasMember( "selected_class_talents" ) || !loadout.HasMember( "selected_spec_talents" ) )
+      for (auto t_idx = 0U, t_end = spec_data[ "talents" ].Size(); t_idx < t_end; ++t_idx )
       {
-        continue;
-      }
+        const auto& talent_data = spec_data[ "talents" ][ t_idx ];
 
-      p->talents_str = loadout[ "talent_loadout_code" ].GetString();
-      p->player_traits.clear();
+        if ( !talent_data.HasMember( "talent" ) || !talent_data[ "talent" ].HasMember( "id" ) ||
+             !talent_data[ "talent" ].HasMember( "name" ) ||
+             !talent_data.HasMember( "talent_rank" ) )
+        {
+          throw std::runtime_error( fmt::format( "Unable to determine talents for talent parsing" ) );
+        }
+
+        std::string talent_name = talent_data["talent"]["name"].GetString();
+        util::tokenize( talent_name );
+        talent_list.emplace_back(fmt::format( "{}:{}", talent_name, talent_data["talent_rank"].GetInt() ));
+      }
     }
+
+    // using class_talents_str becausse talents_str expects a hash string
+    // and spec talents aren't a thing
+    p->class_talents_str = util::string_join( talent_list, "/" );
+    p->player_traits.clear();
   }
 }
 
@@ -769,10 +779,6 @@ player_t* parse_player( sim_t*            sim,
 
   p -> true_level = profile[ "level" ].GetUint();
   p -> region_str = player.region.empty() ? sim -> default_region_str : player.region;
-  if ( ! profile.HasMember( "realm" ) && ! player.server.empty() )
-    p -> server_str = player.server;
-  else
-    p -> server_str = profile[ "realm" ][ "name" ].GetString();
 
   if ( ! player.origin.empty() )
     p -> origin_str = player.origin;
@@ -797,8 +803,7 @@ player_t* parse_player( sim_t*            sim,
     parse_items( p, player, profile[ "equipment" ][ "href" ].GetString(), caching );
   }
 
-  if ( ! p -> server_str.empty() )
-    p -> armory_extensions( p -> region_str, p -> server_str, player.name, caching );
+    p -> armory_extensions( p -> region_str, player.name, caching );
 
   p->profile_source_ = profile_source::BLIZZARD_API;
 
@@ -1015,18 +1020,17 @@ void download_item_data( item_t& item, cache::behavior_e caching )
 void download_roster( rapidjson::Document& d,
                       sim_t* sim,
                       const std::string& region,
-                      const std::string& server,
                       const std::string& name,
                       cache::behavior_e  caching )
 {
   std::string url;
   if ( !util::str_compare_ci( region, "cn" ) )
   {
-    url = fmt::format( fmt::runtime( GLOBAL_GUILD_ENDPOINT_URI ), region, server, name, region, LOCALES[ region ][ 0 ] );
+    url = fmt::format( fmt::runtime( GLOBAL_GUILD_ENDPOINT_URI ), region, name, region, LOCALES[ region ][ 0 ] );
   }
   else
   {
-    url = fmt::format( fmt::runtime(CHINA_GUILD_ENDPOINT_URI), server, name, region, LOCALES[ region ][ 0 ] );
+    url = fmt::format( fmt::runtime(CHINA_GUILD_ENDPOINT_URI), name, region, LOCALES[ region ][ 0 ] );
   }
 
   download( sim, d, region, url, caching );
@@ -1113,7 +1117,7 @@ stat_e bcp_api::translate_api_stat( util::string_view stat_str )
 
 // bcp_api::download_player =================================================
 
-player_t* bcp_api::download_player( sim_t* sim, const std::string& region, const std::string& server,
+player_t* bcp_api::download_player( sim_t* sim, const std::string& region,
                                     const std::string& name, const std::string& talents,
                                     cache::behavior_e cache_behavior, bool allow_failures )
 {
@@ -1129,18 +1133,15 @@ player_t* bcp_api::download_player( sim_t* sim, const std::string& region, const
   auto normalized_name = std::string{ chars.begin(), chars.end() };
   util::urlencode(normalized_name);
 
-  auto normalized_server = server;
-  util::tolower(normalized_server);
-
   if (!util::str_compare_ci(region, "cn"))
   {
-    player.url = fmt::format(fmt::runtime(GLOBAL_PLAYER_ENDPOINT_URI), region, normalized_server, normalized_name, region, LOCALES[region][0]);
-    player.origin = fmt::format(fmt::runtime(GLOBAL_ORIGIN_URI), LOCALES[region][1], normalized_server, normalized_name);
+    player.url = fmt::format(fmt::runtime(GLOBAL_PLAYER_ENDPOINT_URI), region, normalized_name, region, LOCALES[region][0]);
+    player.origin = fmt::format(fmt::runtime(GLOBAL_ORIGIN_URI), LOCALES[region][1], normalized_name);
   }
   else
   {
-    player.url = fmt::format(fmt::runtime(CHINA_PLAYER_ENDPOINT_URI), normalized_server, normalized_name);
-    player.origin = fmt::format(fmt::runtime(CHINA_ORIGIN_URI), normalized_server, normalized_name);
+    player.url = fmt::format(fmt::runtime(CHINA_PLAYER_ENDPOINT_URI), normalized_name);
+    player.origin = fmt::format(fmt::runtime(CHINA_ORIGIN_URI), normalized_name);
   }
 
 #ifdef SC_DEFAULT_APIKEY
@@ -1155,7 +1156,6 @@ player_t* bcp_api::download_player( sim_t* sim, const std::string& region, const
 #endif
 
   player.region = region;
-  player.server = server;
   player.name = name;
   player.talent_spec = talents;
 
@@ -1258,7 +1258,7 @@ bool bcp_api::download_item( item_t& item, cache::behavior_e cache_behavior )
 
 // bcp_api::download_guild ==================================================
 
-bool bcp_api::download_guild( sim_t* sim, const std::string& region, const std::string& server, const std::string& name,
+bool bcp_api::download_guild( sim_t* sim, const std::string& region, const std::string& name,
                               const std::vector<int>& ranks, int player_type_filter, int max_rank,
                               cache::behavior_e cache_behavior )
 {
@@ -1272,10 +1272,7 @@ bool bcp_api::download_guild( sim_t* sim, const std::string& region, const std::
   auto normalized_name = std::string { chars.begin(), chars.end() };
   util::urlencode( normalized_name );
 
-  auto normalized_server = server;
-  util::tolower( normalized_server );
-
-  download_roster( js, sim, region, normalized_server, normalized_name, cache_behavior );
+  download_roster( js, sim, region, normalized_name, cache_behavior );
 
   if ( !check_for_error( js ) )
   {
@@ -1284,7 +1281,7 @@ bool bcp_api::download_guild( sim_t* sim, const std::string& region, const std::
 
   if ( ! js.HasMember( "members" ) )
   {
-    throw std::runtime_error(fmt::format( "No members in guild {},{},{}", region, server, name ) );
+    throw std::runtime_error(fmt::format( "No members in guild {},{}", region, name ) );
   }
 
   std::vector<std::string> names;
@@ -1328,7 +1325,7 @@ bool bcp_api::download_guild( sim_t* sim, const std::string& region, const std::
   for (auto & cname : names)
   {
     fmt::print("Downloading character: {}\n", cname);
-    download_player( sim, region, server, cname, "active", cache_behavior, true );
+    download_player( sim, region, cname, "active", cache_behavior, true );
   }
 
   return true;
