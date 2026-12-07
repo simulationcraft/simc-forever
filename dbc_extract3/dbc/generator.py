@@ -3004,7 +3004,7 @@ class SetBonusListGenerator(DataGenerator):
     # NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE
     set_bonus_map = [
         {
-            'name': 'barrow_deeps_hyjal_summit',
+            'name': 'tier1',
             'bonuses': [
                 2112, 2113, 2114, 2115, # druid
                 2101, # hunter
@@ -3016,7 +3016,7 @@ class SetBonusListGenerator(DataGenerator):
                 2100, # warlock
                 2102, 2103 # warrior
             ],
-            'tier': 'BD_HS'
+            'tier': 'T1'
         }
     ]
 
