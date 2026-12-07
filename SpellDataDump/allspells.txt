@@ -120772,10 +120772,9 @@ Spell Level      : 1
 Labels           : 3096
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Aura Unique (43), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
-#1 (id=1194764)  : Apply Aura (6) | Unknown(593)
-                   Base Value: -5 | Scaled Value: -5 | Misc Value: 2 | Target: Self (1)
-#2 (id=1194767)  : Apply Aura (6) | Unknown(593)
-                   Base Value: -5 | Scaled Value: -5 | Misc Value: 4 | Target: Self (1)
+#1 (id=1194764)  : Apply Aura (6) | Modify Expertise% (240)
+                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+Hotfixed         : Sub Type (593 -> 240), Base Value (-5 -> 5), Misc Value (2 -> 0)
 Description      : Your melee attacks have $s1% less chance to be Dodged or Parried.
 
 Name             : S03 - Item - TAQ - Hunter - Ranged 4P Bonus (id=1213246) [Spell Family (9), Passive] 
