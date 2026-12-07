@@ -3046,46 +3046,19 @@ class SetBonusListGenerator(DataGenerator):
             base_entry = {
                 'index'       : set_index,
                 'set_bonus_id': id,
-                'bonus'       : set_spell_data.n_req_items
+                'bonus'       : set_spell_data.n_req_items,
+                'class'       : 0, # corresponds to PLAYER_NONE
+                'spec'        : -1, # no spec required
             }
 
-            class_ = set()
-
-            if set_spell_data.ref('id_spec').id > 0:
-                spec_ = set_spell_data.ref('id_spec').id
-                spec_data = set_spell_data.ref('id_spec')
-                class_.add(spec_data.class_id)
-            # No spec id, set spec to "-1" (all specs), and try to use set
-            # items to figure out the class (or many classes)
-            else:
-                spec_ = -1
-                # TODO: Fetch from first available item if blizzard for some
-                # reason decides to not use _1 as the first one?
-                item_data = item_set.ref('id_item_1')
-                for idx in range(0, len(self._class_masks)):
-                    mask = self._class_masks[idx]
-                    if mask == None:
-                        continue
-
-                    if item_data.class_mask & mask:
-                        class_.add(idx)
-
-
-            if len(class_) == 0:
-                logging.warning('Could not determine class information for required item set "%s" (id=%d)',
-                    item_set.name, item_set.id)
-                continue
-
-            for cls in class_:
-                new_entry = dict(base_entry)
-                new_entry['class'] = cls
-                new_entry['spec'] = spec_
-                data.append(new_entry)
+            # Set items aren't currently class locked, revert the removal below if
+            # they ever are
+            data.append(base_entry)
 
         return data
 
     def generate(self, data = None):
-        data.sort(key = lambda v: (v['index'], v['class'], v['bonus'], v['set_bonus_id'], v['trait_sub_tree']))
+        data.sort(key = lambda v: (v['index'], v['bonus'], v['set_bonus_id']))
 
         self.output_header(
                 header = 'Set bonus data',
@@ -3094,15 +3067,15 @@ class SetBonusListGenerator(DataGenerator):
                 length = len(data))
 
         _hdr_specifiers = (
-            '{: <43}', '{: <30}', '{: <12}', '{: <6}', '{: <5}', '{: <3}', '{: <3}', '{: <4}', '{: <9}', '{: <7}', '{}'
+            '{: <43}', '{: <30}', '{: <12}', '{: <6}', '{: <5}', '{: <3}', '{: <3}', '{: <4}', '{: <7}', '{}'
         )
 
         _data_specifiers = (
-            '{: <44}', '{: <30}', '{: >12}', '{: >6}', '{: >5}', '{: >3}', '{: >3}', '{: >4}', '{: >9}', '{: >7}', '{}'
+            '{: <44}', '{: <30}', '{: >12}', '{: >6}', '{: >5}', '{: >3}', '{: >3}', '{: >4}', '{: >7}', '{}'
         )
 
         _hdr_format = ', '.join(_hdr_specifiers)
-        _hdr = _hdr_format.format('SetBonusName', 'OptName', 'Tier', 'EnumID', 'SetID', 'Bns', 'Cls', 'Spec', 'TraitTree', 'SpellID', 'ItemIDs')
+        _hdr = _hdr_format.format('SetBonusName', 'OptName', 'Tier', 'EnumID', 'SetID', 'Bns', 'Cls', 'Spec', 'SpellID', 'ItemIDs')
 
         _data_format = ', '.join(_data_specifiers)
 
@@ -3137,7 +3110,6 @@ class SetBonusListGenerator(DataGenerator):
                 entry['bonus'],
                 entry['class'],
                 entry['spec'],
-                entry['trait_sub_tree'],
                 item_set_spell.id_spell,
                 '{ %s }' % (', '.join(items)))))
 
