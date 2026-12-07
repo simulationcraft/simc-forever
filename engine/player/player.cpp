@@ -11457,49 +11457,26 @@ std::unique_ptr<expr_t> player_t::create_expression( util::string_view expressio
   // *** Variable-Length expressions from here on ***
 
   // talents
-  if ( splits.size() >= 2 && ( splits[ 0 ] == "apex" || splits[ 0 ] == "talent" ) )
+  if ( splits.size() >= 2 && splits[ 0 ] == "talent" )
   {
     player_talent_t _talent;
 
-    if ( splits[ 0 ] == "apex" )
+    auto _name  = splits[ 1 ];  // make a copy view
+    auto _index = 0U;
+
+    if ( auto _split = util::string_split<std::string_view>( splits[ 1 ], "_" );
+         _split.size() >= 2 && util::is_number( _split.back() ) )
     {
-      // assume apex talents are always on the spec tree, and that each spec tree only has a single apex talent
-      std::vector<const trait_data_t*> apex_traits;
-
-      for ( const auto& _entry : trait_data_t::data( util::class_id( type ), talent_tree::SPECIALIZATION, is_ptr() ) )
-      {
-        if ( _entry.node_type == trait_node_type_e::NODE_TIERED &&
-             range::contains( _entry.id_spec, static_cast<unsigned>( specialization() ) ) )
-        {
-          apex_traits.push_back( &_entry );
-        }
-      }
-
-      auto _index = util::to_unsigned( splits[ 1 ] ) - 1;
-      if ( _index >= apex_traits.size() )
-        throw sc_invalid_apl_argument( fmt::format( "Apex talent index '{}' not found.", splits[ 1 ] ) );
-
-      _talent = create_talent_obj( this, apex_traits[ _index ] );
+      _name  = _name.substr( 0, _name.size() - _split.back().size() - 1 );
+      _index = util::to_unsigned( _split.back() );
     }
-    else if ( splits[ 0 ] == "talent" )
-    {
-      auto _name = splits[ 1 ];  // make a copy view
-      auto _index = 0U;
 
-      if ( auto _split = util::string_split<std::string_view>( splits[ 1 ], "_" );
-           _split.size() >= 2 && util::is_number( _split.back() ) )
-      {
-        _name = _name.substr( 0, _name.size() - _split.back().size() - 1 );
-        _index = util::to_unsigned( _split.back() );
-      }
+    _talent = find_talent_spell( talent_tree::SPECIALIZATION, _name, specialization(), true, _index );
+    if ( _talent.invalid() )
+      _talent = find_talent_spell( talent_tree::CLASS, _name, specialization(), true, _index );
 
-      _talent = find_talent_spell( talent_tree::SPECIALIZATION, _name, specialization(), true, _index );
-      if ( _talent.invalid() )
-        _talent = find_talent_spell( talent_tree::CLASS, _name, specialization(), true, _index );
-
-      if ( _talent.invalid() )
-        throw sc_invalid_apl_argument( fmt::format( "Talent '{}' not found.", splits[ 1 ] ) );
-    }
+    if ( _talent.invalid() )
+      throw sc_invalid_apl_argument( fmt::format( "Talent '{}' not found.", splits[ 1 ] ) );
 
     if ( splits.size() == 2 )
     {
