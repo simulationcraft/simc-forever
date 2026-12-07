@@ -47894,10 +47894,7 @@ Effects          :
 Description      : Increases ranged attack speed by $s1%.
 
 Name             : Holy Specialization (id=14889) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=8, col=10, max_rank=5, req_points=0]
-                 : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
-                 : Effect#2 [op=set, values=(1, 2, 3, 4, 5)]
-                 : Generic [tree=class, row=1, col=7, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=7, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
 Class            : Priest
 School           : Physical
@@ -49239,7 +49236,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 
 Name             : Shadow Weaving (id=15257) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=4, col=12, max_rank=3, req_points=0]
+Talent Entry     : Generic [tree=class, row=4, col=11, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(33, 67, 100)]
 Class            : Priest
 School           : Physical
@@ -49272,7 +49269,7 @@ Hotfixed         : Base Value (2 -> 3)
 Tooltip          : Taking $w1% increased Shadow damage from the caster.
 
 Name             : Darkness (id=15259) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=6, col=12, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Priest
 School           : Physical
@@ -49489,7 +49486,7 @@ Effects          :
 Tooltip          : Stunned.
 
 Name             : Spirit Tap (id=15270) [Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=1, col=12, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Priest
 School           : Physical
@@ -49546,7 +49543,7 @@ Effects          :
 Description      : Decreases the cooldown of your Fade ability by $/1000;s1 sec.
 
 Name             : Improved Shadow Word: Pain (id=15275) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=2, col=12, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=2, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(3000, 6000)]
 Class            : Priest
 School           : Physical
@@ -49616,7 +49613,7 @@ Description      : Stuns target for $d.
 Tooltip          : Stunned.
 
 Name             : Vampiric Embrace (id=15286) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=4, col=11, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=4, col=10, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : Magic
@@ -49751,7 +49748,7 @@ Effects          :
 Description      : Gives your Shadow damage spells a $h% chance to stun the target for $15269d.
 
 Name             : Blackout (desc=Rank 5) (id=15326) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=10, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Priest
 School           : Physical
@@ -49847,7 +49844,7 @@ Effects          :
 Description      : Permanently adds 125 armor to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.
 
 Name             : Improved Psychic Scream (id=15392) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=3, col=11, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=10, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-2000, -4000)]
 Class            : Priest
 School           : Physical
@@ -49988,7 +49985,7 @@ Effects          :
 Description      : Permanently adds 8 spirit to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.
 
 Name             : Mind Flay (desc=Rank 1) (id=15407) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=3, col=12, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=11, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : Magic
@@ -50271,7 +50268,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1532
 
 Name             : Shadowform (id=15473) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=7, col=11, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : None
@@ -56209,7 +56206,7 @@ Effects          :
 Description      : Increases healing done by spells and effects by up to $s1.
 
 Name             : Shadow Reach (id=17322) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=2, col=13, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=2, col=12, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(10, 20)]
 Class            : Priest
 School           : Physical
@@ -63795,9 +63792,7 @@ Effects          :
 Description      : Increases the critical strike chance of all your melee abilities by $s1%.
 
 Name             : Lightning Reflexes (id=19168) [Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=7, col=13, max_rank=5, req_points=25]
-                 : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
-                 : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
+Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
                  : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Hunter
 School           : Physical
@@ -65414,8 +65409,6 @@ Effects          :
 Description      : Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by $s1%.
 
 Name             : Improved Serpent Sting (id=19464) [Spell Family (9), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=8, col=8, max_rank=5, req_points=15]
-                 : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Hunter
 School           : Physical
 Spell Type       : None
@@ -127024,7 +127017,7 @@ Effects          :
 Description      : Increases the damage and healing of your instant cast spells by $s1%.
 
 Name             : Improved Mind Flay (id=1225139) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=3, col=13, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=12, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(18, 35)]
 Class            : Priest
 School           : Physical
@@ -153572,7 +153565,7 @@ Description      : Bewitch the target Beast, reducing the Physical damage it doe
 Tooltip          : Dealing $s1% reduced Physical damage to the caster.
 
 Name             : Devouring Contagion (id=1309950) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=5, col=12, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=5, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-25, -50)]
                  : Effect#2 [op=set, values=(5, 10)]
 Class            : Priest

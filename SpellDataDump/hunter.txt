@@ -3601,9 +3601,7 @@ Effects          :
 Description      : Increases the critical strike chance of all your melee abilities by $s1%.
 
 Name             : Lightning Reflexes (id=19168) [Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=7, col=13, max_rank=5, req_points=25]
-                 : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
-                 : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
+Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
                  : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
 Class            : Hunter
 School           : Physical
@@ -4036,8 +4034,6 @@ Effects          :
 Description      : Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by $s1%.
 
 Name             : Improved Serpent Sting (id=19464) [Spell Family (9), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=8, col=8, max_rank=5, req_points=15]
-                 : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Hunter
 School           : Physical
 Spell Type       : None
