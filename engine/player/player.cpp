@@ -2257,9 +2257,6 @@ void player_t::create_special_effects()
   if ( sim->overrides.windfury_totem )
     raid_procs( { 8515, 10609, 10612 } );
 
-  // 12.0.7 omnium folio talents
-  unique_gear::initialize_expansion_trait_effects( this, omnium_talents_str );
-
   // Once all special effects are first-phase initialized, do a pass to first-phase initialize any
   // potential fallback special effects for the actor.
   unique_gear::initialize_special_effect_fallbacks( this );
@@ -11900,11 +11897,6 @@ std::string player_t::create_profile( save_e stype )
       profile_str += "spec_talents=" + spec_talents_str + term;
     }
 
-    if ( !omnium_talents_str.empty() )
-    {
-      profile_str += "omnium_talents=" + omnium_talents_str + term;
-    }
-
     auto print_option = [ &profile_str, term ]( std::string_view n, auto option ) {
       if ( !option.is_default() )
       {
@@ -12145,7 +12137,6 @@ void player_t::copy_from( player_t* source )
   talents_str                       = source->talents_str;
   class_talents_str                 = source->class_talents_str;
   spec_talents_str                  = source->spec_talents_str;
-  omnium_talents_str                = source->omnium_talents_str;
   set_bonus_str                     = source->set_bonus_str;
   player_traits                     = source->player_traits;
   player_sub_trees                  = source->player_sub_trees;
@@ -12251,8 +12242,6 @@ void player_t::create_options()
   add_option( opt_append( "class_talents+", class_talents_str ) );
   add_option( opt_string( "spec_talents", spec_talents_str ) );
   add_option( opt_append( "spec_talents+", spec_talents_str ) );
-  add_option( opt_string( "omnium_talents", omnium_talents_str ) );
-  add_option( opt_append( "omnium_talents+", omnium_talents_str ) );
   add_option( opt_bool( "load_default_talents", load_default_talents ) );
 
   // Consumables
