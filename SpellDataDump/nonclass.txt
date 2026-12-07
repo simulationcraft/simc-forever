@@ -10503,6 +10503,9 @@ Attributes       : Do Not Sheath (18), Allow While Sitting (27), Include In Adva
 Effects          :
 #1 (id=689775)   : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
+#2 (id=1377988)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Demons.  Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Demons.
 
@@ -58675,6 +58678,9 @@ Attributes       : Do Not Sheath (18), Allow While Sitting (27), Aura Points On 
 Effects          :
 #1 (id=1257798)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
+#2 (id=1377987)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Beasts. Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Beasts.
 
