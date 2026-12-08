@@ -6303,7 +6303,8 @@ Proc Chance      : 100%
 Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=686395)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 45 | Scaled Value: 45 | Target: Targeted Ally (21)
+                   Base Value: 56 | Scaled Value: 56 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (45 -> 56)
 Description      : Heals the target for $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -10891,8 +10892,9 @@ Duration         : 20 seconds
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=689448)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 84 | Scaled Value: 84 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 105 | Scaled Value: 105 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (84 -> 105)
 Description      : Shields the wielder from physical damage, absorbing $s1 damage. Lasts $d1.
 Tooltip          : Absorbs physical damage.
 
@@ -12241,8 +12243,9 @@ Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Ye
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=690546)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 500 | Scaled Value: 500 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 625 | Scaled Value: 625 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (500 -> 625)
 Description      : A shield of force protects you from the next $s1 damage done over the next $d1. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension.
 Tooltip          : Absorbs damage.  Effectiveness not guaranteed.
 
@@ -13603,8 +13606,9 @@ Duration         : 15 seconds
 Attributes       : Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=691140)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 465 | Scaled Value: 465 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 581 | Scaled Value: 581 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (465 -> 581)
 #2 (id=691141)   : Apply Aura (6) | Resistance (22)
                    Base Value: 33 | Scaled Value: 33 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Fire resistance by $s2 and absorbs $s1 Fire damage.  Lasts $d.
@@ -19057,11 +19061,11 @@ Tooltip          : Increases chance for a melee, ranged, or spell critical by $s
 Name             : Item +HP Leg R1 (id=15388) [Passive, Hidden] 
 School           : Physical
 Spell Type       : None
-Duration         : Aura (infinite)
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
 #1 (id=691953)   : Apply Aura (6) | Increase Health (34)
-                   Base Value: 100 | Scaled Value: 100 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (100 -> 150)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
 School           : Physical
@@ -19703,11 +19707,11 @@ Spell Level      : 45
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=692328)   : Direct Heal (10)
-                   Base Value: 800 | Scaled Value: 800 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Night Dragon's Breath (id=15701) 
@@ -19717,13 +19721,13 @@ Spell Level      : 35
 Cooldown         : 60 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), Unknown (493)
 Effects          :
 #1 (id=692329)   : Energize Power (30)
                    Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Resource: mana | Target: Self (1)
 #2 (id=692330)   : Direct Heal (10)
-                   Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Target: Self (1)
+                   Base Value: 531 | Scaled Value: 531 (delta=0.145882) | Target: Self (1)
+Hotfixed         : Base Value (425 -> 531)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Filling Empty Jar (id=15702) 
@@ -26035,7 +26039,8 @@ Effects          :
 #1 (id=693268)   : Dispel Mechanic (108)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=693269)   : Direct Heal (10)
-                   Base Value: 270 | Scaled Value: 270 (delta=0.5) | Target: Targeted Ally (21)
+                   Base Value: 338 | Scaled Value: 338 (delta=0.5) | Target: Targeted Ally (21)
+Hotfixed         : Base Value (270 -> 338)
 #3 (id=693270)   : Energize Power (30)
                    Base Value: 128 | Scaled Value: 128 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -26204,11 +26209,11 @@ Duration         : 30 seconds
 Cooldown         : 60 seconds
 Category         : 30 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=696400)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 40 | Scaled Value: 40 | Target: Self (1)
+                   Base Value: 50 | Scaled Value: 50 | Target: Self (1)
+Hotfixed         : Base Value (40 -> 50)
 Description      : Restores $s1 health every $t1 sec for $d.
 Tooltip          : Healing.
 
@@ -26792,11 +26797,11 @@ Spell Type       : Magic
 Spell Level      : 55
 Cooldown         : 10 seconds
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=694971)   : Direct Heal (10)
-                   Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1400 -> 1750)
 #2 (id=694972)   : Energize Power (30)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Resource: mana | Target: Self (1)
 Description      : Restores $s1 health and mana.
@@ -31004,13 +31009,13 @@ Name             : Razorlash Root (id=21955)
 School           : Nature
 Spell Type       : None
 Duration         : 10 seconds
-Proc Chance      : 101%
 Attributes       : Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=699301)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+                   Base Value: 75 | Scaled Value: 75 | Target: Self (1)
+Hotfixed         : Base Value (60 -> 75)
 #2 (id=699302)   : Apply Aura (6) | Periodic Energize Power (24): every 1 seconds
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
 Description      : Restores $o1 health and mana over $d.
@@ -32248,7 +32253,8 @@ Effects          :
 #1 (id=696093)   : Dispel Mechanic (108)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=696094)   : Direct Heal (10)
-                   Base Value: 666 | Scaled Value: 666 (delta=0.5) | Target: Targeted Ally (21)
+                   Base Value: 833 | Scaled Value: 833 (delta=0.5) | Target: Targeted Ally (21)
+Hotfixed         : Base Value (666 -> 833)
 #3 (id=696095)   : Energize Power (30)
                    Base Value: 304 | Scaled Value: 304 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -32919,8 +32925,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=699104)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 1080 | Scaled Value: 1080 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 1350 | Scaled Value: 1350 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (1080 -> 1350)
 Description      : Absorbs $s1 damage.  Lasts $d.
 Tooltip          : Absorbs $w1 damage.
 
@@ -33870,8 +33877,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=700071)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 616 | Scaled Value: 616 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 770 | Scaled Value: 770 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (616 -> 770)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36036,7 +36044,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=702495)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 358 | Scaled Value: 358 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (358 -> 448)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=25696) 
@@ -36149,8 +36158,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=685593)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 504 | Scaled Value: 504 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 630 | Scaled Value: 630 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (504 -> 630)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36164,8 +36174,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=688132)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 392 | Scaled Value: 392 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 490 | Scaled Value: 490 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (392 -> 490)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36179,8 +36190,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=690802)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 308 | Scaled Value: 308 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 385 | Scaled Value: 385 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (308 -> 385)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36642,7 +36654,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703925)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 735 | Scaled Value: 735 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=26261) 
@@ -39408,12 +39421,12 @@ Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=704928)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 2000 | Scaled Value: 2000 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 2500 | Scaled Value: 2500 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (2000 -> 2500)
 Description      : Absorbs $s1 fire damage.  Lasts $d.
 Tooltip          : Absorbs $s1 fire damage.
 
@@ -67530,7 +67543,8 @@ Effects          :
 #1 (id=1317896)  : Energize Power (30)
                    Base Value: 800 | Scaled Value: 800 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=1317897)  : Direct Heal (10)
-                   Base Value: 800 | Scaled Value: 800 (delta=0.2) | Target: Self (1)
+                   Base Value: 1000 | Scaled Value: 1000 (delta=0.2) | Target: Self (1)
+Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 mana and health.
 
 Name             : Imbue Lesser Flame (id=1295720) 
@@ -72865,8 +72879,9 @@ Proc Chance      : 101%
 Attributes       : Is Ability (4), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1346259)  : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 570 | Scaled Value: 570 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 713 | Scaled Value: 713 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (570 -> 713)
 Description      : Absorbs $s1 Fire damage, healing for all damage absorbed.
 Tooltip          : Absorbs $w1 Fire damage, healing for all damage absorbed.
 
@@ -73456,7 +73471,8 @@ Range            : 40 yards
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=1350488)  : Direct Heal (10)
-                   Base Value: 720 | Scaled Value: 720 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
+                   Base Value: 900 | Scaled Value: 900 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (720 -> 900)
 Description      : Heal your target for $s1.
 
 Name             : Forging Strike (id=1317432) 

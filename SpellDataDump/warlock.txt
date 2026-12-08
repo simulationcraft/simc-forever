@@ -528,7 +528,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=679508)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 12 | Scaled Value: 12 | Value Multiplier: 2.2 | Target: Active Pet (5)
+                   Base Value: 15 | Scaled Value: 15 | Value Multiplier: 2.2 | Target: Active Pet (5)
+Hotfixed         : Base Value (12 -> 15)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=679509)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -1012,7 +1013,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681568)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 24 | Scaled Value: 24 | Value Multiplier: 2.25 | Target: Active Pet (5)
+                   Base Value: 30 | Scaled Value: 30 | Value Multiplier: 2.25 | Target: Active Pet (5)
+Hotfixed         : Base Value (24 -> 30)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681569)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -1040,7 +1042,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=682835)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 43 | Scaled Value: 43 | Value Multiplier: 2.42 | Target: Active Pet (5)
+                   Base Value: 54 | Scaled Value: 54 | Value Multiplier: 2.42 | Target: Active Pet (5)
+Hotfixed         : Base Value (43 -> 54)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=682836)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -1068,7 +1071,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681475)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 64 | Scaled Value: 64 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 80 | Scaled Value: 80 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (64 -> 80)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681476)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -1227,7 +1231,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=684547)   : Direct Heal (10)
-                   Base Value: 600 | Scaled Value: 600 | Target: Self (1)
+                   Base Value: 750 | Scaled Value: 750 | Target: Self (1)
+Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=5723) [Spell Family (5)] 
@@ -1241,7 +1246,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683044)   : Direct Heal (10)
-                   Base Value: 960 | Scaled Value: 960 | Target: Self (1)
+                   Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
+Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Rain of Fire (desc=Rank 1) (id=5740) [Spell Family (5)] 
@@ -1558,7 +1564,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683069)   : Direct Heal (10)
-                   Base Value: 120 | Scaled Value: 120 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | Target: Self (1)
+Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=6263) [Spell Family (5)] 
@@ -1572,7 +1579,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683070)   : Direct Heal (10)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Blood Pact (desc=Rank 1) (id=6307) [Spell Family (5)] 
@@ -2636,7 +2644,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689884)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 89 | Scaled Value: 89 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 111 | Scaled Value: 111 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (89 -> 111)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689885)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -2664,7 +2673,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689861)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 119 | Scaled Value: 119 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 149 | Scaled Value: 149 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (119 -> 149)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689862)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -2692,7 +2702,8 @@ Attributes       : Not Shapeshifted (16), No Immunities (29), Is Channelled (34)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689863)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 153 | Scaled Value: 153 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 191.25 | Scaled Value: 191.25 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (153 -> 191.25)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689864)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -3047,7 +3058,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=688570)   : Direct Heal (10)
-                   Base Value: 1440 | Scaled Value: 1440 | Target: Self (1)
+                   Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
+Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
@@ -6135,7 +6147,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701167)   : Direct Heal (10)
-                   Base Value: 110 | Scaled Value: 110 | Target: Self (1)
+                   Base Value: 138 | Scaled Value: 138 | Target: Self (1)
+Hotfixed         : Base Value (110 -> 138)
 Description      : Instantly restores $s1 life.
 
 Name             : Minor Healthstone (id=23469) [Spell Family (5)] 
@@ -6148,7 +6161,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701410)   : Direct Heal (10)
-                   Base Value: 120 | Scaled Value: 120 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | Target: Self (1)
+Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23470) [Spell Family (5)] 
@@ -6161,7 +6175,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701168)   : Direct Heal (10)
-                   Base Value: 275 | Scaled Value: 275 | Target: Self (1)
+                   Base Value: 344 | Scaled Value: 344 | Target: Self (1)
+Hotfixed         : Base Value (275 -> 344)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23471) [Spell Family (5)] 
@@ -6174,7 +6189,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701411)   : Direct Heal (10)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23472) [Spell Family (5)] 
@@ -6187,7 +6203,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701235)   : Direct Heal (10)
-                   Base Value: 550 | Scaled Value: 550 | Target: Self (1)
+                   Base Value: 688 | Scaled Value: 688 | Target: Self (1)
+Hotfixed         : Base Value (550 -> 688)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23473) [Spell Family (5)] 
@@ -6200,7 +6217,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701236)   : Direct Heal (10)
-                   Base Value: 600 | Scaled Value: 600 | Target: Self (1)
+                   Base Value: 750 | Scaled Value: 750 | Target: Self (1)
+Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23474) [Spell Family (5)] 
@@ -6213,7 +6231,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701058)   : Direct Heal (10)
-                   Base Value: 880 | Scaled Value: 880 | Target: Self (1)
+                   Base Value: 1100 | Scaled Value: 1100 | Target: Self (1)
+Hotfixed         : Base Value (880 -> 1100)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23475) [Spell Family (5)] 
@@ -6226,7 +6245,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701230)   : Direct Heal (10)
-                   Base Value: 960 | Scaled Value: 960 | Target: Self (1)
+                   Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
+Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23476) [Spell Family (5)] 
@@ -6239,7 +6259,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701059)   : Direct Heal (10)
-                   Base Value: 1320 | Scaled Value: 1320 | Target: Self (1)
+                   Base Value: 1650 | Scaled Value: 1650 | Target: Self (1)
+Hotfixed         : Base Value (1320 -> 1650)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23477) [Spell Family (5)] 
@@ -6252,7 +6273,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701060)   : Direct Heal (10)
-                   Base Value: 1440 | Scaled Value: 1440 | Target: Self (1)
+                   Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
+Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Increase Fire Dam (desc=Rank 1) (id=23480) [Spell Family (5), Passive, Hidden] 
@@ -7831,6 +7853,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
 #20 (id=1341106) : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
+#21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
+                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Demonic Grace (id=425463) [Spell Family (5)] 
 Class            : Warlock
