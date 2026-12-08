@@ -2909,13 +2909,13 @@ Spell Type       : Magic
 Spell Level      : 50 (max 55)
 Range            : 40 yards
 Duration         : 15 seconds
-Proc Chance      : 101%
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#2), Improved Renew (14908 effect#1), Rapid Healing (24546 effect#2), Twin Disciplines (1225132 effect#2), Holy Precision (1309957 effect#1)
 Family Flags     : 6, 31
 Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=691667)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 134 | Scaled Value: 134 | Target: Targeted Ally (21)
+                   Base Value: 168 | Scaled Value: 168 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (134 -> 168)
 Description      : Heals the target of $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 

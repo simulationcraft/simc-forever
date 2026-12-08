@@ -517,7 +517,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=678944)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 20 | Scaled Value: 20 | SP Coefficient: 0.14 | Target: Active Pet (5)
+                   Base Value: 25 | Scaled Value: 25 | SP Coefficient: 0.175 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.14 -> 0.175), Base Value (20 -> 25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -2569,7 +2570,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=679508)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 12 | Scaled Value: 12 | Value Multiplier: 2.2 | Target: Active Pet (5)
+                   Base Value: 15 | Scaled Value: 15 | Value Multiplier: 2.2 | Target: Active Pet (5)
+Hotfixed         : Base Value (12 -> 15)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=679509)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -8011,7 +8013,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681914)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 38 | Scaled Value: 38 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 47.5 | Scaled Value: 47.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (38 -> 47.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -8933,7 +8936,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=682140)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 68 | Scaled Value: 68 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 85 | Scaled Value: 85 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (68 -> 85)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -8953,7 +8957,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681705)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 103 | Scaled Value: 103 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 128.75 | Scaled Value: 128.75 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (103 -> 128.75)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -9031,7 +9036,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681568)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 24 | Scaled Value: 24 | Value Multiplier: 2.25 | Target: Active Pet (5)
+                   Base Value: 30 | Scaled Value: 30 | Value Multiplier: 2.25 | Target: Active Pet (5)
+Hotfixed         : Base Value (24 -> 30)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681569)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -9059,7 +9065,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=682835)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 43 | Scaled Value: 43 | Value Multiplier: 2.42 | Target: Active Pet (5)
+                   Base Value: 54 | Scaled Value: 54 | Value Multiplier: 2.42 | Target: Active Pet (5)
+Hotfixed         : Base Value (43 -> 54)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=682836)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -9087,7 +9094,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=681475)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 64 | Scaled Value: 64 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 80 | Scaled Value: 80 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (64 -> 80)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681476)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -11950,7 +11958,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=684547)   : Direct Heal (10)
-                   Base Value: 600 | Scaled Value: 600 | Target: Self (1)
+                   Base Value: 750 | Scaled Value: 750 | Target: Self (1)
+Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=5723) [Spell Family (5)] 
@@ -11964,7 +11973,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683044)   : Direct Heal (10)
-                   Base Value: 960 | Scaled Value: 960 | Target: Self (1)
+                   Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
+Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Stoneclaw Totem Effect (desc=Rank 1) (id=5729) [Spell Family (11)] 
@@ -13030,7 +13040,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683069)   : Direct Heal (10)
-                   Base Value: 120 | Scaled Value: 120 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | Target: Self (1)
+Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=6263) [Spell Family (5)] 
@@ -13044,7 +13055,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=683070)   : Direct Heal (10)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Pet Hardiness (desc=Rank 1) (id=6280) [Passive, Hidden] 
@@ -19003,7 +19015,8 @@ Proc Chance      : 100%
 Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=686395)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 45 | Scaled Value: 45 | Target: Targeted Ally (21)
+                   Base Value: 56 | Scaled Value: 56 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (45 -> 56)
 Description      : Heals the target for $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -34710,8 +34723,9 @@ Duration         : 20 seconds
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=689448)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 84 | Scaled Value: 84 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 105 | Scaled Value: 105 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (84 -> 105)
 Description      : Shields the wielder from physical damage, absorbing $s1 damage. Lasts $d1.
 Tooltip          : Absorbs physical damage.
 
@@ -35121,7 +35135,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689884)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 89 | Scaled Value: 89 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 111 | Scaled Value: 111 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (89 -> 111)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689885)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35149,7 +35164,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689861)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 119 | Scaled Value: 119 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 149 | Scaled Value: 149 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (119 -> 149)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689862)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35177,7 +35193,8 @@ Attributes       : Not Shapeshifted (16), No Immunities (29), Is Channelled (34)
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=689863)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 153 | Scaled Value: 153 | Value Multiplier: 2.5 | Target: Active Pet (5)
+                   Base Value: 191.25 | Scaled Value: 191.25 | Value Multiplier: 2.5 | Target: Active Pet (5)
+Hotfixed         : Base Value (153 -> 191.25)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689864)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35532,7 +35549,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=688570)   : Direct Heal (10)
-                   Base Value: 1440 | Scaled Value: 1440 | Target: Self (1)
+                   Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
+Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
@@ -39229,8 +39247,9 @@ Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Ye
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=690546)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 500 | Scaled Value: 500 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 625 | Scaled Value: 625 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (500 -> 625)
 Description      : A shield of force protects you from the next $s1 damage done over the next $d1. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension.
 Tooltip          : Absorbs damage.  Effectiveness not guaranteed.
 
@@ -40021,7 +40040,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=691531)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 142 | Scaled Value: 142 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 177.5 | Scaled Value: 177.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (142 -> 177.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -40041,7 +40061,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=690907)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 189 | Scaled Value: 189 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 236.25 | Scaled Value: 236.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (189 -> 236.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -40061,7 +40082,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Periodic Can Crit 
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=691163)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 245 | Scaled Value: 245 | SP Coefficient: 0.2 | Target: Active Pet (5)
+                   Base Value: 306.25 | Scaled Value: 306.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
+Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (245 -> 306.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -41046,8 +41068,9 @@ Duration         : 15 seconds
 Attributes       : Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=691140)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 465 | Scaled Value: 465 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 581 | Scaled Value: 581 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (465 -> 581)
 #2 (id=691141)   : Apply Aura (6) | Resistance (22)
                    Base Value: 33 | Scaled Value: 33 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Fire resistance by $s2 and absorbs $s1 Fire damage.  Lasts $d.
@@ -49140,13 +49163,13 @@ Spell Type       : Magic
 Spell Level      : 50 (max 55)
 Range            : 40 yards
 Duration         : 15 seconds
-Proc Chance      : 101%
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Specialization (14889 effect#1), Spiritual Healing (14898 effect#2), Improved Renew (14908 effect#1), Rapid Healing (24546 effect#2), Twin Disciplines (1225132 effect#2), Holy Precision (1309957 effect#1)
 Family Flags     : 6, 31
 Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=691667)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 134 | Scaled Value: 134 | Target: Targeted Ally (21)
+                   Base Value: 168 | Scaled Value: 168 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (134 -> 168)
 Description      : Heals the target of $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -49805,11 +49828,11 @@ Tooltip          : Increases chance for a melee, ranged, or spell critical by $s
 Name             : Item +HP Leg R1 (id=15388) [Passive, Hidden] 
 School           : Physical
 Spell Type       : None
-Duration         : Aura (infinite)
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
 #1 (id=691953)   : Apply Aura (6) | Increase Health (34)
-                   Base Value: 100 | Scaled Value: 100 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (100 -> 150)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
 School           : Physical
@@ -50783,11 +50806,11 @@ Spell Level      : 45
 Cooldown         : 10 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=692328)   : Direct Heal (10)
-                   Base Value: 800 | Scaled Value: 800 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Night Dragon's Breath (id=15701) 
@@ -50797,13 +50820,13 @@ Spell Level      : 35
 Cooldown         : 60 seconds
 Category         : 4 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), Unknown (493)
 Effects          :
 #1 (id=692329)   : Energize Power (30)
                    Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Resource: mana | Target: Self (1)
 #2 (id=692330)   : Direct Heal (10)
-                   Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Target: Self (1)
+                   Base Value: 531 | Scaled Value: 531 (delta=0.145882) | Target: Self (1)
+Hotfixed         : Base Value (425 -> 531)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Filling Empty Jar (id=15702) 
@@ -62515,7 +62538,8 @@ Effects          :
 #1 (id=693268)   : Dispel Mechanic (108)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=693269)   : Direct Heal (10)
-                   Base Value: 270 | Scaled Value: 270 (delta=0.5) | Target: Targeted Ally (21)
+                   Base Value: 338 | Scaled Value: 338 (delta=0.5) | Target: Targeted Ally (21)
+Hotfixed         : Base Value (270 -> 338)
 #3 (id=693270)   : Energize Power (30)
                    Base Value: 128 | Scaled Value: 128 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -63136,11 +63160,11 @@ Duration         : 30 seconds
 Cooldown         : 60 seconds
 Category         : 30 (Type 0x0)
 Category Cooldown: 60 seconds
-Proc Chance      : 101%
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=696400)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
-                   Base Value: 40 | Scaled Value: 40 | Target: Self (1)
+                   Base Value: 50 | Scaled Value: 50 | Target: Self (1)
+Hotfixed         : Base Value (40 -> 50)
 Description      : Restores $s1 health every $t1 sec for $d.
 Tooltip          : Healing.
 
@@ -63838,11 +63862,11 @@ Spell Type       : Magic
 Spell Level      : 55
 Cooldown         : 10 seconds
 Category Cooldown: 10 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=694971)   : Direct Heal (10)
-                   Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (1400 -> 1750)
 #2 (id=694972)   : Energize Power (30)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Resource: mana | Target: Self (1)
 Description      : Restores $s1 health and mana.
@@ -75668,13 +75692,13 @@ Name             : Razorlash Root (id=21955)
 School           : Nature
 Spell Type       : None
 Duration         : 10 seconds
-Proc Chance      : 101%
 Attributes       : Unknown (493)
 Aura Interrupt   : Damage (1)
 Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13)
 Effects          :
 #1 (id=699301)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
-                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+                   Base Value: 75 | Scaled Value: 75 | Target: Self (1)
+Hotfixed         : Base Value (60 -> 75)
 #2 (id=699302)   : Apply Aura (6) | Periodic Energize Power (24): every 1 seconds
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
 Description      : Restores $o1 health and mana over $d.
@@ -77288,7 +77312,8 @@ Effects          :
 #1 (id=696093)   : Dispel Mechanic (108)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=696094)   : Direct Heal (10)
-                   Base Value: 666 | Scaled Value: 666 (delta=0.5) | Target: Targeted Ally (21)
+                   Base Value: 833 | Scaled Value: 833 (delta=0.5) | Target: Targeted Ally (21)
+Hotfixed         : Base Value (666 -> 833)
 #3 (id=696095)   : Energize Power (30)
                    Base Value: 304 | Scaled Value: 304 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -78163,7 +78188,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701167)   : Direct Heal (10)
-                   Base Value: 110 | Scaled Value: 110 | Target: Self (1)
+                   Base Value: 138 | Scaled Value: 138 | Target: Self (1)
+Hotfixed         : Base Value (110 -> 138)
 Description      : Instantly restores $s1 life.
 
 Name             : Minor Healthstone (id=23469) [Spell Family (5)] 
@@ -78176,7 +78202,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701410)   : Direct Heal (10)
-                   Base Value: 120 | Scaled Value: 120 | Target: Self (1)
+                   Base Value: 150 | Scaled Value: 150 | Target: Self (1)
+Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23470) [Spell Family (5)] 
@@ -78189,7 +78216,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701168)   : Direct Heal (10)
-                   Base Value: 275 | Scaled Value: 275 | Target: Self (1)
+                   Base Value: 344 | Scaled Value: 344 | Target: Self (1)
+Hotfixed         : Base Value (275 -> 344)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23471) [Spell Family (5)] 
@@ -78202,7 +78230,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701411)   : Direct Heal (10)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23472) [Spell Family (5)] 
@@ -78215,7 +78244,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701235)   : Direct Heal (10)
-                   Base Value: 550 | Scaled Value: 550 | Target: Self (1)
+                   Base Value: 688 | Scaled Value: 688 | Target: Self (1)
+Hotfixed         : Base Value (550 -> 688)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23473) [Spell Family (5)] 
@@ -78228,7 +78258,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701236)   : Direct Heal (10)
-                   Base Value: 600 | Scaled Value: 600 | Target: Self (1)
+                   Base Value: 750 | Scaled Value: 750 | Target: Self (1)
+Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23474) [Spell Family (5)] 
@@ -78241,7 +78272,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701058)   : Direct Heal (10)
-                   Base Value: 880 | Scaled Value: 880 | Target: Self (1)
+                   Base Value: 1100 | Scaled Value: 1100 | Target: Self (1)
+Hotfixed         : Base Value (880 -> 1100)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23475) [Spell Family (5)] 
@@ -78254,7 +78286,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701230)   : Direct Heal (10)
-                   Base Value: 960 | Scaled Value: 960 | Target: Self (1)
+                   Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
+Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23476) [Spell Family (5)] 
@@ -78267,7 +78300,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701059)   : Direct Heal (10)
-                   Base Value: 1320 | Scaled Value: 1320 | Target: Self (1)
+                   Base Value: 1650 | Scaled Value: 1650 | Target: Self (1)
+Hotfixed         : Base Value (1320 -> 1650)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23477) [Spell Family (5)] 
@@ -78280,7 +78314,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=701060)   : Direct Heal (10)
-                   Base Value: 1440 | Scaled Value: 1440 | Target: Self (1)
+                   Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
+Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Increase Fire Dam (desc=Rank 1) (id=23480) [Spell Family (5), Passive, Hidden] 
@@ -78365,8 +78400,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=699104)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 1080 | Scaled Value: 1080 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 1350 | Scaled Value: 1350 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (1080 -> 1350)
 Description      : Absorbs $s1 damage.  Lasts $d.
 Tooltip          : Absorbs $w1 damage.
 
@@ -79749,8 +79785,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=700071)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 616 | Scaled Value: 616 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 770 | Scaled Value: 770 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (616 -> 770)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -84243,7 +84280,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=702495)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 358 | Scaled Value: 358 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (358 -> 448)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=25696) 
@@ -84468,8 +84506,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=685593)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 504 | Scaled Value: 504 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 630 | Scaled Value: 630 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (504 -> 630)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -84483,8 +84522,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=688132)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 392 | Scaled Value: 392 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 490 | Scaled Value: 490 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (392 -> 490)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -84498,8 +84538,9 @@ Category Cooldown: 1 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=690802)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 308 | Scaled Value: 308 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
+                   Base Value: 385 | Scaled Value: 385 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
+Hotfixed         : Base Value (308 -> 385)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -85443,7 +85484,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703925)   : Apply Aura (6) | Restore Health (84)
-                   Base Value: 735 | Scaled Value: 735 | Value Multiplier: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=26261) 
@@ -89636,12 +89678,12 @@ Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=704928)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 2000 | Scaled Value: 2000 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 2500 | Scaled Value: 2500 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (2000 -> 2500)
 Description      : Absorbs $s1 fire damage.  Lasts $d.
 Tooltip          : Absorbs $s1 fire damage.
 
@@ -101092,6 +101134,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
 #19 (id=1346056) : Apply Aura (6) | Modify Dodge% (49)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+#20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
+                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Improved Swipe (id=415452) [Spell Family (7), Passive] 
 School           : Physical
@@ -102563,6 +102608,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
 #20 (id=1341106) : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
+#21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
+                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Combine Map Pieces (id=416288) 
 School           : Physical
@@ -138892,7 +138940,8 @@ Proc Flags       : White Melee, Yellow Melee, White Ranged, Yellow Ranged, Gener
 Attributes       : Is Ability (4), Passive (6), Unknown (493)
 Effects          :
 #1 (id=1269533)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+                   Base Value: 4 | Scaled Value: 4 | Target: Self (1)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.
 
 Name             : Touch of the Grave (desc=Racial Passive) (id=1260201) [Passive] 
@@ -138907,7 +138956,8 @@ Proc Flags       : White Melee, Yellow Melee, White Ranged, Yellow Ranged, Gener
 Attributes       : Is Ability (4), Passive (6), Unknown (493)
 Effects          :
 #1 (id=1269551)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+                   Base Value: 4 | Scaled Value: 4 | Target: Self (1)
+Hotfixed         : Base Value (5 -> 4)
 Description      : Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.
 
 Name             : Rapid Regeneration (id=1260270) 
@@ -147353,7 +147403,8 @@ Effects          :
 #1 (id=1317896)  : Energize Power (30)
                    Base Value: 800 | Scaled Value: 800 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=1317897)  : Direct Heal (10)
-                   Base Value: 800 | Scaled Value: 800 (delta=0.2) | Target: Self (1)
+                   Base Value: 1000 | Scaled Value: 1000 (delta=0.2) | Target: Self (1)
+Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 mana and health.
 
 Name             : Imbue Lesser Flame (id=1295720) 
@@ -155526,8 +155577,9 @@ Proc Chance      : 101%
 Attributes       : Is Ability (4), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1346259)  : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 570 | Scaled Value: 570 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 713 | Scaled Value: 713 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (570 -> 713)
 Description      : Absorbs $s1 Fire damage, healing for all damage absorbed.
 Tooltip          : Absorbs $w1 Fire damage, healing for all damage absorbed.
 
@@ -156346,7 +156398,8 @@ Range            : 40 yards
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=1350488)  : Direct Heal (10)
-                   Base Value: 720 | Scaled Value: 720 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
+                   Base Value: 900 | Scaled Value: 900 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
+Hotfixed         : Base Value (720 -> 900)
 Description      : Heal your target for $s1.
 
 Name             : Forging Strike (id=1317432) 
