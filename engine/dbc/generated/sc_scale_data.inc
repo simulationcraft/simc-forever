@@ -3803,7 +3803,7 @@ static constexpr double __stamina_mult_by_ilvl[][1300] = {
   },
 };
 
-// Shield block value by item level and quality, wow build 1.60.1.71037
+// Shield block value by item level and quality, wow build 1.60.1.71309
 static constexpr double __shield_block_regular[][100] = {
   // Poor
   {
