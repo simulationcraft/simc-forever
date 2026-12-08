@@ -100659,7 +100659,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Cooldown         : 30 seconds
 Stacks           : 3 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Aura Affects Not Just Req. Equipped Item (176), Unknown (493)
 Effects          :
@@ -100682,7 +100682,7 @@ Spell Level      : 1
 Velocity         : 40 yards/sec
 Stacks           : 1 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Ignore Line of Sight (66), Not In Spellbook (143), Unknown (493)
 Effects          :
@@ -149631,9 +149631,10 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
-                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
+Hotfixed         : Base Value (3000 -> 4000)
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
@@ -149682,8 +149683,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326293)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
-                   Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904)
-                   Family Flags: 12, 17
+                   Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
+                   Family Flags: 12, 17, 85
+Hotfixed         : Affects Spells
 Description      : Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.
 
 Name             : Cloudy Skyforged Chainmail (id=1301421) 
@@ -156282,7 +156284,7 @@ Cooldown         : 8 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 8 seconds
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Aura Points On Client (268), Unknown (493)
 Effects          :

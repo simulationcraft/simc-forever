@@ -10231,9 +10231,10 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
-                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
+Hotfixed         : Base Value (3000 -> 4000)
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
