@@ -11,6 +11,6 @@ static const wowv_t __client_data_version { 1, 60, 1, 71309 };
 
 #define CLIENT_DATA_HOTFIX_DATE "2026-12-08"
 #define CLIENT_DATA_HOTFIX_BUILD (71309)
-#define CLIENT_DATA_HOTFIX_HASH "bcdcbbd83bf4fe649bb163ec1146409cd6f54b6c5e956ced780d06c72114baae"
+#define CLIENT_DATA_HOTFIX_HASH "6edc2ca6103faef0aaf913514918dd0a4597a81031eec23c86fe80533b31157c"
 
 #endif /* CLIENT_DATA_VERSION_INC*/
