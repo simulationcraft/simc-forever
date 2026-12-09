@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8830> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -2111,7 +2111,7 @@ static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   {   13809, "Place a Frost trap that creates an ice slick around itself for $13810d when the first enemy approaches it. All enemies within $13810a1 yards will be slowed by $14207s1% while in the area of effect. Trap will exist for $d. Only one Frost trap can be active at a time.", 0, 0 },
   {   13810, 0, "Movement speed slowed by $s1%.", 0 },
   {   13812, 0, "$s2 Fire damage every $t2 seconds.", "Rank 1" },
-  {   13813, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 1" },
+  {   13813, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 1" },
   {   13815, "Permanently enchant gloves to grant +7 Agility.", 0, 0 },
   {   13817, "Permanently enchant a shield to give +7 Stamina.", 0, 0 },
   {   13822, "Permanently enchant bracers to give +5 Intellect.", 0, 0 },
@@ -2246,8 +2246,8 @@ static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   {   14311, "Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $14309d. Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.", 0, "Rank 3" },
   {   14314, 0, "$s2 Fire damage every $t2 seconds.", "Rank 2" },
   {   14315, 0, "$s2 Fire damage every $t2 seconds.", "Rank 3" },
-  {   14316, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 2" },
-  {   14317, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 3" },
+  {   14316, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 2" },
+  {   14317, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", 0, "Rank 3" },
   {   14318, "The hunter takes on the aspects of a hawk, increasing Ranged Attack Power by $s1.  Only one Aspect can be active at a time.", "Increases Ranged Attack Power by $s1.", "Rank 2" },
   {   14319, "The hunter takes on the aspects of a hawk, increasing Ranged Attack Power by $s1.  Only one Aspect can be active at a time.", "Increases Ranged Attack Power by $s1.", "Rank 3" },
   {   14320, "The hunter takes on the aspects of a hawk, increasing Ranged Attack Power by $s1.  Only one Aspect can be active at a time.", "Increases Ranged Attack Power by $s1.", "Rank 4" },
@@ -8827,10 +8827,16 @@ static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   { 1330855, "Has a $h% chance when landing a harmful spell or attack to Smite the target for $s1 Holy damage. Damage is tripled against Undead.", 0, 0 },
   { 1330916, "Reduces the target enemy's attack power by $s1 for $1315767d.", "Attack power lowered by $s1.", 0 },
   { 1331725, "When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.", 0, 0 },
+  { 1334709, 0, "$s2 Fire damage every $t2 seconds.", "Rank 3" },
+  { 1334724, 0, "$s2 Fire damage every $t2 seconds.", "Rank 2" },
+  { 1334727, 0, "$s2 Fire damage every $t2 seconds.", "Rank 1" },
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71346
-static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 3> __spelltext_hotfix_data { {
+  {   13813,  0, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
+  {   14316,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
+  {   14317,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
 } };
 
 // Spell description variables, wow build 1.60.1.71346
