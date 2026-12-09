@@ -9662,3 +9662,21 @@ Effects          :
                    Base Value: 290 | Scaled Value: 290 | Radius: 30 yards | Target: Self (1)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
+Name             : Ancestral Spirit (desc=Rank 5) (id=1326618) 
+Hotfixed         : NEW SPELL
+Class            : Shaman
+School           : Nature
+Spell Type       : None
+Resource         : 90% Base Mana (0) (id=315089)[Hotfixed: NEW POWER]
+Spell Level      : 60
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364571)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc20777
+

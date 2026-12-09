@@ -143283,6 +143283,23 @@ Effects          :
 Description      : Increases running and swimming speed by $s1%.
 Tooltip          : Running and swimming speed increased by $s1%.
 
+Name             : Resurrection (desc=Rank 5) (id=1284777) 
+Hotfixed         : NEW SPELL
+Class            : Priest
+School           : Holy
+Spell Type       : None
+Resource         : 75% Base Mana (0) (id=315075)
+Spell Level      : 58
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1300300)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc20770
+
 Name             : Summon Snowy Wolf Pup (id=1286629) 
 School           : Physical
 Spell Type       : None
@@ -158869,6 +158886,61 @@ Effects          :
 Description      : Call down a pillar of fire, burning all enemies within the area for $s1 Fire damage and an additional $s2 Fire damage every $t2 for $d.
 Tooltip          : Suffering $w2 Fire damage every $t2.
 
+Name             : Revive (desc=Rank 5) (id=1326597) 
+Hotfixed         : NEW SPELL
+Class            : Druid
+School           : Physical
+Spell Type       : None
+Resource         : 75% Base Mana (0) (id=315084)[Hotfixed: NEW POWER]
+Spell Level      : 60
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 21: Druid Spells
+                 : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364544)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc1237951
+
+Name             : Redemption (desc=Rank 5) (id=1326612) 
+Hotfixed         : NEW SPELL
+Class            : Priest
+School           : Holy
+Spell Type       : None
+Resource         : 80% Base Mana (0) (id=315087)[Hotfixed: NEW POWER]
+Spell Level      : 58
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364566)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc20770
+
+Name             : Ancestral Spirit (desc=Rank 5) (id=1326618) 
+Hotfixed         : NEW SPELL
+Class            : Shaman
+School           : Nature
+Spell Type       : None
+Resource         : 90% Base Mana (0) (id=315089)[Hotfixed: NEW POWER]
+Spell Level      : 60
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364571)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc20777
+
 Name             : Frigid Power (id=1326891) [Spell Family (3)] 
 Class            : Mage
 School           : Frost
@@ -159817,4 +159889,33 @@ Effects          :
 Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
+
+Name             : Attack Power 24 (id=1335843) [Passive, Hidden] 
+Hotfixed         : NEW SPELL
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1378641)  : Apply Aura (6) | Modify Attack Power (99)
+                   Base Value: 24 | Scaled Value: 24 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#2 (id=1378642)  : Apply Aura (6) | Modify Ranged Attack Power (124)
+                   Base Value: 24 | Scaled Value: 24 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+Description      : +$s1 Attack Power.
+
+Name             : Increase Spell Dam 14 (id=1335846) [Passive, Hidden] 
+Hotfixed         : NEW SPELL
+School           : Nature
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1378646)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 14 | Scaled Value: 14 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Hotfixed         : NEW EFFECT
+#2 (id=1378647)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 14 | Scaled Value: 14 | SP Coefficient: 1 | Misc Value: 126 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+Description      : Increases damage and healing done by magical spells and effects by up to $s1.
 

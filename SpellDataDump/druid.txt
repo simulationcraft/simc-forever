@@ -10369,6 +10369,25 @@ Effects          :
 Description      : $@spelldesc8983
 Tooltip          : $@spellaura8983
 
+Name             : Revive (desc=Rank 5) (id=1326597) 
+Hotfixed         : NEW SPELL
+Class            : Druid
+School           : Physical
+Spell Type       : None
+Resource         : 75% Base Mana (0) (id=315084)[Hotfixed: NEW POWER]
+Spell Level      : 60
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 21: Druid Spells
+                 : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364544)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc1237951
+
 Name             : Predatory Discipline (id=1328613) [Spell Family (3), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=7, max_rank=1, req_points=0]
 Class            : Druid
