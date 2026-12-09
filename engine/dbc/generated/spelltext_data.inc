@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8836> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8841> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -4238,6 +4238,8 @@ static constexpr std::array<spelltext_data_t, 8836> __spelltext_data { {
   {   22598, "Permanently adds 5 arcane resistance to a shoulder slot item.", 0, 0 },
   {   22599, "Permanently adds 5 resistance to all magic schools to a shoulder slot item.", 0, 0 },
   {   22618, "When the shield blocks, it releases an electrical charge that damages all nearby enemies. This also has a chance of damaging the shield.", 0, 0 },
+  {   22639, "Slows enemy's movement by $s2% and causes them to bleed for $o1 damage over $d.", "Movement slowed by $s2% and bleeding for $s1 damage every $t1 sec.", 0 },
+  {   22640, "Increases your Attack Speed by $s1% for $d1.", "Attack Speed increased by $s1%.", 0 },
   {   22641, "Charge an enemy, knocking it silly for 30 seconds. Also knocks you down, stunning you for a short period of time. Any damage caused will revive the target.", 0, 0 },
   {   22683, "Protects the wearer from being fully engulfed by Shadow Flame.", 0, 0 },
   {   22699, 0, "Stunned.", 0 },
@@ -8334,6 +8336,8 @@ static constexpr std::array<spelltext_data_t, 8836> __spelltext_data { {
   { 1303853, "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.", 0, 0 },
   { 1303869, "Toss a Hearthstone to a wounded Slave Worker, after knocking some sense into them.", "Attempting a daring escape!", 0 },
   { 1305116, "Throw the loosely tied pouch of tomb dust into The Great Sea.", 0, 0 },
+  { 1306076, "Movement speed increased by $s1% in Forest and Grassland areas.", "In a Forest or Grassland area, movement speed increased by $s1%.", 0 },
+  { 1306158, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled at Night.", 0, 0 },
   { 1306267, "Place a Traveler's Sign that lasts for 1 min. A message can be written on the sign, causing it to last for 1 hour and making it visible to other players.", "Carving traveler's marks.", 0 },
   { 1306410, "Combine 20 Mathystral Amulet Fragments into a restored Mathystral Amulet.", 0, 0 },
   { 1306411, "Beckon forth the being guarding the Mathystral Ruins at a Fathom Stone.", 0, 0 },
@@ -8405,6 +8409,7 @@ static constexpr std::array<spelltext_data_t, 8836> __spelltext_data { {
   { 1307426, "$@spelldesc1307423", "Activating.", 0 },
   { 1307644, "Melee attacks from enemies have a chance to refresh your Flame Blast cooldown.", 0, 0 },
   { 1308117, "Fill the crate with any bundle from the following list:", 0, 0 },
+  { 1308118, "Increases healing received by up to $s1 for $d.", "Healing received increased by up to $s1.", 0 },
   { 1308246, "Offer the flesh to Carnage, the Razormaw alpha.", 0, 0 },
   { 1308283, "Right Click to summon and dismiss your Shadowgale Squirrel.", 0, 0 },
   { 1308377, "Use at the Ambermill Leyline Focus to create the Tome of Dalaran.", 0, 0 },
