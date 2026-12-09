@@ -8244,7 +8244,7 @@ static constexpr std::array<spelltext_data_t, 8830> __spelltext_data { {
   { 1301247, "Reduces the cooldown of your Shifting Power ability by ${$m1/-1000}.1 sec.", 0, 0 },
   { 1301249, "Reduces the cooldown of your Barkskin ability by ${$m1/-1000} sec.", 0, 0 },
   { 1301250, "Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.", 0, 0 },
-  { 1301252, "Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.", 0, 0 },
+  { 1301252, "Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.", 0, 0 },
   { 1301488, "Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.", 0, 0 },
   { 1301625, "Ignore all damage taken from standing or swimming in Lava for $d.", "Ignoring all damage taken from Lava.", 0 },
   { 1301683, "Override control of the target mechanical creature for up to $d. The target will attack slower while under your control. Ineffective on targets above level $m1.", "Overridden.", 0 },
@@ -8252,7 +8252,7 @@ static constexpr std::array<spelltext_data_t, 8830> __spelltext_data { {
   { 1301697, "Reduces the duration of Forbearance any time you gain it by ${$m1/-1000}.1 sec.", 0, 0 },
   { 1301702, "Reduces the cooldown of your Judgement spell by ${$m1/-1000}.1 sec.", 0, 0 },
   { 1301703, "Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.", 0, 0 },
-  { 1301706, "Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.", 0, 0 },
+  { 1301706, "Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.", 0, 0 },
   { 1301707, "Unable to be tracked.", "Untrackable.", 0 },
   { 1301708, "Reduces the cost of your Eviscerate and Death Mark abilities by $s1 Energy.", 0, 0 },
   { 1301709, "Reduces the cooldown of your Stormstrike ability by ${$m1/-1000}.1 sec.", 0, 0 },
@@ -8833,10 +8833,12 @@ static constexpr std::array<spelltext_data_t, 8830> __spelltext_data { {
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71346
-static constexpr std::array<hotfix::client_hotfix_entry_t, 3> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 5> __spelltext_hotfix_data { {
   {   13813,  0, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
   {   14316,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
   {   14317,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
+  { 1301252,  0, "Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.", "Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec." },
+  { 1301706,  0, "Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.", "Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec." },
 } };
 
 // Spell description variables, wow build 1.60.1.71346
