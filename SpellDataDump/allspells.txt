@@ -6971,7 +6971,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Multi-Shot Damage Increase (28539 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Multi-Shot Damage Increase (28539 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 12
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
@@ -7657,7 +7657,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -64436,7 +64436,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -64460,7 +64460,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -64484,7 +64484,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -64508,7 +64508,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -64532,7 +64532,7 @@ Category         : 691 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 24 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (1301706 effect#1), Devouring Contagion (1309950 effect#1)
+Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Despair (431670 effects: #1, #2), Twin Disciplines (1225132 effect#2), Devouring Contagion (1309950 effect#1)
 Family Flags     : 25, 100
 Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Taps immediately (215), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -65239,7 +65239,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -72220,7 +72220,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -72243,7 +72243,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -72266,7 +72266,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -72289,7 +72289,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -72312,7 +72312,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -92923,7 +92923,7 @@ Range            : 30 yards
 GCD              : 1.5 seconds
 Cooldown         : 12 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Unknown (493)
 Effects          :
@@ -100580,7 +100580,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Cooldown         : 30 seconds
 Stacks           : 3 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Aura Affects Not Just Req. Equipped Item (176), Unknown (493)
 Effects          :
@@ -100603,7 +100603,7 @@ Spell Level      : 1
 Velocity         : 40 yards/sec
 Stacks           : 1 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Ignore Line of Sight (66), Not In Spellbook (143), Unknown (493)
 Effects          :
@@ -149573,7 +149573,8 @@ Effects          :
                    Family Flags: 33
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.
 
-Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (id=1301252) [Spell Family (9), Passive] 
+Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 
+Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -149584,7 +149585,7 @@ Effects          :
                    Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
                    Family Flags: 12, 17, 85
 Hotfixed         : Affects Spells
-Description      : Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.
+Description      : Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.
 
 Name             : Cloudy Skyforged Chainmail (id=1301421) 
 School           : Physical
@@ -150261,17 +150262,19 @@ Effects          :
                    Family Flags: 37, 55
 Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
 
-Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (id=1301706) [Spell Family (6), Passive] 
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (id=1301706) [Spell Family (6), Passive] 
+Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326932)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
-                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
-                   Affected Spells: Devouring Plague (2944), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280)
-                   Family Flags: 100
-Description      : Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
+                   Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Shadow Word: Death (401955), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
+                   Family Flags: 33
+Hotfixed         : Base Value (-60000 -> -3000), Affects Spells
+Description      : Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 Name             : Briarwood Reed (id=1301707) [Passive] 
 School           : Physical
@@ -153270,7 +153273,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -153321,7 +153324,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -153346,7 +153349,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -153371,7 +153374,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -153585,7 +153588,7 @@ Class            : Priest
 School           : Physical
 Spell Type       : None
 Labels           : 18: Priest Spells
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
 Effects          :
@@ -156177,7 +156180,7 @@ Cooldown         : 8 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 8 seconds
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Aura Points On Client (268), Unknown (493)
 Effects          :

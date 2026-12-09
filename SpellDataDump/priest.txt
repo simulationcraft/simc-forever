@@ -4536,7 +4536,7 @@ Range            : 30 yards
 GCD              : 1.5 seconds
 Cooldown         : 12 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Unknown (493)
 Effects          :
@@ -6997,17 +6997,19 @@ Effects          :
                    Family Flags: 37, 55
 Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
 
-Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (id=1301706) [Spell Family (6), Passive] 
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (id=1301706) [Spell Family (6), Passive] 
+Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326932)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
-                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
-                   Affected Spells: Devouring Plague (2944), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280)
-                   Family Flags: 100
-Description      : Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
+                   Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Shadow Word: Death (401955), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
+                   Family Flags: 33
+Hotfixed         : Base Value (-60000 -> -3000), Affects Spells
+Description      : Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 Name             : Shadow Word: Death (desc=Rank 1) (id=1309595) [Spell Family (6)] 
 Class            : Priest
@@ -7022,7 +7024,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7047,7 +7049,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7072,7 +7074,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7097,7 +7099,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7168,7 +7170,7 @@ Class            : Priest
 School           : Physical
 Spell Type       : None
 Labels           : 18: Priest Spells
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
 Effects          :
