@@ -1,4 +1,4 @@
-// Spell text, wow build 1.60.1.71309
+// Spell text, wow build 1.60.1.71346
 static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
@@ -8829,17 +8829,11 @@ static constexpr std::array<spelltext_data_t, 8827> __spelltext_data { {
   { 1331725, "When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.", 0, 0 },
 } };
 
-// spelltext hotfix entries, wow build 1.60.1.71309
-static constexpr std::array<hotfix::client_hotfix_entry_t, 6> __spelltext_hotfix_data { {
-  {   16120,  0, "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1%.", "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%." },
-  {  408498,  0, "When you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1%. Stacks up to $s3 times. Lasts $408505d.", "Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d." },
-  {  408505,  1, "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1%.", "Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%." },
-  { 1317257,  0, "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d.", "A powerful kick that deals $s2% melee weapon damage and increases movement speed by $s3% for $d. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n" },
-  { 1329285,  1, nullptr, "Energy cost of next Finishing Move reduced by $w3." },
-  { 1329286,  0, "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target.", "Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy." },
+// spelltext hotfix entries, wow build 1.60.1.71346
+static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
 } };
 
-// Spell description variables, wow build 1.60.1.71309
+// Spell description variables, wow build 1.60.1.71346
 static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { {
   {      10, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
   {     116, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
@@ -8984,11 +8978,7 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
-// spelldesc_vars hotfix entries, wow build 1.60.1.71309
-static constexpr std::array<hotfix::client_hotfix_entry_t, 4> __spelldesc_vars_hotfix_data { {
-  { 1316709,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
-  { 1325756,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
-  { 1325757,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
-  { 1325758,  0, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${$14162s1/100+1}][${1}]", "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
+// spelldesc_vars hotfix entries, wow build 1.60.1.71346
+static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
 } };
 

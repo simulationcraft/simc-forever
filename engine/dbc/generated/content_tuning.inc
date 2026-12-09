@@ -1,4 +1,4 @@
-// Content Tuning data, wow build 1.60.1.71309
+// Content Tuning data, wow build 1.60.1.71346
 static constexpr std::array<content_tuning_data_t, 104> __content_tuning_data { {
   {   27, 0, 0, 0, 0, 0 },
   {  181, 0, 0, 1, 0, 0 },
@@ -103,6 +103,6 @@ static constexpr std::array<content_tuning_data_t, 104> __content_tuning_data { 
   { 7565, 0, 0, 58, 60, 0 },
   { 7566, 256, 0, 53, 53, 0 },
   { 7569, 256, 0, 60, 60, 0 },
-  { 7575, 0, 11, 0, 60, 60 },
+  { 7575, 0, 0, 0, 60, 60 },
 } };
 

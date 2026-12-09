@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Vindication (desc=Rank 1) (id=67) 
 Class            : Paladin
 School           : Holy
@@ -2518,7 +2518,6 @@ Effects          :
                    Base Value: 486.9 | Scaled Value: 654.3 | Points Per Level: 27.9 | SP Coefficient: 0.09 | Trigger Spell: 20231 | Target: Self (1)
 #2 (id=1340834)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1340832)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20183 | Scaled Value: 20183 | Trigger Spell: 20231 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20231s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -2692,7 +2691,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698124)   : School Damage (2): holy
                    Base Value: 44 | Scaled Value: 56.42 (delta=0.1) | Points Per Level: 2.07 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (54 -> 44), Points per Level (2.52 -> 2.07)
 #2 (id=1340948)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340949)  : Dummy (3)
@@ -2923,7 +2921,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=697987)   : School Damage (2): holy
                    Base Value: 11 | Scaled Value: 11 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (14 -> 11)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Judgement of Fury (id=20232) [Spell Family (10)] 
@@ -4073,7 +4070,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698084)   : School Damage (2): holy
                    Base Value: 61 | Scaled Value: 74.74 (delta=0.097561) | Points Per Level: 2.29 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (74 -> 61), Points per Level (2.79 -> 2.29)
 #2 (id=1340951)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340952)  : Dummy (3)
@@ -4093,7 +4089,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=699059)   : School Damage (2): holy
                    Base Value: 79 | Scaled Value: 95.8 (delta=0.097561) | Points Per Level: 2.8 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (96 -> 79), Points per Level (3.42 -> 2.8)
 #2 (id=1340954)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340955)  : Dummy (3)
@@ -4113,7 +4108,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=699060)   : School Damage (2): holy
                    Base Value: 101 | Scaled Value: 119.18 (delta=0.087591) | Points Per Level: 3.03 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (123 -> 101), Points per Level (3.69 -> 3.03)
 #2 (id=1344332)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340960)  : Dummy (3)
@@ -4133,7 +4127,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698155)   : School Damage (2): holy
                    Base Value: 125 | Scaled Value: 131.06 (delta=0.087591) | Points Per Level: 3.03 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (153 -> 125), Points per Level (3.69 -> 3.03)
 #2 (id=1340961)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340962)  : Dummy (3)
@@ -4154,7 +4147,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698046)   : School Damage (2): holy
                    Base Value: 16 | Scaled Value: 16 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (19 -> 16)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 5) (id=20416) [Spell Family (10)] 
@@ -4171,7 +4163,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698189)   : School Damage (2): holy
                    Base Value: 21 | Scaled Value: 21 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (25 -> 21)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 6) (id=20417) [Spell Family (10)] 
@@ -4188,7 +4179,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698190)   : School Damage (2): holy
                    Base Value: 26 | Scaled Value: 26 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (32 -> 26)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 7) (id=20418) [Spell Family (10)] 
@@ -4205,7 +4195,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698100)   : School Damage (2): holy
                    Base Value: 29 | Scaled Value: 29 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (35 -> 29)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 4) (id=20419) [Spell Family (10)] 
@@ -4228,7 +4217,6 @@ Effects          :
                    Base Value: 707 | Scaled Value: 906.8 | Points Per Level: 33.299999 | SP Coefficient: 0.9 | Trigger Spell: 20415 | Target: Self (1)
 #2 (id=1340937)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=697083)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20411 | Scaled Value: 20411 | Trigger Spell: 20411 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20415s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -4256,7 +4244,6 @@ Effects          :
                    Base Value: 974 | Scaled Value: 1196 | Points Per Level: 37 | SP Coefficient: 0.09 | Target: Self (1)
 #2 (id=1340976)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698210)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20412 | Scaled Value: 20412 | Trigger Spell: 20416 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20416s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -4284,7 +4271,6 @@ Effects          :
                    Base Value: 1266 | Scaled Value: 1518 | Points Per Level: 42 | SP Coefficient: 0.09 | Trigger Spell: 20417 | Target: Self (1)
 #2 (id=1340950)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698206)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20413 | Scaled Value: 20413 | Trigger Spell: 20417 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20417s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -4312,7 +4298,6 @@ Effects          :
                    Base Value: 1607 | Scaled Value: 1691 | Points Per Level: 42 | Trigger Spell: 20418 | Target: Self (1)
 #2 (id=1340945)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698429)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20414 | Scaled Value: 20414 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20418s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -4669,7 +4654,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=698886)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 62 | Scaled Value: 62 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (75 -> 62)
 #3 (id=1339254)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -4700,7 +4684,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=699487)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 90 | Scaled Value: 90 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (110 -> 90)
 #3 (id=1339255)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -4731,7 +4714,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=697660)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 125 | Scaled Value: 125 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (153 -> 125)
 #3 (id=1339256)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -5277,7 +5259,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #5 (id=1367626)  : Apply Aura (6) | Threat (10)
                    Base Value: 80 | Scaled Value: 80 | SP Coefficient: 1 | Misc Value: 127 | Target: Self (1)
-Hotfixed         : Base Value (33 -> 80)
 Description      : Increases all threat generated by $s5%, and all threat generated by your Holy attacks by an additional $s1%.  Lasts $d.
 Tooltip          : Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
 
@@ -5368,7 +5349,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703683)   : Direct Heal (10)
                    Base Value: 384 | Scaled Value: 384 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (320 -> 384)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 3) (id=25911) [Spell Family (10)] 
@@ -5414,7 +5394,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703628)   : Direct Heal (10)
                    Base Value: 276 | Scaled Value: 276 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (230 -> 276)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 2) (id=25914) [Spell Family (10)] 
@@ -5430,7 +5409,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703629)   : Direct Heal (10)
                    Base Value: 187 | Scaled Value: 187 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (156 -> 187)
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
@@ -7722,7 +7700,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow Cast While D
 Effects          :
 #1 (id=1160802)  : School Damage (2): holy
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.065 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.08 -> 0.065)
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 
 Name             : Hallowed Ground (id=458287) [Spell Family (10), Passive] 
@@ -8330,7 +8307,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=1237445)  : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 181 | Scaled Value: 181 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (221 -> 181)
 #3 (id=1339257)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -9132,7 +9108,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=1342007)  : Direct Heal (10)
                    Base Value: 137 | Scaled Value: 137 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (114 -> 137)
 Description      : Heals $s1 damage.
 
 Name             : Holy Shock (desc=Rank 1) (id=1311606) [Spell Family (10)] 
@@ -9170,7 +9145,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=1342090)  : School Damage (2): holy
                    Base Value: 5 | Scaled Value: 5 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (6 -> 5)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 1) (id=1311649) [Spell Family (10)] 
@@ -9193,7 +9167,6 @@ Effects          :
                    Base Value: 194 | Scaled Value: 285.8 | Points Per Level: 15.3 | SP Coefficient: 0.09 | Trigger Spell: 1311647 | Target: Self (1)
 #2 (id=1342093)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1342094)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1311650 | Scaled Value: 1311650 | Trigger Spell: 1311647 | Target: Self (1)
 Description      : Fills you with divine fury for $d, causing melee attacks to deal an additional $1311647s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
@@ -9214,7 +9187,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=1342095)  : School Damage (2): holy
                    Base Value: 19 | Scaled Value: 27.4 (delta=0.1) | Points Per Level: 1.4 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (23 -> 19), Points per Level (1.71 -> 1.4)
 #2 (id=1342096)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1342097)  : Dummy (3)
@@ -9235,7 +9207,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=1342102)  : School Damage (2): holy
                    Base Value: 7 | Scaled Value: 7 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (9 -> 7)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Judgement of Fury (desc=Rank 2) (id=1311655) [Spell Family (10)] 
@@ -9251,7 +9222,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=1342103)  : School Damage (2): holy
                    Base Value: 30 | Scaled Value: 40.62 (delta=0.1) | Points Per Level: 1.77 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (36.900002 -> 30), Points per Level (2.16 -> 1.77)
 #2 (id=1342104)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1342105)  : Dummy (3)
@@ -9278,7 +9248,6 @@ Effects          :
                    Base Value: 317 | Scaled Value: 441.2 | Points Per Level: 20.700001 | SP Coefficient: 0.09 | Trigger Spell: 1311654 | Target: Self (1)
 #2 (id=1342107)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1342108)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1311655 | Scaled Value: 1311655 | Trigger Spell: 1311654 | Target: Self (1)
 Description      : Fills you with divine fury for $d, causing melee attacks to inflict an additional $1311654s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
@@ -9767,13 +9736,10 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Limit N (165), Unk
 Effects          :
 #1 (id=1367618)  : Apply Aura (6) | Periodic Dummy (226): every 1.5 seconds
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (6.66667 -> 10)
 #2 (id=1367619)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 175.0002 | Points Per Level: 2.91667 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (1.91667 -> 2.91667)
 #3 (id=1367620)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 345 | Points Per Level: 5.75 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (3.83333 -> 5.75)
 Description      : Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 Tooltip          : Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

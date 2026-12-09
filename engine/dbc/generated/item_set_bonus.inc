@@ -1,4 +1,4 @@
-// Set bonus data, wow build 1.60.1.71309
+// Set bonus data, wow build 1.60.1.71346
 static constexpr std::array<item_set_bonus_t, 72> __set_bonus_data { {
   // SetBonusName                               , OptName                       , Tier        , EnumID, SetID, Bns, Cls, Spec, SpellID, ItemIDs
   { "Manaflare Regalia"                         , "tier1"                       ,         "T1",      0,  2098,   2,   0,   -1, 1300947, { 280455, 280454, 280450, 280451, 280453, 280452,  0 } },

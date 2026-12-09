@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -2967,7 +2967,6 @@ Effects          :
 #1 (id=692763)   : Apply Aura (6) | Modify Damage Taken% from Caster (270)
                    Base Value: 3 | Scaled Value: 3 | Misc Value: 0x20 | Target: Targeted Enemy (6)
                    Affected School(s): Shadow
-Hotfixed         : Base Value (2 -> 3)
 Tooltip          : Taking $w1% increased Shadow damage from the caster.
 
 Name             : Darkness (id=15259) [Spell Family (6), Passive, Hidden] 

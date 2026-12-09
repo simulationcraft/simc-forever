@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Block (desc=Passive) (id=107) [Passive] 
 Class            : Warrior, Paladin, Shaman
 School           : Physical
@@ -4040,7 +4040,6 @@ Effects          :
 Description      : Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by $m1%.
 
 Name             : Call of Thunder (id=16120) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=5, col=2, max_rank=1, req_points=0]
 Class            : Shaman
 School           : Physical
@@ -4056,7 +4055,6 @@ Effects          :
                    Base Value: -50 | Scaled Value: -50 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Chain Lightning (421), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Chain Lightning (930), Lightning Bolt (943), Chain Lightning (2860), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Chain Lightning (10605), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477), Chain Lightning (408479), Chain Lightning (408481), Chain Lightning (408482), Chain Lightning (408484)
                    Family Flags: 0, 1
-Hotfixed         : NEW EFFECT
 Description      : Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.
 
 Name             : Elemental Focus (id=16164) [Spell Family (11), Passive, Hidden] 
@@ -4077,7 +4075,6 @@ Effects          :
 Description      : Gives you a $s1% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by $16246s1%.
 
 Name             : Lightning Mastery (id=16166) [Spell Family (11)] 
-Hotfixed         : Cooldown (180000 -> 120000)
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
@@ -6404,7 +6401,6 @@ Effects          :
 Description      : Increases your chance to hit with both spells and melee attacks by $s1% while dual wielding, your Stormstrike ability now hits with both weapons while dual wielding, and increases the damage done by your offhand weapon by $s3%.
 
 Name             : Maelstrom Weapon (id=408498) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=7, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(-20, -20, -20, -20, -20)]
                  : Effect#2 [op=set, values=(6, 7, 8, 9, 10)]
@@ -6429,14 +6425,11 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #4 (id=1377255)  : Apply Aura (6) | Modify Spell Hit% (55)
                    Base Value: 9 | Scaled Value: 9 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 #5 (id=1377256)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.
 
 Name             : Maelstrom Weapon (id=408505) [Spell Family (11)] 
-Hotfixed         : Tooltip
 Class            : Shaman
 School           : Physical
 Spell Type       : Magic
@@ -6461,7 +6454,6 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Lightning Bolt (943), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477)
                    Family Flags: 0
-Hotfixed         : NEW EFFECT
 Description      : Reduces the cast time and Mana cost of your next Lightning Bolt spell.
 Tooltip          : Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.
 

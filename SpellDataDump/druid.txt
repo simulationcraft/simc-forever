@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Demoralizing Roar (desc=Rank 1) (id=99) [Spell Family (7)] 
 Class            : Druid
 School           : Physical
@@ -6693,7 +6693,6 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 #2 (id=1083927)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -9524,7 +9523,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Aura Unique (43)
 Effects          :
 #1 (id=1194764)  : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Hotfixed         : Sub Type (593 -> 240), Base Value (-5 -> 5), Misc Value (2 -> 0)
 Description      : Your melee attacks have $s1% less chance to be Dodged or Parried.
 
 Name             : Soul Engraving (id=1219955) [Hidden] 
@@ -9673,7 +9671,6 @@ Effects          :
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 #2 (id=1231460)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -9699,7 +9696,6 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 #2 (id=1231462)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10231,9 +10227,10 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
-                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
+Hotfixed         : Base Value (3000 -> 4000)
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
@@ -10407,7 +10404,6 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 #2 (id=1367719)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -10434,7 +10430,6 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 #2 (id=1367721)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 

@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -2332,7 +2332,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=679355)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 28 | Scaled Value: 28 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (24 -> 28)
 #2 (id=679356)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -4167,7 +4166,6 @@ Effects          :
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=680260)   : Apply Aura (6) | Unknown(127)
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (26 -> 15)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -4705,7 +4703,6 @@ Effects          :
 Description      : Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $3355d.  Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Volley (desc=Rank 1) (id=1510) [Spell Family (9)] 
-Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -5775,7 +5772,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=681139)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Points Per Combo Point: 1.39 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 6), Points per Combo Points (1.18 -> 1.39)
 #2 (id=681140)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294585)  : Apply Aura (6) | Dummy (4)
@@ -6226,7 +6222,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=679923)   : School Damage (2): physical
                    Base Value: 3 | Scaled Value: 3 (delta=1.333333) | SP Coefficient: 1 | Points Per Combo Point: 6 | Target: Targeted Enemy (6)
-Hotfixed         : Points per Combo Points (5 -> 6)
 #2 (id=679924)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -7258,7 +7253,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=680800)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 8 | Scaled Value: 8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (6 -> 8)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -7278,7 +7272,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=680165)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (9 -> 12)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -7948,7 +7941,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=680797)   : School Damage (2): arcane
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (25 -> 18)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Rapid Fire (id=3045) [Spell Family (9)] 
@@ -14582,7 +14574,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=684898)   : School Damage (2): physical
                    Base Value: 8 | Scaled Value: 8 (delta=1.142857) | SP Coefficient: 1 | Points Per Combo Point: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (11 -> 12)
 #2 (id=684899)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -14612,7 +14603,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=685144)   : School Damage (2): physical
                    Base Value: 14 | Scaled Value: 14 (delta=1.076923) | SP Coefficient: 1 | Points Per Combo Point: 21 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (13 -> 14), Points per Combo Points (19 -> 21)
 #2 (id=685145)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -14642,7 +14632,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=685146)   : School Damage (2): physical
                    Base Value: 22 | Scaled Value: 22 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 34 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (20 -> 22), Points per Combo Points (31 -> 34)
 #2 (id=685147)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -21496,7 +21485,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686340)   : School Damage (2): physical
                    Base Value: 33 | Scaled Value: 33 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 50 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (30 -> 33), Points per Combo Points (45 -> 50)
 #2 (id=686341)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -21526,7 +21514,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687549)   : School Damage (2): physical
                    Base Value: 49 | Scaled Value: 49 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 79 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (44 -> 49), Points per Combo Points (71 -> 79)
 #2 (id=687550)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -21587,7 +21574,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=686233)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (34 -> 40)
 #2 (id=686234)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -21611,7 +21597,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=686321)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 55 | Scaled Value: 55 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (47 -> 55)
 #2 (id=686322)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -21635,7 +21620,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=687351)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 70 | Scaled Value: 70 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (59 -> 70)
 #2 (id=687352)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -21681,7 +21665,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686338)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 8 | Scaled Value: 8 | Points Per Combo Point: 2.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (1.78 -> 2.1)
 #2 (id=686339)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294584)  : Apply Aura (6) | Dummy (4)
@@ -21714,7 +21697,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686443)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 13 | Scaled Value: 13 | Points Per Combo Point: 2.8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (11 -> 13), Points per Combo Points (2.37 -> 2.8)
 #2 (id=686444)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294583)  : Apply Aura (6) | Dummy (4)
@@ -21924,7 +21906,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686460)   : School Damage (2): nature
                    Base Value: 18 | Scaled Value: 18 (delta=0.272727) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (15 -> 18)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison (desc=Rank 1) (id=8681) [Spell Family (8)] 
@@ -21959,7 +21940,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686846)   : School Damage (2): nature
                    Base Value: 28 | Scaled Value: 28 (delta=0.235294) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 28)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison II (desc=Rank 2) (id=8686) [Spell Family (8)] 
@@ -22034,7 +22014,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686683)   : School Damage (2): nature
                    Base Value: 40 | Scaled Value: 40 (delta=0.24) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (33 -> 40)
 Description      : $s1 Nature damage.
 
 Name             : Hearthstone (id=8690) 
@@ -32670,7 +32649,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687807)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 19 | Scaled Value: 19 | Points Per Combo Point: 3.49 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (16 -> 19), Points per Combo Points (2.96 -> 3.49)
 #2 (id=687808)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294582)  : Apply Aura (6) | Dummy (4)
@@ -32703,7 +32681,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687903)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 26 | Scaled Value: 26 | Points Per Combo Point: 4.89 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (22 -> 26), Points per Combo Points (4.14 -> 4.89)
 #2 (id=687904)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294581)  : Apply Aura (6) | Dummy (4)
@@ -32736,7 +32713,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687822)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 41 | Scaled Value: 41 | Points Per Combo Point: 5.58 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (35 -> 41), Points per Combo Points (4.73 -> 5.58)
 #2 (id=687823)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294574)  : Apply Aura (6) | Dummy (4)
@@ -32894,7 +32870,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=689763)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 87 | Scaled Value: 87 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (74 -> 87)
 #2 (id=689764)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -32918,7 +32893,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=689794)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 109 | Scaled Value: 109 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (92 -> 109)
 #2 (id=689795)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -33008,7 +32982,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=689292)   : School Damage (2): physical
                    Base Value: 75 | Scaled Value: 75 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 122 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (68 -> 75), Points per Combo Points (110 -> 122)
 #2 (id=689293)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -33038,7 +33011,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=689090)   : School Damage (2): physical
                    Base Value: 107 | Scaled Value: 107 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 168 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (96 -> 107), Points per Combo Points (151 -> 168)
 #2 (id=689091)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -33170,7 +33142,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=689034)   : School Damage (2): nature
                    Base Value: 61 | Scaled Value: 61 (delta=0.236842) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (51 -> 61)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison V (desc=Rank 5) (id=11336) [Spell Family (8)] 
@@ -33186,7 +33157,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=688714)   : School Damage (2): nature
                    Base Value: 85 | Scaled Value: 85 (delta=0.247619) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (71 -> 85)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison VI (desc=Rank 6) (id=11337) [Spell Family (8)] 
@@ -33202,7 +33172,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=688955)   : School Damage (2): nature
                    Base Value: 106 | Scaled Value: 106 (delta=0.276923) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (88 -> 106)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison IV (desc=Rank 4) (id=11338) [Spell Family (8)] 
@@ -33384,7 +33353,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=689918)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 19 | Scaled Value: 19 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (14 -> 19)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -33404,7 +33372,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=689744)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (18 -> 24)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -33738,7 +33705,6 @@ Effects          :
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
 #2 (id=1377988)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Demons.  Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Demons.
 
@@ -43139,7 +43105,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=691213)   : School Damage (2): arcane
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (35 -> 25)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 3) (id=14282) [Spell Family (9)] 
@@ -43163,7 +43128,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=691984)   : School Damage (2): arcane
                    Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (50 -> 35)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 4) (id=14283) [Spell Family (9)] 
@@ -43187,7 +43151,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=692127)   : School Damage (2): arcane
                    Base Value: 60 | Scaled Value: 60 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (85 -> 60)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 5) (id=14284) [Spell Family (9)] 
@@ -43211,7 +43174,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=690859)   : School Damage (2): arcane
                    Base Value: 84 | Scaled Value: 84 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (120 -> 84)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 6) (id=14285) [Spell Family (9)] 
@@ -43235,7 +43197,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=690933)   : School Damage (2): arcane
                    Base Value: 122 | Scaled Value: 122 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (175 -> 122)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 7) (id=14286) [Spell Family (9)] 
@@ -43259,7 +43220,6 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=690976)   : School Damage (2): arcane
                    Base Value: 154 | Scaled Value: 154 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (220 -> 154)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Arcane Shot (desc=Rank 8) (id=14287) [Spell Family (9)] 
@@ -43283,11 +43243,9 @@ Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Com
 Effects          :
 #1 (id=691069)   : School Damage (2): arcane
                    Base Value: 196 | Scaled Value: 196 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (280 -> 196)
 Description      : An instant shot that causes $s1 Arcane damage.
 
 Name             : Volley (desc=Rank 2) (id=14294) [Spell Family (9)] 
-Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -43317,7 +43275,6 @@ Effects          :
 Description      : Continuously fires a volley of ammo at the target area, causing $1279719s1 Arcane damage to enemy targets within $a1 yards every $t3 sec for $d.
 
 Name             : Volley (desc=Rank 3) (id=14295) [Spell Family (9)] 
-Hotfixed         : Cooldown (0 -> 30000), Category Cooldown (0 -> 30000), Category (0 -> 2521)
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -43802,7 +43759,6 @@ Effects          :
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=691651)   : Apply Aura (6) | Unknown(127)
                    Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (59 -> 35)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -43827,7 +43783,6 @@ Effects          :
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=691973)   : Apply Aura (6) | Unknown(127)
                    Base Value: 60 | Scaled Value: 60 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (98 -> 60)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -43852,7 +43807,6 @@ Effects          :
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 #2 (id=690991)   : Apply Aura (6) | Unknown(127)
                    Base Value: 90 | Scaled Value: 90 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (143 -> 90)
                    Modified By: Improved Hunter's Mark (19421 effect#1)
 Description      : Places the Hunter's Mark on the target, increasing the Ranged Attack Power of all attackers against that target by $s2.  In addition, the target of this ability can always be seen by the hunter whether it stealths or turns invisible.  The target also appears on the mini-map.  Lasts for $d.
 Tooltip          : All attackers gain $s2 Ranged Attack Power against this target.
@@ -49288,7 +49242,6 @@ Effects          :
 #1 (id=692763)   : Apply Aura (6) | Modify Damage Taken% from Caster (270)
                    Base Value: 3 | Scaled Value: 3 | Misc Value: 0x20 | Target: Targeted Enemy (6)
                    Affected School(s): Shadow
-Hotfixed         : Base Value (2 -> 3)
 Tooltip          : Taking $w1% increased Shadow damage from the caster.
 
 Name             : Darkness (id=15259) [Spell Family (6), Passive, Hidden] 
@@ -51679,7 +51632,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 5302 | Target: Self (1)
 
 Name             : Call of Thunder (id=16120) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=5, col=2, max_rank=1, req_points=0]
 Class            : Shaman
 School           : Physical
@@ -51695,7 +51647,6 @@ Effects          :
                    Base Value: -50 | Scaled Value: -50 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Chain Lightning (421), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Chain Lightning (930), Lightning Bolt (943), Chain Lightning (2860), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Chain Lightning (10605), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477), Chain Lightning (408479), Chain Lightning (408481), Chain Lightning (408482), Chain Lightning (408484)
                    Family Flags: 0, 1
-Hotfixed         : NEW EFFECT
 Description      : Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by $s1% and reduces their Mana cost by $s2%.
 
 Name             : Sharpen Blade V (id=16138) 
@@ -51729,7 +51680,6 @@ Effects          :
 Description      : Gives you a $s1% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by $16246s1%.
 
 Name             : Lightning Mastery (id=16166) [Spell Family (11)] 
-Hotfixed         : Cooldown (180000 -> 120000)
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
@@ -53134,13 +53084,10 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
                    Affected Spells: Garrote (703), Rupture (1943), Garrote (8631), Garrote (8632), Garrote (8633), Rupture (8639), Rupture (8640), Rupture (11273), Rupture (11274), Rupture (11275), Garrote (11289), Garrote (11290)
                    Family Flags: 8, 20
-Hotfixed         : Base Value (15 -> 40)
 #4 (id=1231002)  : Weapon Damage% (31)
                    Base Value: 145 | Scaled Value: 1.45 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (100 -> 145)
 #5 (id=1231003)  : Dummy (3)
                    Base Value: 210 | Scaled Value: 210 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (145 -> 210)
 Description      : An instant strike that deals $m4% weapon damage ($m5% if a Dagger is equipped) and causes the target to take $m3% increased Rupture and Garrote damage from the Rogue. Lasts $d. Awards $s2 Combo $lPoint:Points;.
 Tooltip          : Taking $w3% increased Rupture and Garrote damage from the caster.
 
@@ -65592,7 +65539,6 @@ Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (
 Effects          :
 #1 (id=697417)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
                    Base Value: 45 | Scaled Value: 45 | Radius: 45 yards | Target: Self (1)
-Hotfixed         : Base Value (50 -> 45)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -68790,7 +68736,6 @@ Effects          :
                    Base Value: 486.9 | Scaled Value: 654.3 | Points Per Level: 27.9 | SP Coefficient: 0.09 | Trigger Spell: 20231 | Target: Self (1)
 #2 (id=1340834)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1340832)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20183 | Scaled Value: 20183 | Trigger Spell: 20231 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20231s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -68964,7 +68909,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698124)   : School Damage (2): holy
                    Base Value: 44 | Scaled Value: 56.42 (delta=0.1) | Points Per Level: 2.07 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (54 -> 44), Points per Level (2.52 -> 2.07)
 #2 (id=1340948)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340949)  : Dummy (3)
@@ -69234,7 +69178,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=697987)   : School Damage (2): holy
                    Base Value: 11 | Scaled Value: 11 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (14 -> 11)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Judgement of Fury (id=20232) [Spell Family (10)] 
@@ -70489,7 +70432,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698084)   : School Damage (2): holy
                    Base Value: 61 | Scaled Value: 74.74 (delta=0.097561) | Points Per Level: 2.29 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (74 -> 61), Points per Level (2.79 -> 2.29)
 #2 (id=1340951)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340952)  : Dummy (3)
@@ -70509,7 +70451,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=699059)   : School Damage (2): holy
                    Base Value: 79 | Scaled Value: 95.8 (delta=0.097561) | Points Per Level: 2.8 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (96 -> 79), Points per Level (3.42 -> 2.8)
 #2 (id=1340954)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340955)  : Dummy (3)
@@ -70529,7 +70470,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=699060)   : School Damage (2): holy
                    Base Value: 101 | Scaled Value: 119.18 (delta=0.087591) | Points Per Level: 3.03 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (123 -> 101), Points per Level (3.69 -> 3.03)
 #2 (id=1344332)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340960)  : Dummy (3)
@@ -70549,7 +70489,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=698155)   : School Damage (2): holy
                    Base Value: 125 | Scaled Value: 131.06 (delta=0.087591) | Points Per Level: 3.03 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (153 -> 125), Points per Level (3.69 -> 3.03)
 #2 (id=1340961)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1340962)  : Dummy (3)
@@ -70570,7 +70509,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698046)   : School Damage (2): holy
                    Base Value: 16 | Scaled Value: 16 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (19 -> 16)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 5) (id=20416) [Spell Family (10)] 
@@ -70587,7 +70525,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698189)   : School Damage (2): holy
                    Base Value: 21 | Scaled Value: 21 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (25 -> 21)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 6) (id=20417) [Spell Family (10)] 
@@ -70604,7 +70541,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698190)   : School Damage (2): holy
                    Base Value: 26 | Scaled Value: 26 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (32 -> 26)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 7) (id=20418) [Spell Family (10)] 
@@ -70621,7 +70557,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=698100)   : School Damage (2): holy
                    Base Value: 29 | Scaled Value: 29 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (35 -> 29)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 4) (id=20419) [Spell Family (10)] 
@@ -70644,7 +70579,6 @@ Effects          :
                    Base Value: 707 | Scaled Value: 906.8 | Points Per Level: 33.299999 | SP Coefficient: 0.9 | Trigger Spell: 20415 | Target: Self (1)
 #2 (id=1340937)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=697083)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20411 | Scaled Value: 20411 | Trigger Spell: 20411 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20415s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -70672,7 +70606,6 @@ Effects          :
                    Base Value: 974 | Scaled Value: 1196 | Points Per Level: 37 | SP Coefficient: 0.09 | Target: Self (1)
 #2 (id=1340976)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698210)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20412 | Scaled Value: 20412 | Trigger Spell: 20416 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20416s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -70700,7 +70633,6 @@ Effects          :
                    Base Value: 1266 | Scaled Value: 1518 | Points Per Level: 42 | SP Coefficient: 0.09 | Trigger Spell: 20417 | Target: Self (1)
 #2 (id=1340950)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698206)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20413 | Scaled Value: 20413 | Trigger Spell: 20417 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20417s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -70728,7 +70660,6 @@ Effects          :
                    Base Value: 1607 | Scaled Value: 1691 | Points Per Level: 42 | Trigger Spell: 20418 | Target: Self (1)
 #2 (id=1340945)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=698429)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20414 | Scaled Value: 20414 | Target: Self (1)
 Description      : Fills the Paladin with divine fury for $d, causing melee attacks to deal an additional $20418s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt.  Only one Seal can be active on the Paladin at any one time.
@@ -72393,7 +72324,6 @@ Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (
 Effects          :
 #1 (id=698474)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
                    Base Value: 65 | Scaled Value: 65 | Radius: 45 yards | Target: Self (1)
-Hotfixed         : Base Value (75 -> 65)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -72411,7 +72341,6 @@ Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (
 Effects          :
 #1 (id=697683)   : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
                    Base Value: 90 | Scaled Value: 90 | Radius: 45 yards | Target: Self (1)
-Hotfixed         : Base Value (100 -> 90)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yards by $s1. Lasts $d.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -72682,7 +72611,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=698886)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 62 | Scaled Value: 62 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (75 -> 62)
 #3 (id=1339254)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -72713,7 +72641,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=699487)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 90 | Scaled Value: 90 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (110 -> 90)
 #3 (id=1339255)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -72744,7 +72671,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=697660)   : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 125 | Scaled Value: 125 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (153 -> 125)
 #3 (id=1339256)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat.
@@ -84068,7 +83994,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=701630)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 31 | Scaled Value: 31 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 31)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -84588,7 +84513,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #5 (id=1367626)  : Apply Aura (6) | Threat (10)
                    Base Value: 80 | Scaled Value: 80 | SP Coefficient: 1 | Misc Value: 127 | Target: Self (1)
-Hotfixed         : Base Value (33 -> 80)
 Description      : Increases all threat generated by $s5%, and all threat generated by your Holy attacks by an additional $s1%.  Lasts $d.
 Tooltip          : Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
 
@@ -84896,7 +84820,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703683)   : Direct Heal (10)
                    Base Value: 384 | Scaled Value: 384 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (320 -> 384)
 Description      : Healed for $s1.
 
 Name             : Spell Blasting (id=25906) [Passive, Hidden] 
@@ -84968,7 +84891,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703628)   : Direct Heal (10)
                    Base Value: 276 | Scaled Value: 276 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (230 -> 276)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 2) (id=25914) [Spell Family (10)] 
@@ -84984,7 +84906,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703629)   : Direct Heal (10)
                    Base Value: 187 | Scaled Value: 187 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (156 -> 187)
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
@@ -90454,7 +90375,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=705836)   : School Damage (2): physical
                    Base Value: 120 | Scaled Value: 120 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 189 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (108 -> 120), Points per Combo Points (170 -> 189)
 #2 (id=705837)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -91182,7 +91102,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 399961 | Target: Targeted Enemy (6)
 #4 (id=1240629)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $399960s2% weapon damage plus an additional ${$399960m1*$399960m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 1) (id=399960) [Spell Family (8)] 
@@ -91202,7 +91121,6 @@ Effects          :
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173799)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 1) (id=399961) [Spell Family (8)] 
 Class            : Rogue
@@ -91221,7 +91139,6 @@ Effects          :
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173800)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (id=399962) [Spell Family (8), Passive] 
 School           : Physical
@@ -96078,7 +95995,6 @@ Effects          :
 Description      : Increases your chance to hit with both spells and melee attacks by $s1% while dual wielding, your Stormstrike ability now hits with both weapons while dual wielding, and increases the damage done by your offhand weapon by $s3%.
 
 Name             : Maelstrom Weapon (id=408498) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=7, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(-20, -20, -20, -20, -20)]
                  : Effect#2 [op=set, values=(6, 7, 8, 9, 10)]
@@ -96103,14 +96019,11 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #4 (id=1377255)  : Apply Aura (6) | Modify Spell Hit% (55)
                    Base Value: 9 | Scaled Value: 9 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 #5 (id=1377256)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases your chance to hit with spells by $m4% and when you deal damage with a melee attack, you have a ${($mws*$s2/60)*100}% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by $m1% and to increase its damage by $s5%. Stacks up to $s3 times. Lasts $408505d.
 
 Name             : Maelstrom Weapon (id=408505) [Spell Family (11)] 
-Hotfixed         : Tooltip
 Class            : Shaman
 School           : Physical
 Spell Type       : Magic
@@ -96135,7 +96048,6 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Lightning Bolt (403), Lightning Bolt (529), Lightning Bolt (548), Lightning Bolt (915), Lightning Bolt (943), Lightning Bolt (6041), Lightning Bolt (10391), Lightning Bolt (10392), Lightning Bolt (15207), Lightning Bolt (15208), Lightning Bolt (408439), Lightning Bolt (408440), Lightning Bolt (408441), Lightning Bolt (408442), Lightning Bolt (408443), Lightning Bolt (408472), Lightning Bolt (408473), Lightning Bolt (408474), Lightning Bolt (408475), Lightning Bolt (408477)
                    Family Flags: 0
-Hotfixed         : NEW EFFECT
 Description      : Reduces the cast time and Mana cost of your next Lightning Bolt spell.
 Tooltip          : Reduces the cast time and Mana cost of your next Lightning Bolt spell by $w1% and increases its damage by $w3%.
 
@@ -99960,7 +99872,6 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 #2 (id=1083927)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -100659,7 +100570,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Cooldown         : 30 seconds
 Stacks           : 3 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Aura Affects Not Just Req. Equipped Item (176), Unknown (493)
 Effects          :
@@ -100682,7 +100593,7 @@ Spell Level      : 1
 Velocity         : 40 yards/sec
 Stacks           : 1 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Ignore Line of Sight (66), Not In Spellbook (143), Unknown (493)
 Effects          :
@@ -100935,10 +100846,8 @@ Effects          :
 #1 (id=1085262)  : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (20 -> 15)
 #2 (id=1242020)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 15)
 Description      : You deal $s2% increased damage with all attacks while you do not have an active pet.
 
 Name             : Sniper Training (id=415399) [Spell Family (9), Passive, Hidden] 
@@ -116332,7 +116241,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow Cast While D
 Effects          :
 #1 (id=1160802)  : School Damage (2): holy
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.065 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.08 -> 0.065)
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 
 Name             : S03 - Item - T1 - Priest - Healer 2P Bonus (id=456545) [Spell Family (6), Passive] 
@@ -120815,7 +120723,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Aura Unique (43)
 Effects          :
 #1 (id=1194764)  : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Hotfixed         : Sub Type (593 -> 240), Base Value (-5 -> 5), Misc Value (2 -> 0)
 Description      : Your melee attacks have $s1% less chance to be Dodged or Parried.
 
 Name             : S03 - Item - TAQ - Hunter - Ranged 4P Bonus (id=1213246) [Spell Family (9), Passive] 
@@ -128398,7 +128305,6 @@ Effects          :
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 #2 (id=1231460)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -128424,7 +128330,6 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 #2 (id=1231462)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -128969,7 +128874,6 @@ Effects          :
                    Modified By: S03 - Item - T2 - Paladin - Protection 2P Bonus (467531 effect#1)
 #2 (id=1237445)  : Apply Aura (6) | Proc Trigger Damage (43)
                    Base Value: 181 | Scaled Value: 181 | SP Coefficient: 0.065 | Target: Self (1)
-Hotfixed         : SP Coefficient (0.08 -> 0.065), Base Value (221 -> 181)
 #3 (id=1339257)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Increases chance to block by $s1% for $d, and deals $s2 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. $n charges.
@@ -129543,7 +129447,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241588 | Target: Targeted Enemy (6)
 #4 (id=1240644)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $1241585s2% weapon damage plus an additional ${$1241585m1*$1241585m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 3) (id=1241584) [Spell Family (8)] 
@@ -129568,7 +129471,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241590 | Target: Targeted Enemy (6)
 #4 (id=1240650)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $1241586s2% weapon damage plus an additional ${$1241586m1*$1241586m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 2) (id=1241585) [Spell Family (8)] 
@@ -129588,7 +129490,6 @@ Effects          :
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240652)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 3) (id=1241586) [Spell Family (8)] 
 Class            : Rogue
@@ -129607,7 +129508,6 @@ Effects          :
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240654)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 2) (id=1241588) [Spell Family (8)] 
 Class            : Rogue
@@ -129626,7 +129526,6 @@ Effects          :
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240658)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 3) (id=1241590) [Spell Family (8)] 
 Class            : Rogue
@@ -129645,7 +129544,6 @@ Effects          :
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240661)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Stock Ore (id=1241821) 
 School           : Physical
@@ -130665,7 +130563,8 @@ Labels           : 5358
 Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Not an Action (92), Not an Attack (194)
 Effects          :
 #1 (id=1249824)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134596 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 146374 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134596 -> 146374)
 Description      : Tear open the envelope to reveal the writ.
 
 Name             : Resistance - Fire (id=1248239) [Passive, Hidden] 
@@ -135298,7 +135197,6 @@ Effects          :
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
 #2 (id=1377987)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Beasts. Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Beasts.
 
@@ -145745,7 +145643,6 @@ Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (
 Effects          :
 #1 (id=1313789)  : School Damage (2): physical
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (32 -> 24)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1313790)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
@@ -145753,7 +145650,6 @@ Hotfixed         : Base Value (32 -> 24)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314336)  : Dummy (3)
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (id=1293248) 
@@ -145992,7 +145888,6 @@ Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (
 Effects          :
 #1 (id=1314233)  : School Damage (2): physical
                    Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (47 -> 35)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314234)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
@@ -146000,7 +145895,6 @@ Hotfixed         : Base Value (47 -> 35)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314337)  : Dummy (3)
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (desc=Rank 3) (id=1293526) [Spell Family (9)] 
@@ -146024,7 +145918,6 @@ Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (
 Effects          :
 #1 (id=1314236)  : School Damage (2): physical
                    Base Value: 64 | Scaled Value: 64 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (85 -> 64)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314237)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
@@ -146032,7 +145925,6 @@ Hotfixed         : Base Value (85 -> 64)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314338)  : Dummy (3)
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Summon Hawk (desc=Rank 4) (id=1293527) [Spell Family (9)] 
@@ -146056,7 +145948,6 @@ Attributes       : Is Ability (4), Do Not Reset Combat Timers (81), Always Hit (
 Effects          :
 #1 (id=1314239)  : School Damage (2): physical
                    Base Value: 81 | Scaled Value: 81 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (108 -> 81)
                    Modified By: Ferocity (19598 effect#1), Unleashed Fury (19616 effect#1)
 #2 (id=1314240)  : Trigger Missiles (32): Summon Hawk
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1312639 | Target: Targeted Enemy (6)
@@ -146064,7 +145955,6 @@ Hotfixed         : Base Value (108 -> 81)
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 #4 (id=1314335)  : Dummy (3)
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Command a hawk to dive-bomb your targeted enemy, dealing ${$s1+($rap*($s4/100))} Physical damage and continuing its assault for $1293248d. Only $s3 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.
 
 Name             : Scarlet Retribution (id=1293539) [Passive] 
@@ -148318,7 +148208,6 @@ Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (
 Effects          :
 #1 (id=1323534)  : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
                    Base Value: 15 | Scaled Value: 15 | Radius: 45 yards | Target: Self (1)
-Hotfixed         : Base Value (20 -> 15)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -148336,7 +148225,6 @@ Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (
 Effects          :
 #1 (id=1323538)  : Apply Aura Raid (65) | Modify Ranged Attack Power (124)
                    Base Value: 30 | Scaled Value: 30 | Radius: 45 yards | Target: Self (1)
-Hotfixed         : Base Value (35 -> 30)
 Description      : Increases the Ranged Attack Power of party or raid members within $a1 yds by $s1.
 Tooltip          : Ranged Attack Power increased by $w1.
 
@@ -149631,9 +149519,10 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
-                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
+Hotfixed         : Base Value (3000 -> 4000)
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
@@ -149682,8 +149571,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326293)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
-                   Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904)
-                   Family Flags: 12, 17
+                   Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
+                   Family Flags: 12, 17, 85
+Hotfixed         : Affects Spells
 Description      : Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.
 
 Name             : Cloudy Skyforged Chainmail (id=1301421) 
@@ -154839,7 +154729,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=1342007)  : Direct Heal (10)
                    Base Value: 137 | Scaled Value: 137 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (114 -> 137)
 Description      : Heals $s1 damage.
 
 Name             : Holy Shock (desc=Rank 1) (id=1311606) [Spell Family (10)] 
@@ -154877,7 +154766,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=1342090)  : School Damage (2): holy
                    Base Value: 5 | Scaled Value: 5 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (6 -> 5)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Seal of Fury (desc=Rank 1) (id=1311649) [Spell Family (10)] 
@@ -154900,7 +154788,6 @@ Effects          :
                    Base Value: 194 | Scaled Value: 285.8 | Points Per Level: 15.3 | SP Coefficient: 0.09 | Trigger Spell: 1311647 | Target: Self (1)
 #2 (id=1342093)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1342094)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1311650 | Scaled Value: 1311650 | Trigger Spell: 1311647 | Target: Self (1)
 Description      : Fills you with divine fury for $d, causing melee attacks to deal an additional $1311647s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
@@ -154921,7 +154808,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=1342095)  : School Damage (2): holy
                    Base Value: 19 | Scaled Value: 27.4 (delta=0.1) | Points Per Level: 1.4 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (23 -> 19), Points per Level (1.71 -> 1.4)
 #2 (id=1342096)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1342097)  : Dummy (3)
@@ -154942,7 +154828,6 @@ Attributes       : Do Not Sheath (18), No Active Defense (21), Always Hit (114),
 Effects          :
 #1 (id=1342102)  : School Damage (2): holy
                    Base Value: 7 | Scaled Value: 7 | SP Coefficient: 0.082 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.1 -> 0.082), Base Value (9 -> 7)
 Description      : Deals additional Holy damage on melee attack.
 
 Name             : Judgement of Fury (desc=Rank 2) (id=1311655) [Spell Family (10)] 
@@ -154958,7 +154843,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Active Defense 
 Effects          :
 #1 (id=1342103)  : School Damage (2): holy
                    Base Value: 30 | Scaled Value: 40.62 (delta=0.1) | Points Per Level: 1.77 | SP Coefficient: 0.352 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.429 -> 0.352), Base Value (36.900002 -> 30), Points per Level (2.16 -> 1.77)
 #2 (id=1342104)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1342105)  : Dummy (3)
@@ -154985,7 +154869,6 @@ Effects          :
                    Base Value: 317 | Scaled Value: 441.2 | Points Per Level: 20.700001 | SP Coefficient: 0.09 | Trigger Spell: 1311654 | Target: Self (1)
 #2 (id=1342107)  : None (0)
                    Base Value: 100 | Scaled Value: 100
-Hotfixed         : Base Value (50 -> 100)
 #3 (id=1342108)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1311655 | Scaled Value: 1311655 | Trigger Spell: 1311654 | Target: Self (1)
 Description      : Fills you with divine fury for $d, causing melee attacks to inflict an additional $1311654s1 Holy damage. While a shield is equipped, each attack also grants an absorb shield equal to $m2% of the Holy damage dealt. Only one Seal can be active on the Paladin at any one time.
@@ -156008,7 +155891,8 @@ Triggered By     : Stock Crate (1247432)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349414)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316596) 
@@ -156019,7 +155903,8 @@ Triggered By     : Stock Crate (1247432)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349415)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316597) 
@@ -156030,7 +155915,8 @@ Triggered By     : Stock Crate (1247437)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349416)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134616 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134616)
 Description      : $@spelldesc1247437
 
 Name             : Stock Crate (id=1316598) 
@@ -156041,7 +155927,8 @@ Triggered By     : Stock Crate (1247442)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349417)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134617 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134617)
 Description      : $@spelldesc1247442
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
@@ -156068,7 +155955,6 @@ Description      : Tears the target apart from within for $d, inflicting $s1 Sha
 Tooltip          : Inflicts $w1 Shadow damage every $t1 sec and increases the speed at which the caster's Siphon Life, Corruption, and Bane of Agony effects deal periodic damage by $w2%.
 
 Name             : Death Mark (desc=Rank 1) (id=1316709) [Spell Family (8)] 
-Hotfixed         : Variables
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(3, 2)]
 Class            : Rogue
@@ -156268,7 +156154,6 @@ Effects          :
 Description      : When you cast a healing spell, gain Mana equal to $m1% of the base cost of the spell if your previous heal was a different spell.
 
 Name             : Strider Kick (id=1317257) [Spell Family (9)] 
-Hotfixed         : Cooldown (0 -> 8000), Category Cooldown (0 -> 8000), Category (0 -> 2), Description
 Talent Entry     : Generic [tree=class, row=5, col=12, max_rank=1, req_points=0]
 Class            : Hunter
 School           : Physical
@@ -156282,7 +156167,7 @@ Cooldown         : 8 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 8 seconds
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -157663,7 +157548,8 @@ Triggered By     : Stock Crate (1247451)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1355870)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134620 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134620)
 Description      : $@spelldesc1247451
 
 Name             : Ablaze (id=1320925) 
@@ -158679,7 +158565,6 @@ Description      : Each melee hit grants you a stack of Improving Form. At 30 st
 Tooltip          : With each strike, a lesson.
 
 Name             : Death Mark (desc=Rank 2) (id=1325756) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -158714,7 +158599,6 @@ $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
 $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 Name             : Death Mark (desc=Rank 3) (id=1325757) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -158749,7 +158633,6 @@ $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
 $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 Name             : Death Mark (desc=Rank 4) (id=1325758) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -159308,13 +159191,10 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Limit N (165), Unk
 Effects          :
 #1 (id=1367618)  : Apply Aura (6) | Periodic Dummy (226): every 1.5 seconds
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (6.66667 -> 10)
 #2 (id=1367619)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 175.0002 | Points Per Level: 2.91667 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (1.91667 -> 2.91667)
 #3 (id=1367620)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 345 | Points Per Level: 5.75 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (3.83333 -> 5.75)
 Description      : Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 Tooltip          : Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 
@@ -159395,7 +159275,6 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 #2 (id=1367719)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -159422,7 +159301,6 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 #2 (id=1367721)  : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 20)
 Description      : Lacerates the enemy target, making them bleed for $o1 damage over $d plus $s2% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to $u times on the same target.
 Tooltip          : $w1 damage every $t sec.
 
@@ -159650,7 +159528,6 @@ Effects          :
 Description      : Increases the Energy generated by your Shank ability by $s1 and reduces its cooldown by ${$s2/-1000}.1 sec.
 
 Name             : Boot Knife (id=1329285) [Spell Family (8)] 
-Hotfixed         : Attributes, Affecting Spells, Tooltip
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -159671,11 +159548,9 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Kidney Shot (408), Rupture (1943), Eviscerate (2098), Slice and Dice (5171), Eviscerate (6760), Eviscerate (6761), Eviscerate (6762), Slice and Dice (6774), Eviscerate (8623), Eviscerate (8624), Rupture (8639), Rupture (8640), Kidney Shot (8643), Expose Armor (8647), Expose Armor (8649), Expose Armor (8650), Expose Armor (11197), Expose Armor (11198), Rupture (11273), Rupture (11274), Rupture (11275), Eviscerate (11299), Eviscerate (11300), Eviscerate (31016), Death Mark (1316709), Death Mark (1325756), Death Mark (1325757), Death Mark (1325758)
                    Family Flags: 17, 18, 19, 20, 21, 66
-Hotfixed         : NEW EFFECT
 Tooltip          : Energy cost of next Finishing Move reduced by $w3.
 
 Name             : Boot Knife (id=1329286) [Spell Family (8), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Rogue
@@ -159692,7 +159567,6 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
 #3 (id=1377291)  : Apply Aura (6) | Dummy (4)
                    Base Value: -10 | Scaled Value: -10 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.
 
 Name             : Ghostly Strike (id=1329326) [Spell Family (8)] 

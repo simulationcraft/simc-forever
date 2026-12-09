@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Backstab (desc=Rank 1) (id=53) [Spell Family (8)] 
 Class            : Rogue
 School           : Physical
@@ -86,7 +86,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=679355)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 28 | Scaled Value: 28 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (24 -> 28)
 #2 (id=679356)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -602,7 +601,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=681139)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Points Per Combo Point: 1.39 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (5 -> 6), Points per Combo Points (1.18 -> 1.39)
 #2 (id=681140)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294585)  : Apply Aura (6) | Dummy (4)
@@ -702,7 +700,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=679923)   : School Damage (2): physical
                    Base Value: 3 | Scaled Value: 3 (delta=1.333333) | SP Coefficient: 1 | Points Per Combo Point: 6 | Target: Targeted Enemy (6)
-Hotfixed         : Points per Combo Points (5 -> 6)
 #2 (id=679924)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -836,7 +833,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=680800)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 8 | Scaled Value: 8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (6 -> 8)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -856,7 +852,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=680165)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (9 -> 12)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -1209,7 +1204,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=684898)   : School Damage (2): physical
                    Base Value: 8 | Scaled Value: 8 (delta=1.142857) | SP Coefficient: 1 | Points Per Combo Point: 12 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (11 -> 12)
 #2 (id=684899)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1239,7 +1233,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=685144)   : School Damage (2): physical
                    Base Value: 14 | Scaled Value: 14 (delta=1.076923) | SP Coefficient: 1 | Points Per Combo Point: 21 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (13 -> 14), Points per Combo Points (19 -> 21)
 #2 (id=685145)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1269,7 +1262,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=685146)   : School Damage (2): physical
                    Base Value: 22 | Scaled Value: 22 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 34 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (20 -> 22), Points per Combo Points (31 -> 34)
 #2 (id=685147)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1394,7 +1386,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686340)   : School Damage (2): physical
                    Base Value: 33 | Scaled Value: 33 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 50 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (30 -> 33), Points per Combo Points (45 -> 50)
 #2 (id=686341)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1424,7 +1415,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687549)   : School Damage (2): physical
                    Base Value: 49 | Scaled Value: 49 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 79 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (44 -> 49), Points per Combo Points (71 -> 79)
 #2 (id=687550)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -1485,7 +1475,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=686233)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (34 -> 40)
 #2 (id=686234)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1509,7 +1498,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=686321)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 55 | Scaled Value: 55 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (47 -> 55)
 #2 (id=686322)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1533,7 +1521,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=687351)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 70 | Scaled Value: 70 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (59 -> 70)
 #2 (id=687352)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -1579,7 +1566,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686338)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 8 | Scaled Value: 8 | Points Per Combo Point: 2.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (7 -> 8), Points per Combo Points (1.78 -> 2.1)
 #2 (id=686339)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294584)  : Apply Aura (6) | Dummy (4)
@@ -1612,7 +1598,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=686443)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 13 | Scaled Value: 13 | Points Per Combo Point: 2.8 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (11 -> 13), Points per Combo Points (2.37 -> 2.8)
 #2 (id=686444)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294583)  : Apply Aura (6) | Dummy (4)
@@ -1806,7 +1791,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686460)   : School Damage (2): nature
                    Base Value: 18 | Scaled Value: 18 (delta=0.272727) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (15 -> 18)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison (desc=Rank 1) (id=8681) [Spell Family (8)] 
@@ -1841,7 +1825,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686846)   : School Damage (2): nature
                    Base Value: 28 | Scaled Value: 28 (delta=0.235294) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 28)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison II (desc=Rank 2) (id=8686) [Spell Family (8)] 
@@ -1916,7 +1899,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=686683)   : School Damage (2): nature
                    Base Value: 40 | Scaled Value: 40 (delta=0.24) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (33 -> 40)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison III (desc=Rank 3) (id=8691) [Spell Family (8)] 
@@ -2264,7 +2246,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687807)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 19 | Scaled Value: 19 | Points Per Combo Point: 3.49 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (16 -> 19), Points per Combo Points (2.96 -> 3.49)
 #2 (id=687808)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294582)  : Apply Aura (6) | Dummy (4)
@@ -2297,7 +2278,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687903)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 26 | Scaled Value: 26 | Points Per Combo Point: 4.89 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (22 -> 26), Points per Combo Points (4.14 -> 4.89)
 #2 (id=687904)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294581)  : Apply Aura (6) | Dummy (4)
@@ -2330,7 +2310,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=687822)   : Apply Aura (6) | Periodic Damage (3): physical every 2 seconds
                    Base Value: 41 | Scaled Value: 41 | Points Per Combo Point: 5.58 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (35 -> 41), Points per Combo Points (4.73 -> 5.58)
 #2 (id=687823)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1294574)  : Apply Aura (6) | Dummy (4)
@@ -2488,7 +2467,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=689763)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 87 | Scaled Value: 87 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (74 -> 87)
 #2 (id=689764)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -2512,7 +2490,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), D
 Effects          :
 #1 (id=689794)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 109 | Scaled Value: 109 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (92 -> 109)
 #2 (id=689795)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 Description      : Garrote the enemy, causing $o1 damage over $d, increased by your Attack Power.  Must be stealthed and behind the target.  Awards $s2 combo $lpoint:points;.
@@ -2602,7 +2579,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=689292)   : School Damage (2): physical
                    Base Value: 75 | Scaled Value: 75 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 122 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (68 -> 75), Points per Combo Points (110 -> 122)
 #2 (id=689293)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -2632,7 +2608,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=689090)   : School Damage (2): physical
                    Base Value: 107 | Scaled Value: 107 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 168 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (96 -> 107), Points per Combo Points (151 -> 168)
 #2 (id=689091)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -2741,7 +2716,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=689034)   : School Damage (2): nature
                    Base Value: 61 | Scaled Value: 61 (delta=0.236842) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (51 -> 61)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison V (desc=Rank 5) (id=11336) [Spell Family (8)] 
@@ -2757,7 +2731,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=688714)   : School Damage (2): nature
                    Base Value: 85 | Scaled Value: 85 (delta=0.247619) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (71 -> 85)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison VI (desc=Rank 6) (id=11337) [Spell Family (8)] 
@@ -2773,7 +2746,6 @@ Attributes       : No Redirection (35), No Reflection (39), Do Not Display Range
 Effects          :
 #1 (id=688955)   : School Damage (2): nature
                    Base Value: 106 | Scaled Value: 106 (delta=0.276923) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (88 -> 106)
 Description      : $s1 Nature damage.
 
 Name             : Instant Poison IV (desc=Rank 4) (id=11338) [Spell Family (8)] 
@@ -2909,7 +2881,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=689918)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 19 | Scaled Value: 19 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (14 -> 19)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -2929,7 +2900,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=689744)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (18 -> 24)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -4257,13 +4227,10 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
                    Affected Spells: Garrote (703), Rupture (1943), Garrote (8631), Garrote (8632), Garrote (8633), Rupture (8639), Rupture (8640), Rupture (11273), Rupture (11274), Rupture (11275), Garrote (11289), Garrote (11290)
                    Family Flags: 8, 20
-Hotfixed         : Base Value (15 -> 40)
 #4 (id=1231002)  : Weapon Damage% (31)
                    Base Value: 145 | Scaled Value: 1.45 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (100 -> 145)
 #5 (id=1231003)  : Dummy (3)
                    Base Value: 210 | Scaled Value: 210 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (145 -> 210)
 Description      : An instant strike that deals $m4% weapon damage ($m5% if a Dagger is equipped) and causes the target to take $m3% increased Rupture and Garrote damage from the Rogue. Lasts $d. Awards $s2 Combo $lPoint:Points;.
 Tooltip          : Taking $w3% increased Rupture and Garrote damage from the caster.
 
@@ -4486,7 +4453,6 @@ Attributes       : No Redirection (35), No Reflection (39), No AutoCast (AI) (49
 Effects          :
 #1 (id=701630)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 31 | Scaled Value: 31 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (23 -> 31)
 Description      : Target takes $s1 Nature damage every $t1 seconds.
 Tooltip          : Target takes $s1 Nature damage every $t1 seconds.
 
@@ -4601,7 +4567,6 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=705836)   : School Damage (2): physical
                    Base Value: 120 | Scaled Value: 120 (delta=1) | SP Coefficient: 1 | Points Per Combo Point: 189 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (108 -> 120), Points per Combo Points (170 -> 189)
 #2 (id=705837)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Finishing move that causes damage per combo point, increased by Attack Power:
@@ -4694,7 +4659,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 399961 | Target: Targeted Enemy (6)
 #4 (id=1240629)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $399960s2% weapon damage plus an additional ${$399960m1*$399960m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 1) (id=399960) [Spell Family (8)] 
@@ -4714,7 +4678,6 @@ Effects          :
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173799)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 1) (id=399961) [Spell Family (8)] 
 Class            : Rogue
@@ -4733,7 +4696,6 @@ Effects          :
                    Base Value: 44 | Scaled Value: 44 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1173800)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (id=399962) [Spell Family (8), Passive] 
 School           : Physical
@@ -7196,7 +7158,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241588 | Target: Targeted Enemy (6)
 #4 (id=1240644)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $1241585s2% weapon damage plus an additional ${$1241585m1*$1241585m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 3) (id=1241584) [Spell Family (8)] 
@@ -7221,7 +7182,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1241590 | Target: Targeted Enemy (6)
 #4 (id=1240650)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (20 -> 50)
 Description      : Instantly attacks with both weapons for $1241586s2% weapon damage plus an additional ${$1241586m1*$1241586m2/100} with each weapon. Damage increased by $m4% against Poisoned targets. Awards $m1 Combo $LPoint:Points;.
 
 Name             : Mutilate (desc=Rank 2) (id=1241585) [Spell Family (8)] 
@@ -7241,7 +7201,6 @@ Effects          :
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240652)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 3) (id=1241586) [Spell Family (8)] 
 Class            : Rogue
@@ -7260,7 +7219,6 @@ Effects          :
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240654)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 2) (id=1241588) [Spell Family (8)] 
 Class            : Rogue
@@ -7279,7 +7237,6 @@ Effects          :
                    Base Value: 63 | Scaled Value: 63 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240658)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Mutilate (desc=Rank 3) (id=1241590) [Spell Family (8)] 
 Class            : Rogue
@@ -7298,7 +7255,6 @@ Effects          :
                    Base Value: 88 | Scaled Value: 88 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #2 (id=1240661)  : Weapon Damage% (31)
                    Base Value: 100 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (90 -> 100)
 
 Name             : Sword Specialization (id=1257049) 
 Class            : Warrior
@@ -7488,7 +7444,6 @@ Effects          :
 Description      : Increases the maximum number of targets you may have Sapped by $s1, and increases your movement speed by $s2% for $1329282d after Sapping a target.
 
 Name             : Death Mark (desc=Rank 1) (id=1316709) [Spell Family (8)] 
-Hotfixed         : Variables
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(3, 2)]
 Class            : Rogue
@@ -7611,7 +7566,6 @@ Description      : $@spelldesc18425
 Tooltip          : $@spellaura18425
 
 Name             : Death Mark (desc=Rank 2) (id=1325756) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7646,7 +7600,6 @@ $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
 $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 Name             : Death Mark (desc=Rank 3) (id=1325757) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7681,7 +7634,6 @@ $attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}
 $coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]
 
 Name             : Death Mark (desc=Rank 4) (id=1325758) [Spell Family (8)] 
-Hotfixed         : Variables
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -7845,7 +7797,6 @@ Effects          :
 Description      : Increases the Energy generated by your Shank ability by $s1 and reduces its cooldown by ${$s2/-1000}.1 sec.
 
 Name             : Boot Knife (id=1329285) [Spell Family (8)] 
-Hotfixed         : Attributes, Affecting Spells, Tooltip
 Class            : Rogue
 School           : Physical
 Spell Type       : None
@@ -7866,11 +7817,9 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Kidney Shot (408), Rupture (1943), Eviscerate (2098), Slice and Dice (5171), Eviscerate (6760), Eviscerate (6761), Eviscerate (6762), Slice and Dice (6774), Eviscerate (8623), Eviscerate (8624), Rupture (8639), Rupture (8640), Kidney Shot (8643), Expose Armor (8647), Expose Armor (8649), Expose Armor (8650), Expose Armor (11197), Expose Armor (11198), Rupture (11273), Rupture (11274), Rupture (11275), Eviscerate (11299), Eviscerate (11300), Eviscerate (31016), Death Mark (1316709), Death Mark (1325756), Death Mark (1325757), Death Mark (1325758)
                    Family Flags: 17, 18, 19, 20, 21, 66
-Hotfixed         : NEW EFFECT
 Tooltip          : Energy cost of next Finishing Move reduced by $w3.
 
 Name             : Boot Knife (id=1329286) [Spell Family (8), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Rogue
@@ -7887,7 +7836,6 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
 #3 (id=1377291)  : Apply Aura (6) | Dummy (4)
                    Base Value: -10 | Scaled Value: -10 | SP Coefficient: 1 | Trigger Spell: 1329285 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : Grants your Shank ability a $s1% chance to add $s2 Combo Points to the target and cause your next Finishing Move to cost $s3 less Energy.
 
 Name             : Ghostly Strike (id=1329326) [Spell Family (8)] 

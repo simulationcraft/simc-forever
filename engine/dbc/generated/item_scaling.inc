@@ -1,4 +1,4 @@
-// Curve points data, wow build 1.60.1.71309
+// Curve points data, wow build 1.60.1.71346
 static constexpr std::array<curve_point_t, 43196> __curve_point_data { {
   {  104,  0,    0.00000f,    0.00000f,    0.00000f,    0.00000f },
   {  105,  0,    0.00000f,    1.00000f,    0.00000f,    0.00000f },
@@ -43198,11 +43198,11 @@ static constexpr std::array<curve_point_t, 43196> __curve_point_data { {
   { 129348,  4,    5.00000f,    0.00000f,    0.00000f,    0.00000f },
 } };
 
-// Item Scaling Config data, wow build 1.60.1.71309
+// Item Scaling Config data, wow build 1.60.1.71346
 static constexpr std::array<item_scaling_config_data_t, 1> __item_scaling_config_data { {
 } };
 
-// Item Offset Curve data, wow build 1.60.1.71309
+// Item Offset Curve data, wow build 1.60.1.71346
 static constexpr std::array<item_offset_curve_data_t, 1> __item_offset_curve_data { {
 } };
 

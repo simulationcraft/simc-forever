@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71309 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -10506,7 +10506,6 @@ Effects          :
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
 #2 (id=1377988)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 4 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Demons.  Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Demons.
 
@@ -54095,7 +54094,8 @@ Labels           : 5358
 Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Not an Action (92), Not an Attack (194)
 Effects          :
 #1 (id=1249824)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134596 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 146374 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134596 -> 146374)
 Description      : Tear open the envelope to reveal the writ.
 
 Name             : Resistance - Fire (id=1248239) [Passive, Hidden] 
@@ -58693,7 +58693,6 @@ Effects          :
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
 #2 (id=1377987)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 180 | Scaled Value: 180 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power by $s1 against Beasts. Lasts $d.
 Tooltip          : Attack Power increased by $w1 against Beasts.
 
@@ -73278,7 +73277,8 @@ Triggered By     : Stock Crate (1247432)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349414)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316596) 
@@ -73289,7 +73289,8 @@ Triggered By     : Stock Crate (1247432)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349415)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316597) 
@@ -73300,7 +73301,8 @@ Triggered By     : Stock Crate (1247437)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349416)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134616 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134616)
 Description      : $@spelldesc1247437
 
 Name             : Stock Crate (id=1316598) 
@@ -73311,7 +73313,8 @@ Triggered By     : Stock Crate (1247442)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1349417)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134617 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134617)
 Description      : $@spelldesc1247442
 
 Name             : Summon Minimule (id=1316778) 
@@ -74736,7 +74739,8 @@ Triggered By     : Stock Crate (1247451)
 Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a Proc (105), Not an Attack (194), Visible only to caster (conversations only) (343), Allow Aura On Level Scale (444), Unknown (493)
 Effects          :
 #1 (id=1355870)  : Loot (189)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134614 | Misc Value 2: 562 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 134620 | Misc Value 2: 562 | Target: Self (1)
+Hotfixed         : Misc Value (134614 -> 134620)
 Description      : $@spelldesc1247451
 
 Name             : Ablaze (id=1320925) 
