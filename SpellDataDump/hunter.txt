@@ -1747,6 +1747,7 @@ Effects          :
 Description      : Place a Frost trap that creates an ice slick around itself for $13810d when the first enemy approaches it. All enemies within $13810a1 yards will be slowed by $14207s1% while in the area of effect. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Frost Trap (id=13810) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Frost
 Spell Type       : Magic
@@ -1756,7 +1757,7 @@ Labels           : 23: Hunter Spells
 Mechanic         : Snare
 Affecting Spells : Clever Traps (19239 effect#1), Survival Tactics (19376 effect#1)
 Family Flags     : 4
-Attributes       : No Redirection (35), No Reflection (39), Not an Action (92), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Not an Action (92), DoT Stacking Rule (103), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=691203)   : Apply Aura in Area (27) | Decrease Movement Speed% (33)
                    Base Value: -60 | Scaled Value: -60 | SP Coefficient: 1 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
@@ -1765,25 +1766,28 @@ Effects          :
 Tooltip          : Movement speed slowed by $s1%.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13812) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
 Spell Level      : 34 (max 40)
-Duration         : 20 seconds
 Labels           : 23: Hunter Spells
 Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
 Family Flags     : 2, 78
-Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight (66), No Avoidance (102), Not a Proc (105), Not In Spellbook (143), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=691195)   : School Damage (2): fire
-                   Base Value: 115 | Scaled Value: 119.8 (delta=0.26087) | Points Per Level: 0.8 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
+                   Base Value: 115 | Scaled Value: 119.8 (delta=0.26087) | Points Per Level: 0.8 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
+Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
-#2 (id=691196)   : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
-                   Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+#2 (id=691196)   : Trigger Spell (64): Explosive Trap
+                   Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334727 | Target: at Self (18)
+Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (15 -> 0), Trigger Spell (0 -> 1334727), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13813) [Spell Family (9)] 
+Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -1801,7 +1805,7 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691164)   : Summon Object (104)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Misc Value: 164839 | Misc Value 2: 3 | Target: Front of Self (47)
-Description      : Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+Description      : Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 Name             : OLDFrost Trap Effect (id=14207) [Spell Family (9)] 
 Class            : Hunter
@@ -2644,44 +2648,48 @@ Effects          :
 Description      : Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $14309d. Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14314) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
 Spell Level      : 44 (max 50)
-Duration         : 20 seconds
 Labels           : 23: Hunter Spells
 Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
 Family Flags     : 2, 78
-Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight (66), No Avoidance (102), Not a Proc (105), Not In Spellbook (143), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=691370)   : School Damage (2): fire
-                   Base Value: 163 | Scaled Value: 169 (delta=0.294479) | Points Per Level: 1 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
+                   Base Value: 163 | Scaled Value: 169 (delta=0.294479) | Points Per Level: 1 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
+Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
-#2 (id=691371)   : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
-                   Base Value: 24 | Scaled Value: 24 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+#2 (id=691371)   : Trigger Spell (64): Explosive Trap
+                   Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334724 | Target: at Self (18)
+Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (24 -> 0), Trigger Spell (0 -> 1334724), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14315) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
 Spell Level      : 54 (max 60)
-Duration         : 20 seconds
 Labels           : 23: Hunter Spells
 Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
 Family Flags     : 2, 78
-Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), Not a Proc (105), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight (66), No Avoidance (102), Not a Proc (105), Not In Spellbook (143), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=690462)   : School Damage (2): fire
                    Base Value: 229 | Scaled Value: 236.2 (delta=0.244541) | Points Per Level: 1.2 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
                    Modified By: Clever Traps (19239 effect#2)
-#2 (id=690463)   : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
-                   Base Value: 33 | Scaled Value: 33 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+#2 (id=690463)   : Trigger Spell (64): Explosive Trap
+                   Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334709 | Target: at Self (18)
+Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (33 -> 0), Trigger Spell (0 -> 1334709), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14316) [Spell Family (9)] 
+Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -2699,9 +2707,10 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691053)   : Summon Object (104)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Misc Value: 164879 | Misc Value 2: 3 | Target: Front of Self (47)
-Description      : Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+Description      : Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14317) [Spell Family (9)] 
+Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -2719,7 +2728,7 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=692346)   : Summon Object (104)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Misc Value: 164880 | Misc Value 2: 3 | Target: Front of Self (47)
-Description      : Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
+Description      : Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 Name             : Aspect of the Hawk (desc=Rank 2) (id=14318) [Spell Family (9)] 
 Class            : Hunter
@@ -3678,7 +3687,7 @@ Effects          :
                    Family Flags: 3, 4
 #2 (id=695954)   : Apply Aura (6) | Add Percent Modifier (108): Spell Effects (8)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Misc Value: 8 | Target: Self (1)
-                   Affected Spells: Immolation Trap (13797), Explosive Trap (13812), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Explosive Trap (14314), Explosive Trap (14315)
+                   Affected Spells: Immolation Trap (13797), Explosive Trap (13812), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Explosive Trap (14314), Explosive Trap (14315), Explosive Trap (1334709), Explosive Trap (1334724), Explosive Trap (1334727)
                    Family Flags: 2
 Description      : Increases the duration of Freezing and Frost trap effects by $s1% and the damage of Immolation and Explosive trap effects by $s2%.
 
@@ -3827,7 +3836,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=695689)   : Apply Aura (6) | Add Flat Modifier (107): Spell Penetration (16)
                    Base Value: 17 | Scaled Value: 17 | SP Coefficient: 1 | Misc Value: 16 | Target: Self (1)
-                   Affected Spells: Freezing Trap (3355), Feign Death (5384), Immolation Trap (13797), Frost Trap (13810), Explosive Trap (13812), OLDFrost Trap Effect (14207), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Freezing Trap (14308), Freezing Trap (14309), Explosive Trap (14314), Explosive Trap (14315)
+                   Affected Spells: Freezing Trap (3355), Feign Death (5384), Immolation Trap (13797), Frost Trap (13810), Explosive Trap (13812), OLDFrost Trap Effect (14207), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Freezing Trap (14308), Freezing Trap (14309), Explosive Trap (14314), Explosive Trap (14315), Explosive Trap (1334709), Explosive Trap (1334724), Explosive Trap (1334727)
                    Family Flags: 2, 3, 4, 8
 Description      : Increases your chance to hit with your Trap and Feign Death abilities by $s1%.
 
@@ -8346,11 +8355,11 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=1109792)  : Apply Aura (6) | Add Percent Modifier (108): Spell Periodic Amount (22)
                    Base Value: 10 | Scaled Value: 10 | SP Coefficient: 1 | Misc Value: 22 | Target: Self (1)
-                   Affected Spells: Immolation Trap (13797), Explosive Trap (13812), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Explosive Trap (14314), Explosive Trap (14315)
+                   Affected Spells: Immolation Trap (13797), Explosive Trap (13812), Immolation Trap (14298), Immolation Trap (14299), Immolation Trap (14300), Immolation Trap (14301), Explosive Trap (14314), Explosive Trap (14315), Explosive Trap (1334709), Explosive Trap (1334724), Explosive Trap (1334727)
                    Family Flags: 78, 81
 #2 (id=1109793)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 10 | Scaled Value: 10 | SP Coefficient: 1 | Target: Self (1)
-                   Affected Spells: Explosive Trap (13812), Explosive Trap (14314), Explosive Trap (14315)
+                   Affected Spells: Explosive Trap (13812), Explosive Trap (14314), Explosive Trap (14315), Explosive Trap (1334709), Explosive Trap (1334724), Explosive Trap (1334727)
                    Family Flags: 63, 73, 78
 #3 (id=1164532)  : Apply Aura (6) | Dummy (4)
                    Base Value: 25 | Scaled Value: 25 | SP Coefficient: 1 | Target: Self (1)
@@ -11584,4 +11593,61 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc19410
 Tooltip          : $@spellaura19410
+
+Name             : Explosive Trap (desc=Rank 3) (id=1334709) [Spell Family (9)] 
+Hotfixed         : NEW SPELL
+Class            : Hunter
+School           : Fire
+Spell Type       : Magic
+Spell Level      : 54 (max 60)
+Duration         : 20 seconds
+Labels           : 23: Hunter Spells
+Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
+Triggered By     : Explosive Trap (14315)
+Family Flags     : 2, 78
+Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), DoT Stacking Rule (103), Not a Proc (105), Not In Spellbook (143), Periodic Can Crit (265), Aura Points On Client (268), Caster Death Cancels Persistent Area Auras (347), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Effects          :
+#1 (id=1376807)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
+                   Base Value: 33 | Scaled Value: 33 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+Hotfixed         : NEW EFFECT
+                   Modified By: Clever Traps (19239 effect#2)
+Tooltip          : $s2 Fire damage every $t2 seconds.
+
+Name             : Explosive Trap (desc=Rank 2) (id=1334724) [Spell Family (9)] 
+Hotfixed         : NEW SPELL
+Class            : Hunter
+School           : Fire
+Spell Type       : Magic
+Spell Level      : 44 (max 50)
+Duration         : 20 seconds
+Labels           : 23: Hunter Spells
+Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
+Triggered By     : Explosive Trap (14314)
+Family Flags     : 2, 78
+Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), DoT Stacking Rule (103), Not a Proc (105), Not In Spellbook (143), Periodic Can Crit (265), Aura Points On Client (268), Caster Death Cancels Persistent Area Auras (347), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Effects          :
+#1 (id=1376845)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
+                   Base Value: 24 | Scaled Value: 24 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+Hotfixed         : NEW EFFECT
+                   Modified By: Clever Traps (19239 effect#2)
+Tooltip          : $s2 Fire damage every $t2 seconds.
+
+Name             : Explosive Trap (desc=Rank 1) (id=1334727) [Spell Family (9)] 
+Hotfixed         : NEW SPELL
+Class            : Hunter
+School           : Fire
+Spell Type       : Magic
+Spell Level      : 34 (max 40)
+Duration         : 20 seconds
+Labels           : 23: Hunter Spells
+Affecting Spells : Clever Traps (19239 effect#2), Survival Tactics (19376 effect#1), T.N.T. (428717 effects: #1, #2)
+Triggered By     : Explosive Trap (13812)
+Family Flags     : 2, 78
+Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), DoT Stacking Rule (103), Not a Proc (105), Not In Spellbook (143), Periodic Can Crit (265), Aura Points On Client (268), Caster Death Cancels Persistent Area Auras (347), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
+Effects          :
+#1 (id=1376851)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
+                   Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
+Hotfixed         : NEW EFFECT
+                   Modified By: Clever Traps (19239 effect#2)
+Tooltip          : $s2 Fire damage every $t2 seconds.
 
