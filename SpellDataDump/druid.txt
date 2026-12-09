@@ -10295,6 +10295,17 @@ Effects          :
                    Family Flags: 33
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000} sec.
 
+Name             : Efficiency - Mana 01 (id=1306650) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1334130)  : Apply Aura (6) | Modify Power Cost% (72)
+                   Base Value: -1 | Scaled Value: -1 | Misc Value: 0x7e | Misc Value 2: 1 | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Reduces the Mana cost of spells by $s1%.
+
 Name             : Living Spirit (id=1309631) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=10, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(5, 10, 15)]
