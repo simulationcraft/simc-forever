@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8841> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8844> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8336,6 +8336,8 @@ static constexpr std::array<spelltext_data_t, 8841> __spelltext_data { {
   { 1303853, "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.", 0, 0 },
   { 1303869, "Toss a Hearthstone to a wounded Slave Worker, after knocking some sense into them.", "Attempting a daring escape!", 0 },
   { 1305116, "Throw the loosely tied pouch of tomb dust into The Great Sea.", 0, 0 },
+  { 1305718, "While in combat, your healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for $d.", 0, 0 },
+  { 1305732, "Healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for $1305718d.", 0, 0 },
   { 1306076, "Movement speed increased by $s1% in Forest and Grassland areas.", "In a Forest or Grassland area, movement speed increased by $s1%.", 0 },
   { 1306158, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled at Night.", 0, 0 },
   { 1306267, "Place a Traveler's Sign that lasts for 1 min. A message can be written on the sign, causing it to last for 1 hour and making it visible to other players.", "Carving traveler's marks.", 0 },
@@ -8359,6 +8361,7 @@ static constexpr std::array<spelltext_data_t, 8841> __spelltext_data { {
   { 1306613, "Restores $s1 Mana.", 0, 0 },
   { 1306620, "Freezes target enemy in place for $d.", "Frozen in place", 0 },
   { 1306628, "Scoop up snow from South Gate Pass into the ceramic jar.", 0, 0 },
+  { 1306650, "Reduces the Mana cost of spells by $s1%.", 0, 0 },
   { 1306693, "Bring to the Hillsbrad Town Hall's bookkeeping table. ", 0, 0 },
   { 1306695, "Deliver to the bottom floor of Dun Garok.", 0, 0 },
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
