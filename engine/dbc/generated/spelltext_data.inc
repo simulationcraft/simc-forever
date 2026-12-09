@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8867> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8871> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8369,6 +8369,7 @@ static constexpr std::array<spelltext_data_t, 8867> __spelltext_data { {
   { 1306608, "Call a Sentinel to monitor an area.", 0, 0 },
   { 1306613, "Restores $s1 Mana.", 0, 0 },
   { 1306620, "Freezes target enemy in place for $d.", "Frozen in place", 0 },
+  { 1306622, "Deal $s1 Nature damage to the target and their nearest ally. Deals $s2 times as much damage to Plants and Undead.", 0, 0 },
   { 1306628, "Scoop up snow from South Gate Pass into the ceramic jar.", 0, 0 },
   { 1306632, "Restores $s1 Mana per 5 sec in Wasteland areas.", "In a Wasteland area, restoring $s1 Mana every 5 sec.", 0 },
   { 1306650, "Reduces the Mana cost of spells by $s1%.", 0, 0 },
@@ -8376,6 +8377,7 @@ static constexpr std::array<spelltext_data_t, 8867> __spelltext_data { {
   { 1306675, "Inflict $s1 Fire damage.", "Inflict $s1 Fire damage.", 0 },
   { 1306676, "Deals $1306675s1 damage whenever you block. Damage range and school change with the Season.", 0, 0 },
   { 1306681, "Improves your chance to hit with Off Hand attacks by ${$s1}.1%.", 0, 0 },
+  { 1306686, "Increases melee attack range by $s2 yds.", 0, 0 },
   { 1306693, "Bring to the Hillsbrad Town Hall's bookkeeping table. ", 0, 0 },
   { 1306695, "Deliver to the bottom floor of Dun Garok.", 0, 0 },
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
@@ -8429,6 +8431,8 @@ static constexpr std::array<spelltext_data_t, 8867> __spelltext_data { {
   { 1307644, "Melee attacks from enemies have a chance to refresh your Flame Blast cooldown.", 0, 0 },
   { 1307791, "$s1 Health restored.", "$s1 Health restored.", 0 },
   { 1307792, "Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.", 0, 0 },
+  { 1307940, "Deal $s1 Holy damage to the target. Deals $s2 times as much damage to Undead and Demons.", 0, 0 },
+  { 1308023, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled during the Day.", 0, 0 },
   { 1308117, "Fill the crate with any bundle from the following list:", 0, 0 },
   { 1308118, "Increases healing received by up to $s1 for $d.", "Healing received increased by up to $s1.", 0 },
   { 1308246, "Offer the flesh to Carnage, the Razormaw alpha.", 0, 0 },
