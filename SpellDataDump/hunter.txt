@@ -1,5 +1,6 @@
 SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Auto Shot (id=75) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -10,7 +11,7 @@ Requires weapon  : Bow, Gun, Crossbow
 Labels           : 23: Hunter Spells
 Affecting Spells : Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 0
-Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Auto Repeat (69), Normal Ranged Attack (111), Auto Ranged Combat (152), Unknown (493)
+Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Auto Repeat (69), Normal Ranged Attack (111), Auto Ranged Combat (152), Unknown (493), Unknown (520)
 Effects          :
 #1 (id=679147)   : Weapon Damage (58)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Targeted Enemy (6)
