@@ -71127,6 +71127,21 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 (delta=0.125) | Resource: mana | Target: Self (1)
 Description      : Restores $s1 Mana.
 
+Name             : Rotcleaver (id=1306622) 
+School           : Nature
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Attributes       : Do Not Sheath (18), Chain From Caster (76), Unknown (493)
+Effects          :
+#1 (id=1334089)  : School Damage (2): nature
+                   Base Value: 126 | Scaled Value: 126 (delta=0.33) | Chain Multiplier: 1 | Chain Targets: 2 | Target: Targeted Enemy (6)
+#2 (id=1334090)  : Dummy (3)
+                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
+#3 (id=1334091)  : Dummy (3)
+                   Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
+Description      : Deal $s1 Nature damage to the target and their nearest ally. Deals $s2 times as much damage to Plants and Undead.
+
 Name             : Scooping snow (id=1306628) 
 School           : Physical
 Spell Type       : None
@@ -72189,6 +72204,32 @@ Effects          :
 #1 (id=1335984)  : Apply Aura (6) | Proc Trigger Spell (42): Bark of the Scale
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 1307791 | Target: Self (1)
 Description      : Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.
+
+Name             : Light in the Dark (id=1307940) 
+School           : Holy
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Attributes       : Do Not Sheath (18), Chain From Caster (76), Unknown (493)
+Effects          :
+#1 (id=1336230)  : School Damage (2): holy
+                   Base Value: 168 | Scaled Value: 168 (delta=0.2) | Target: Targeted Enemy (6)
+#2 (id=1336231)  : Dummy (3)
+                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
+Description      : Deal $s1 Holy damage to the target. Deals $s2 times as much damage to Undead and Demons.
+
+Name             : Dawnbloom (id=1308023) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 60
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), Unknown (493)
+Effects          :
+#1 (id=1336305)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 18 | Scaled Value: 18 | Misc Value: 126 | Target: Self (1)
+#2 (id=1336306)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 6 | Scaled Value: 6 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled during the Day.
 
 Name             : Camping (id=1308027) 
 School           : Physical
