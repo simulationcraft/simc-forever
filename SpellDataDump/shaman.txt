@@ -9594,6 +9594,18 @@ Effects          :
                    Family Flags: 7
 Description      : Increases the critical strike chance of your Lesser Healing Wave spell by $s1%.
 
+Name             : Totem of The Undergrove (id=1307208) [Spell Family (11), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Range            : 100 yards
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1334985)  : Apply Aura (6) | Dummy (4)
+                   Base Value: -500 | Scaled Value: -500 | Target: Self (1)
+Description      : Shock casts against Undead reduce the remaining cooldown on Stormstrike by ${$s1/-1000}.1 sec.
+
 Name             : Rage of Earth (id=1309422) [Spell Family (11), Passive, Hidden] 
 School           : Physical
 Spell Type       : None
