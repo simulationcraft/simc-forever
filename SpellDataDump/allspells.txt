@@ -101054,8 +101054,8 @@ Effects          :
 #19 (id=1346056) : Apply Aura (6) | Modify Dodge% (49)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Improved Swipe (id=415452) [Spell Family (7), Passive] 
 School           : Physical
@@ -102528,8 +102528,8 @@ Effects          :
 #20 (id=1341106) : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Combine Map Pieces (id=416288) 
 School           : Physical

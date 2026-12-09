@@ -7768,8 +7768,8 @@ Effects          :
 #19 (id=1346056) : Apply Aura (6) | Modify Dodge% (49)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Engrave Helm - Catlike Reflexes (id=416083) 
 Class            : Hunter
@@ -7966,8 +7966,8 @@ Effects          :
 #20 (id=1341106) : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Adder Pheromone (id=416861) [Spell Family (9)] 
 School           : Physical
