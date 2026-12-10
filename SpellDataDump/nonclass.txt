@@ -71364,6 +71364,27 @@ Effects          :
 Description      : Movement speed increased by $s1% in Snowy areas.
 Tooltip          : In a Snowy area, movement speed increased by $s1%.
 
+Name             : Yjn'raathma, Sword of the Still Wind (id=1306933) 
+School           : Frost
+Spell Type       : Magic
+Range            : 100 yards
+Velocity         : 30 yards/sec
+Attributes       : Suppress Caster Procs (112), Suppress Target Procs (113), Do Not Display Range (126), Suppress Weapon Procs (151), Do Not Display Power Cost (303), Do Not Display Cast Time (441), Unknown (493)
+Effects          :
+#1 (id=1334573)  : School Damage (2): frost
+                   Base Value: 84 | Scaled Value: 84 | Target: Targeted Enemy (6)
+Description      : Blasts a target for $s1 Frost damage. In Snowy areas, also deals an additional $1306934s1 Fire damage.
+
+Name             : Yjn'raathma, Sword of the Still Wind (id=1306934) 
+School           : Fire
+Spell Type       : Magic
+Range            : 100 yards
+Attributes       : Suppress Caster Procs (112), Suppress Target Procs (113), Always Hit (114), Do Not Display Range (126), Suppress Weapon Procs (151), Do Not Display Power Cost (303), Do Not Display Cast Time (441), Unknown (493)
+Effects          :
+#1 (id=1334574)  : School Damage (2): fire
+                   Base Value: 84 | Scaled Value: 84 (delta=1.97) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Fire damage.
+
 Name             : SAF-T Ultra Precision Scope (id=1307050) 
 School           : Physical
 Spell Type       : None

@@ -152316,6 +152316,18 @@ Effects          :
 Description      : Reduces ranged damage taken by $s1.
 Tooltip          : Ranged damage taken reduced by $s1.
 
+Name             : Libram of the Wild Sky (id=1306786) [Spell Family (10), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Range            : 100 yards
+Proc Chance      : 100%
+Proc Flags       : White Ranged, Yellow Ranged, Generic Helpful, Generic Hostile Spell, Magic Heal, Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1334335)  : Apply Aura (6) | Dummy (4)
+                   Base Value: -1000 | Scaled Value: -1000 | Target: Self (1)
+Description      : Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.
+
 Name             : Mod Crit Chance At Target Health 06% (id=1306900) [Passive] 
 School           : Physical
 Spell Type       : None
@@ -152366,6 +152378,27 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 Description      : Movement speed increased by $s1% in Snowy areas.
 Tooltip          : In a Snowy area, movement speed increased by $s1%.
+
+Name             : Yjn'raathma, Sword of the Still Wind (id=1306933) 
+School           : Frost
+Spell Type       : Magic
+Range            : 100 yards
+Velocity         : 30 yards/sec
+Attributes       : Suppress Caster Procs (112), Suppress Target Procs (113), Do Not Display Range (126), Suppress Weapon Procs (151), Do Not Display Power Cost (303), Do Not Display Cast Time (441), Unknown (493)
+Effects          :
+#1 (id=1334573)  : School Damage (2): frost
+                   Base Value: 84 | Scaled Value: 84 | Target: Targeted Enemy (6)
+Description      : Blasts a target for $s1 Frost damage. In Snowy areas, also deals an additional $1306934s1 Fire damage.
+
+Name             : Yjn'raathma, Sword of the Still Wind (id=1306934) 
+School           : Fire
+Spell Type       : Magic
+Range            : 100 yards
+Attributes       : Suppress Caster Procs (112), Suppress Target Procs (113), Always Hit (114), Do Not Display Range (126), Suppress Weapon Procs (151), Do Not Display Power Cost (303), Do Not Display Cast Time (441), Unknown (493)
+Effects          :
+#1 (id=1334574)  : School Damage (2): fire
+                   Base Value: 84 | Scaled Value: 84 (delta=1.97) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Fire damage.
 
 Name             : SAF-T Ultra Precision Scope (id=1307050) 
 School           : Physical

@@ -8691,6 +8691,18 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
 Tooltip          : Black Value increased by $s1%.
 
+Name             : Libram of the Wild Sky (id=1306786) [Spell Family (10), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Range            : 100 yards
+Proc Chance      : 100%
+Proc Flags       : White Ranged, Yellow Ranged, Generic Helpful, Generic Hostile Spell, Magic Heal, Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1334335)  : Apply Aura (6) | Dummy (4)
+                   Base Value: -1000 | Scaled Value: -1000 | Target: Self (1)
+Description      : Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.
+
 Name             : Unsealed Wrath (id=1310735) [Spell Family (10), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
 Class            : Paladin
