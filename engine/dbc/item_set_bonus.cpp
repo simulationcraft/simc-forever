@@ -1,38 +1,31 @@
-#include <array>
+#include "item_set_bonus.hpp"
 
 #include "config.hpp"
 
-#include "item_set_bonus.hpp"
-
+#include "client_data.hpp"
 #include "generated/item_set_bonus.inc"
 #if SC_USE_PTR == 1
 #include "generated/item_set_bonus_ptr.inc"
 #endif
+
+#include <array>
 
 bool item_set_bonus_t::has_spec( int spec_id ) const
 {
   // Check dbc-driven specs
   if ( spec > 0 )
   {
-    if ( spec_id == spec )
-    {
-      return true;
-    }
-    else
-    {
-      return false;
-    }
+    return spec_id == spec;
   }
+
   // Check all specs
-  else if ( spec == -1 )
+  if ( spec == -1 )
   {
     return true;
   }
+
   // Give up
-  else
-  {
-    return false;
-  }
+  return false;
 }
 
 bool item_set_bonus_t::has_spec( specialization_e s ) const
@@ -42,12 +35,12 @@ bool item_set_bonus_t::has_spec( specialization_e s ) const
 
 bool item_set_bonus_t::has_item( unsigned item_id ) const
 {
-  for ( size_t i = 0; i < SET_BONUS_ITEM_ID_MAX; i++ )
+  for ( unsigned int i : item_ids )
   {
-    if ( item_ids[ i ] == item_id )
+    if ( i == item_id )
       return true;
 
-    if ( item_ids[ i ] == 0 )
+    if ( i == 0 )
       break;
   }
   return false;
