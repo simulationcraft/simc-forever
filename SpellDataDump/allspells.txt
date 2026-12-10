@@ -153420,6 +153420,41 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1306610 | Target: Self (1)
 Description      : Melee attacks from enemies have a chance to refresh your Flame Blast cooldown.
 
+Name             : Skyshatter (id=1307696) 
+School           : Nature
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Attributes       : Do Not Sheath (18), Chain From Caster (76), Unknown (493)
+Effects          :
+#1 (id=1335900)  : School Damage (2): nature
+                   Base Value: 61 | Scaled Value: 61 (delta=0.33) | Target: Targeted Enemy (6)
+#2 (id=1335901)  : Dummy (3)
+                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
+Description      : Deal $s1 Nature damage to the target. Deals $s2 times as much damage to Dragonkin and Winged enemies.
+
+Name             : Warplate of Burden (id=1307760) [Passive] 
+School           : Physical
+Spell Type       : None
+Cone Angle       : 60 degrees
+Attributes       : Passive (6), Do Not Log (8), Allow Cast While Dead (23), Allow While Mounted (24), Allow While Sitting (27), Allow While Stealthed (37), Allow Dead Target (64), Allow While Invisible (78), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116), Allow While Stunned (163), Allow While Fleeing (177), Allow While Confused (178), Allow While Riding Vehicle (204), Allow While Charmed (261), Allow While Banished Aura State (299), Allow While Stunned By Horror Mechanic (342), Allow While Stunned by Stun Mechanic (378), Allow While Feared By Fear Mechanic (417), Unknown (452), Unknown (493)
+Effects          :
+#1 (id=1335945)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+Description      : Increases Strength by $1307762s1 while carrying a full inventory.
+
+Name             : Weight of Duty (id=1307762) 
+School           : Physical
+Spell Type       : None
+Cone Angle       : 60 degrees
+Duration         : Aura (infinite)
+Attributes       : Do Not Log (8), Allow Cast While Dead (23), Allow While Mounted (24), Allow While Sitting (27), No Aura Cancel (31), Allow While Stealthed (37), Allow Dead Target (64), Allow While Invisible (78), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116), Allow While Stunned (163), Allow While Fleeing (177), Allow While Confused (178), Allow While Riding Vehicle (204), Allow While Charmed (261), Allow While Banished Aura State (299), Allow While Stunned By Horror Mechanic (342), Allow While Stunned by Stun Mechanic (378), Allow While Feared By Fear Mechanic (417), Unknown (452), Unknown (493)
+Effects          :
+#1 (id=1335948)  : Apply Aura (6) | Attribute (29)
+                   Base Value: 8 | Scaled Value: 8 | Stat: Str | Target: Self (1)
+Description      : Increases Strength by $s1 while your inventory is full.
+Tooltip          : Strength increased by $s1.
+
 Name             : Bark of the Scale (id=1307791) 
 School           : Physical
 Spell Type       : None
