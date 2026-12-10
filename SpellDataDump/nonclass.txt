@@ -71313,6 +71313,18 @@ Effects          :
 Description      : Reduces ranged damage taken by $s1.
 Tooltip          : Ranged damage taken reduced by $s1.
 
+Name             : Mod Crit Chance At Target Health 06% (id=1306900) [Passive] 
+School           : Physical
+Spell Type       : None
+Range            : 100 yards
+Attributes       : Passive (6), Unknown (493)
+Effects          :
+#1 (id=1334523)  : Apply Aura (6) | Unknown(183)
+                   Base Value: 6 | Scaled Value: 6 | Misc Value: 1 | Misc Value 2: 25 | Target: Self (1)
+#2 (id=1334524)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 25 | Scaled Value: 25 | Target: Self (1)
+Description      : Improves your chance to get a critical strike or heal by ${$s1}.1% against targets below $s2% Health.
+
 Name             : Fang of the Forlorn (id=1306905) 
 School           : Physical
 Spell Type       : None
