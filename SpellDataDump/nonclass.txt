@@ -72327,6 +72327,30 @@ Effects          :
 Description      : Increases healing received by up to $s1 for $d.
 Tooltip          : Healing received increased by up to $s1.
 
+Name             : Prism of Duality (id=1308128) [Passive, Hidden] 
+School           : Physical
+Spell Type       : Magic
+Spell Level      : 60
+Internal Cooldown: 0.1 seconds
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1336464)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 3 | Scaled Value: 3 | Target: Self (1)
+Description      : Chance on harmful spellcast to deal $1308132s1 Nature or Arcane damage. Deals $s1 times as much damage to Elves.
+
+Name             : Prism of Duality (id=1308132) 
+School           : Arcane
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1336470)  : School Damage (2): arcane
+                   Base Value: 154 | Scaled Value: 154 (delta=0.4) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Arcane damage. Deals $1308128s1 times as much damage to Elves.
+
 Name             : Whimsical Waistwrap (id=1308178) 
 School           : Physical
 Spell Type       : None
