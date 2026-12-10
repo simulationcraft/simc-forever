@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8899> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -216,9 +216,9 @@ static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
   {    1245, "Power infuses the target, increasing their Stamina by $s1 for $d.", "Increases Stamina by $w1.", "Rank 3" },
   {    1430, "Heals the target for $o1 over $d.", "Heals $s1 damage every $t1 seconds.", "Rank 3" },
   {    1449, "Causes an explosion of arcane magic around the caster, causing $s1 Arcane damage to all targets within $a1 yards.", 0, "Rank 1" },
-  {    1454, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 1" },
-  {    1455, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 2" },
-  {    1456, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 3" },
+  {    1454, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 1" },
+  {    1455, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 2" },
+  {    1456, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 3" },
   {    1459, "Increases the target's Intellect by $s1 for $d.", "Increases Intellect by $s1.", "Rank 1" },
   {    1460, "Increases the target's Intellect by $s1 for $d.", "Increases Intellect by $s1.", "Rank 2" },
   {    1461, "Increases the target's Intellect by $s1 for $d.", "Increases Intellect by $s1.", "Rank 3" },
@@ -1759,9 +1759,9 @@ static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
   {   11682, "Deals $s1 Fire damage.", 0, "Rank 3" },
   {   11683, "Ignites the area surrounding the caster, causing $s2 Fire damage to $ghimself:herself; and $11681s1 Fire damage to all nearby enemies every $t2 sec.  Lasts $d.", "Damages self and all nearby enemies.", "Rank 2" },
   {   11684, "Ignites the area surrounding the caster, causing $s2 Fire damage to $ghimself:herself; and $11682s1 Fire damage to all nearby enemies every $t2 sec.  Lasts $d.", "Damages self and all nearby enemies.", "Rank 3" },
-  {   11687, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 4" },
-  {   11688, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 5" },
-  {   11689, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 6" },
+  {   11687, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 4" },
+  {   11688, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 5" },
+  {   11689, "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", 0, "Rank 6" },
   {   11693, "Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.", "Transferring Life.$?s18703[ Threat generation increased by $w3%.][]", "Rank 5" },
   {   11694, "Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.", "Transferring Life.$?s18703[ Threat generation increased by $w3%.][]", "Rank 6" },
   {   11695, "Gives $s1 health to the caster's pet every second for $d as long as the caster channels. Generates reduced threat.", "Transferring Life.$?s18703[ Threat generation increased by $w3%.][]", "Rank 7" },
@@ -8388,6 +8388,7 @@ static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
   { 1306749, 0, "Black Value increased by $s1%.", 0 },
   { 1306759, "Reduces ranged damage taken by $s1.", "Ranged damage taken reduced by $s1.", 0 },
+  { 1306765, "Strike your ranged target with a Storm Shot for $s1 Nature damage.", 0, 0 },
   { 1306786, "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.", 0, 0 },
   { 1306900, "Improves your chance to get a critical strike or heal by ${$s1}.1% against targets below $s2% Health.", 0, 0 },
   { 1306905, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Snowy areas.", "In a Snowy area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", 0 },
@@ -8443,6 +8444,8 @@ static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
   { 1307411, "Drink me. I'm delicious!", "You feel light as a feather... and your voice sounds very high pitched!", 0 },
   { 1307423, "Activate a Goaz Warder.", 0, 0 },
   { 1307426, "$@spelldesc1307423", "Activating.", 0 },
+  { 1307508, "When struck in combat you inflict $s1 Nature and $1307509s1 Arcane damage to the attacker.", "$s1 Nature damage inflicted to attackers.", 0 },
+  { 1307509, 0, "$s1 Arcane damage dealt to attackers.", 0 },
   { 1307644, "Melee attacks from enemies have a chance to refresh your Flame Blast cooldown.", 0, 0 },
   { 1307791, "$s1 Health restored.", "$s1 Health restored.", 0 },
   { 1307792, "Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.", 0, 0 },
@@ -8899,7 +8902,13 @@ static constexpr std::array<spelltext_data_t, 8896> __spelltext_data { {
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71346
-static constexpr std::array<hotfix::client_hotfix_entry_t, 5> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 11> __spelltext_hotfix_data { {
+  {    1454,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+  {    1455,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+  {    1456,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+  {   11687,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+  {   11688,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+  {   11689,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
   {   13813,  0, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
   {   14316,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
   {   14317,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
