@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8905> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8906> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8456,6 +8456,7 @@ static constexpr std::array<spelltext_data_t, 8905> __spelltext_data { {
   { 1307791, "$s1 Health restored.", "$s1 Health restored.", 0 },
   { 1307792, "Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.", 0, 0 },
   { 1307940, "Deal $s1 Holy damage to the target. Deals $s2 times as much damage to Undead and Demons.", 0, 0 },
+  { 1307943, "Increases the chance your Pick Pocket and Distract abilities are successful by $s1%.", 0, 0 },
   { 1308023, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled during the Day.", 0, 0 },
   { 1308117, "Fill the crate with any bundle from the following list:", 0, 0 },
   { 1308118, "Increases healing received by up to $s1 for $d.", "Healing received increased by up to $s1.", 0 },
