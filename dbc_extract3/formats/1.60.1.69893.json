@@ -2022,7 +2022,7 @@
       { "data_type": "B", "field": "row", "formats": { "cpp": "%3u" } },
       { "data_type": "i", "field": "flags", "formats": { "cpp": "%3u" } },
       { "data_type": "B", "field": "col", "formats": { "cpp": "%3u" } },
-      { "data_type": "H", "field": "unk_4" },
+      { "data_type": "H", "field": "tab_id", "ref": "TalentTab" },
       { "data_type": "b", "field": "class_id" },
       { "data_type": "H", "field": "spec_id", "formats": { "cpp": "%4u" } },
       { "data_type": "I", "field": "id_spell", "formats": { "cpp": "%7u" }, "ref": "SpellName" },
@@ -2038,14 +2038,14 @@
     "fields": [
       { "data_type": "S", "field": "name" },
       { "data_type": "S", "field": "background" },
-      { "data_type": "i", "field": "unk_2" },
+      { "data_type": "S", "field": "desc" },
       { "data_type": "i", "field": "order_index" },
       { "data_type": "i", "field": "unk_4" },
       { "data_type": "i", "field": "class_mask" },
-      { "data_type": "i", "field": "unk_6" },
+      { "data_type": "i", "field": "category_id" },
       { "data_type": "i", "field": "id_icon_file", "ref": "ManifestInterfaceData" },
-      { "data_type": "i", "field": "unk_8" },
-      { "data_type": "i", "field": "unk_9", "elements": 2 }
+      { "data_type": "i", "field": "role_mask" },
+      { "data_type": "i", "field": "id_mastery_spell", "elements": 2 }
     ]
   },
   "TradeSkillCategory": {

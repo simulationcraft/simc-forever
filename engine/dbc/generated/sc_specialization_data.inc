@@ -1,12 +1,13 @@
 enum specialization_e {
-  SPEC_NONE    = 0,
-  SPEC_MAGE    = 1482,
-  SPEC_DRUID   = 1484,
-  SPEC_HUNTER  = 1485,
-  SPEC_PALADIN = 1486,
-  SPEC_PRIEST  = 1487,
-  SPEC_ROGUE   = 1488,
-  SPEC_SHAMAN  = 1489,
-  SPEC_WARLOCK = 1490,
-  SPEC_WARRIOR = 1491,
+  SPEC_NONE              = 0,
+  SPEC_WARRIOR           = 1491,
+  SPEC_PALADIN           = 1486,
+  SPEC_HUNTER            = 1485,
+  SPEC_ROGUE             = 1488,
+  SPEC_PRIEST            = 1487,
+  SPEC_SHAMAN            = 1489,
+  SPEC_MAGE              = 1482,
+  SPEC_WARLOCK           = 1490,
+  SPEC_DRUID             = 1484,
 };
+

@@ -94,9 +94,11 @@ CLASS_INFO = [
   { 'id':  3, 'bit':  2, 'name': 'Hunter',  'skill':  [50,  51,  163], 'family':   9, 'label':   23 },
   { 'id':  4, 'bit':  3, 'name': 'Rogue',   'skill':  [38,  39,  253], 'family':   8, 'label':   20 },
   { 'id':  5, 'bit':  4, 'name': 'Priest',  'skill':  [56,  78,  613], 'family':   6, 'label':   18 },
+  { 'id':  6, 'bit':  5, 'name': '',        'skill':  [],              'family':   0, 'label':    0 }, # DK placeholder - do not delete
   { 'id':  7, 'bit':  6, 'name': 'Shaman',  'skill':  [375, 373, 374], 'family':  11, 'label':   24 },
   { 'id':  8, 'bit':  7, 'name': 'Mage',    'skill':  [6,   8,   237], 'family':   3, 'label':   17 },
   { 'id':  9, 'bit':  8, 'name': 'Warlock', 'skill':  [354, 355, 593], 'family':   5, 'label':   19 },
+  { 'id': 10, 'bit':  9, 'name': '',        'skill':  [],              'family':   0, 'label':    0 }, # Monk placeholder - do not delete
   { 'id': 11, 'bit': 10, 'name': 'Druid',   'skill':  [134, 573, 574], 'family':   7, 'label':   21 }
 ]
 

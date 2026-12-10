@@ -487,19 +487,9 @@ class SpecializationEnumGenerator(DataGenerator):
 
         max_specialization = 0
         for spec_id, spec_data in sorted(self.db('ChrSpecialization').items()):
-            # Ignore "Initial" and "Adventurer" specializations for now
-            # TODO: Revisit
-            if spec_data.name == 'Initial' or spec_data.name == 'Adventurer':
-                continue
-
             if spec_data.class_id > 0:
-                spec_name = '%s_%s' % (
-                    util.class_name(class_id=spec_data.class_id).upper().replace(" ", "_"),
-                    spec_data.name.upper().replace(" ", "_"),
-                )
-            elif spec_data.name in [ 'Ferocity', 'Cunning', 'Tenacity' ]:
-                spec_name = 'PET_%s' % (
-                    spec_data.name.upper().replace(" ", "_")
+                spec_name = 'SPEC_%s' % (
+                    util.class_name(class_id=spec_data.class_id).upper().replace(" ", "_")
                 )
             else:
                 continue
@@ -517,7 +507,6 @@ class SpecializationEnumGenerator(DataGenerator):
     def generate(self, enum_ids = None):
         self._out.write('enum specialization_e {\n')
         self._out.write('  SPEC_NONE              = 0,\n')
-        self._out.write('  SPEC_PET               = 1,\n')
         for specs in enum_ids:
             for spec in specs:
                 if spec:
