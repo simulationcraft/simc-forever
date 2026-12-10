@@ -71328,6 +71328,18 @@ Effects          :
 Description      : Reduces ranged damage taken by $s1.
 Tooltip          : Ranged damage taken reduced by $s1.
 
+Name             : Storm Shot (id=1306765) 
+School           : Nature
+Spell Type       : None
+Spell Level      : 1
+Range            : 50000 yards
+Velocity         : 35 yards/sec
+Attributes       : Do Not Sheath (18), Suppress Caster Procs (112), Suppress Weapon Procs (151), Unknown (493)
+Effects          :
+#1 (id=1334310)  : School Damage (2): nature
+                   Base Value: 105 | Scaled Value: 105 (delta=0.390244) | Target: Targeted Enemy (6)
+Description      : Strike your ranged target with a Storm Shot for $s1 Nature damage.
+
 Name             : Mod Crit Chance At Target Health 06% (id=1306900) [Passive] 
 School           : Physical
 Spell Type       : None
@@ -72339,6 +72351,27 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Nearby Target (38)
 Description      : $@spelldesc1307423
 Tooltip          : Activating.
+
+Name             : Bramble Root (id=1307508) [Passive] 
+School           : Nature
+Spell Type       : None
+Spell Level      : 24
+Attributes       : Passive (6), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1335636)  : Apply Aura (6) | Damage Shield (15)
+                   Base Value: 3 | Scaled Value: 3 | Target: Self (1)
+Description      : When struck in combat you inflict $s1 Nature and $1307509s1 Arcane damage to the attacker.
+Tooltip          : $s1 Nature damage inflicted to attackers.
+
+Name             : Blazing Star (id=1307509) [Passive] 
+School           : Arcane
+Spell Type       : None
+Spell Level      : 24
+Attributes       : Passive (6), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1335637)  : Apply Aura (6) | Damage Shield (15)
+                   Base Value: 3 | Scaled Value: 3 | Target: Self (1)
+Tooltip          : $s1 Arcane damage dealt to attackers.
 
 Name             : Spark (id=1307644) [Hidden] 
 School           : Physical

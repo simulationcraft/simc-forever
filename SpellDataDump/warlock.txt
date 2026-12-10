@@ -801,6 +801,7 @@ Effects          :
 Description      : Summons a meteor from the Twisting Nether, causing $22699s1 Fire damage and stunning all enemy targets in the area for $20310d.  An Infernal rises from the crater, under the command of the caster for $20882d.  Once control is lost, the Infernal must be Subjugated to maintain control.  Can only be used outdoors.
 
 Name             : Life Tap (desc=Rank 1) (id=1454) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -813,9 +814,10 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=679692)   : Dummy (3)
                    Base Value: 20 | Scaled Value: 30 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 2) (id=1455) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -830,9 +832,10 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=680045)   : Dummy (3)
                    Base Value: 65 | Scaled Value: 75 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 3) (id=1456) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -847,7 +850,7 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=679718)   : Dummy (3)
                    Base Value: 130 | Scaled Value: 140 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Curse of Tongues (desc=Rank 1) (id=1714) [Spell Family (5)] 
 Class            : Warlock
@@ -2578,6 +2581,7 @@ Description      : Ignites the area surrounding the caster, causing $s2 Fire dam
 Tooltip          : Damages self and all nearby enemies.
 
 Name             : Life Tap (desc=Rank 4) (id=11687) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2592,9 +2596,10 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=689975)   : Dummy (3)
                    Base Value: 210 | Scaled Value: 220 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 5) (id=11688) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2609,9 +2614,10 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=689912)   : Dummy (3)
                    Base Value: 300 | Scaled Value: 310 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 6) (id=11689) [Spell Family (5)] 
+Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -2626,7 +2632,7 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Don't Block Mana Regen
 Effects          :
 #1 (id=689914)   : Dummy (3)
                    Base Value: 420 | Scaled Value: 424 | Points Per Level: 1 | Radius: 50000 yards | Target: Self (1)
-Description      : Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
+Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Health Funnel (desc=Rank 5) (id=11693) [Spell Family (5)] 
 Class            : Warlock
