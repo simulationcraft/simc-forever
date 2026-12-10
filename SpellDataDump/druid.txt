@@ -5651,10 +5651,10 @@ The act of shapeshifting frees the caster of Polymorph and Movement Impairing ef
 Tooltip          : Immune to Polymorph effects. Arcane and Nature damage done increased by $24905s4%. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%.
 
 Name             : Moonkin Form (Passive) (desc=Passive) (id=24905) [Spell Family (7), Passive] 
+Hotfixed         : Learn Level (40 -> 0), Required Level (40 -> 0)
 Class            : Druid
 School           : Nature
 Spell Type       : None
-Spell Level      : 40 (max 70)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x40000000
 Family Flags     : 122
