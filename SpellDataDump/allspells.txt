@@ -152182,6 +152182,15 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Deals $1306675s1 damage whenever you block. Damage range and school change with the Season.
 
+Name             : Resist Fear 05 (id=1306680) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1334172)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 5 | Scaled Value: 5 | Mechanic: Flee | Target: Self (1)
+Description      : Reduces the hit chance of Fear effects against you by $s1%.
+
 Name             : Increased Off Hand Hit 02 (id=1306681) [Passive, Hidden] 
 School           : Physical
 Spell Type       : None
@@ -152296,6 +152305,16 @@ Effects          :
 #1 (id=1334282)  : Apply Aura (6) | Modify Block Value% (272)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
 Tooltip          : Black Value increased by $s1%.
+
+Name             : Skywarden Pedant (id=1306759) [Passive] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1334299)  : Apply Aura (6) | Unknown(113)
+                   Base Value: -12 | Scaled Value: -12 | Misc Value: 1 | Target: Self (1)
+Description      : Reduces ranged damage taken by $s1.
+Tooltip          : Ranged damage taken reduced by $s1.
 
 Name             : Wild Leather Armor Kit (id=1306907) 
 School           : Physical
@@ -153746,6 +153765,20 @@ Effects          :
 #1 (id=1337755)  : School Damage (2): arcane
                    Base Value: 24 | Scaled Value: 25.2 | Points Per Level: 0.3 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
+
+Name             : Totem of Elders (id=1308939) [Spell Family (11), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Range            : 100 yards
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Can Proc From Procs (122), Unknown (493)
+Effects          :
+#1 (id=1337758)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
+#2 (id=1337936)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
+Description      : Fire Nova damage extends the duration of your Flame Shock on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.
 
 Name             : Poison (id=1309315) 
 School           : Nature

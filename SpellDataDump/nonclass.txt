@@ -71226,6 +71226,15 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Deals $1306675s1 damage whenever you block. Damage range and school change with the Season.
 
+Name             : Resist Fear 05 (id=1306680) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1334172)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 5 | Scaled Value: 5 | Mechanic: Flee | Target: Self (1)
+Description      : Reduces the hit chance of Fear effects against you by $s1%.
+
 Name             : Increased Off Hand Hit 02 (id=1306681) [Passive, Hidden] 
 School           : Physical
 Spell Type       : None
@@ -71293,6 +71302,16 @@ Effects          :
 #2 (id=1334465)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 25 yards | Target: Nearby Target (38)
 Description      : Open a vial and place on the ground at a high vantage point.
+
+Name             : Skywarden Pedant (id=1306759) [Passive] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1334299)  : Apply Aura (6) | Unknown(113)
+                   Base Value: -12 | Scaled Value: -12 | Misc Value: 1 | Target: Self (1)
+Description      : Reduces ranged damage taken by $s1.
+Tooltip          : Ranged damage taken reduced by $s1.
 
 Name             : Wild Leather Armor Kit (id=1306907) 
 School           : Physical
