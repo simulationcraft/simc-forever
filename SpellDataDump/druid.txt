@@ -10306,6 +10306,20 @@ Effects          :
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
 Description      : Reduces the Mana cost of spells by $s1%.
 
+Name             : Idol of the Wild Court (id=1307400) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 60
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), Unknown (493)
+Effects          :
+#1 (id=1335409)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
+#2 (id=1335417)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
+Description      : Wrath critical strikes extend the duration of your Insect Swarm on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.
+
 Name             : Living Spirit (id=1309631) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=10, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(5, 10, 15)]

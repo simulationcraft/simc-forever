@@ -153347,6 +153347,20 @@ Description      : Places a Trapper's Workbench containing 1 trap, and provides 
 
 May be placed over a Camp Chair to replace it. All camping features share a cooldown of $1308027d.
 
+Name             : Idol of the Wild Court (id=1307400) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 60
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), Unknown (493)
+Effects          :
+#1 (id=1335409)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
+#2 (id=1335417)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
+Description      : Wrath critical strikes extend the duration of your Insect Swarm on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.
+
 Name             : Lightheaded (id=1307411) 
 School           : Physical
 Spell Type       : None
