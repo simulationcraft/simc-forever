@@ -3054,7 +3054,7 @@ class SetBonusListGenerator(DataGenerator):
                 'index'       : set_index,
                 'set_bonus_id': id,
                 'bonus'       : set_spell_data.n_req_items,
-                'class'       : 0, # corresponds to PLAYER_NONE
+                'class'       : -1, # no class required
                 'spec'        : -1, # no spec required
             }
 
