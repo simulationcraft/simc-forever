@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8880> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8882> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8440,6 +8440,8 @@ static constexpr std::array<spelltext_data_t, 8880> __spelltext_data { {
   { 1308023, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled during the Day.", 0, 0 },
   { 1308117, "Fill the crate with any bundle from the following list:", 0, 0 },
   { 1308118, "Increases healing received by up to $s1 for $d.", "Healing received increased by up to $s1.", 0 },
+  { 1308128, "Chance on harmful spellcast to deal $1308132s1 Nature or Arcane damage. Deals $s1 times as much damage to Elves.", 0, 0 },
+  { 1308132, "Deals $s1 Arcane damage. Deals $1308128s1 times as much damage to Elves.", 0, 0 },
   { 1308246, "Offer the flesh to Carnage, the Razormaw alpha.", 0, 0 },
   { 1308283, "Right Click to summon and dismiss your Shadowgale Squirrel.", 0, 0 },
   { 1308351, "Increases damage and healing done by up to $s1 for all magical spells and effects. This effect is doubled in Snowy areas.", 0, 0 },
