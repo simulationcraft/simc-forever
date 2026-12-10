@@ -30130,7 +30130,7 @@ static const std::array<dbc_item_data_t, 13684> __item_data_chunk0 { {
   { "Overgrowth Leggings", 279516, 0x00000000, 0x40000004, 0x00, 65, 60, 0, 0, 4, 7, 4, 3, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15943], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Frost Giant Belt", 279517, 0x00000000, 0x40000000, 0x00, 65, 60, 0, 0, 4, 6, 4, 4, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15947], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Nordrassil's Ward", 279518, 0x00080000, 0x40000000, 0x00, 65, 60, 0, 0, 4, 11, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15950], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
-  { "Gift of Cenarius", 279519, 0x00000000, 0x40000000, 0x00, 65, 60, 0, 0, 4, 0, 4, 0, 1, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Gift of Cenarius", 279519, 0x00000000, 0x00000000, 0x00, 65, 60, 0, 0, 4, 0, 4, 0, 1, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Kor'kron Battle Gauntlets", 279824, 0x00000000, 0x00000000, 0x00, 55, 1, 0, 0, 2, 10, 4, 4, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15954], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Theramore Defender's Gauntlets", 279825, 0x00000000, 0x00000000, 0x00, 55, 1, 0, 0, 2, 10, 4, 4, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15954], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Marshdweller's Pants", 279826, 0x00000000, 0x00000000, 0x00, 55, 1, 0, 0, 2, 7, 4, 1, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[15958], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
