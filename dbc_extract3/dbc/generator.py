@@ -3054,13 +3054,31 @@ class SetBonusListGenerator(DataGenerator):
                 'index'       : set_index,
                 'set_bonus_id': id,
                 'bonus'       : set_spell_data.n_req_items,
-                'class'       : -1, # no class required
                 'spec'        : -1, # no spec required
             }
 
-            # Set items aren't currently class locked, revert the removal below if
-            # they ever are
-            data.append(base_entry)
+            class_ = set()
+
+            # TODO: Fetch from first available item if blizzard for some
+            # reason decides to not use _1 as the first one?
+            item_data = item_set.ref('id_item_1')
+            for idx in range(0, len(self._class_masks)):
+                mask = self._class_masks[idx]
+                if mask is None:
+                    continue
+
+                if item_data.class_mask & mask:
+                    class_.add(idx)
+
+            if len(class_) == 0:
+                logging.warning('Could not determine class information for required item set "%s" (id=%d)',
+                                item_set.name, item_set.id)
+                continue
+
+            for cls in class_:
+                new_entry = dict(base_entry)
+                new_entry['class'] = cls
+                data.append(new_entry)
 
         return data
 
