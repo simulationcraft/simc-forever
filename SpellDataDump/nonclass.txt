@@ -75450,6 +75450,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1321323 | Target: at Fishing Target (39)
 Description      : $@spelldesc1321323
 
+Name             : Shen'dorei Spirit (id=1321504) 
+Hotfixed         : NEW SPELL
+School           : None
+Spell Type       : None
+Effects          :
+Description      : Invoke the will of the Shen'dorei, increasing Spirit by $s1 and allowing $s2% of total Health regeneration to work during combat for $d.
+Tooltip          : Spirit increased by $s1 and $s2% of total Health regeneration active.
+
 Name             : Holy Forgefire (id=1322218) 
 School           : Holyfire
 Spell Type       : Magic
