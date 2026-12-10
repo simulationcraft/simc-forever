@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8888> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8890> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8387,7 +8387,9 @@ static constexpr std::array<spelltext_data_t, 8888> __spelltext_data { {
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
   { 1306749, 0, "Black Value increased by $s1%.", 0 },
   { 1306759, "Reduces ranged damage taken by $s1.", "Ranged damage taken reduced by $s1.", 0 },
+  { 1306905, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Snowy areas.", "In a Snowy area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", 0 },
   { 1306907, "Permanently increase the Defense Skill by $ec1 and the Stamina value by $ec2 of an item worn on the chest, legs, hands, or feet. Only usable on items level $ecim and above.", 0, 0 },
+  { 1306908, "Movement speed increased by $s1% in Snowy areas.", "In a Snowy area, movement speed increased by $s1%.", 0 },
   { 1307050, "Attaches a permanent scope to a bow, gun, or crossbow that increases its critical strike chance by $s2%.", 0, 0 },
   { 1307172, "Places an Alchemy Laboratory usable for recipes that require it, and provides all of the benefits of a Mana Well. Requires a Campfire nearby. \r\n\r\nMay be placed over a Mana Well to replace it.\r\n All camping features share a cooldown of $1308027d.", 0, "Tier 3" },
   { 1307174, "Places an Anarchist's Workbench usable for recipes that require it. \r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of $1308027d.", 0, "Tier 3" },
