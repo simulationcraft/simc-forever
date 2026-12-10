@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8899> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8902> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8447,6 +8447,9 @@ static constexpr std::array<spelltext_data_t, 8899> __spelltext_data { {
   { 1307508, "When struck in combat you inflict $s1 Nature and $1307509s1 Arcane damage to the attacker.", "$s1 Nature damage inflicted to attackers.", 0 },
   { 1307509, 0, "$s1 Arcane damage dealt to attackers.", 0 },
   { 1307644, "Melee attacks from enemies have a chance to refresh your Flame Blast cooldown.", 0, 0 },
+  { 1307696, "Deal $s1 Nature damage to the target. Deals $s2 times as much damage to Dragonkin and Winged enemies.", 0, 0 },
+  { 1307760, "Increases Strength by $1307762s1 while carrying a full inventory.", 0, 0 },
+  { 1307762, "Increases Strength by $s1 while your inventory is full.", "Strength increased by $s1.", 0 },
   { 1307791, "$s1 Health restored.", "$s1 Health restored.", 0 },
   { 1307792, "Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.", 0, 0 },
   { 1307940, "Deal $s1 Holy damage to the target. Deals $s2 times as much damage to Undead and Demons.", 0, 0 },
