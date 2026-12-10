@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8885> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8888> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8378,6 +8378,7 @@ static constexpr std::array<spelltext_data_t, 8885> __spelltext_data { {
   { 1306672, "Restores $s1 Health per 5 sec in Swamp areas.", "In a Swamp area, restoring $s1 Health every 5 sec.", 0 },
   { 1306675, "Inflict $s1 Fire damage.", "Inflict $s1 Fire damage.", 0 },
   { 1306676, "Deals $1306675s1 damage whenever you block. Damage range and school change with the Season.", 0, 0 },
+  { 1306680, "Reduces the hit chance of Fear effects against you by $s1%.", 0, 0 },
   { 1306681, "Improves your chance to hit with Off Hand attacks by ${$s1}.1%.", 0, 0 },
   { 1306682, "Misses with Rumination have a $h% chance to strike again.", 0, 0 },
   { 1306686, "Increases melee attack range by $s2 yds.", 0, 0 },
@@ -8385,6 +8386,7 @@ static constexpr std::array<spelltext_data_t, 8885> __spelltext_data { {
   { 1306695, "Deliver to the bottom floor of Dun Garok.", 0, 0 },
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
   { 1306749, 0, "Black Value increased by $s1%.", 0 },
+  { 1306759, "Reduces ranged damage taken by $s1.", "Ranged damage taken reduced by $s1.", 0 },
   { 1306907, "Permanently increase the Defense Skill by $ec1 and the Stamina value by $ec2 of an item worn on the chest, legs, hands, or feet. Only usable on items level $ecim and above.", 0, 0 },
   { 1307050, "Attaches a permanent scope to a bow, gun, or crossbow that increases its critical strike chance by $s2%.", 0, 0 },
   { 1307172, "Places an Alchemy Laboratory usable for recipes that require it, and provides all of the benefits of a Mana Well. Requires a Campfire nearby. \r\n\r\nMay be placed over a Mana Well to replace it.\r\n All camping features share a cooldown of $1308027d.", 0, "Tier 3" },
@@ -8465,6 +8467,7 @@ static constexpr std::array<spelltext_data_t, 8885> __spelltext_data { {
   { 1308913, "Your melee attacks have a chance to grant Mana.", 0, 0 },
   { 1308917, "Remove $s1 Disarm effect from target ally.", "Remove a Disarm effect.", 0 },
   { 1308937, "Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.", 0, 0 },
+  { 1308939, "Fire Nova damage extends the duration of your Flame Shock on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.", 0, 0 },
   { 1309315, "Poisons target for $s1 Nature damage every $t1 sec for $d.", "$s1 Nature damage inflicted every $t1 sec.", 0 },
   { 1309369, "Increases movement speed by $s1% in Silverpine Forest and Hillsbrad Foothills.", "Movement speed increased by $s1%.", 0 },
   { 1309410, "Light the Night Watchman's Torch.", "Holding the Night Watchman's Torch.\r\n\r\nThis effect will end if you enter combat.", 0 },
