@@ -72373,6 +72373,42 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 Tooltip          : $s1 Arcane damage dealt to attackers.
 
+Name             : Rootbinder's Will (id=1307519) 
+School           : Nature
+Spell Type       : Magic
+Spell Level      : 60
+Duration         : 10 seconds
+Cooldown         : 360 seconds
+Stacks           : 1 initial, 1 maximum
+Proc Chance      : 100%
+Proc Flags       : White Melee Taken, Yellow Melee Taken
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1335649)  : Apply Aura (6) | Proc Trigger Spell (42): Rootbinder's Will
+                   Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1307520 | Target: Self (1)
+Description      : Call upon nature's protection for $d. The first enemy to strike you with a melee attack becomes Rooted for $1307520d.
+Tooltip          : Entangles the next enemy that deals Melee damage to you.
+
+Name             : Rootbinder's Will (id=1307520) 
+School           : Nature
+Spell Type       : Magic
+Spell Level      : 58
+Range            : 30 yards
+Max Targets      : 1
+Duration         : 10 seconds
+Proc Chance      : 100%
+Mechanic         : Root
+Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken, Periodic Taken, Helpful Periodic Taken
+Triggered By     : Rootbinder's Will (1307519)
+Attributes       : Not Shapeshifted (16), Heartbeat Resist (30), Limit N (165), Taps immediately (215), Periodic Can Crit (265), Unknown (493)
+Effects          :
+#1 (id=1335651)  : Apply Aura (6) | Root (26)
+                   Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
+#2 (id=1335652)  : Apply Aura (6) | Periodic Damage (3): nature every 2 seconds
+                   Base Value: 30 | Scaled Value: 30 | SP Coefficient: 0.06 | Target: Targeted Enemy (6)
+Description      : Roots the target in place and inflicts $o2 Nature damage over $d. Damage caused may interrupt the effect.
+Tooltip          : Rooted. Inflicts $s2 Nature damage every $t2 sec.
+
 Name             : Spark (id=1307644) [Hidden] 
 School           : Physical
 Spell Type       : None
