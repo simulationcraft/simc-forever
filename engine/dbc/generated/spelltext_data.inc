@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8882> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8885> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8421,6 +8421,7 @@ static constexpr std::array<spelltext_data_t, 8882> __spelltext_data { {
   { 1307266, "Summons a Reagent Bot that allows you and others nearby to purchase reagents.\r\n\r\nRequires a Campfire nearby. All camping features share a cooldown of $1308027d.", 0, "Tier 1" },
   { 1307288, "Deal $s1 Shadow damage to the target and drain $s3 Mana. Deals $s2 times \r\nas much damage to Undead.", 0, 0 },
   { 1307315, "Chance on harmful spell cast to deal $1307288s1 Shadow damage to the target and drain $1307288s3 Mana. Deals $1307288s2 times as much damage to Undead.\r\n", 0, 0 },
+  { 1307334, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Haunted areas.", "In a Haunted area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", 0 },
   { 1307385, "Summons a Repair Bot that allows you and others nearby to buy reagents and repair gear. Requires a Campfire nearby. \r\n\r\nMay be placed over a Reagent Bot to replace it. All camping features share a cooldown of $1308027d.", 0, "Tier 2" },
   { 1307386, "Places a Rock Garden that spawns a common mining node over time, and provides all the benefits of a Lodestone. Requires a Campfire nearby. \r\n\r\nMay be placed over a Lodestone to replace it. All camping features share a cooldown of $1308027d.", 0, "Tier 2" },
   { 1307387, "Places a Seed Hybridizer that allows seeds to be multiplied or combined into rarer tiers, and provides all of the benefits of an Incense Candle. Requires a Campfire nearby. \r\n\r\nMay be placed over an Incense Candle to replace it. All camping features share a cooldown of $1308027d.", 0, "Tier 3" },
@@ -8453,6 +8454,8 @@ static constexpr std::array<spelltext_data_t, 8882> __spelltext_data { {
   { 1308527, "$@spelldesc1307423", "Activating.", 0 },
   { 1308528, "Activate a Goaz Warder.", 0, 0 },
   { 1308531, "Restores $s1 Mana per 5 sec in Forest and Grassland areas.", "In a Forest or Grassland area, restoring $s1 Mana every 5 sec.", 0 },
+  { 1308769, "Increases your chance to Block attacks with a shield by ${$s1/5}.1%. This effect is doubled in Mountainous areas.", 0, 0 },
+  { 1308770, 0, "In a Mountainous area, chance to Block attacks with a shield increased by an additional ${$s1/5}.1%.", 0 },
   { 1308777, "Deals $s1 Physical damage every time you block.", 0, 0 },
   { 1308816, "Improves your chance to get a critical strike by ${$s1/14}.1%. This effect is doubled while in or on Water.", 0, 0 },
   { 1308843, "Increases damage and healing done by magical spells and effects by up to $s1 for $d.", "Damage and healing done by magical spells and effects increased by up to $s1.", 0 },
