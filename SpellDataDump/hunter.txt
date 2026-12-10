@@ -1,5 +1,6 @@
 SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
 Name             : Auto Shot (id=75) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -10,7 +11,7 @@ Requires weapon  : Bow, Gun, Crossbow
 Labels           : 23: Hunter Spells
 Affecting Spells : Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 0
-Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Auto Repeat (69), Normal Ranged Attack (111), Auto Ranged Combat (152), Unknown (493)
+Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Auto Repeat (69), Normal Ranged Attack (111), Auto Ranged Combat (152), Unknown (493), Unknown (520)
 Effects          :
 #1 (id=679147)   : Weapon Damage (58)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Targeted Enemy (6)
@@ -474,7 +475,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Multi-Shot Damage Increase (28539 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Multi-Shot Damage Increase (28539 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 12
 Attributes       : Uses Ranged Slot (1), Not Shapeshifted (16), Do Not Reset Combat Timers (81), Unknown (454), Unknown (493)
 Effects          :
@@ -3994,7 +3995,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -4656,7 +4657,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -4679,7 +4680,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -4702,7 +4703,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -4725,7 +4726,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -4748,7 +4749,7 @@ Cooldown         : 6 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
+Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Master Marksman (409428 effect#2), Sniper's Aim (415401 effect#1), Rapid Killing (415407 effect#1), Lock and Load (415414 effects: #1, #2), S03 - Item - T1 - Hunter - Ranged 6P Bonus (456379 effect#1), Precision (456382 effects: #1, #2), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Sniper Shot (1310687 effect#2), Sniper Shot (1310785 effect#2), Sniper Shot (1310786 effect#2)
 Family Flags     : 17
 Attributes       : Uses Ranged Slot (1), Is Ability (4), Not Shapeshifted (16), Track Target in Cast (Player Only) (22), Do Not Reset Combat Timers (81), Force Display Castbar (155), Ignore Combat Timer (156), Unknown (454), Unknown (493), Unknown (519)
 Effects          :
@@ -7293,7 +7294,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Cooldown         : 30 seconds
 Stacks           : 3 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Aura Affects Not Just Req. Equipped Item (176), Unknown (493)
 Effects          :
@@ -7316,7 +7317,7 @@ Spell Level      : 1
 Velocity         : 40 yards/sec
 Stacks           : 1 maximum
 Proc Chance      : 101%
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Ignore Line of Sight (66), Not In Spellbook (143), Unknown (493)
 Effects          :
@@ -7767,8 +7768,8 @@ Effects          :
 #19 (id=1346056) : Apply Aura (6) | Modify Dodge% (49)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Engrave Helm - Catlike Reflexes (id=416083) 
 Class            : Hunter
@@ -7965,8 +7966,8 @@ Effects          :
 #20 (id=1341106) : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
-                   Base Value: -20 | Scaled Value: -20 | Target: Self (1)
-Hotfixed         : NEW EFFECT
+                   Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Adder Pheromone (id=416861) [Spell Family (9)] 
 School           : Physical
@@ -11153,7 +11154,8 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
 Description      : Increases Attack Power against Beasts by $s1.
 
-Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (id=1301252) [Spell Family (9), Passive] 
+Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 
+Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -11164,7 +11166,7 @@ Effects          :
                    Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
                    Family Flags: 12, 17, 85
 Hotfixed         : Affects Spells
-Description      : Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.
+Description      : Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.
 
 Name             : Survivalist's Discipline (id=1310496) [Spell Family (9), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=11, max_rank=2, req_points=0]
@@ -11421,7 +11423,7 @@ Cooldown         : 8 seconds
 Category         : 2 (Type 0x0)
 Labels           : 23: Hunter Spells
 Category Cooldown: 8 seconds
-Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot (1301252 effect#1), Predator's Edge (1310627 effect#1)
+Affecting Spells : Savage Strikes (19159 effect#1), Efficiency (19416 effect#1), Catlike Reflexes (415428 effect#3), Resourcefulness (440529 effect#1), Clever Strikes (467331 effect#1), S03 - Item - TAQ - Hunter - Melee 4P Bonus (1213309 effect#1), 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (1301252 effect#1), Predator's Edge (1310627 effect#1)
 Family Flags     : 85
 Attributes       : Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Aura Points On Client (268), Unknown (493)
 Effects          :

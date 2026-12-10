@@ -680,10 +680,10 @@ Druid
 1306459 *Thick Hide
 1306483  Lacerate Mangle Reset Chance
 1306488  Swiftmend Cooldown Reduction
-1306650 *Efficiency - Mana 01
+1306650  Efficiency - Mana 01
 1306660 *Efficiency - Mana 02
 1306662 *Efficiency - Mana 03
-1307400 *Idol of the Wild Court
+1307400  Idol of the Wild Court
 1309062 *Idol of Primal Attraction
 1310503 *Mark of the Wild
 1310990 *Wolfshead Helm
@@ -691,6 +691,7 @@ Druid
 1322605  Shifting Power
 1322670 *Improved Shifting Power
 1323400 *Revelation
+1326604 *Revive
 1328616  Lacerate
 1328617  Lacerate
 1328618  Ferocious Bite
@@ -1407,7 +1408,6 @@ Hunter
 1293527  Summon Hawk
 1293639 *Improved Revive Pet
 1294124 *Aimed Shot
-1294189 *Poison Spear
 1299332  Lacerate
 1299346  Trueshot Aura
 1299348  Trueshot Aura
@@ -1418,7 +1418,7 @@ Hunter
 1300945  1.60.0 - Item - Tier 1 - Hunter 2P Bonus - Haste
 1301012  1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps
 1301078  1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts
-1301252  1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot
+1301252  1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick
 1306284 *Shoot
 1310180 *Wing Clip
 1310496  Survivalist's Discipline
@@ -2719,9 +2719,9 @@ Paladin
 1302540  Libram of Divinity
 1306429  Holy Shock Critical Chance Increase
 1306433  Holy Shield Block Value Increase
-1306687 *Greathelm of the Colossus
+1306687  Greathelm of the Colossus
 1306749  Steadfast
-1306786 *Libram of the Wild Sky
+1306786  Libram of the Wild Sky
 1310735  Unsealed Wrath
 1310897  Voice of Truth
 1310902 *Improved Holy Strike
@@ -2775,6 +2775,7 @@ Paladin
 1317271 *Righteous Indignation
 1317272 *Righteous Indignation
 1323419 *Revelation
+1326615 *Redemption
 1328370  Turn Evil
 1328372  Turn Evil
 1328373  Turn Evil
@@ -3397,7 +3398,7 @@ Priest
 1301085  1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 4P Bonus - Healing/Damage
 1301087  1.60.0 - Item - Tier 1 - Priest - Shadow 4P Bonus - SP vs. Undead
 1301703  1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 5P Bonus - Penance and Prayer of Mending
-1301706  1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague
+1301706  1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death
 1309595  Shadow Word: Death
 1309598 *Shadow Word: Death
 1309633  Shadow Word: Death
@@ -3878,7 +3879,7 @@ Rogue
 1301088  1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids
 1301708  1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark
 1302345  Improved Pick Pocket and Distract 02
-1307943 *Improved Pick Pocket and Distract 03
+1307943  Improved Pick Pocket and Distract 03
 1307944 *Improved Pick Pocket and Distract 04
 1307945 *Improved Pick Pocket and Distract 05
 1310703  Venom
@@ -4595,8 +4596,8 @@ Shaman
 1301711  1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery
 1301713  1.60.0 - Item - Tier 1 - Shaman - Restoration 5P Bonus - Riptide
 1306448  Lesser Healing Wave Crit Chance
-1307208 *Totem of The Undergrove
-1308939 *Totem of Elders
+1307208  Totem of The Undergrove
+1308939  Totem of Elders
 1309422  Rage of Earth
 1309442  Storm's Grasp
 1309539  Tidebringer's Claw
@@ -5729,7 +5730,7 @@ Warrior
 1301096  1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise
 1301721  1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage
 1301722  1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand
-1306686 *Greathelm of the Colossus
+1306686  Greathelm of the Colossus
 1310185  Tactical Mastery
 1310196  Slam
 1310197  Slam

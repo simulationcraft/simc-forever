@@ -5651,10 +5651,10 @@ The act of shapeshifting frees the caster of Polymorph and Movement Impairing ef
 Tooltip          : Immune to Polymorph effects. Arcane and Nature damage done increased by $24905s4%. Omen of Clarity trigger chance increased. Armor contribution from items is increased by $24905s1%.
 
 Name             : Moonkin Form (Passive) (desc=Passive) (id=24905) [Spell Family (7), Passive] 
+Hotfixed         : Learn Level (40 -> 0), Required Level (40 -> 0)
 Class            : Druid
 School           : Nature
 Spell Type       : None
-Spell Level      : 40 (max 70)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x40000000
 Family Flags     : 122
@@ -10295,6 +10295,31 @@ Effects          :
                    Family Flags: 33
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000} sec.
 
+Name             : Efficiency - Mana 01 (id=1306650) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1334130)  : Apply Aura (6) | Modify Power Cost% (72)
+                   Base Value: -1 | Scaled Value: -1 | Misc Value: 0x7e | Misc Value 2: 1 | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Reduces the Mana cost of spells by $s1%.
+
+Name             : Idol of the Wild Court (id=1307400) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 60
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Do Not Sheath (18), Unknown (493)
+Effects          :
+#1 (id=1335409)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
+#2 (id=1335417)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
+Description      : Wrath critical strikes extend the duration of your Insect Swarm on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.
+
 Name             : Living Spirit (id=1309631) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=10, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(5, 10, 15)]
@@ -10368,6 +10393,25 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc8983
 Tooltip          : $@spellaura8983
+
+Name             : Revive (desc=Rank 5) (id=1326597) 
+Hotfixed         : NEW SPELL
+Class            : Druid
+School           : Physical
+Spell Type       : None
+Resource         : 75% Base Mana (0) (id=315084)[Hotfixed: NEW POWER]
+Spell Level      : 60
+Range            : 30 yards
+Cast Time        : 10 seconds
+GCD              : 1.5 seconds
+Labels           : 21: Druid Spells
+                 : 6316
+Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116)
+Effects          :
+#1 (id=1364544)  : Dummy (3)
+                   Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
+Hotfixed         : NEW EFFECT
+Description      : $@spelldesc1237951
 
 Name             : Predatory Discipline (id=1328613) [Spell Family (3), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=4, col=7, max_rank=1, req_points=0]
