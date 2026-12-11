@@ -19067,16 +19067,16 @@ Effects          :
 Hotfixed         : Base Value (100 -> 150)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
+Hotfixed         : Description
 School           : Physical
 Spell Type       : None
 Cast Time        : 4 seconds
 Requires armor   : Cloth, Leather, Mail, Plate Head, Legs
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=693100)   : Enchant Item (53)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1503
-Description      : Permanently adds 100 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.
+Description      : Permanently adds 150 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.
 
 Name             : Item +AC Leg R1 (id=15390) [Passive, Hidden] 
 School           : Physical
@@ -19765,7 +19765,8 @@ Cast Time        : 0.5 seconds
 Attributes       : Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=693523)   : Open Lock (33)
-                   Base Value: 0 | Scaled Value: 0 | Target: Targeted Gameobject (23)
+                   Base Value: 0 | Scaled Value: 0 | Target: Targeted Gameobject (23) -> Nearby Gameobject (40)
+Hotfixed         : Target 2 (0 -> 40)
 Description      : Freeze a nearby Rookery Egg.
 
 Name             : Disarm (id=15752) 
@@ -26808,6 +26809,7 @@ Effects          :
 Description      : Apply near a Moonkin Stone to bring forth the stone's defender, Lunaclaw.
 
 Name             : Tea with Sugar (id=19199) [Spell Family (13)] 
+Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 55
@@ -26820,7 +26822,7 @@ Effects          :
 Hotfixed         : Base Value (1400 -> 1750)
 #2 (id=694972)   : Energize Power (30)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Resource: mana | Target: Self (1)
-Description      : Restores $s1 health and mana.
+Description      : Restores $s1 health and $s2 mana.
 
 Name             : Placing Smokey's Explosives (id=19250) 
 School           : Physical
@@ -31022,6 +31024,7 @@ Effects          :
 Description      : Removes $m1 poison $leffect:effects;.
 
 Name             : Razorlash Root (id=21955) 
+Hotfixed         : Description, Tooltip
 School           : Nature
 Spell Type       : None
 Duration         : 10 seconds
@@ -31034,8 +31037,8 @@ Effects          :
 Hotfixed         : Base Value (60 -> 75)
 #2 (id=699302)   : Apply Aura (6) | Periodic Energize Power (24): every 1 seconds
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
-Description      : Restores $o1 health and mana over $d.
-Tooltip          : Restores $s1 health and mana every $t1 seconds.
+Description      : Restores $o1 health and $o2 mana over $d.
+Tooltip          : Restores $s1 health and $s2 mana every $t1 seconds.
 
 Name             : Physical Protection (id=21956) 
 School           : Holy
@@ -67588,6 +67591,7 @@ Description      : $@spelldesc1295272
 Tooltip          : You are being assisted by Everlook Emergency Services.
 
 Name             : Tessa's Tonic (id=1295688) [Spell Family (13)] 
+Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 35
@@ -67601,7 +67605,7 @@ Effects          :
 #2 (id=1317897)  : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.2) | Target: Self (1)
 Hotfixed         : Base Value (800 -> 1000)
-Description      : Restores $s1 mana and health.
+Description      : Restores $s1 mana and $s2 health.
 
 Name             : Imbue Lesser Flame (id=1295720) 
 School           : Arcane
