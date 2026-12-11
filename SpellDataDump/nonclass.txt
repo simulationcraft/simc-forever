@@ -52678,11 +52678,12 @@ Effects          :
                    Base Value: 32 | Scaled Value: 32 | Stat: Spi | Target: Self (1)
 
 Name             : Welcoming Campfire (id=1229739) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Cone Angle       : 60 degrees
 Duration         : 60 seconds
-Attributes       : Do Not Log (8), No Threat (42), Aura Unique (43), Not an Action (92), Unknown (493)
+Attributes       : Do Not Log (8), No Threat (42), Aura Unique (43), Ignore Line of Sight (66), Not an Action (92), Unknown (493)
 Aura Interrupt   : Moving (3)
 Effects          :
 #1 (id=1221126)  : Apply Aura (6) | Periodic Dummy (226): every 60 seconds
@@ -52692,12 +52693,13 @@ Effects          :
 Tooltip          : Grants various camp benefits after $d spent sitting near the campfire, based on what additional camp objects are placed near the campfire.
 
 Name             : Camp Benefits (id=1229741) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 20 yards
 Duration         : 3600 seconds
 Triggered By     : Welcoming Campfire (1229739)
-Attributes       : No Aura Cancel (31), Aura Points On Client (268), Unknown (493)
+Attributes       : No Aura Cancel (31), Ignore Line of Sight (66), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1221130)  : Apply Aura (6) | Dummy (4)
                    Base Value: 32 | Scaled Value: 32 | Target: Self (1)
