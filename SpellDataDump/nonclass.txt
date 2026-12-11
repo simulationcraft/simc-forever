@@ -72697,6 +72697,22 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Use at the Ambermill Leyline Focus to create the Tome of Dalaran.
 
+Name             : Split (id=1308463) 
+School           : Shadow
+Spell Type       : Magic
+Spell Level      : 50
+Range            : 100 yards
+Duration         : 5 seconds
+Proc Chance      : 101%
+Attributes       : Do Not Sheath (18), Periodic Can Crit (265), Aura Points On Client (268), Unknown (493)
+Effects          :
+#1 (id=1336980)  : Apply Aura (6) | Periodic Damage (3): shadow every 1 seconds
+                   Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
+#2 (id=1336981)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
+Description      : Split the target in two, inflicting $o1 Shadow damage over $d. Deals $s2 times as much damage if applied while in front of the target.
+Tooltip          : Inflicting $w1 Shadow damage every $t1 sec.
+
 Name             : Bitter Cold (id=1308511) 
 School           : Physical
 Spell Type       : None
