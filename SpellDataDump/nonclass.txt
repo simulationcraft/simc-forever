@@ -1189,7 +1189,7 @@ Tooltip          : Strength increased by $s1.
 Name             : Lesser Intellect (id=3166) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=681806)   : Apply Aura (6) | Attribute (29)
@@ -6000,7 +6000,7 @@ Effects          :
 Name             : Fire Power (id=7844) [Spell Family (13)] 
 School           : Fire
 Spell Type       : Magic
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -10369,7 +10369,7 @@ School           : Nature
 Spell Type       : Magic
 Resource         : 60 Base Mana (0) (id=177650)
 GCD              : 1.5 seconds
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Proc Chance      : 30%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Attributes       : Not Shapeshifted (16), Unknown (493)
@@ -10412,7 +10412,7 @@ Description      : Restores $s1 health and $s2 mana.
 Name             : Arcane Elixir (id=11390) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -10653,7 +10653,7 @@ Effects          :
 Name             : Shadow Power (id=11474) [Spell Family (13)] 
 School           : Fire
 Spell Type       : Magic
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -21768,7 +21768,7 @@ Description      : Place in the doorway at one of Andorhal's ruined towers as a 
 Name             : Winterfall Firewater (id=17038) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1200 seconds
+Duration         : 1800 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=694742)   : Apply Aura (6) | Modify Attack Power (99)
@@ -22546,7 +22546,7 @@ Tooltip          : Strength and Stamina increased by $s1.
 Name             : Elixir of the Mongoose (id=17538) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=696137)   : Apply Aura (6) | Attribute (29)
@@ -30873,7 +30873,7 @@ Description      : Grants an extra attack on your next swing.
 Name             : Frost Power (id=21920) [Spell Family (13)] 
 School           : Frost
 Spell Type       : Magic
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -38055,7 +38055,7 @@ Tooltip          : Increases time between attacks by $s1%.
 Name             : Elixir of Resistance (id=27652) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=703731)   : Apply Aura (6) | Resistance (22)
@@ -38066,7 +38066,7 @@ Tooltip          : Magical resistances increased by $s1.
 Name             : Elixir of Dodging (id=27653) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=703784)   : Apply Aura (6) | Modify Dodge% (49)
@@ -53393,7 +53393,7 @@ The symptoms of this effect can manifest as either a $1231579d poison or a $1231
 Name             : Minor Arcane Elixir (id=1245244) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -53408,7 +53408,7 @@ Tooltip          : Magical damage dealt by spells and abilities is increased by 
 Name             : Elixir of Minor Force (id=1245249) [Spell Family (13)] 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
@@ -56488,7 +56488,7 @@ Description      : $@spelldesc1250889
 Name             : Elixir of Cunning (id=1250918) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56502,7 +56502,7 @@ Tooltip          : Agility and Intellect increased by $w1.
 Name             : Elixir of the Phalanx (id=1250920) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56516,7 +56516,7 @@ Tooltip          : Maximum Health increased by $w1 and Armor increased by $w2.
 Name             : Minor Cleric's Elixir (id=1250922) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56528,7 +56528,7 @@ Tooltip          : Healing done by spells and effects increased by up to $w1.
 Name             : Lesser Cleric's Elixir (id=1250924) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56540,7 +56540,7 @@ Tooltip          : Healing done by spells and effects increased by up to $w1.
 Name             : Cleric's Elixir (id=1250925) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56552,7 +56552,7 @@ Tooltip          : Healing done by spells and effects increased by up to $w1.
 Name             : Greater Cleric's Elixir (id=1250926) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56564,7 +56564,7 @@ Tooltip          : Healing done by spells and effects increased by up to $w1.
 Name             : Elixir of Fortitude (id=1250928) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56576,7 +56576,7 @@ Tooltip          : Maximum health is increased by $w1.
 Name             : Elixir of Greater Fortitude (id=1250931) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56588,7 +56588,7 @@ Tooltip          : Maximum health is increased by $w1.
 Name             : Elixir of Wicked Regeneration (id=1250932) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56602,7 +56602,7 @@ Tooltip          : Regenerate $w1 health and $w2 mana every 5 sec.
 Name             : Elixir of the Owl (id=1250940) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56616,7 +56616,7 @@ Tooltip          : Your intellect is increased by $w1 and your chance to critica
 Name             : Elixir of Sages (id=1250941) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56630,7 +56630,7 @@ Tooltip          : Your spirit is increased by $w1 and your chance to critically
 Name             : Minor Mageblood Elixir (id=1250942) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56642,7 +56642,7 @@ Tooltip          : Regenerating $w1 mana every 5 sec.
 Name             : Lesser Mageblood Elixir (id=1250944) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56654,7 +56654,7 @@ Tooltip          : Regenerating $w1 mana every 5 sec.
 Name             : Greater Mageblood Elixir (id=1250948) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56666,7 +56666,7 @@ Tooltip          : Regenerating $w1 mana every 5 sec.
 Name             : Lesser Arcane Elixir (id=1250971) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56679,7 +56679,7 @@ Tooltip          : Magical damage dealt by spells and abilities is increased by 
 Name             : Elixir of Nature Power (id=1250972) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56692,7 +56692,7 @@ Tooltip          : Nature damage dealt by spells and abilities is increased by u
 Name             : Elixir of Minor Spirit (id=1250974) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56704,7 +56704,7 @@ Tooltip          : Your Spirit is increased by $w1.
 Name             : Elixir of Lesser Spirit (id=1250976) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56716,7 +56716,7 @@ Tooltip          : Your Spirit is increased by $w1.
 Name             : Elixir of Spirit (id=1250978) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56728,7 +56728,7 @@ Tooltip          : Your Spirit is increased by $w1.
 Name             : Elixir of Greater Spirit (id=1250979) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56740,7 +56740,7 @@ Tooltip          : Your Spirit is increased by $w1.
 Name             : Elixir of the Whale (id=1250981) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56754,7 +56754,7 @@ Tooltip          : Your spirit is increased by $w1 and your chance to critically
 Name             : Elixir of Strength (id=1250984) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56766,7 +56766,7 @@ Tooltip          : Your Strength is increased by $w1.
 Name             : Elixir of Ferocity (id=1250985) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56780,7 +56780,7 @@ Tooltip          : Your Strength and Agility are increased by $w1.
 Name             : Elixir of the Grizzly (id=1250986) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), No Immunities (29), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56794,7 +56794,7 @@ Tooltip          : Your strength is increased by $w1 and your chance to critical
 Name             : Elixir of Lesser Intellect (id=1250988) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -56806,7 +56806,7 @@ Tooltip          : Your Intellect is increased by $w1.
 Name             : Elixir of Intellect (id=1250989) 
 School           : Physical
 Spell Type       : None
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Labels           : 4519
 Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
@@ -73223,7 +73223,7 @@ Tooltip          : Bleeding for $w1 Physical damage every $t1 sec.
 Name             : Holy Power (id=1310077) 
 School           : Holy
 Spell Type       : Magic
-Duration         : 1800 seconds
+Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
