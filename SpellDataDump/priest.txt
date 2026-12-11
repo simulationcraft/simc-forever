@@ -19,8 +19,9 @@ Family Flags     : 0
 Attributes       : Wearer Casts Proc Trigger (11), Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=687563)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 44 | Scaled Value: 48 | Points Per Level: 0.8 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 57 | Scaled Value: 62 | Points Per Level: 1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (44 -> 57), Points per Level (0.8 -> 1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -225,8 +226,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=691263)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 86 | Scaled Value: 92 | Points Per Level: 1.2 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 112 | Scaled Value: 120 | Points Per Level: 1.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (86 -> 112), Points per Level (1.2 -> 1.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -309,8 +311,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=686327)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 154 | Scaled Value: 162 | Points Per Level: 1.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 200 | Scaled Value: 210.5 | Points Per Level: 2.1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (154 -> 200), Points per Level (1.6 -> 2.1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -862,8 +865,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=680737)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 226 | Scaled Value: 236 | Points Per Level: 2 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 294 | Scaled Value: 307 | Points Per Level: 2.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (226 -> 294), Points per Level (2 -> 2.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -960,8 +964,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=684533)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 291 | Scaled Value: 302.5 | Points Per Level: 2.3 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 378 | Scaled Value: 393 | Points Per Level: 3 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (291 -> 378), Points per Level (2.3 -> 3)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -986,8 +991,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=685847)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 368 | Scaled Value: 381 | Points Per Level: 2.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 478 | Scaled Value: 495 | Points Per Level: 3.4 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (368 -> 478), Points per Level (2.6 -> 3.4)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1807,8 +1813,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=687788)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 470 | Scaled Value: 485 | Points Per Level: 3 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 564 | Scaled Value: 582 | Points Per Level: 3.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (470 -> 564), Points per Level (3 -> 3.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1833,8 +1840,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=688062)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 591 | Scaled Value: 608 | Points Per Level: 3.4 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 680 | Scaled Value: 699.5 | Points Per Level: 3.9 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (591 -> 680), Points per Level (3.4 -> 3.9)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1859,8 +1867,9 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Fail on all targets immune (85), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (454), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=687799)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 749 | Scaled Value: 768.5 | Points Per Level: 3.9 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
+                   Base Value: 801 | Scaled Value: 822 | Points Per Level: 4.2 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
+Hotfixed         : Base Value (749 -> 801), Points per Level (3.9 -> 4.2)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.

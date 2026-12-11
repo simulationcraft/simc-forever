@@ -193,7 +193,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=679110)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
-                   Base Value: 10 | Scaled Value: 10 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+                   Base Value: 12 | Scaled Value: 12 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (10 -> 12)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -309,7 +310,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=680111)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
-                   Base Value: 14 | Scaled Value: 14 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+                   Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (14 -> 17)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -446,7 +448,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=679278)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
-                   Base Value: 22 | Scaled Value: 22 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+                   Base Value: 26 | Scaled Value: 26 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (22 -> 26)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -1787,7 +1790,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=685861)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
-                   Base Value: 28 | Scaled Value: 28 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+                   Base Value: 34 | Scaled Value: 34 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (28 -> 34)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.
@@ -2737,7 +2741,8 @@ Attributes       : Not Shapeshifted (16), Is Channelled (34), Track Target in Ch
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=690580)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
-                   Base Value: 39 | Scaled Value: 39 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+                   Base Value: 43 | Scaled Value: 43 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (39 -> 43)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.

@@ -316,8 +316,9 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=678894)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 162 | Scaled Value: 162 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 211 | Scaled Value: 211 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (162 -> 211)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=678895)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -674,7 +675,8 @@ Family Flags     : 15
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680332)   : Apply Aura (6) | Unknown(97)
-                   Base Value: 120 | Scaled Value: 120 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 144 | Scaled Value: 144 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : Base Value (120 -> 144)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -1219,8 +1221,9 @@ Family Flags     : 8, 19
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685051)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 162 | Scaled Value: 162 | Misc Value: 0x10 | Target: Self (1)
+                   Base Value: 211 | Scaled Value: 211 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
+Hotfixed         : Base Value (162 -> 211)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=685052)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -1981,8 +1984,9 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687414)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 285 | Scaled Value: 285 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 369 | Scaled Value: 369 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (285 -> 369)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687415)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -2008,8 +2012,9 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686122)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 463 | Scaled Value: 463 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 602 | Scaled Value: 602 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (463 -> 602)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686123)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -2035,8 +2040,9 @@ Family Flags     : 8, 19
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686139)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 284 | Scaled Value: 284 | Misc Value: 0x10 | Target: Self (1)
+                   Base Value: 369 | Scaled Value: 369 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
+Hotfixed         : Base Value (284 -> 369)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686140)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2061,8 +2067,9 @@ Family Flags     : 8, 19
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686192)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 463 | Scaled Value: 463 | Misc Value: 0x10 | Target: Self (1)
+                   Base Value: 602 | Scaled Value: 602 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
+Hotfixed         : Base Value (463 -> 602)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686193)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2115,7 +2122,8 @@ Family Flags     : 15
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687693)   : Apply Aura (6) | Unknown(97)
-                   Base Value: 210 | Scaled Value: 210 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 252 | Scaled Value: 252 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : Base Value (210 -> 252)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2134,7 +2142,8 @@ Family Flags     : 15
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685057)   : Apply Aura (6) | Unknown(97)
-                   Base Value: 300 | Scaled Value: 300 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 360 | Scaled Value: 360 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 360)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2659,8 +2668,9 @@ Family Flags     : 8, 19
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687290)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 668 | Scaled Value: 668 | Misc Value: 0x10 | Target: Self (1)
+                   Base Value: 768 | Scaled Value: 768 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
+Hotfixed         : Base Value (668 -> 768)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687291)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2862,7 +2872,8 @@ Family Flags     : 15
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687805)   : Apply Aura (6) | Unknown(97)
-                   Base Value: 390 | Scaled Value: 390 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 468 | Scaled Value: 468 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : Base Value (390 -> 468)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2881,7 +2892,8 @@ Family Flags     : 15
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687748)   : Apply Aura (6) | Unknown(97)
-                   Base Value: 480 | Scaled Value: 480 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 518 | Scaled Value: 518 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : Base Value (480 -> 518)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -3194,8 +3206,9 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687910)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 668 | Scaled Value: 668 | Misc Value: 0x4 | Target: Self (1)
+                   Base Value: 768 | Scaled Value: 768 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
+Hotfixed         : Base Value (668 -> 768)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687911)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -3945,8 +3958,9 @@ Family Flags     : 19, 32
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688591)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 431 | Scaled Value: 447.8 | Points Per Level: 2.8 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 517 | Scaled Value: 537.4 | Points Per Level: 3.4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (431 -> 517), Points per Level (2.8 -> 3.4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1364979)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -4444,8 +4458,9 @@ Family Flags     : 19, 32
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=690830)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 542 | Scaled Value: 561.2 | Points Per Level: 3.2 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 650 | Scaled Value: 672.8 | Points Per Level: 3.8 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (542 -> 650), Points per Level (3.2 -> 3.8)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365014)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -4475,8 +4490,9 @@ Family Flags     : 19, 32
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=690153)   : Apply Aura (6) | Absorb Damage (69)
-                   Base Value: 671 | Scaled Value: 692.6 | Points Per Level: 3.6 | Misc Value: 0x7f | Target: Self (1)
+                   Base Value: 738 | Scaled Value: 762 | Points Per Level: 4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
+Hotfixed         : Base Value (671 -> 738), Points per Level (3.6 -> 4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365012)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
