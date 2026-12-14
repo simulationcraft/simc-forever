@@ -8386,7 +8386,7 @@ static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
   { 1306695, "Deliver to the bottom floor of Dun Garok.", 0, 0 },
   { 1306699, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Mountainous areas.", "In a Mountainous area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", 0 },
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
-  { 1306749, 0, "Black Value increased by $s1%.", 0 },
+  { 1306749, 0, "Block Value increased by $s1%.", 0 },
   { 1306759, "Reduces ranged damage taken by $s1.", "Ranged damage taken reduced by $s1.", 0 },
   { 1306765, "Strike your ranged target with a Storm Shot for $s1 Nature damage.", 0, 0 },
   { 1306786, "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.", 0, 0 },
@@ -8910,7 +8910,7 @@ static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71346
-static constexpr std::array<hotfix::client_hotfix_entry_t, 19> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 20> __spelltext_hotfix_data { {
   {    1454,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
   {    1455,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
   {    1456,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
@@ -8930,6 +8930,7 @@ static constexpr std::array<hotfix::client_hotfix_entry_t, 19> __spelltext_hotfi
   { 1295688,  0, "Restores $s1 mana and health.", "Restores $s1 mana and $s2 health." },
   { 1301252,  0, "Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.", "Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec." },
   { 1301706,  0, "Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.", "Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec." },
+  { 1306749,  1, "Black Value increased by $s1%.", "Block Value increased by $s1%." },
 } };
 
 // Spell description variables, wow build 1.60.1.71346
