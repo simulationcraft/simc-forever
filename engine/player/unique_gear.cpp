@@ -1632,6 +1632,8 @@ namespace unique_gear
   {
     may_miss = may_dodge = may_parry = may_block = harmful = false;
     target = player;
+    // The gains below are this action's own: the generic energize parsed from the same effect would grant them twice
+    energize_type = action_energize::NONE;
 
     for ( size_t i = 1; i <= data().effect_count(); i++ )
     {
