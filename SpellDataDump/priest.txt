@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -2924,7 +2924,6 @@ Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=691667)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 168 | Scaled Value: 168 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (134 -> 168)
 Description      : Heals the target of $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -7024,7 +7023,6 @@ Effects          :
 Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (id=1301706) [Spell Family (6), Passive] 
-Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -7034,7 +7032,6 @@ Effects          :
                    Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Shadow Word: Death (401955), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
                    Family Flags: 33
-Hotfixed         : Base Value (-60000 -> -3000), Affects Spells
 Description      : Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 Name             : Shadow Word: Death (desc=Rank 1) (id=1309595) [Spell Family (6)] 

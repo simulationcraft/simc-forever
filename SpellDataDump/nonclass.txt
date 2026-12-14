@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -6304,7 +6304,6 @@ Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=686395)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 56 | Scaled Value: 56 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (45 -> 56)
 Description      : Heals the target for $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -10893,7 +10892,6 @@ Effects          :
 #1 (id=689448)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 105 | Scaled Value: 105 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (84 -> 105)
 Description      : Shields the wielder from physical damage, absorbing $s1 damage. Lasts $d1.
 Tooltip          : Absorbs physical damage.
 
@@ -12244,7 +12242,6 @@ Effects          :
 #1 (id=690546)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 625 | Scaled Value: 625 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (500 -> 625)
 Description      : A shield of force protects you from the next $s1 damage done over the next $d1. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension.
 Tooltip          : Absorbs damage.  Effectiveness not guaranteed.
 
@@ -13607,7 +13604,6 @@ Effects          :
 #1 (id=691140)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 581 | Scaled Value: 581 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (465 -> 581)
 #2 (id=691141)   : Apply Aura (6) | Resistance (22)
                    Base Value: 33 | Scaled Value: 33 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Fire resistance by $s2 and absorbs $s1 Fire damage.  Lasts $d.
@@ -19064,7 +19060,6 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=691953)   : Apply Aura (6) | Increase Health (34)
                    Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
-Hotfixed         : Base Value (100 -> 150)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
 Hotfixed         : Description
@@ -19710,7 +19705,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=692328)   : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Night Dragon's Breath (id=15701) 
@@ -19726,7 +19720,6 @@ Effects          :
                    Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Resource: mana | Target: Self (1)
 #2 (id=692330)   : Direct Heal (10)
                    Base Value: 531 | Scaled Value: 531 (delta=0.145882) | Target: Self (1)
-Hotfixed         : Base Value (425 -> 531)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Filling Empty Jar (id=15702) 
@@ -26057,7 +26050,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=693269)   : Direct Heal (10)
                    Base Value: 338 | Scaled Value: 338 (delta=0.5) | Target: Targeted Ally (21)
-Hotfixed         : Base Value (270 -> 338)
 #3 (id=693270)   : Energize Power (30)
                    Base Value: 128 | Scaled Value: 128 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -26230,7 +26222,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=696400)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (40 -> 50)
 Description      : Restores $s1 health every $t1 sec for $d.
 Tooltip          : Healing.
 
@@ -26819,7 +26810,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=694971)   : Direct Heal (10)
                    Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1400 -> 1750)
 #2 (id=694972)   : Energize Power (30)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Resource: mana | Target: Self (1)
 Description      : Restores $s1 health and $s2 mana.
@@ -31034,7 +31024,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=699301)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
-Hotfixed         : Base Value (60 -> 75)
 #2 (id=699302)   : Apply Aura (6) | Periodic Energize Power (24): every 1 seconds
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
 Description      : Restores $o1 health and $o2 mana over $d.
@@ -32302,7 +32291,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=696094)   : Direct Heal (10)
                    Base Value: 833 | Scaled Value: 833 (delta=0.5) | Target: Targeted Ally (21)
-Hotfixed         : Base Value (666 -> 833)
 #3 (id=696095)   : Energize Power (30)
                    Base Value: 304 | Scaled Value: 304 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -32975,7 +32963,6 @@ Effects          :
 #1 (id=699104)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 1350 | Scaled Value: 1350 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (1080 -> 1350)
 Description      : Absorbs $s1 damage.  Lasts $d.
 Tooltip          : Absorbs $w1 damage.
 
@@ -33927,7 +33914,6 @@ Effects          :
 #1 (id=700071)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 770 | Scaled Value: 770 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (616 -> 770)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36093,7 +36079,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=702495)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (358 -> 448)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=25696) 
@@ -36208,7 +36193,6 @@ Effects          :
 #1 (id=685593)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 630 | Scaled Value: 630 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (504 -> 630)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36224,7 +36208,6 @@ Effects          :
 #1 (id=688132)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 490 | Scaled Value: 490 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (392 -> 490)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36240,7 +36223,6 @@ Effects          :
 #1 (id=690802)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 385 | Scaled Value: 385 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (308 -> 385)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -36703,7 +36685,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703925)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=26261) 
@@ -39474,7 +39455,6 @@ Effects          :
 #1 (id=704928)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 2500 | Scaled Value: 2500 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (2000 -> 2500)
 Description      : Absorbs $s1 fire damage.  Lasts $d.
 Tooltip          : Absorbs $s1 fire damage.
 
@@ -54146,7 +54126,6 @@ Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Not an Ac
 Effects          :
 #1 (id=1249824)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 146374 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134596 -> 146374)
 Description      : Tear open the envelope to reveal the writ.
 
 Name             : Resistance - Fire (id=1248239) [Passive, Hidden] 
@@ -67604,7 +67583,6 @@ Effects          :
                    Base Value: 800 | Scaled Value: 800 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=1317897)  : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.2) | Target: Self (1)
-Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Imbue Lesser Flame (id=1295720) 
@@ -72703,22 +72681,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Use at the Ambermill Leyline Focus to create the Tome of Dalaran.
 
-Name             : Split (id=1308463) 
-School           : Shadow
-Spell Type       : Magic
-Spell Level      : 50
-Range            : 100 yards
-Duration         : 5 seconds
-Proc Chance      : 101%
-Attributes       : Do Not Sheath (18), Periodic Can Crit (265), Aura Points On Client (268), Unknown (493)
-Effects          :
-#1 (id=1336980)  : Apply Aura (6) | Periodic Damage (3): shadow every 1 seconds
-                   Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
-#2 (id=1336981)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
-Description      : Split the target in two, inflicting $o1 Shadow damage over $d. Deals $s2 times as much damage if applied while in front of the target.
-Tooltip          : Inflicting $w1 Shadow damage every $t1 sec.
-
 Name             : Bitter Cold (id=1308511) 
 School           : Physical
 Spell Type       : None
@@ -73676,7 +73638,6 @@ Effects          :
 #1 (id=1346259)  : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 713 | Scaled Value: 713 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (570 -> 713)
 Description      : Absorbs $s1 Fire damage, healing for all damage absorbed.
 Tooltip          : Absorbs $w1 Fire damage, healing for all damage absorbed.
 
@@ -74074,7 +74035,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349414)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316596) 
@@ -74086,7 +74046,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349415)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316597) 
@@ -74098,7 +74057,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349416)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134616 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134616)
 Description      : $@spelldesc1247437
 
 Name             : Stock Crate (id=1316598) 
@@ -74110,7 +74068,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349417)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134617 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134617)
 Description      : $@spelldesc1247442
 
 Name             : Summon Minimule (id=1316778) 
@@ -74271,7 +74228,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=1350488)  : Direct Heal (10)
                    Base Value: 900 | Scaled Value: 900 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (720 -> 900)
 Description      : Heal your target for $s1.
 
 Name             : Forging Strike (id=1317432) 
@@ -75548,7 +75504,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1355870)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134620 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134620)
 Description      : $@spelldesc1247451
 
 Name             : Ablaze (id=1320925) 
@@ -76115,21 +76070,17 @@ Effects          :
 Description      : When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.
 
 Name             : Attack Power 24 (id=1335843) [Passive, Hidden] 
-Hotfixed         : NEW SPELL
 School           : Physical
 Spell Type       : None
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
 #1 (id=1378641)  : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 24 | Scaled Value: 24 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 #2 (id=1378642)  : Apply Aura (6) | Modify Ranged Attack Power (124)
                    Base Value: 24 | Scaled Value: 24 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : +$s1 Attack Power.
 
 Name             : Increase Spell Dam 14 (id=1335846) [Passive, Hidden] 
-Hotfixed         : NEW SPELL
 School           : Nature
 Spell Type       : None
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
@@ -76137,9 +76088,7 @@ Effects          :
 #1 (id=1378646)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 14 | Scaled Value: 14 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 #2 (id=1378647)  : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 14 | Scaled Value: 14 | SP Coefficient: 1 | Misc Value: 126 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases damage and healing done by magical spells and effects by up to $s1.
 

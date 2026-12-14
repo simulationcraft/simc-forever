@@ -1,5 +1,5 @@
-// Spell text, wow build 1.60.1.71346
-static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
+// Spell text, wow build 1.60.1.71427
+static constexpr std::array<spelltext_data_t, 8906> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8386,7 +8386,7 @@ static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
   { 1306695, "Deliver to the bottom floor of Dun Garok.", 0, 0 },
   { 1306699, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Mountainous areas.", "In a Mountainous area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", 0 },
   { 1306700, "Open a vial and place on the ground at a high vantage point.", 0, 0 },
-  { 1306749, 0, "Black Value increased by $s1%.", 0 },
+  { 1306749, 0, "Block Value increased by $s1%.", 0 },
   { 1306759, "Reduces ranged damage taken by $s1.", "Ranged damage taken reduced by $s1.", 0 },
   { 1306765, "Strike your ranged target with a Storm Shot for $s1 Nature damage.", 0, 0 },
   { 1306786, "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.", 0, 0 },
@@ -8467,7 +8467,6 @@ static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
   { 1308351, "Increases damage and healing done by up to $s1 for all magical spells and effects. This effect is doubled in Snowy areas.", 0, 0 },
   { 1308352, 0, "In a Snowy area, spell damage and healing increased by an additional $s1.", 0 },
   { 1308377, "Use at the Ambermill Leyline Focus to create the Tome of Dalaran.", 0, 0 },
-  { 1308463, "Split the target in two, inflicting $o1 Shadow damage over $d. Deals $s2 times as much damage if applied while in front of the target.", "Inflicting $w1 Shadow damage every $t1 sec.", 0 },
   { 1308511, 0, "In a Snowy area, critical strike chance increased by an additional $s1%.", 0 },
   { 1308516, "Improves your chance to get a critical strike by ${$s1}.1%. This effect is doubled in Snowy areas.", 0, 0 },
   { 1308520, "Movement speed increased by $s1% in Forest and Grassland areas.", "Movement speed increased by $s1%.", 0 },
@@ -8909,18 +8908,9 @@ static constexpr std::array<spelltext_data_t, 8907> __spelltext_data { {
   { 1335846, "Increases damage and healing done by magical spells and effects by up to $s1.", 0, 0 },
 } };
 
-// spelltext hotfix entries, wow build 1.60.1.71346
-static constexpr std::array<hotfix::client_hotfix_entry_t, 19> __spelltext_hotfix_data { {
-  {    1454,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
-  {    1455,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
-  {    1456,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
+// spelltext hotfix entries, wow build 1.60.1.71427
+static constexpr std::array<hotfix::client_hotfix_entry_t, 9> __spelltext_hotfix_data { {
   {   11180,  0, "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times.", "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times. Frostbolt's chance is reduced for ranks with shorter base cast times." },
-  {   11687,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
-  {   11688,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
-  {   11689,  0, "Converts ${($m1+$SPI*1)*(1+$18182m1/100)} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.", "Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted." },
-  {   13813,  0, "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $13812o2 additional Fire damage over $13812d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $13812s1 Fire damage and $1334727o1 additional Fire damage over $1334727d to all within $13812a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
-  {   14316,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $14314o2 additional Fire damage over $14314d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
-  {   14317,  0, "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $14315o2 additional Fire damage over $14315d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.", "Place a Fire trap that explodes when an enemy approaches, causing $14315s1 Fire damage and $1334709o1 additional Fire damage over $1334709d to all within $14315a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time." },
   {   15389,  0, "Permanently adds 100 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.", "Permanently adds 150 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot." },
   {   19199,  0, "Restores $s1 health and mana.", "Restores $s1 health and $s2 mana." },
   {   21955,  0, "Restores $o1 health and mana over $d.", "Restores $o1 health and $o2 mana over $d." },
@@ -8928,11 +8918,10 @@ static constexpr std::array<hotfix::client_hotfix_entry_t, 19> __spelltext_hotfi
   { 1260189,  0, "Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.", "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health." },
   { 1260201,  0, "Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.", "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health." },
   { 1295688,  0, "Restores $s1 mana and health.", "Restores $s1 mana and $s2 health." },
-  { 1301252,  0, "Reduces the cooldown of your Aimed Shot and Multi-Shot abilities by ${$m1/-1000} sec.", "Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec." },
-  { 1301706,  0, "Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.", "Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec." },
+  { 1306749,  1, "Black Value increased by $s1%.", "Block Value increased by $s1%." },
 } };
 
-// Spell description variables, wow build 1.60.1.71346
+// Spell description variables, wow build 1.60.1.71427
 static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { {
   {      10, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
   {     116, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
@@ -9077,7 +9066,7 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
-// spelldesc_vars hotfix entries, wow build 1.60.1.71346
+// spelldesc_vars hotfix entries, wow build 1.60.1.71427
 static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
 } };
 

@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
 Name             : Vindication (desc=Rank 1) (id=67) 
 Class            : Paladin
 School           : Holy
@@ -8681,6 +8681,7 @@ Effects          :
                    Family Flags: 47, 49, 50, 111
 
 Name             : Steadfast (id=1306749) [Spell Family (10)] 
+Hotfixed         : Tooltip
 School           : Physical
 Spell Type       : None
 Duration         : 10 seconds
@@ -8689,7 +8690,7 @@ Attributes       : No Redirection (35), No Reflection (39), Unknown (493)
 Effects          :
 #1 (id=1334282)  : Apply Aura (6) | Modify Block Value% (272)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
-Tooltip          : Black Value increased by $s1%.
+Tooltip          : Block Value increased by $s1%.
 
 Name             : Libram of the Wild Sky (id=1306786) [Spell Family (10), Passive, Hidden] 
 School           : Physical

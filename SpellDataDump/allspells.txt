@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -212,7 +212,6 @@ Effects          :
 Description      : Bashes the target with your shield for $s2 damage.  It also interrupts spellcasting and prevents any spell in that school from being cast for $d.
 
 Name             : Auto Shot (id=75) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -520,7 +519,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=678944)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 25 | Scaled Value: 25 | SP Coefficient: 0.175 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.14 -> 0.175), Base Value (20 -> 25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -2578,7 +2576,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=679508)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 15 | Scaled Value: 15 | Value Multiplier: 2.2 | Target: Active Pet (5)
-Hotfixed         : Base Value (12 -> 15)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=679509)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -4489,7 +4486,6 @@ Effects          :
 Description      : Causes an explosion of arcane magic around the caster, causing $s1 Arcane damage to all targets within $a1 yards.
 
 Name             : Life Tap (desc=Rank 1) (id=1454) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -4505,7 +4501,6 @@ Effects          :
 Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 2) (id=1455) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -4523,7 +4518,6 @@ Effects          :
 Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 3) (id=1456) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -8018,7 +8012,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681914)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 47.5 | Scaled Value: 47.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (38 -> 47.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -8941,7 +8934,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=682140)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 85 | Scaled Value: 85 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (68 -> 85)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -8962,7 +8954,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681705)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 128.75 | Scaled Value: 128.75 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (103 -> 128.75)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -9041,7 +9032,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681568)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 30 | Scaled Value: 30 | Value Multiplier: 2.25 | Target: Active Pet (5)
-Hotfixed         : Base Value (24 -> 30)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681569)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -9070,7 +9060,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=682835)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 54 | Scaled Value: 54 | Value Multiplier: 2.42 | Target: Active Pet (5)
-Hotfixed         : Base Value (43 -> 54)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=682836)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -9099,7 +9088,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681475)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 80 | Scaled Value: 80 | Value Multiplier: 2.5 | Target: Active Pet (5)
-Hotfixed         : Base Value (64 -> 80)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=681476)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -11964,7 +11952,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=684547)   : Direct Heal (10)
                    Base Value: 750 | Scaled Value: 750 | Target: Self (1)
-Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=5723) [Spell Family (5)] 
@@ -11979,7 +11966,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=683044)   : Direct Heal (10)
                    Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
-Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Stoneclaw Totem Effect (desc=Rank 1) (id=5729) [Spell Family (11)] 
@@ -13049,7 +13035,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=683069)   : Direct Heal (10)
                    Base Value: 150 | Scaled Value: 150 | Target: Self (1)
-Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=6263) [Spell Family (5)] 
@@ -13064,7 +13049,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=683070)   : Direct Heal (10)
                    Base Value: 375 | Scaled Value: 375 | Target: Self (1)
-Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Pet Hardiness (desc=Rank 1) (id=6280) [Passive, Hidden] 
@@ -19022,7 +19006,6 @@ Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=686395)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 56 | Scaled Value: 56 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (45 -> 56)
 Description      : Heals the target for $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 sec.
 
@@ -34723,7 +34706,6 @@ Effects          :
 #1 (id=689448)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 105 | Scaled Value: 105 (delta=0.428571) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (84 -> 105)
 Description      : Shields the wielder from physical damage, absorbing $s1 damage. Lasts $d1.
 Tooltip          : Absorbs physical damage.
 
@@ -35067,7 +35049,6 @@ Description      : Ignites the area surrounding the caster, causing $s2 Fire dam
 Tooltip          : Damages self and all nearby enemies.
 
 Name             : Life Tap (desc=Rank 4) (id=11687) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35085,7 +35066,6 @@ Effects          :
 Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 5) (id=11688) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35103,7 +35083,6 @@ Effects          :
 Description      : Converts ${$m1+$SPI*1} Health into ${($m1+$SPI*1)*(1+$18182m1/100)} Mana for you. Spirit increases the amount converted.
 
 Name             : Life Tap (desc=Rank 6) (id=11689) [Spell Family (5)] 
-Hotfixed         : Description
 Class            : Warlock
 School           : Shadow
 Spell Type       : Magic
@@ -35137,7 +35116,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=689884)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 111 | Scaled Value: 111 | Value Multiplier: 2.5 | Target: Active Pet (5)
-Hotfixed         : Base Value (89 -> 111)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689885)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35166,7 +35144,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=689861)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 149 | Scaled Value: 149 | Value Multiplier: 2.5 | Target: Active Pet (5)
-Hotfixed         : Base Value (119 -> 149)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689862)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35195,7 +35172,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=689863)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 191.25 | Scaled Value: 191.25 | Value Multiplier: 2.5 | Target: Active Pet (5)
-Hotfixed         : Base Value (153 -> 191.25)
                    Modified By: Improved Health Funnel (18703 effect#1)
 #2 (id=689864)   : Apply Aura (6) | Modify Health Regeneration% (88)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
@@ -35552,7 +35528,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=688570)   : Direct Heal (10)
                    Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
-Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Demon Armor (desc=Rank 3) (id=11733) [Spell Family (5)] 
@@ -39253,7 +39228,6 @@ Effects          :
 #1 (id=690546)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 625 | Scaled Value: 625 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (500 -> 625)
 Description      : A shield of force protects you from the next $s1 damage done over the next $d1. WARNING:  Force Field may overload when struck temporarily removing the wearer from this dimension.
 Tooltip          : Absorbs damage.  Effectiveness not guaranteed.
 
@@ -40045,7 +40019,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=691531)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 177.5 | Scaled Value: 177.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (142 -> 177.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -40066,7 +40039,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=690907)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 236.25 | Scaled Value: 236.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (189 -> 236.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -40087,7 +40059,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=691163)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 306.25 | Scaled Value: 306.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (245 -> 306.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -41074,7 +41045,6 @@ Effects          :
 #1 (id=691140)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 581 | Scaled Value: 581 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (465 -> 581)
 #2 (id=691141)   : Apply Aura (6) | Resistance (22)
                    Base Value: 33 | Scaled Value: 33 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Fire resistance by $s2 and absorbs $s1 Fire damage.  Lasts $d.
@@ -41244,7 +41214,6 @@ Effects          :
 Description      : Place a Frost trap that creates an ice slick around itself for $13810d when the first enemy approaches it. All enemies within $13810a1 yards will be slowed by $14207s1% while in the area of effect. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Frost Trap (id=13810) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Frost
 Spell Type       : Magic
@@ -41263,7 +41232,6 @@ Effects          :
 Tooltip          : Movement speed slowed by $s1%.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13812) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -41275,16 +41243,13 @@ Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight
 Effects          :
 #1 (id=691195)   : School Damage (2): fire
                    Base Value: 115 | Scaled Value: 119.8 (delta=0.26087) | Points Per Level: 0.8 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
-Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=691196)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334727 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (15 -> 0), Trigger Spell (0 -> 1334727), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13813) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -43599,7 +43564,6 @@ Effects          :
 Description      : Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $14309d. Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14314) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -43611,16 +43575,13 @@ Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight
 Effects          :
 #1 (id=691370)   : School Damage (2): fire
                    Base Value: 163 | Scaled Value: 169 (delta=0.294479) | Points Per Level: 1 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
-Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=691371)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334724 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (24 -> 0), Trigger Spell (0 -> 1334724), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14315) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -43635,12 +43596,10 @@ Effects          :
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=690463)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334709 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (33 -> 0), Trigger Spell (0 -> 1334709), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14316) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -43661,7 +43620,6 @@ Effects          :
 Description      : Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14317) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -49170,7 +49128,6 @@ Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=691667)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 168 | Scaled Value: 168 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (134 -> 168)
 Description      : Heals the target of $o1 damage over $d.
 Tooltip          : Healing $s1 damage every $t1 seconds.
 
@@ -49832,7 +49789,6 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=691953)   : Apply Aura (6) | Increase Health (34)
                    Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
-Hotfixed         : Base Value (100 -> 150)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
 Hotfixed         : Description
@@ -50810,7 +50766,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=692328)   : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.25) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 health.
 
 Name             : Night Dragon's Breath (id=15701) 
@@ -50826,7 +50781,6 @@ Effects          :
                    Base Value: 425 | Scaled Value: 425 (delta=0.145882) | Resource: mana | Target: Self (1)
 #2 (id=692330)   : Direct Heal (10)
                    Base Value: 531 | Scaled Value: 531 (delta=0.145882) | Target: Self (1)
-Hotfixed         : Base Value (425 -> 531)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Filling Empty Jar (id=15702) 
@@ -62551,7 +62505,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=693269)   : Direct Heal (10)
                    Base Value: 338 | Scaled Value: 338 (delta=0.5) | Target: Targeted Ally (21)
-Hotfixed         : Base Value (270 -> 338)
 #3 (id=693270)   : Energize Power (30)
                    Base Value: 128 | Scaled Value: 128 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -63176,7 +63129,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=696400)   : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Hotfixed         : Base Value (40 -> 50)
 Description      : Restores $s1 health every $t1 sec for $d.
 Tooltip          : Healing.
 
@@ -63879,7 +63831,6 @@ Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
 Effects          :
 #1 (id=694971)   : Direct Heal (10)
                    Base Value: 1750 | Scaled Value: 1750 (delta=0.5) | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (1400 -> 1750)
 #2 (id=694972)   : Energize Power (30)
                    Base Value: 1400 | Scaled Value: 1400 (delta=0.5) | Resource: mana | Target: Self (1)
 Description      : Restores $s1 health and $s2 mana.
@@ -75691,7 +75642,6 @@ Channel Interrupt: Hostile Action Received (1), Damage (2), Action (3), Sheathin
 Effects          :
 #1 (id=699301)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
-Hotfixed         : Base Value (60 -> 75)
 #2 (id=699302)   : Apply Aura (6) | Periodic Energize Power (24): every 1 seconds
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
 Description      : Restores $o1 health and $o2 mana over $d.
@@ -77335,7 +77285,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Targeted Ally (21)
 #2 (id=696094)   : Direct Heal (10)
                    Base Value: 833 | Scaled Value: 833 (delta=0.5) | Target: Targeted Ally (21)
-Hotfixed         : Base Value (666 -> 833)
 #3 (id=696095)   : Energize Power (30)
                    Base Value: 304 | Scaled Value: 304 (delta=0.5) | Resource: mana | Target: Targeted Ally (21)
 Description      : Dispels Polymorph effects on a friendly target.  Also restores $s2 Health and $s3 Mana.
@@ -78211,7 +78160,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701167)   : Direct Heal (10)
                    Base Value: 138 | Scaled Value: 138 | Target: Self (1)
-Hotfixed         : Base Value (110 -> 138)
 Description      : Instantly restores $s1 life.
 
 Name             : Minor Healthstone (id=23469) [Spell Family (5)] 
@@ -78225,7 +78173,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701410)   : Direct Heal (10)
                    Base Value: 150 | Scaled Value: 150 | Target: Self (1)
-Hotfixed         : Base Value (120 -> 150)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23470) [Spell Family (5)] 
@@ -78239,7 +78186,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701168)   : Direct Heal (10)
                    Base Value: 344 | Scaled Value: 344 | Target: Self (1)
-Hotfixed         : Base Value (275 -> 344)
 Description      : Instantly restores $s1 life.
 
 Name             : Lesser Healthstone (id=23471) [Spell Family (5)] 
@@ -78253,7 +78199,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701411)   : Direct Heal (10)
                    Base Value: 375 | Scaled Value: 375 | Target: Self (1)
-Hotfixed         : Base Value (300 -> 375)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23472) [Spell Family (5)] 
@@ -78267,7 +78212,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701235)   : Direct Heal (10)
                    Base Value: 688 | Scaled Value: 688 | Target: Self (1)
-Hotfixed         : Base Value (550 -> 688)
 Description      : Instantly restores $s1 life.
 
 Name             : Healthstone (id=23473) [Spell Family (5)] 
@@ -78281,7 +78225,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701236)   : Direct Heal (10)
                    Base Value: 750 | Scaled Value: 750 | Target: Self (1)
-Hotfixed         : Base Value (600 -> 750)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23474) [Spell Family (5)] 
@@ -78295,7 +78238,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701058)   : Direct Heal (10)
                    Base Value: 1100 | Scaled Value: 1100 | Target: Self (1)
-Hotfixed         : Base Value (880 -> 1100)
 Description      : Instantly restores $s1 life.
 
 Name             : Greater Healthstone (id=23475) [Spell Family (5)] 
@@ -78309,7 +78251,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701230)   : Direct Heal (10)
                    Base Value: 1200 | Scaled Value: 1200 | Target: Self (1)
-Hotfixed         : Base Value (960 -> 1200)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23476) [Spell Family (5)] 
@@ -78323,7 +78264,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701059)   : Direct Heal (10)
                    Base Value: 1650 | Scaled Value: 1650 | Target: Self (1)
-Hotfixed         : Base Value (1320 -> 1650)
 Description      : Instantly restores $s1 life.
 
 Name             : Major Healthstone (id=23477) [Spell Family (5)] 
@@ -78337,7 +78277,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=701060)   : Direct Heal (10)
                    Base Value: 1800 | Scaled Value: 1800 | Target: Self (1)
-Hotfixed         : Base Value (1440 -> 1800)
 Description      : Instantly restores $s1 life.
 
 Name             : Increase Fire Dam (desc=Rank 1) (id=23480) [Spell Family (5), Passive, Hidden] 
@@ -78424,7 +78363,6 @@ Effects          :
 #1 (id=699104)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 1350 | Scaled Value: 1350 (delta=0.5) | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (1080 -> 1350)
 Description      : Absorbs $s1 damage.  Lasts $d.
 Tooltip          : Absorbs $w1 damage.
 
@@ -79809,7 +79747,6 @@ Effects          :
 #1 (id=700071)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 770 | Scaled Value: 770 (delta=0.2) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (616 -> 770)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -82682,7 +82619,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 
 Name             : Moonkin Form (Passive) (desc=Passive) (id=24905) [Spell Family (7), Passive] 
-Hotfixed         : Learn Level (40 -> 0), Required Level (40 -> 0)
 Class            : Druid
 School           : Nature
 Spell Type       : None
@@ -84302,7 +84238,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=702495)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 448 | Scaled Value: 448 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (358 -> 448)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=25696) 
@@ -84529,7 +84464,6 @@ Effects          :
 #1 (id=685593)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 630 | Scaled Value: 630 (delta=0.197701) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (504 -> 630)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -84545,7 +84479,6 @@ Effects          :
 #1 (id=688132)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 490 | Scaled Value: 490 (delta=0.197674) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (392 -> 490)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -84561,7 +84494,6 @@ Effects          :
 #1 (id=690802)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 385 | Scaled Value: 385 (delta=0.196364) | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Hotfixed         : Base Value (308 -> 385)
 Description      : Absorbs $s1 physical damage.  Lasts $d.
 Tooltip          : Absorbs $s1 physical damage.
 
@@ -85502,7 +85434,6 @@ Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703925)   : Apply Aura (6) | Restore Health (84)
                    Base Value: 919 | Scaled Value: 919 | Value Multiplier: 1 | Target: Self (1)
-Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s1 health per second.
 
 Name             : Drink (id=26261) 
@@ -89700,7 +89631,6 @@ Effects          :
 #1 (id=704928)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 2500 | Scaled Value: 2500 (delta=0.5) | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (2000 -> 2500)
 Description      : Absorbs $s1 fire damage.  Lasts $d.
 Tooltip          : Absorbs $s1 fire damage.
 
@@ -101143,7 +101073,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
-Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Improved Swipe (id=415452) [Spell Family (7), Passive] 
 School           : Physical
@@ -102617,7 +102546,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
-Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Combine Map Pieces (id=416288) 
 School           : Physical
@@ -130664,7 +130592,6 @@ Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Not an Ac
 Effects          :
 #1 (id=1249824)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 146374 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134596 -> 146374)
 Description      : Tear open the envelope to reveal the writ.
 
 Name             : Resistance - Fire (id=1248239) [Passive, Hidden] 
@@ -138940,7 +138867,6 @@ Attributes       : Is Ability (4), Passive (6), Unknown (493)
 Effects          :
 #1 (id=1269533)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.
 
 Name             : Touch of the Grave (desc=Racial Passive) (id=1260201) [Passive] 
@@ -138957,7 +138883,6 @@ Attributes       : Is Ability (4), Passive (6), Unknown (493)
 Effects          :
 #1 (id=1269551)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Hotfixed         : Base Value (5 -> 4)
 Description      : Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.
 
 Name             : Rapid Regeneration (id=1260270) 
@@ -147423,7 +147348,6 @@ Effects          :
                    Base Value: 800 | Scaled Value: 800 (delta=0.2) | Resource: mana | Target: Self (1)
 #2 (id=1317897)  : Direct Heal (10)
                    Base Value: 1000 | Scaled Value: 1000 (delta=0.2) | Target: Self (1)
-Hotfixed         : Base Value (800 -> 1000)
 Description      : Restores $s1 mana and $s2 health.
 
 Name             : Imbue Lesser Flame (id=1295720) 
@@ -149660,7 +149584,6 @@ Effects          :
                    Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
-Hotfixed         : Base Value (3000 -> 4000)
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power (id=1301247) [Spell Family (7), Passive] 
@@ -149702,7 +149625,6 @@ Effects          :
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 
-Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -149712,7 +149634,6 @@ Effects          :
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
                    Family Flags: 12, 17, 85
-Hotfixed         : Affects Spells
 Description      : Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.
 
 Name             : Cloudy Skyforged Chainmail (id=1301421) 
@@ -150391,7 +150312,6 @@ Effects          :
 Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
 
 Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (id=1301706) [Spell Family (6), Passive] 
-Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -150401,7 +150321,6 @@ Effects          :
                    Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Shadow Word: Death (401955), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
                    Family Flags: 33
-Hotfixed         : Base Value (-60000 -> -3000), Affects Spells
 Description      : Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 Name             : Briarwood Reed (id=1301707) [Passive] 
@@ -152356,6 +152275,7 @@ Effects          :
 Description      : Open a vial and place on the ground at a high vantage point.
 
 Name             : Steadfast (id=1306749) [Spell Family (10)] 
+Hotfixed         : Tooltip
 School           : Physical
 Spell Type       : None
 Duration         : 10 seconds
@@ -152364,7 +152284,7 @@ Attributes       : No Redirection (35), No Reflection (39), Unknown (493)
 Effects          :
 #1 (id=1334282)  : Apply Aura (6) | Modify Block Value% (272)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
-Tooltip          : Black Value increased by $s1%.
+Tooltip          : Block Value increased by $s1%.
 
 Name             : Skywarden Pedant (id=1306759) [Passive] 
 School           : Physical
@@ -153793,22 +153713,6 @@ Effects          :
 #1 (id=1336850)  : Create Item (24)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Use at the Ambermill Leyline Focus to create the Tome of Dalaran.
-
-Name             : Split (id=1308463) 
-School           : Shadow
-Spell Type       : Magic
-Spell Level      : 50
-Range            : 100 yards
-Duration         : 5 seconds
-Proc Chance      : 101%
-Attributes       : Do Not Sheath (18), Periodic Can Crit (265), Aura Points On Client (268), Unknown (493)
-Effects          :
-#1 (id=1336980)  : Apply Aura (6) | Periodic Damage (3): shadow every 1 seconds
-                   Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
-#2 (id=1336981)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
-Description      : Split the target in two, inflicting $o1 Shadow damage over $d. Deals $s2 times as much damage if applied while in front of the target.
-Tooltip          : Inflicting $w1 Shadow damage every $t1 sec.
 
 Name             : Bitter Cold (id=1308511) 
 School           : Physical
@@ -156439,7 +156343,6 @@ Effects          :
 #1 (id=1346259)  : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 713 | Scaled Value: 713 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (570 -> 713)
 Description      : Absorbs $s1 Fire damage, healing for all damage absorbed.
 Tooltip          : Absorbs $w1 Fire damage, healing for all damage absorbed.
 
@@ -156869,7 +156772,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349414)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316596) 
@@ -156881,7 +156783,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349415)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134615 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134615)
 Description      : $@spelldesc1247432
 
 Name             : Stock Crate (id=1316597) 
@@ -156893,7 +156794,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349416)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134616 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134616)
 Description      : $@spelldesc1247437
 
 Name             : Stock Crate (id=1316598) 
@@ -156905,7 +156805,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1349417)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134617 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134617)
 Description      : $@spelldesc1247442
 
 Name             : Wrack (desc=Rank 1) (id=1316697) [Spell Family (5)] 
@@ -157261,7 +157160,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=1350488)  : Direct Heal (10)
                    Base Value: 900 | Scaled Value: 900 (delta=0.2) | Value Multiplier: 1 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (720 -> 900)
 Description      : Heal your target for $s1.
 
 Name             : Forging Strike (id=1317432) 
@@ -158538,7 +158436,6 @@ Attributes       : Not In Combat (Only Peaceful) (28), Not an Action (92), Not a
 Effects          :
 #1 (id=1355870)  : Loot (189)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 134620 | Misc Value 2: 562 | Target: Self (1)
-Hotfixed         : Misc Value (134614 -> 134620)
 Description      : $@spelldesc1247451
 
 Name             : Ablaze (id=1320925) 
@@ -160801,7 +160698,6 @@ Effects          :
 Description      : When applied to your fishing pole, increases Fishing by $ec1 for 5 minutes.
 
 Name             : Explosive Trap (desc=Rank 3) (id=1334709) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -160815,12 +160711,10 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376807)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 33 | Scaled Value: 33 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 2) (id=1334724) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -160834,12 +160728,10 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376845)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 24 | Scaled Value: 24 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 1) (id=1334727) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -160853,26 +160745,21 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376851)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Attack Power 24 (id=1335843) [Passive, Hidden] 
-Hotfixed         : NEW SPELL
 School           : Physical
 Spell Type       : None
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
 #1 (id=1378641)  : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 24 | Scaled Value: 24 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 #2 (id=1378642)  : Apply Aura (6) | Modify Ranged Attack Power (124)
                    Base Value: 24 | Scaled Value: 24 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : +$s1 Attack Power.
 
 Name             : Increase Spell Dam 14 (id=1335846) [Passive, Hidden] 
-Hotfixed         : NEW SPELL
 School           : Nature
 Spell Type       : None
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
@@ -160880,9 +160767,7 @@ Effects          :
 #1 (id=1378646)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 14 | Scaled Value: 14 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 #2 (id=1378647)  : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 14 | Scaled Value: 14 | SP Coefficient: 1 | Misc Value: 126 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases damage and healing done by magical spells and effects by up to $s1.
 

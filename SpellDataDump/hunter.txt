@@ -1,6 +1,5 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71346 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
 Name             : Auto Shot (id=75) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -35,7 +34,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=678944)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 25 | Scaled Value: 25 | SP Coefficient: 0.175 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.14 -> 0.175), Base Value (20 -> 25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -710,7 +708,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681914)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 47.5 | Scaled Value: 47.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (38 -> 47.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -764,7 +761,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=682140)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 85 | Scaled Value: 85 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (68 -> 85)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -785,7 +781,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=681705)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 128.75 | Scaled Value: 128.75 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (103 -> 128.75)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -1489,7 +1484,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=691531)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 177.5 | Scaled Value: 177.5 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (142 -> 177.5)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -1510,7 +1504,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=690907)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 236.25 | Scaled Value: 236.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (189 -> 236.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -1531,7 +1524,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=691163)   : Apply Aura (6) | Periodic Heal (8): every 1 seconds
                    Base Value: 306.25 | Scaled Value: 306.25 | SP Coefficient: 0.25 | Target: Active Pet (5)
-Hotfixed         : SP Coefficient (0.2 -> 0.25), Base Value (245 -> 306.25)
 Description      : Heals your pet $s1 health every second while you focus.  Lasts $d.
 Tooltip          : Heals $s1 every second.
 
@@ -1748,7 +1740,6 @@ Effects          :
 Description      : Place a Frost trap that creates an ice slick around itself for $13810d when the first enemy approaches it. All enemies within $13810a1 yards will be slowed by $14207s1% while in the area of effect. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Frost Trap (id=13810) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Frost
 Spell Type       : Magic
@@ -1767,7 +1758,6 @@ Effects          :
 Tooltip          : Movement speed slowed by $s1%.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13812) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -1779,16 +1769,13 @@ Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight
 Effects          :
 #1 (id=691195)   : School Damage (2): fire
                    Base Value: 115 | Scaled Value: 119.8 (delta=0.26087) | Points Per Level: 0.8 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
-Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=691196)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334727 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (15 -> 0), Trigger Spell (0 -> 1334727), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 1) (id=13813) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -2649,7 +2636,6 @@ Effects          :
 Description      : Place a Frost trap that freezes the first enemy that approaches, preventing all action for up to $14309d. Any damage caused will break the ice. Trap will exist for $d. Only one Frost trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14314) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -2661,16 +2647,13 @@ Attributes       : No Redirection (35), No Reflection (39), Ignore Line of Sight
 Effects          :
 #1 (id=691370)   : School Damage (2): fire
                    Base Value: 163 | Scaled Value: 169 (delta=0.294479) | Points Per Level: 1 | Radius: 0 - 10 yards | Target: Source (22) -> any in Area (7)
-Hotfixed         : Target 2 (15 -> 7)
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=691371)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334724 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (24 -> 0), Trigger Spell (0 -> 1334724), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14315) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -2685,12 +2668,10 @@ Effects          :
                    Modified By: Clever Traps (19239 effect#2)
 #2 (id=690463)   : Trigger Spell (64): Explosive Trap
                    Base Value: 0 | Scaled Value: 7.2 (delta=0.244541) | Points Per Level: 1.2 | Trigger Spell: 1334709 | Target: at Self (18)
-Hotfixed         : Type (27 -> 64), Sub Type (3 -> 0), Delta (0 -> 0.244541), Period (2000 -> 0), Base Value (33 -> 0), Trigger Spell (0 -> 1334709), Points per Level (0 -> 1.2), Target 1 (28 -> 18)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 2) (id=14316) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -2711,7 +2692,6 @@ Effects          :
 Description      : Place a Fire trap that explodes when an enemy approaches, causing $14314s1 Fire damage and $1334724o1 additional Fire damage over $1334724d to all within $14314a1 yards. Trap will exist for $d. Only one Fire trap can be active at a time.
 
 Name             : Explosive Trap (desc=Rank 3) (id=14317) [Spell Family (9)] 
-Hotfixed         : Description
 Class            : Hunter
 School           : Fire
 Spell Type       : None
@@ -7769,7 +7749,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
-Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Engrave Helm - Catlike Reflexes (id=416083) 
 Class            : Hunter
@@ -7967,7 +7946,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
-Hotfixed         : Base Value (-20 -> -17)
 
 Name             : Adder Pheromone (id=416861) [Spell Family (9)] 
 School           : Physical
@@ -11155,7 +11133,6 @@ Effects          :
 Description      : Increases Attack Power against Beasts by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 
-Hotfixed         : Name, Description
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
@@ -11165,7 +11142,6 @@ Effects          :
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Multi-Shot (2643), Aimed Shot (19434), Aimed Shot (20900), Aimed Shot (20901), Aimed Shot (20902), Aimed Shot (20903), Aimed Shot (20904), Flanking Strike (415320), Flanking Strike (415327), Strider Kick (1317257)
                    Family Flags: 12, 17, 85
-Hotfixed         : Affects Spells
 Description      : Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.
 
 Name             : Survivalist's Discipline (id=1310496) [Spell Family (9), Passive, Hidden] 
@@ -11597,7 +11573,6 @@ Description      : $@spelldesc19410
 Tooltip          : $@spellaura19410
 
 Name             : Explosive Trap (desc=Rank 3) (id=1334709) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -11611,12 +11586,10 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376807)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 33 | Scaled Value: 33 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 2) (id=1334724) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -11630,12 +11603,10 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376845)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 24 | Scaled Value: 24 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Explosive Trap (desc=Rank 1) (id=1334727) [Spell Family (9)] 
-Hotfixed         : NEW SPELL
 Class            : Hunter
 School           : Fire
 Spell Type       : Magic
@@ -11649,7 +11620,6 @@ Attributes       : No Redirection (35), No Reflection (39), No Avoidance (102), 
 Effects          :
 #1 (id=1376851)  : Apply Aura in Area (27) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
-Hotfixed         : NEW EFFECT
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
