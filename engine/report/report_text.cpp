@@ -353,10 +353,10 @@ void print_spell_stats( std::ostream& os, const player_t& p )
       100 * buffed_stats.spell_crit_chance,
       100 * p.composite_spell_crit_chance(),
       p.composite_spell_crit_rating(),
-      100 * ( 1 / buffed_stats.spell_haste - 1 ),
+      100 * ( buffed_stats.spell_haste != 0 ? 1 / buffed_stats.spell_haste - 1 : 0 ),
       100 * ( 1 / p.composite_spell_haste() - 1 ),
       p.composite_spell_haste_rating(),
-      100 * ( 1 / buffed_stats.spell_cast_speed - 1 ),
+      100 * ( buffed_stats.spell_cast_speed != 0 ? 1 / buffed_stats.spell_cast_speed - 1 : 0 ),
       100 * ( 1 / p.cache.spell_cast_speed() - 1 ),
       buffed_stats.manareg_per_second,
       p.resource_regen_per_second( RESOURCE_MANA ),
@@ -388,10 +388,10 @@ void print_attack_stats( std::ostream& os, const player_t& p )
         100 * buffed_stats.oh_attack_expertise,
         100 * p.composite_melee_expertise( &( p.equipped_weapons.at( SLOT_OFF_HAND ) ) ),
         p.composite_expertise_rating(),
-        100 * ( 1 / buffed_stats.attack_haste - 1 ),
+        100 * ( buffed_stats.attack_haste != 0 ? 1 / buffed_stats.attack_haste - 1 : 0 ),
         100 * ( 1 / p.composite_melee_haste() - 1 ),
         p.composite_melee_haste_rating(),
-        100 * ( 1 / buffed_stats.auto_attack_speed - 1 ),
+        100 * ( buffed_stats.auto_attack_speed != 0 ? 1 / buffed_stats.auto_attack_speed - 1 : 0 ),
         100 * ( 1 / p.composite_melee_auto_attack_speed() - 1 ) );
   }
   else
@@ -413,10 +413,10 @@ void print_attack_stats( std::ostream& os, const player_t& p )
         100 * buffed_stats.mh_attack_expertise,
         100 * p.composite_melee_expertise( &( p.equipped_weapons.at( SLOT_MAIN_HAND ) ) ),
         p.current.stats.expertise_rating,
-        100 * ( 1 / buffed_stats.attack_haste - 1 ),
+        100 * ( buffed_stats.attack_haste != 0 ? 1 / buffed_stats.attack_haste - 1 : 0 ),
         100 * ( 1 / p.composite_melee_haste() - 1 ),
         p.composite_melee_haste_rating(),
-        100 * ( 1 / buffed_stats.auto_attack_speed - 1 ),
+        100 * ( buffed_stats.auto_attack_speed != 0 ? 1 / buffed_stats.auto_attack_speed - 1 : 0 ),
         100 * ( 1 / p.composite_melee_auto_attack_speed() - 1 ) );
   }
 }
@@ -796,7 +796,7 @@ void sim_summary_performance( std::ostream& os, sim_t* sim )
               chrono::to_fp_seconds( sim->init_time ),
               chrono::to_fp_seconds( sim->merge_time ),
               chrono::to_fp_seconds( sim->analyze_time ),
-              sim->iterations * sim->simulation_length.mean() / chrono::to_fp_seconds( sim->elapsed_cpu ),
+              chrono::to_fp_seconds( sim->elapsed_cpu ) > 0 ? sim->iterations * sim->simulation_length.mean() / chrono::to_fp_seconds( sim->elapsed_cpu ) : 0.0,
               util::sc_time_str() );
 #ifdef EVENT_QUEUE_DEBUG
   double total_p = 0;
