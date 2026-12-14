@@ -2246,7 +2246,8 @@ void player_t::create_special_effects()
     };
   };
 
-  if ( sim->overrides.flametongue_totem )
+  // The two totems do not stack: under Windfury Totem, Flametongue Totem does nothing (as WoWSims)
+  if ( sim->overrides.flametongue_totem && !sim->overrides.windfury_totem )
     raid_procs( { 8230, 8250, 10521, 15036 } );
 
   if ( sim->overrides.windfury_totem )
