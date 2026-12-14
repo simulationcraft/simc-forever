@@ -1893,6 +1893,10 @@ void unique_gear::register_special_effects()
   register_special_effect( 63604, generic::enable_all_item_effects );
   register_special_effect( { 8515, 10609, 10612 }, generic::windfury_totem );
   register_special_effect( { 8230, 8250, 10521, 15036 }, generic::flametongue_totem );
+
+  /* Procs whose game data states 100% and no rate */
+  // Heart of Wyrmthalak (22321): Flame Lash is 1.95 PPM on the attacking weapon's speed (WoWSims override)
+  register_special_effect( 27656, "1.95ppm" );
 }
 
 void unique_gear::unregister_special_effects()
