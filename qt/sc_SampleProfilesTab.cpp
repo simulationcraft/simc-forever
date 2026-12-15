@@ -85,13 +85,7 @@ void SC_SampleProfilesTab::fillTree( QDir baseDir )
 
       player_e player = PLAYER_MAX;
 
-      // Hack! For now...  Need to decide sim-wide just how the heck we want to refer to DKs.
-      // Hack²! For now... I didn't know how to add DH :D
-      if ( profile.contains( "Death_Knight" ) )
-        player = DEATH_KNIGHT;
-      else if ( profile.contains( "Demon_Hunter" ) )
-        player = DEMON_HUNTER;
-      else
+      // WoW Forever (Classic Era) has no Death Knight / Demon Hunter classes.
       {
         for ( player_e j = PLAYER_NONE; j < PLAYER_MAX; j++ )
         {
@@ -139,7 +133,7 @@ void SC_SampleProfilesTab::fillTree( QDir baseDir )
   }
 
   // Register all the added profiles ( done here so they show up alphabetically )
-  for ( player_e i = DEATH_KNIGHT; i <= WARRIOR; i++ )
+  for ( player_e i = DRUID; i <= WARRIOR; i++ )
   {
     if ( playerItems[ i ] )
     {
