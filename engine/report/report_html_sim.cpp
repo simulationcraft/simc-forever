@@ -261,7 +261,7 @@ void print_html_sim_summary( report::sc_html_stream& os, sim_t& sim )
              "<th>Speed Up:</th>\n"
              "<td>%.0f</td>\n"
              "</tr>\n",
-             sim.iterations * sim.simulation_length.mean() / chrono::to_fp_seconds(sim.elapsed_cpu) );
+             chrono::to_fp_seconds(sim.elapsed_cpu) > 0 ? sim.iterations * sim.simulation_length.mean() / chrono::to_fp_seconds(sim.elapsed_cpu) : 0.0 );
 
   os << "<tr class=\"left\">\n"
      << "<td colspan=\"2\"><h3>Settings:</h3></td>\n"
