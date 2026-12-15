@@ -1547,6 +1547,7 @@ Description      : Fade out, discouraging enemies from attacking you for $d.  Mo
 Tooltip          : Reduced threat level.
 
 Name             : Power Infusion (id=10060) [Spell Family (6)] 
+Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Priest
 School           : Holy
@@ -1568,7 +1569,15 @@ Effects          :
 #2 (id=688357)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Targeted Ally (21)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Description      : Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.
+#3 (id=1379273)  : Apply Aura (6) | Modify Healing% Done (136)
+                   Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Hotfixed         : NEW EFFECT
+#4 (id=1379274)  : Apply Aura (6) | Modify Damage Done% (79)
+                   Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Hotfixed         : NEW EFFECT
+Description      : Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
 Tooltip          : Spell damage and healing done increased by $s2%.
 
 Name             : Abolish Disease Effect (id=10872) [Hidden] 
@@ -4616,9 +4625,10 @@ Effects          :
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
 #2 (id=1048188)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
-                   Base Value: -15 | Scaled Value: -15 | Misc Value: 14 | Target: Self (1)
+                   Base Value: -60 | Scaled Value: -60 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
+Hotfixed         : Base Value (-15 -> -60)
 Description      : Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
 
 Name             : Pain Suppression (id=402004) [Spell Family (6)] 
@@ -4734,7 +4744,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1048638)  : Direct Heal (10)
-                   Base Value: 126 | Scaled Value: 133.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 252 | Scaled Value: 259.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
+Hotfixed         : Base Value (126 -> 252)
 Description      : Healing for $s1 every $402277t2 sec. for $402277d.
 
 Name             : Vampiric Touch (id=402668) [Spell Family (6)] 
@@ -6670,7 +6681,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1239259)  : Direct Heal (10)
-                   Base Value: 200 | Scaled Value: 208.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 400 | Scaled Value: 408.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
+Hotfixed         : Base Value (200 -> 400)
 Description      : Healing for $s1 every $1240732t2 sec. for $1240732d.
 
 Name             : Penance (desc=Rank 3) (id=1240724) [Spell Family (6)] 
@@ -6687,7 +6699,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1239260)  : Direct Heal (10)
-                   Base Value: 268 | Scaled Value: 279.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 536 | Scaled Value: 547.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
+Hotfixed         : Base Value (268 -> 536)
 Description      : Healing for $s1 every $1240733t2 sec. for $1240733d.
 
 Name             : Penance (desc=Rank 2) (id=1240727) [Spell Family (6)] 
@@ -7217,7 +7230,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1350036)  : Direct Heal (10)
-                   Base Value: 425 | Scaled Value: 425 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 850 | Scaled Value: 850 | SP Coefficient: 0.19 | Target: Channel Target (77)
+Hotfixed         : Base Value (425 -> 850)
 Description      : Healing for $s1 every $1316992t2 sec for $1316992d.
 
 Name             : Penance (desc=Rank 4) (id=1316992) [Spell Family (6)] 
