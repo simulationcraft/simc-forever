@@ -17623,7 +17623,7 @@ static const dbc_item_data_t::stats_t __item_stats_data[17620] = {
 
 // Items, ilevel 0-1300, wow build 1.60.1.71427
 
-static const std::array<dbc_item_data_t, 13711> __item_data_chunk0 { {
+static const std::array<dbc_item_data_t, 13712> __item_data_chunk0 { {
   { "Worn Shortsword",     25, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 7, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Bent Staff",     35, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 17, 2, 10, 0, 2900, 0.400000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Worn Mace",     36, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 4, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
@@ -31335,6 +31335,7 @@ static const std::array<dbc_item_data_t, 13711> __item_data_chunk0 { {
   { "Rhok'delar, Longbow of the Ancient Keepers", 289303, 0x00008000, 0x00006004, 0x00, 40, 1, 0, 0, 4, 15, 2, 2, 2, 2900, 0.600000f, 0.000000f, &__item_stats_data[7050], 2, 0x0004, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Berdun's Trusty Rifle", 290333, 0x00000000, 0x00002004, 0x00, 48, 0, 0, 0, 2, 26, 2, 3, 1, 3000, 0.600000f, 0.000000f, &__item_stats_data[17], 1, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Wild God's Blessing", 291869, 0x00000000, 0x40000000, 0x00, 72, 60, 0, 0, 4, 12, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[17618], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Big Bauble Bag", 294110, 0x00000000, 0x00007004, 0x00, 60, 0, 0, 0, 3, 18, 1, 0, 1, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
 } };
 
 static const std::array<util::span<const dbc_item_data_t>, 1> __item_data { {
