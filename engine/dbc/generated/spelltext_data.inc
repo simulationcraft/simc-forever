@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71427
-static constexpr std::array<spelltext_data_t, 8910> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8911> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8486,6 +8486,7 @@ static constexpr std::array<spelltext_data_t, 8910> __spelltext_data { {
   { 1308917, "Remove $s1 Disarm effect from target ally.", "Remove a Disarm effect.", 0 },
   { 1308937, "Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.", 0, 0 },
   { 1308939, "Fire Nova damage extends the duration of your Flame Shock on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.", 0, 0 },
+  { 1309005, "Deal $s2 Frost damage and slow movement speed by $s1% for $d. Strikes up to ${$x2-1} additional nearby enemies, may strike the original target multiple times.", "Movement slowed by $w1%.", 0 },
   { 1309062, "Shred damage extends the duration of your Rake on the target by ${$s1/1000} sec. Against Demons, this duration is extended by an additional ${$s2/1000} sec.", 0, 0 },
   { 1309191, "Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.", 0, 0 },
   { 1309283, "Increases movement speed while walking backwards by $s1% for $d1.", "Increases backwards run speed by $s1%.", 0 },
