@@ -154038,6 +154038,22 @@ Effects          :
                    Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
 Description      : Fire Nova damage extends the duration of your Flame Shock on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.
 
+Name             : Buriza-Do Spike (id=1309005) 
+School           : Frost
+Spell Type       : Magic
+Spell Level      : 30
+Range            : 100 yards
+Velocity         : 45 yards/sec
+Duration         : 5 seconds
+Attributes       : Not Shapeshifted (16), Suppress Caster Procs (112), Bouncy Chain Missiles (146), Suppress Weapon Procs (151), Not On Trivial (182), Show Mechanic as Combat Text (213), Aura Points On Client (268), Unknown (493)
+Effects          :
+#1 (id=1337864)  : Apply Aura (6) | Decrease Movement Speed% (33)
+                   Base Value: -40 | Scaled Value: -40 | Chain Multiplier: 1 | Mechanic: Snare | Chain Targets: 3 | Target: Targeted Enemy (6)
+#2 (id=1337865)  : School Damage (2): frost
+                   Base Value: 54 | Scaled Value: 54 (delta=0.23) | Chain Multiplier: 1 | Chain Targets: 3 | Target: Targeted Enemy (6)
+Description      : Deal $s2 Frost damage and slow movement speed by $s1% for $d. Strikes up to ${$x2-1} additional nearby enemies, may strike the original target multiple times.
+Tooltip          : Movement slowed by $w1%.
+
 Name             : Idol of Primal Attraction (id=1309062) [Spell Family (7), Passive, Hidden] 
 School           : Physical
 Spell Type       : None
