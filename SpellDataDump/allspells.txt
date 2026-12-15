@@ -73256,12 +73256,12 @@ Effects          :
 Description      : Used on plagued water elementals in Eastern Plaguelands.
 
 Name             : Snowball (id=21343) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 30 yards
 Velocity         : 25 yards/sec
-Proc Chance      : 101%
-Attributes       : Is Ability (4), No Threat (42), Unknown (493)
+Attributes       : Is Ability (4), No Threat (42), Suppress Caster Procs (112), Suppress Target Procs (113), Suppress Weapon Procs (151), Unknown (493)
 Effects          :
 #1 (id=699777)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
