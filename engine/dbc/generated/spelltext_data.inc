@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71427
-static constexpr std::array<spelltext_data_t, 8911> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8914> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -4204,6 +4204,7 @@ static constexpr std::array<spelltext_data_t, 8911> __spelltext_data { {
   {   21729, "Plants the beacon in the  Eastern Crater. Protect it from harm!", 0, 0 },
   {   21730, "Plants the beacon in the Western Crater. Protect it from harm!", 0, 0 },
   {   21794, "Use to muzzle a Frostwolf. Return the muzzled animal to the Frostwolf Stable Master.", 0, 0 },
+  {   21848, "Change yourself into something more befitting the wintry season.  Requires a Snowball to use.", "You are a snowman!", 0 },
   {   21849, "Gives the Gift of the Wild to all party and raid members, increasing armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.", "Increases armor by $s1, all attributes by $s2 and all resistances by $s3.", "Rank 1" },
   {   21850, "Gives the Gift of the Wild to all party and raid members, increasing armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.", "Increases armor by $s1, all attributes by $s2 and all resistances by $s3.", "Rank 2" },
   {   21866, "Use to train an Alterac Ram. Return the tamed animal to the Stormpike Stable Master.", 0, 0 },
@@ -8489,6 +8490,8 @@ static constexpr std::array<spelltext_data_t, 8911> __spelltext_data { {
   { 1309005, "Deal $s2 Frost damage and slow movement speed by $s1% for $d. Strikes up to ${$x2-1} additional nearby enemies, may strike the original target multiple times.", "Movement slowed by $w1%.", 0 },
   { 1309062, "Shred damage extends the duration of your Rake on the target by ${$s1/1000} sec. Against Demons, this duration is extended by an additional ${$s2/1000} sec.", 0, 0 },
   { 1309191, "Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.", 0, 0 },
+  { 1309230, "Reduces the hit chance of Root and Snare effects against you by $s1%.", 0, 0 },
+  { 1309241, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.", "Healing done increased by up to $s1 and damage done increased by up to $s2.", 0 },
   { 1309283, "Increases movement speed while walking backwards by $s1% for $d1.", "Increases backwards run speed by $s1%.", 0 },
   { 1309315, "Poisons target for $s1 Nature damage every $t1 sec for $d.", "$s1 Nature damage inflicted every $t1 sec.", 0 },
   { 1309369, "Increases movement speed by $s1% in Silverpine Forest and Hillsbrad Foothills.", "Movement speed increased by $s1%.", 0 },

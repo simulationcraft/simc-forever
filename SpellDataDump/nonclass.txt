@@ -28819,12 +28819,12 @@ Effects          :
 Description      : Used on plagued water elementals in Eastern Plaguelands.
 
 Name             : Snowball (id=21343) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 30 yards
 Velocity         : 25 yards/sec
-Proc Chance      : 101%
-Attributes       : Is Ability (4), No Threat (42), Unknown (493)
+Attributes       : Is Ability (4), No Threat (42), Suppress Caster Procs (112), Suppress Target Procs (113), Suppress Weapon Procs (151), Unknown (493)
 Effects          :
 #1 (id=699777)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
@@ -30790,6 +30790,21 @@ Attributes       : Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=699600)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Nearby Target (38)
+
+Name             : Snowman (id=21848) 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Cast Time        : 1.5 seconds
+Duration         : Aura (infinite)
+Proc Chance      : 101%
+Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Unknown (493)
+Aura Interrupt   : Hostile Action Received (0), Damage (1)
+Effects          :
+#2 (id=699181)   : Apply Aura (6) | Stun (12)
+                   Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+Description      : Change yourself into something more befitting the wintry season.  Requires a Snowball to use.
+Tooltip          : You are a snowman!
 
 Name             : Alterac Ram Collar DND (id=21866) 
 School           : Physical
@@ -72944,6 +72959,34 @@ Effects          :
 #2 (id=1338093)  : Dummy (3)
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
 Description      : Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.
+
+Name             : Resist Snare/Root 10 (id=1309230) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1338162)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 10 | Scaled Value: 10 | Mechanic: Root | Target: Self (1)
+#2 (id=1338163)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 10 | Scaled Value: 10 | Mechanic: Snare | Target: Self (1)
+Description      : Reduces the hit chance of Root and Snare effects against you by $s1%.
+
+Name             : Legwraps of Gathering Flame (id=1309241) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Allow While Sitting (27), Unknown (493)
+Effects          :
+#1 (id=1338175)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 44 | Scaled Value: 44 | Misc Value: 126 | Target: Self (1)
+Hotfixed         : Base Value (25 -> 44)
+#2 (id=1338176)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Hotfixed         : Base Value (8 -> 15)
+#3 (id=1338177)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
+                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.
+Tooltip          : Healing done increased by up to $s1 and damage done increased by up to $s2.
 
 Name             : !deepS (id=1309283) 
 School           : Physical
