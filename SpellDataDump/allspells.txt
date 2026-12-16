@@ -154081,6 +154081,17 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
 Description      : Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.
 
+Name             : Resist Snare/Root 10 (id=1309230) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1338162)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 10 | Scaled Value: 10 | Mechanic: Root | Target: Self (1)
+#2 (id=1338163)  : Apply Aura (6) | Mechanic Resistance (117)
+                   Base Value: 10 | Scaled Value: 10 | Mechanic: Snare | Target: Self (1)
+Description      : Reduces the hit chance of Root and Snare effects against you by $s1%.
+
 Name             : !deepS (id=1309283) 
 School           : Physical
 Spell Type       : None
