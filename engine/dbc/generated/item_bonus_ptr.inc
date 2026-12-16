@@ -1,4 +1,4 @@
-// Item bonuses, wow build 1.60.1.71091
+// Item bonuses, wow build 1.60.2.71347
 static constexpr std::array<item_bonus_entry_t, 1126> __ptr_item_bonus_data { {
   {  5022, 3407, 15,       0,       0,       0,       0,  0 },
   {  5429, 3524,  0,       0,       0,       0,       0,  0 },

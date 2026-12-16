@@ -1,4 +1,4 @@
-// Item name descriptions, wow build 1.60.1.71091
+// Item name descriptions, wow build 1.60.2.71347
 static constexpr std::array<item_name_description_t, 92> __ptr_item_name_description_data { {
   { 13921, "Raid Unique (3)"                             },
   { 13967, "Blue"                                        },
