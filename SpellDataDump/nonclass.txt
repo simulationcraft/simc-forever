@@ -72971,6 +72971,23 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Mechanic: Snare | Target: Self (1)
 Description      : Reduces the hit chance of Root and Snare effects against you by $s1%.
 
+Name             : Legwraps of Gathering Flame (id=1309241) [Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Allow While Sitting (27), Unknown (493)
+Effects          :
+#1 (id=1338175)  : Apply Aura (6) | Modify Healing Power (135)
+                   Base Value: 44 | Scaled Value: 44 | Misc Value: 126 | Target: Self (1)
+Hotfixed         : Base Value (25 -> 44)
+#2 (id=1338176)  : Apply Aura (6) | Damage Done (13)
+                   Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Hotfixed         : Base Value (8 -> 15)
+#3 (id=1338177)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
+                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.
+Tooltip          : Healing done increased by up to $s1 and damage done increased by up to $s2.
+
 Name             : !deepS (id=1309283) 
 School           : Physical
 Spell Type       : None
