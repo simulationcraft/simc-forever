@@ -14,18 +14,12 @@
 #include "sc_enums.hpp"
 
 set_bonus_t::set_bonus_t( player_t* player )
-  : actor( player ), set_bonus_spec_data( SET_BONUS_MAX ), set_bonus_spec_count( SET_BONUS_MAX )
+  : actor( player ), set_bonus_data( SET_BONUS_MAX ), set_bonus_count( SET_BONUS_MAX )
 {
-  for ( size_t i = 0; i < set_bonus_spec_data.size(); i++ )
+  for ( size_t i = 0; i < set_bonus_data.size(); i++ )
   {
-    set_bonus_spec_data[ i ].resize( actor->dbc->specialization_max_per_class() );
-    set_bonus_spec_count[ i ].resize( actor->dbc->specialization_max_per_class() );
-    // For now only 2, and 4 set bonuses
-    for ( size_t j = 0; j < set_bonus_spec_data[ i ].size(); j++ )
-    {
-      set_bonus_spec_data[ i ][ j ].resize( N_BONUSES, set_bonus_data_t( spell_data_t::not_found() ) );
-      set_bonus_spec_count[ i ][ j ] = 0;
-    }
+    set_bonus_data[ i ].resize( N_BONUSES, set_bonus_data_t( spell_data_t::not_found() ) );
+    set_bonus_count[ i ] = 0;
   }
 
   if ( actor->is_pet() || actor->is_enemy() )
@@ -48,33 +42,12 @@ set_bonus_t::set_bonus_t( player_t* player )
     // but for 0 we directly set to 0 for set_bonus_e::B1(0)
     auto threshold = bonus.bonus == 0 ? 0 : bonus.bonus - 1;
 
-    // T17 onwards and PVP, new world, spec specific set bonuses. Overrides are
-    // going to be provided by the new set_bonus= option, so no need to
-    // translate anything from the old set bonus options.
-    //
-    // All specs and trait sub trees share the same set bonus
-    if ( bonus.spec == -1 )
+    if ( set_bonus_data[ bonus.enum_id ][ threshold ].bonus )
     {
-      for ( size_t spec_idx = 0; spec_idx < set_bonus_spec_data[ bonus.enum_id ].size(); spec_idx++ )
-      {
-        // Don't allow generic set bonus to override spec specific one, if it exists. The exporter
-        // should export data so that this will never happen, but be extra careful.
-        if ( set_bonus_spec_data[ bonus.enum_id ][ spec_idx ][ threshold ].bonus )
-        {
-          continue;
-        }
+      continue;
+    }
 
-        set_bonus_spec_data[ bonus.enum_id ][ spec_idx ][ threshold ].bonus = &bonus;
-      }
-    }
-    // Note, spec and hero tree specific set bonuses are allowed to override "generic" bonuses (bonus.spec == -1 &&
-    // bonus.trait_sub_tree == -1)
-    else
-    {
-      assert( bonus.spec > 0 );
-      specialization_e spec = static_cast<specialization_e>( bonus.spec );
-      set_bonus_spec_data[ bonus.enum_id ][ dbc::spec_idx( spec ) ][ threshold ].bonus = &bonus;
-    }
+    set_bonus_data[ bonus.enum_id ][ threshold ].bonus = &bonus;
   }
 }
 
@@ -106,16 +79,13 @@ void set_bonus_t::initialize_items()
         continue;
 
       bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
-      bool has_spec = bonus.spec == static_cast<int>( actor->_spec );
-
-      bool has_no_constraint = bonus.spec == -1;
 
       if ( range::find( item_ids, item.parsed.data.id ) != item_ids.end() )
         continue;
 
-      if ( has_class && ( has_spec || has_no_constraint ) )
+      if ( has_class )
       {
-        set_bonus_spec_count[ bonus.enum_id ][ spec_idx( actor->_spec ) ]++;
+        set_bonus_count[ bonus.enum_id ]++;
         item_ids.push_back( item.parsed.data.id );
         break;
       }
@@ -134,19 +104,16 @@ std::vector<const item_set_bonus_t*> set_bonus_t::enabled_set_bonus_data() const
   if ( actor->sim->disable_set_bonuses == 1 )  // Or if global disable set bonus override is used.
     return bonuses;
 
-  for ( auto& spec_data : set_bonus_spec_data )
+  for ( auto& bonus_type : set_bonus_data )
   {
-    for ( auto& bonus_type : spec_data )
+    for ( auto& bonus_data : bonus_type )
     {
-      for ( auto& bonus_data : bonus_type )
-      {
-        // Most specs have the fourth specialization empty, or only have limited number of roles, so there's no set
-        // bonuses for those entries
-        if ( !bonus_data.bonus || bonus_data.quiet || !bonus_data.spell->ok() )
-          continue;
+      // Most specs have the fourth specialization empty, or only have limited number of roles, so there's no set
+      // bonuses for those entries
+      if ( !bonus_data.bonus || bonus_data.quiet || !bonus_data.spell->ok() )
+        continue;
 
-        bonuses.push_back( bonus_data.bonus );
-      }
+      bonuses.push_back( bonus_data.bonus );
     }
   }
 
@@ -155,18 +122,14 @@ std::vector<const item_set_bonus_t*> set_bonus_t::enabled_set_bonus_data() const
 
 // Fast accessor to a set bonus spell, returns the spell, or spell_data_t::not_found()
 
-const spell_data_t* set_bonus_t::set( specialization_e spec, set_bonus_type_e tier, set_bonus_e bonus ) const
+const spell_data_t* set_bonus_t::set( set_bonus_type_e tier, set_bonus_e bonus ) const
 {
-  if ( spec_idx( spec ) < 0 )
-    return spell_data_t::nil();
-
 #ifndef NDEBUG
-  assert( set_bonus_spec_data.size() > static_cast<unsigned>( tier ) );
-  assert( set_bonus_spec_data[ tier ].size() > as<unsigned>( spec_idx( spec ) ) );
-  assert( set_bonus_spec_data[ tier ][ spec_idx( spec ) ].size() > static_cast<unsigned>( bonus ) );
+  assert( set_bonus_data.size() > static_cast<unsigned>( tier ) );
+  assert( set_bonus_data[ tier ].size() > static_cast<unsigned>( bonus ) );
 #endif
 
-  return set_bonus_spec_data[ tier ][ spec_idx( spec ) ][ bonus ].spell;
+  return set_bonus_data[ tier ][ bonus ].spell;
 }
 
 void set_bonus_t::initialize()
@@ -188,27 +151,22 @@ void set_bonus_t::initialize()
   // Enable set bonuses then. This is a combination of item-based enablation
   // (enough items to enable a set bonus), and override based set bonus
   // enablation. As always, user options override everything else.
-  for ( size_t idx = 0; idx < set_bonus_spec_data.size(); idx++ )
+  for ( size_t idx = 0; idx < set_bonus_data.size(); idx++ )
   {
-    for ( size_t spec_idx = 0; spec_idx < set_bonus_spec_data[ idx ].size(); spec_idx++ )
+    for ( size_t bonus_idx = 0; bonus_idx < set_bonus_data[ idx ].size(); bonus_idx++ )
     {
-      for ( size_t bonus_idx = 0; bonus_idx < set_bonus_spec_data[ idx ][ spec_idx ].size(); bonus_idx++ )
-      {
-        set_bonus_data_t& data = set_bonus_spec_data[ idx ][ spec_idx ][ bonus_idx ];
+        set_bonus_data_t& data = set_bonus_data[ idx ][ bonus_idx ];
 
         // No set bonus for spec, skip
         if ( data.bonus == nullptr )
           continue;
 
         bool is_overridden = data.overridden > 0;
-        bool is_in_range = false;
+        bool is_in_range;
         if ( data.bonus->bonus )
-          is_in_range = set_bonus_spec_count[ idx ][ spec_idx ] >= data.bonus->bonus && data.overridden == -1;
+          is_in_range = set_bonus_count[ idx ] >= data.bonus->bonus && data.overridden == -1;
         else
-          is_in_range = set_bonus_spec_count[ idx ][ spec_idx ] > data.bonus->bonus && data.overridden == -1;
-
-        bool is_allowed_spec = data.bonus->has_spec( actor->_spec );
-        bool is_equippable = is_allowed_spec;
+          is_in_range = set_bonus_count[ idx ] > data.bonus->bonus && data.overridden == -1;
 
         bool enable_2_set = util::str_compare_ci( actor->sim->enable_2_set, data.bonus->tier );
         bool disable_2_set = util::str_compare_ci( actor->sim->disable_2_set, data.bonus->tier );
@@ -222,7 +180,7 @@ void set_bonus_t::initialize()
 
         bool is_enabled = is_enabled_2p || is_enabled_4p;
 
-        if ( is_equippable && ( is_overridden || is_in_range || is_enabled ) )
+        if ( is_overridden || is_in_range || is_enabled )
         {
           if ( is_disabled_2p || is_disabled_4p )
             data.enabled = false;
@@ -232,7 +190,6 @@ void set_bonus_t::initialize()
             data.enabled = true;
           }
         }
-      }
     }
   }
 
@@ -257,7 +214,7 @@ void set_bonus_t::parse_set_bonus_string()
 
     if ( parse_set_bonus_option_verbose( value, tier, bonus, enabled, spec ) )
     {
-      set_bonus_spec_data[ tier ][ dbc::spec_idx( spec, actor->dbc->ptr ) ][ bonus ].overridden = enabled;
+      set_bonus_data[ tier ][ bonus ].overridden = enabled;
       continue;
     }
 
@@ -282,9 +239,7 @@ void set_bonus_t::parse_set_bonus_string()
       return;
     }
 
-    int _idx = dbc::spec_idx( actor->specialization(), actor->dbc->ptr );
-
-    set_bonus_spec_data[ tier ][ _idx ][ bonus ].overridden = opt_val;
+    set_bonus_data[ tier ][ bonus ].overridden = opt_val;
   }
 }
 
@@ -300,13 +255,12 @@ void set_bonus_t::enable_all_sets()
       continue;
 
     bool has_class = bonus.class_id == -1 || bonus.class_id == util::class_id( actor->type );
-    bool has_spec  = bonus.spec == -1 || bonus.spec == static_cast<int>( actor->_spec );
 
-    if ( has_class && has_spec )
+    if ( has_class )
     {
       auto threshold = bonus.bonus == 0 ? 0 : bonus.bonus - 1;
 
-      set_bonus_spec_data[ bonus.enum_id ][ spec_idx( spec ) ][ threshold ].overridden = 1;
+      set_bonus_data[ bonus.enum_id ][ threshold ].overridden = 1;
     }
   }
 }
@@ -316,19 +270,16 @@ void set_bonus_t::enable_set_bonus( specialization_e spec, set_bonus_type_e tier
   if ( spec_idx( spec ) < 0 )
     return;
 
-  auto& entry = set_bonus_spec_data[ tier ][ spec_idx( spec ) ][ bonus ];
+  auto& entry = set_bonus_data[ tier ][ bonus ];
 
   entry.enabled = true;
   entry.spell = actor->find_spell( entry.bonus->spell_id );
   entry.quiet = quiet;
 }
 
-bool set_bonus_t::has_set_bonus( specialization_e spec, set_bonus_type_e tier, set_bonus_e bonus ) const
+bool set_bonus_t::has_set_bonus( set_bonus_type_e tier, set_bonus_e bonus ) const
 {
-  if ( spec_idx( spec ) < 0 )
-    return false;
-
-  return set_bonus_spec_data[ tier ][ spec_idx( spec ) ][ bonus ].enabled;
+  return set_bonus_data[ tier ][ bonus ].enabled;
 }
 
 std::string set_bonus_t::to_string() const
@@ -339,27 +290,19 @@ std::string set_bonus_t::to_string() const
 void sc_format_to( const set_bonus_t& sb, fmt::format_context::iterator out )
 {
   int i = 0;
-  for ( size_t idx = 0; idx < sb.set_bonus_spec_data.size(); idx++ )
+  for ( size_t idx = 0; idx < sb.set_bonus_data.size(); idx++ )
   {
-    for ( size_t spec_idx = 0; spec_idx < sb.set_bonus_spec_data[ idx ].size(); spec_idx++ )
+    for ( size_t bonus_idx = 0; bonus_idx < sb.set_bonus_data[ idx ].size(); bonus_idx++ )
     {
-      for ( size_t bonus_idx = 0; bonus_idx < sb.set_bonus_spec_data[ idx ][ spec_idx ].size(); bonus_idx++ )
+      auto& data = sb.set_bonus_data[ idx ][ bonus_idx ];
+      if ( data.bonus == nullptr )
+        continue;
+
+      if ( data.overridden >= 1 || ( data.overridden == -1 && sb.set_bonus_count[ idx ] >= data.bonus->bonus ) )
       {
-        auto& data = sb.set_bonus_spec_data[ idx ][ spec_idx ][ bonus_idx ];
-        if ( data.bonus == nullptr )
-          continue;
-
-        // sanely reporting the active subtree is nonfeasible without a lot
-        // of additional code. we'll just omit this for now.
-
-        if ( data.overridden >= 1 ||
-             ( data.overridden == -1 && sb.set_bonus_spec_count[ idx ][ spec_idx ] >= data.bonus->bonus ) )
-        {
-          fmt::format_to( out, "{}{{ {}, {}, {}, {} piece bonus {} }}", i > 0 ? ", " : "", data.bonus->set_name,
-                          data.bonus->set_opt_name, util::specialization_string( sb.actor->specialization() ),
-                          data.bonus->bonus, ( data.overridden >= 1 ) ? " (overridden)" : "" );
-          ++i;
-        }
+        fmt::format_to( out, "{}{{ {}, {}, {} piece bonus {} }}", i > 0 ? ", " : "", data.bonus->set_name,
+                        data.bonus->set_opt_name, data.bonus->bonus, ( data.overridden >= 1 ) ? " (overridden)" : "" );
+        ++i;
       }
     }
   }
@@ -369,23 +312,18 @@ std::string set_bonus_t::to_profile_string( const std::string& newline ) const
 {
   std::string s;
 
-  for ( size_t idx = 0; idx < set_bonus_spec_data.size(); idx++ )
+  for ( size_t idx = 0; idx < set_bonus_data.size(); idx++ )
   {
-    for ( size_t spec_idx = 0; spec_idx < set_bonus_spec_data[ idx ].size(); spec_idx++ )
+    for ( size_t bonus_idx = 0; bonus_idx < set_bonus_data[ idx ].size(); bonus_idx++ )
     {
-      for ( size_t bonus_idx = 0; bonus_idx < set_bonus_spec_data[ idx ][ spec_idx ].size(); bonus_idx++ )
-      {
-        const set_bonus_data_t& data = set_bonus_spec_data[ idx ][ spec_idx ][ bonus_idx ];
-        if ( data.bonus == nullptr )
-          continue;
+      const set_bonus_data_t& data = set_bonus_data[ idx ][ bonus_idx ];
+      if ( data.bonus == nullptr )
+        continue;
 
-        unsigned spec_role_idx = static_cast<int>( spec_idx );
+      if ( data.overridden == -1 && set_bonus_count[ idx ] < data.bonus->bonus )
+        continue;
 
-        if ( data.overridden == -1 && set_bonus_spec_count[ idx ][ spec_role_idx ] < data.bonus->bonus )
-          continue;
-
-        s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
-      }
+      s += fmt::format( "# set_bonus={}_{}pc=1{}", data.bonus->set_opt_name, data.bonus->bonus, newline );
     }
   }
 
@@ -399,7 +337,7 @@ std::unique_ptr<expr_t> set_bonus_t::create_expression( const player_t*, util::s
     return expr_t::create_constant( type, 0.0 );
 
   set_bonus_type_e tier = SET_BONUS_NONE;
-  set_bonus_e bonus = B_NONE;
+  set_bonus_e bonus     = B_NONE;
 
   if ( !parse_set_bonus_option( type, tier, bonus ) )
   {
@@ -410,14 +348,7 @@ std::unique_ptr<expr_t> set_bonus_t::create_expression( const player_t*, util::s
 
   if ( tier != SET_BONUS_NONE )
   {
-    for ( const auto& bonus_type : set_bonus_spec_data[ tier ] )
-    {
-      if ( bonus_type[ bonus ].spell->id() > 0 )
-      {
-        state = true;
-        break;
-      }
-    }
+    state = set_bonus_data[ tier ][ bonus ].spell->id() > 0;
   }
 
   return expr_t::create_constant( type, static_cast<double>( state ) );

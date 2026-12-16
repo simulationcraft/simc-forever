@@ -15265,11 +15265,10 @@ void player_t::parse_all_passive_talents()
 
 void player_t::parse_all_passive_sets()
 {
-  for ( const auto& bonus_type : sets->set_bonus_spec_data )
+  for ( const auto& bonus_type : sets->set_bonus_data )
     for ( const auto& bonus : bonus_type )
-      for ( const auto& data : bonus )
-        if ( data.enabled )
-          parse_passive_effects( data.spell, false, PARSE_SOURCE_SET );
+      if ( bonus.enabled )
+        parse_passive_effects( bonus.spell, false, PARSE_SOURCE_SET );
 }
 
 // A buff cast on a lower level target lands as the highest rank whose spell level is at most 10 above the target's

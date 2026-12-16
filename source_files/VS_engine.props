@@ -58,6 +58,7 @@ To change the list of source files run synchronize.py
 		<ClInclude Include="..\engine\dbc\rand_prop_points.hpp" />
 		<ClInclude Include="..\engine\dbc\rank_spells.hpp" />
 		<ClInclude Include="..\engine\dbc\sc_spell_info.hpp" />
+		<ClInclude Include="..\engine\dbc\set_bonus.hpp" />
 		<ClInclude Include="..\engine\dbc\specialization.hpp" />
 		<ClInclude Include="..\engine\dbc\specialization_spell.hpp" />
 		<ClInclude Include="..\engine\dbc\spell_data.hpp" />

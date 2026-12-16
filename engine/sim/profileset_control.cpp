@@ -273,7 +273,7 @@ void report_json( const sim_t& sim, js::JsonOutput& output )
 bool set_bonus_enabled_t::evaluate_post_init()
 {
   if ( target_player )
-    return target_player->sets->has_set_bonus( target_player->specialization(), tier, count );
+    return target_player->sets->has_set_bonus(tier, count );
   return true;
 }
 

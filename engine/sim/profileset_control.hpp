@@ -1,7 +1,7 @@
 #pragma once
 
+#include "dbc/set_bonus.hpp"
 #include "player/player.hpp"
-#include "player/rating.hpp"
 #include "sc_enums.hpp"
 #include "util/generic.hpp"
 

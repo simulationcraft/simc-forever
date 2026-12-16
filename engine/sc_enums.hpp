@@ -764,21 +764,6 @@ enum set_bonus_e
   B_MAX  = 8
 };
 
-/**
- * @brief Type safe tier enum.
- *
- * MUST correspond to the ordering in
- * dbc_extract/dbc/generator.py SetBonusListGenerator::set_bonus_map
- */
-enum set_bonus_type_e
-{
-  SET_BONUS_NONE = -1,
-
-  // Actual tier support in SIMC
-  T1, // Barrow Deeps and Hyjal Summit
-  SET_BONUS_MAX
-};
-
 enum stat_e
 {
   STAT_NONE = 0,

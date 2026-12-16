@@ -54,6 +54,7 @@ HEADERS += engine/dbc/racial_spells.hpp
 HEADERS += engine/dbc/rand_prop_points.hpp
 HEADERS += engine/dbc/rank_spells.hpp
 HEADERS += engine/dbc/sc_spell_info.hpp
+HEADERS += engine/dbc/set_bonus.hpp
 HEADERS += engine/dbc/specialization.hpp
 HEADERS += engine/dbc/specialization_spell.hpp
 HEADERS += engine/dbc/spell_data.hpp

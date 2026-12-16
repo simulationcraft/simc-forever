@@ -8,6 +8,7 @@
 #include "config.hpp"
 
 #include "dbc/data_definitions.hh"
+#include "dbc/set_bonus.hpp"
 #include "sc_enums.hpp"
 #include "util/format.hpp"
 #include "util/string_view.hpp"
@@ -26,7 +27,8 @@ struct set_bonus_t
 {
   // Some magic constants
   static constexpr unsigned N_BONUSES = 8;  // Number of set bonuses in tier gear
-  static constexpr int current_sets[] = { T1 };
+  // TODO: Determine if this is something we want to support in Forever.
+  static constexpr int current_sets[] = { SET_BONUS_NONE };
 
   struct set_bonus_data_t
   {
@@ -42,19 +44,17 @@ struct set_bonus_t
   };
 
   // Data structure definitions
-  using bonus_t = std::vector<set_bonus_data_t>;
-  using bonus_type_t = std::vector<bonus_t>;
+  using bonus_type_t = std::vector<set_bonus_data_t>;
   using set_bonus_type_t = std::vector<bonus_type_t>;
 
-  using bonus_count_t = std::vector<unsigned int>;
-  using set_bonus_count_t = std::vector<bonus_count_t>;
+  using set_bonus_count_t = std::vector<unsigned int>;
 
   player_t* actor;
 
   // Set bonus data structure
-  set_bonus_type_t set_bonus_spec_data;
+  set_bonus_type_t set_bonus_data;
   // Set item counts
-  set_bonus_count_t set_bonus_spec_count;
+  set_bonus_count_t set_bonus_count;
 
   set_bonus_t( player_t* p );
 
@@ -78,10 +78,10 @@ struct set_bonus_t
   std::vector<const item_set_bonus_t*> enabled_set_bonus_data() const;
 
   // Fast accessor to a set bonus spell, returns the spell, or spell_data_t::not_found()
-  const spell_data_t* set( specialization_e spec, set_bonus_type_e set_bonus, set_bonus_e bonus ) const;
+  const spell_data_t* set( set_bonus_type_e set_bonus, set_bonus_e bonus ) const;
 
   // Fast accessor for checking whether a set bonus is enabled
-  bool has_set_bonus( specialization_e spec, set_bonus_type_e set_bonus, set_bonus_e bonus ) const;
+  bool has_set_bonus( set_bonus_type_e set_bonus, set_bonus_e bonus ) const;
 
   bool parse_set_bonus_option( util::string_view opt_str, set_bonus_type_e& set_bonus, set_bonus_e& bonus );
   bool parse_set_bonus_option_verbose( util::string_view opt_str, set_bonus_type_e& set_bonus, set_bonus_e& bonus,

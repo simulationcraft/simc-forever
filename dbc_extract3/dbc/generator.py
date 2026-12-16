@@ -2228,7 +2228,7 @@ class SpellDataGenerator(DataGenerator):
 
         # Relevant set bonuses
         for set_spell_data in self.db('ItemSetSpell').values():
-            if not SetBonusListGenerator.is_extract_set_bonus(set_spell_data.id_parent)[0]:
+            if not SetBonusEnumGenerator.is_extract_set_bonus(set_spell_data.id_parent)[0]:
                 continue
 
             mask_class = 0
@@ -2986,49 +2986,64 @@ class SpecializationSpellGenerator(DataGenerator):
 
         self.output_footer()
 
-class SetBonusListGenerator(DataGenerator):
+class SetBonusEnumGenerator(DataGenerator):
     # These set bonuses map directly to set bonuses in ItemSet/ItemSetSpell
-    # (the bonuses array is the id in ItemSet, and
-    # ItemSetSpell::id_item_set).
+    # (the id in ItemSet and ItemSetSpell::id_item_set).
+    # This is done as a list of tuples purely for organization purposes.
     #
-    # NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE
-    # ====================================================================
-    # The ordering of this array _MUST_ match the ordering of
-    # "set_bonus_type_e" enumeration in sc_enum.hpp or very bad
-    # things will happen.
-    # ====================================================================
-    # NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE NOTE
-    set_bonus_map = [
-        {
-            'name': 'tier1',
-            'bonuses': [
-                2112, 2113, 2114, 2115, # druid
-                2101, # hunter
-                2098, # mage
-                2106, 2107, 2108, # paladin
-                2104, 2105, # priest
-                2099, # rogue
-                2109, 2110, 2111, # shaman
-                2100, # warlock
-                2102, 2103 # warrior
-            ],
-            'tier': 'T1'
-        }
+    # Set bonus IDs will be re-ordered.
+    _set_bonus_list = [
+        # Barrows Deep / Hyjal Summit / Onyxia
+        (
+            2112, 2113, 2114, 2115, # druid
+            2101, # hunter
+            2098, # mage
+            2106, 2107, 2108, # paladin
+            2104, 2105, # priest
+            2099, # rogue
+            2109, 2110, 2111, # shaman
+            2100, # warlock
+            2102, 2103 # warrior
+        )
     ]
+    # This is for determining actual output order / index.
+    _set_bonus_list_flattened = [bonus for tuple in _set_bonus_list for bonus in tuple]
 
     @staticmethod
     def is_extract_set_bonus(bonus):
-        for idx in range(0, len(SetBonusListGenerator.set_bonus_map)):
-            if bonus in SetBonusListGenerator.set_bonus_map[idx]['bonuses']:
-                return True, idx
+        try:
+            return True, SetBonusEnumGenerator._set_bonus_list_flattened.index(bonus)
+        except ValueError:
+            return False, -1
 
-        return False, -1
+    def filter(self):
+        data = []
 
+        for id, set_data in self.db('ItemSet').items():
+            is_set_bonus, set_index = SetBonusEnumGenerator.is_extract_set_bonus(id)
+            if not is_set_bonus:
+                continue
+
+            data.append({ 'name': set_data.name, 'index': set_index })
+
+        return data
+
+    def generate(self, set_bonuses = None):
+        set_bonuses.sort(key = lambda v: (v['index']))
+
+        self._out.write('enum set_bonus_type_e {\n')
+        self._out.write('  SET_BONUS_NONE        = -1,\n')
+        for set_bonus in set_bonuses:
+            self._out.write('  {:<26},\n'.format(util.tokenize(set_bonus['name'])).upper())
+        self._out.write('  SET_BONUS_MAX\n')
+        self._out.write('};\n\n')
+
+class SetBonusListGenerator(DataGenerator):
     def filter(self):
         data = []
         for id, set_spell_data in self.db('ItemSetSpell').items():
             set_id = set_spell_data.id_parent
-            is_set_bonus, set_index = SetBonusListGenerator.is_extract_set_bonus(set_id)
+            is_set_bonus, set_index = SetBonusEnumGenerator.is_extract_set_bonus(set_id)
             if not is_set_bonus:
                 continue
 
@@ -3041,9 +3056,9 @@ class SetBonusListGenerator(DataGenerator):
 
             base_entry = {
                 'index'       : set_index,
+                'tier'        : util.tokenize(item_set.name),
                 'set_bonus_id': id,
                 'bonus'       : set_spell_data.n_req_items,
-                'spec'        : -1, # no spec required
             }
 
             class_ = set()
@@ -3081,15 +3096,15 @@ class SetBonusListGenerator(DataGenerator):
                 length = len(data))
 
         _hdr_specifiers = (
-            '{: <43}', '{: <30}', '{: <12}', '{: <6}', '{: <5}', '{: <3}', '{: <3}', '{: <4}', '{: <7}', '{}'
+            '{: <43}', '{: <30}', '{: <12}', '{: <6}', '{: <5}', '{: <3}', '{: <3}', '{: <7}', '{}'
         )
 
         _data_specifiers = (
-            '{: <44}', '{: <30}', '{: >12}', '{: >6}', '{: >5}', '{: >3}', '{: >3}', '{: >4}', '{: >7}', '{}'
+            '{: <44}', '{: <30}', '{: >12}', '{: >6}', '{: >5}', '{: >3}', '{: >3}', '{: >7}', '{}'
         )
 
         _hdr_format = ', '.join(_hdr_specifiers)
-        _hdr = _hdr_format.format('SetBonusName', 'OptName', 'Tier', 'EnumID', 'SetID', 'Bns', 'Cls', 'Spec', 'SpellID', 'ItemIDs')
+        _hdr = _hdr_format.format('SetBonusName', 'OptName', 'Tier', 'EnumID', 'SetID', 'Bns', 'Cls', 'SpellID', 'ItemIDs')
 
         _data_format = ', '.join(_data_specifiers)
 
@@ -3102,7 +3117,6 @@ class SetBonusListGenerator(DataGenerator):
             item_set_spell = self.db('ItemSetSpell')[entry['set_bonus_id']]
             set_id = item_set_spell.id_parent
             item_set = item_set_spell.parent_record()
-            map_entry = self.set_bonus_map[entry['index']]
 
             item_set_str = ""
             items = []
@@ -3117,13 +3131,12 @@ class SetBonusListGenerator(DataGenerator):
 
             self._out.write('  {{ {} }},\n'.format(_data_format.format(
                 '"%s"' % item_set.name.replace('"', '\\"'),
-                '"%s"' % map_entry['name'].replace('"', '\\"'),
-                '"%s"' % map_entry['tier'].replace('"', '\\"'),
+                '"%s"' % entry['tier'].replace('"', '\\"'),
+                '"%s"' % entry['tier'].replace('"', '\\"').upper(),
                 entry['index'],
                 set_id,
                 entry['bonus'],
                 entry['class'],
-                entry['spec'],
                 item_set_spell.id_spell,
                 '{ %s }' % (', '.join(items)))))
 

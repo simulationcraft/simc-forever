@@ -5,7 +5,6 @@
 #ifndef ITEM_SET_BONUS_HPP
 #define ITEM_SET_BONUS_HPP
 
-#include "specialization.hpp"
 #include "util/span.hpp"
 
 #define SET_BONUS_ITEM_ID_MAX ( 17 )
@@ -19,12 +18,9 @@ struct item_set_bonus_t
   unsigned set_id;
   unsigned bonus;
   int class_id;
-  int spec;  // -1 "all"
   unsigned spell_id;
   std::array<unsigned, SET_BONUS_ITEM_ID_MAX> item_ids;
 
-  bool has_spec( int spec_id ) const;
-  bool has_spec( specialization_e ) const;
   bool has_item( unsigned item_id ) const;
 
   static util::span<const item_set_bonus_t> data( bool ptr );

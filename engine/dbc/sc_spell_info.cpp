@@ -3230,9 +3230,6 @@ std::string spell_info::set_bonus_to_str( const dbc_t&, const item_set_bonus_t* 
   s << "Class         : " << util::player_type_string( player_type ) << std::endl;
   s << "Tier          : " << set_bonus->tier << std::endl;
   s << "Bonus Level   : " << set_bonus->bonus << std::endl;
-  if ( set_bonus->spec > 0 )
-    s << "Spec          : " << util::specialization_string( static_cast<specialization_e>( set_bonus->spec ) )
-      << std::endl;
   s << "Spell ID      : " << set_bonus->spell_id << std::endl;
 
   s << std::endl;
@@ -3628,10 +3625,6 @@ void spell_info::set_bonus_to_xml( const dbc_t& /* dbc */, const item_set_bonus_
   node->add_parm( "class", util::player_type_string( player_type ) );
   node->add_parm( "tier", set_bonus->tier );
   node->add_parm( "bonus_level", set_bonus->bonus );
-  if ( set_bonus->spec > 0 )
-  {
-    node->add_parm( "spec", util::specialization_string( static_cast<specialization_e>( set_bonus->spec ) ) );
-  }
   node->add_parm( "spell_id", set_bonus->spell_id );
 }
 
