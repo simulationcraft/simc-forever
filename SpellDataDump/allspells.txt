@@ -75371,6 +75371,21 @@ Effects          :
 #1 (id=699600)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Nearby Target (38)
 
+Name             : Snowman (id=21848) 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Cast Time        : 1.5 seconds
+Duration         : Aura (infinite)
+Proc Chance      : 101%
+Attributes       : Do Not Log (8), Not In Combat (Only Peaceful) (28), Unknown (493)
+Aura Interrupt   : Hostile Action Received (0), Damage (1)
+Effects          :
+#2 (id=699181)   : Apply Aura (6) | Stun (12)
+                   Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+Description      : Change yourself into something more befitting the wintry season.  Requires a Snowball to use.
+Tooltip          : You are a snowman!
+
 Name             : Gift of the Wild (desc=Rank 1) (id=21849) [Spell Family (7)] 
 Class            : Druid
 School           : Nature
