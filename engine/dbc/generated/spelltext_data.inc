@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71427
-static constexpr std::array<spelltext_data_t, 8917> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8918> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8475,6 +8475,7 @@ static constexpr std::array<spelltext_data_t, 8917> __spelltext_data { {
   { 1308527, "$@spelldesc1307423", "Activating.", 0 },
   { 1308528, "Activate a Goaz Warder.", 0, 0 },
   { 1308531, "Restores $s1 Mana per 5 sec in Forest and Grassland areas.", "In a Forest or Grassland area, restoring $s1 Mana every 5 sec.", 0 },
+  { 1308764, "Strength increased by $s1 in Mountainous areas.", "In a Mountainous area, Strength increased by $s1.", 0 },
   { 1308769, "Increases your chance to Block attacks with a shield by ${$s1/5}.1%. This effect is doubled in Mountainous areas.", 0, 0 },
   { 1308770, 0, "In a Mountainous area, chance to Block attacks with a shield increased by an additional ${$s1/5}.1%.", 0 },
   { 1308777, "Deals $s1 Physical damage every time you block.", 0, 0 },
