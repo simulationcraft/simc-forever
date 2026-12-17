@@ -6920,7 +6920,7 @@ Spell Level      : 58
 Range            : 30 yards
 Cast Time        : 10 seconds
 GCD              : 1.5 seconds
-Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Attributes       : Allow Cast While Dead (23), Not In Combat (Only Peaceful) (28), Allow Dead Target (64), Allow Aura While Dead (116)
 Effects          :
 #1 (id=1300300)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
@@ -7430,7 +7430,7 @@ Range            : 30 yards
 Cast Time        : 10 seconds
 GCD              : 1.5 seconds
 Labels           : 6316
-Attributes       : Allow Cast While Dead (23), Allow Dead Target (64), Allow Aura While Dead (116)
+Attributes       : Allow Cast While Dead (23), Not In Combat (Only Peaceful) (28), Allow Dead Target (64), Allow Aura While Dead (116)
 Effects          :
 #1 (id=1364566)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
