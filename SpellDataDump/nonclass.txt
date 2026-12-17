@@ -73015,6 +73015,44 @@ Effects          :
 Description      : Poisons target for $s1 Nature damage every $t1 sec for $d.
 Tooltip          : $s1 Nature damage inflicted every $t1 sec.
 
+Name             : Left Tusk of Umbrinoth (id=1309321) 
+School           : Shadowflame
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Velocity         : 35 yards/sec
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338280)  : School Damage (2): shadowflame
+                   Base Value: 392 | Scaled Value: 392 (delta=0.123) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Shadowflame damage.
+
+Name             : Right Tusk of Umbrinoth (id=1309322) [Passive, Hidden] 
+School           : Physical
+Spell Type       : Magic
+Spell Level      : 60
+Internal Cooldown: 0.1 seconds
+Proc Chance      : 100%
+Proc Flags       : White Melee, Yellow Melee, White Ranged, Yellow Ranged
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1338281)  : Apply Aura (6) | Proc Trigger Spell (42): Right Tusk of Umbrinoth
+                   Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1309323 | Target: Self (1)
+Description      : Melee and ranged attacks against Demons have a chance to deal $1309321s1 Shadowflame damage.
+
+Name             : Right Tusk of Umbrinoth (id=1309323) 
+School           : Shadowflame
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Velocity         : 35 yards/sec
+Triggered By     : Right Tusk of Umbrinoth (1309322)
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338282)  : School Damage (2): shadowflame
+                   Base Value: 392 | Scaled Value: 392 (delta=0.25) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Shadowflame damage.
+
 Name             : Forsaken Weapons (id=1309369) 
 School           : Physical
 Spell Type       : None
