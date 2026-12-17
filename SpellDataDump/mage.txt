@@ -3768,8 +3768,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=688557)   : Apply Aura (6) | Add Percent Modifier (108): Spell Generated Threat (2)
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 2 | Target: Self (1)
-                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937)
-                   Family Flags: 11, 12, 18, 21, 29, 66, 103
+                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Family Flags: 11, 12, 14, 18, 21, 29, 47, 66, 103
+Hotfixed         : Affects Spells
 #2 (id=688558)   : Apply Aura (6) | Modify Target Resistance (123)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 126 | Target: Self (1)
 Description      : Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
@@ -3804,7 +3805,8 @@ Effects          :
 #1 (id=688625)   : Apply Aura (6) | Add Flat Modifier (107): Spell Penetration (16)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25346), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
-                   Family Flags: 18, 21, 29, 47
+                   Family Flags: 14, 18, 21, 29, 47
+Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Arcane spells by $s1%.
 
 Name             : Arcane Mind (id=11232) [Spell Family (3), Passive, Hidden] 
@@ -5592,7 +5594,7 @@ GCD              : 1.5 seconds
 Velocity         : 24 yards/sec
 Cooldown         : 3 seconds
 Labels           : 3096
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
@@ -10075,7 +10077,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10098,7 +10100,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10121,7 +10123,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10144,7 +10146,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
