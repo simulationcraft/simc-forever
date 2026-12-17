@@ -73045,12 +73045,26 @@ Effects          :
 Description      : Increases Attack Power by $s1 for $d. This effect is doubled against Demons.
 Tooltip          : Attack Power increased by $s1. This effect is doubled against Demons.
 
+Name             : Left Tusk of Umbrinoth (id=1309320) [Passive, Hidden] 
+School           : Physical
+Spell Type       : Magic
+Spell Level      : 60
+Internal Cooldown: 0.1 seconds
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1338279)  : Apply Aura (6) | Proc Trigger Spell (42): Left Tusk of Umbrinoth
+                   Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1309321 | Target: Self (1)
+Description      : Harmful spell casts against Demons have a chance to deal $1309321s1 Shadowflame damage.
+
 Name             : Left Tusk of Umbrinoth (id=1309321) 
 School           : Shadowflame
 Spell Type       : Magic
 Spell Level      : 60
 Range            : 100 yards
 Velocity         : 35 yards/sec
+Triggered By     : Left Tusk of Umbrinoth (1309320)
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=1338280)  : School Damage (2): shadowflame
