@@ -17736,7 +17736,7 @@ static const dbc_item_data_t::stats_t __item_stats_data[17733] = {
 
 // Items, ilevel 0-1300, wow build 1.60.1.71427
 
-static const std::array<dbc_item_data_t, 13741> __item_data_chunk0 { {
+static const std::array<dbc_item_data_t, 13742> __item_data_chunk0 { {
   { "Worn Shortsword",     25, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 7, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Bent Staff",     35, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 17, 2, 10, 0, 2900, 0.400000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Worn Mace",     36, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 4, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
@@ -30808,6 +30808,7 @@ static const std::array<dbc_item_data_t, 13741> __item_data_chunk0 { {
   { "Manaflare Mantle", 280454, 0x00001000, 0x40000000, 0x00, 70, 60, 0, 0, 4, 3, 4, 1, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[16604], 6, 0x0080, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 2098, 0, 0, 0 },
   { "Manaflare Crown", 280455, 0x00001000, 0x40000000, 0x00, 70, 60, 0, 0, 4, 1, 4, 1, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[16610], 5, 0x0080, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 2098, 0, 0, 0 },
   { "Old Leather Jacket", 280505, 0x00000000, 0x00004004, 0x00, 39, 0, 0, 0, 2, 5, 4, 2, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[16615], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Right Tusk of Umbrinoth", 280573, 0x00000000, 0x40000000, 0x00, 72, 60, 0, 0, 4, 12, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[3812], 1, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Rage of the Storm", 280604, 0x00000000, 0x00002000, 0x00, 40, 1, 0, 0, 3, 17, 2, 5, 1, 3600, 0.400000f, 0.000000f, &__item_stats_data[1502], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Tidebringer's Claw", 280605, 0x00000000, 0x00002000, 0x00, 40, 1, 0, 0, 3, 21, 2, 13, 1, 2400, 0.600000f, 0.000000f, &__item_stats_data[84], 1, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Lightning's Grasp", 280607, 0x00000000, 0x00002000, 0x00, 40, 1, 0, 0, 3, 21, 2, 13, 1, 2200, 0.600000f, 0.000000f, &__item_stats_data[114], 1, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
