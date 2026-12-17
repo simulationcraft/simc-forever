@@ -9,8 +9,8 @@ static const wowv_t __client_data_version { 1, 60, 1, 71427 };
 
 // Hotfix data versioning information
 
-#define CLIENT_DATA_HOTFIX_DATE "2026-12-16"
+#define CLIENT_DATA_HOTFIX_DATE "2026-12-17"
 #define CLIENT_DATA_HOTFIX_BUILD (71427)
-#define CLIENT_DATA_HOTFIX_HASH "0f075cdb182dbd959a81ba7556e808ccd10c9ce99bcd1936053b2a6b67dd022b"
+#define CLIENT_DATA_HOTFIX_HASH "d1fb62facafdb066624cb2d1152ed6cfa02f74be324012ff7fa867d0ce9ae5d6"
 
 #endif /* CLIENT_DATA_VERSION_INC*/
