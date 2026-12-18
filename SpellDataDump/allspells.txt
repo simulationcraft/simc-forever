@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -62,7 +62,6 @@ Effects          :
 #1 (id=687563)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 57 | Scaled Value: 62 | Points Per Level: 1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (44 -> 57), Points per Level (0.8 -> 1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1358,7 +1357,6 @@ Effects          :
 #1 (id=678894)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 211 | Scaled Value: 211 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (162 -> 211)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=678895)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -1585,7 +1583,6 @@ Effects          :
 #1 (id=691263)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 112 | Scaled Value: 120 | Points Per Level: 1.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (86 -> 112), Points per Level (1.2 -> 1.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1689,7 +1686,6 @@ Effects          :
 #1 (id=686327)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 200 | Scaled Value: 210.5 | Points Per Level: 2.1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (154 -> 200), Points per Level (1.6 -> 2.1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -2130,7 +2126,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=679110)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 12 | Scaled Value: 12 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 12)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -2274,7 +2269,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=680111)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (14 -> 17)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -2456,7 +2450,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=679278)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 26 | Scaled Value: 26 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (22 -> 26)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -4624,7 +4617,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680332)   : Apply Aura (6) | Unknown(97)
                    Base Value: 144 | Scaled Value: 144 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (120 -> 144)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -9157,7 +9149,6 @@ Effects          :
 #1 (id=680737)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 294 | Scaled Value: 307 | Points Per Level: 2.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (226 -> 294), Points per Level (2 -> 2.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -12276,7 +12267,6 @@ Effects          :
 #1 (id=684533)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 378 | Scaled Value: 393 | Points Per Level: 3 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (291 -> 378), Points per Level (2.3 -> 3)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -12303,7 +12293,6 @@ Effects          :
 #1 (id=685847)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 478 | Scaled Value: 495 | Points Per Level: 3.4 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (368 -> 478), Points per Level (2.6 -> 3.4)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -12596,7 +12585,6 @@ Effects          :
 #1 (id=685051)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 211 | Scaled Value: 211 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (162 -> 211)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=685052)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -16895,7 +16883,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=685861)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 34 | Scaled Value: 34 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (28 -> 34)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.
@@ -21181,7 +21168,6 @@ Effects          :
 #1 (id=687414)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 369 | Scaled Value: 369 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (285 -> 369)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687415)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -21209,7 +21195,6 @@ Effects          :
 #1 (id=686122)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 602 | Scaled Value: 602 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (463 -> 602)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686123)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -21237,7 +21222,6 @@ Effects          :
 #1 (id=686139)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 369 | Scaled Value: 369 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (284 -> 369)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686140)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -21264,7 +21248,6 @@ Effects          :
 #1 (id=686192)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 602 | Scaled Value: 602 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (463 -> 602)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686193)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -21318,7 +21301,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687693)   : Apply Aura (6) | Unknown(97)
                    Base Value: 252 | Scaled Value: 252 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (210 -> 252)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -21338,7 +21320,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685057)   : Apply Aura (6) | Unknown(97)
                    Base Value: 360 | Scaled Value: 360 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (300 -> 360)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -26910,7 +26891,6 @@ Effects          :
 Description      : Restores $s1 mana.
 
 Name             : Power Infusion (id=10060) [Spell Family (6)] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Priest
 School           : Holy
@@ -26935,11 +26915,9 @@ Effects          :
 #3 (id=1379273)  : Apply Aura (6) | Modify Healing% Done (136)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 #4 (id=1379274)  : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 Description      : Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
 Tooltip          : Spell damage and healing done increased by $s2%.
 
@@ -27406,7 +27384,6 @@ Effects          :
 #1 (id=687290)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 768 | Scaled Value: 768 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (668 -> 768)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687291)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -27609,7 +27586,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687805)   : Apply Aura (6) | Unknown(97)
                    Base Value: 468 | Scaled Value: 468 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (390 -> 468)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -27629,7 +27605,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687748)   : Apply Aura (6) | Unknown(97)
                    Base Value: 518 | Scaled Value: 518 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (480 -> 518)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -27944,7 +27919,6 @@ Effects          :
 #1 (id=687910)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 768 | Scaled Value: 768 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (668 -> 768)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687911)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -31157,7 +31131,6 @@ Effects          :
 #1 (id=687788)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 564 | Scaled Value: 582 | Points Per Level: 3.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (470 -> 564), Points per Level (3 -> 3.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -31184,7 +31157,6 @@ Effects          :
 #1 (id=688062)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 680 | Scaled Value: 699.5 | Points Per Level: 3.9 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (591 -> 680), Points per Level (3.4 -> 3.9)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -31211,7 +31183,6 @@ Effects          :
 #1 (id=687799)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 801 | Scaled Value: 822 | Points Per Level: 4.2 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (749 -> 801), Points per Level (3.9 -> 4.2)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -32229,7 +32200,6 @@ Effects          :
 Description      : Increases the duration of your Chill effects by $s1% and reduces the target's speed by an additional $s2%.
 
 Name             : Winter's Chill (id=11180) [Spell Family (3), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(5, 5, 5, 5, 5)]
                  : Effect#2 [op=set, values=(20, 40, 60, 80, 100)]
@@ -32440,8 +32410,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=688557)   : Apply Aura (6) | Add Percent Modifier (108): Spell Generated Threat (2)
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 2 | Target: Self (1)
-                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937)
-                   Family Flags: 11, 12, 18, 21, 29, 66, 103
+                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Family Flags: 11, 12, 14, 18, 21, 29, 47, 66, 103
+Hotfixed         : Affects Spells
 #2 (id=688558)   : Apply Aura (6) | Modify Target Resistance (123)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 126 | Target: Self (1)
 Description      : Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
@@ -32476,7 +32447,8 @@ Effects          :
 #1 (id=688625)   : Apply Aura (6) | Add Flat Modifier (107): Spell Penetration (16)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25346), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
-                   Family Flags: 18, 21, 29, 47
+                   Family Flags: 14, 18, 21, 29, 47
+Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Arcane spells by $s1%.
 
 Name             : Arcane Mind (id=11232) [Spell Family (3), Passive, Hidden] 
@@ -33755,7 +33727,6 @@ Effects          :
 #1 (id=688591)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 517 | Scaled Value: 537.4 | Points Per Level: 3.4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (431 -> 517), Points per Level (2.8 -> 3.4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1364979)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -35213,7 +35184,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=690580)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 43 | Scaled Value: 43 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (39 -> 43)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.
@@ -36922,7 +36892,6 @@ Description      : Your next $n melee attacks strike an additional nearby oppone
 Tooltip          : Your next $n melee attacks strike an additional nearby opponent.
 
 Name             : Mortal Strike (desc=Rank 1) (id=12294) [Spell Family (4)] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Warrior
 School           : Physical
@@ -36948,7 +36917,6 @@ Effects          :
                    Base Value: 85 | Scaled Value: 85 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1378984)  : Weapon Damage% (31)
                    Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
@@ -37156,7 +37124,6 @@ Effects          :
 Description      : Reduces the cooldown of your Disarm ability by $/1000;s1 secs.
 
 Name             : Enrage (id=12317) [Passive, Hidden] 
-Hotfixed         : Proc Chance (30 -> 100), Description
 Talent Entry     : Generic [tree=class, row=3, col=8, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
                  : Effect#2 [op=set, values=(30, 30, 30, 30, 30)]
@@ -37173,10 +37140,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=1378915)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 #3 (id=1378916)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Gives you a $m2% chance to deal $m1% increased Physical damage after being the victim of any damaging attack, and a $h% chance to deal $m3% increased Physical damage after being the victim of a Critical Strike. Lasts $12880d.
 
 Name             : Improved Battle Shout (desc=Rank 1) (id=12318) [Spell Family (4), Passive, Hidden] 
@@ -38376,7 +38341,6 @@ Effects          :
 Description      : Increases the melee attack power reduction of your Demoralizing Shout by $s1%.
 
 Name             : Enrage (id=12880) [Spell Family (4)] 
-Hotfixed         : Attributes
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -38697,7 +38661,6 @@ Effects          :
 #1 (id=690830)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 650 | Scaled Value: 672.8 | Points Per Level: 3.8 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (542 -> 650), Points per Level (3.2 -> 3.8)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365014)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -38729,7 +38692,6 @@ Effects          :
 #1 (id=690153)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 738 | Scaled Value: 762 | Points Per Level: 4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (671 -> 738), Points per Level (3.6 -> 4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365012)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -49820,7 +49782,6 @@ Effects          :
                    Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : None
 Cast Time        : 4 seconds
@@ -50849,7 +50810,6 @@ Attributes       : Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=693523)   : Open Lock (33)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Gameobject (23) -> Nearby Gameobject (40)
-Hotfixed         : Target 2 (0 -> 40)
 Description      : Freeze a nearby Rookery Egg.
 
 Name             : Disarm (id=15752) 
@@ -51782,7 +51742,6 @@ Description      : Increases your armor value from items by $s1%.
 Tooltip          : Increases your armor value from items by $w1%.
 
 Name             : Purification (id=16178) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
                  : Effect#2 [op=set, values=(2, 4, 6, 8, 10)]
@@ -51805,7 +51764,6 @@ Effects          :
                    Base Value: -500 | Scaled Value: -500 | Misc Value: 10 | Target: Self (1)
                    Affected Spells: Healing Wave (331), Healing Wave (332), Healing Wave (547), Healing Wave (913), Healing Wave (939), Healing Wave (959), Chain Heal (1064), Healing Wave (8005), Healing Wave (10395), Healing Wave (10396), Chain Heal (10622), Chain Heal (10623), Healing Wave (25357)
                    Family Flags: 6, 8
-Hotfixed         : NEW EFFECT
 Description      : Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.
 
 Name             : Tidal Focus (id=16179) [Spell Family (11), Passive, Hidden] 
@@ -51983,7 +51941,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=693253)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 110 | Scaled Value: 110 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (88 -> 110)
 Description      : $@spelldesc16190
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
@@ -56365,7 +56322,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=694604)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 166 | Scaled Value: 166 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (133 -> 166)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Mana Tide Totem (desc=Rank 3) (id=17359) [Spell Family (11)] 
@@ -56401,7 +56357,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=694758)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 246 | Scaled Value: 246 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (197 -> 246)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Stormstrike (id=17364) [Spell Family (11)] 
@@ -63860,7 +63815,6 @@ Effects          :
 Tooltip          : Immobile.
 
 Name             : Tea with Sugar (id=19199) [Spell Family (13)] 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 55
@@ -73264,7 +73218,6 @@ Effects          :
 Description      : Used on plagued water elementals in Eastern Plaguelands.
 
 Name             : Snowball (id=21343) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 30 yards
@@ -74509,7 +74462,6 @@ Description      : Creates a Shredder Unit that you control!
 Tooltip          : Currently 'Shredding.'
 
 Name             : Mortal Strike (desc=Rank 2) (id=21551) [Spell Family (4)] 
-Hotfixed         : Description
 Class            : Warrior
 School           : Physical
 Spell Type       : Melee
@@ -74534,12 +74486,10 @@ Effects          :
                    Base Value: 110 | Scaled Value: 110 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1378985)  : Weapon Damage% (31)
                    Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Mortal Strike (desc=Rank 3) (id=21552) [Spell Family (4)] 
-Hotfixed         : Description
 Class            : Warrior
 School           : Physical
 Spell Type       : Melee
@@ -74564,12 +74514,10 @@ Effects          :
                    Base Value: 135 | Scaled Value: 135 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1378986)  : Weapon Damage% (31)
                    Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Mortal Strike (desc=Rank 4) (id=21553) [Spell Family (4)] 
-Hotfixed         : Description
 Class            : Warrior
 School           : Physical
 Spell Type       : Melee
@@ -74594,7 +74542,6 @@ Effects          :
                    Base Value: 160 | Scaled Value: 160 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1378988)  : Weapon Damage% (31)
                    Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
@@ -75699,7 +75646,6 @@ Effects          :
 Description      : Removes $m1 poison $leffect:effects;.
 
 Name             : Razorlash Root (id=21955) 
-Hotfixed         : Description, Tooltip
 School           : Nature
 Spell Type       : None
 Duration         : 10 seconds
@@ -84915,7 +84861,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703683)   : Direct Heal (10)
                    Base Value: 768 | Scaled Value: 768 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (384 -> 768)
 Description      : Healed for $s1.
 
 Name             : Spell Blasting (id=25906) [Passive, Hidden] 
@@ -84987,7 +84932,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703628)   : Direct Heal (10)
                    Base Value: 552 | Scaled Value: 552 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (276 -> 552)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 2) (id=25914) [Spell Family (10)] 
@@ -85003,7 +84947,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703629)   : Direct Heal (10)
                    Base Value: 374 | Scaled Value: 374 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (187 -> 374)
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
@@ -91937,7 +91880,7 @@ GCD              : 1.5 seconds
 Velocity         : 24 yards/sec
 Cooldown         : 3 seconds
 Labels           : 3096
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
@@ -93084,7 +93027,6 @@ Effects          :
                    Base Value: -60 | Scaled Value: -60 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
-Hotfixed         : Base Value (-15 -> -60)
 Description      : Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
 
 Name             : Pain Suppression (id=402004) [Spell Family (6)] 
@@ -93201,7 +93143,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1048638)  : Direct Heal (10)
                    Base Value: 252 | Scaled Value: 259.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (126 -> 252)
 Description      : Healing for $s1 every $402277t2 sec. for $402277d.
 
 Name             : Translate Spell Notes (id=402319) 
@@ -96256,7 +96197,6 @@ Effects          :
 Description      : Healed by Earth Shield.
 
 Name             : Riptide (desc=Rank 1) (id=408521) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
@@ -96278,10 +96218,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 29.6 (delta=0.1) | Points Per Level: 3.7 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1072708)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 89 | Scaled Value: 89 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1072709)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -106008,7 +105946,6 @@ Description      : Eat (at your own risk).
 Tooltip          : Granted a new kind of vision.
 
 Name             : Infusion of Light (id=426065) [Spell Family (10), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=4, col=2, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-500, -1000)]
 Class            : Paladin
@@ -111918,7 +111855,6 @@ Effects          :
 Description      : Honor the archivists.
 
 Name             : Infusion of Light (id=437063) [Spell Family (10)] 
-Hotfixed         : Description, Tooltip
 Class            : Paladin
 School           : Physical
 Spell Type       : None
@@ -127877,7 +127813,6 @@ Effects          :
                    Base Value: 32 | Scaled Value: 32 | Stat: Spi | Target: Self (1)
 
 Name             : Welcoming Campfire (id=1229739) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Cone Angle       : 60 degrees
@@ -127892,7 +127827,6 @@ Effects          :
 Tooltip          : Grants various camp benefits after $d spent sitting near the campfire, based on what additional camp objects are placed near the campfire.
 
 Name             : Camp Benefits (id=1229741) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 20 yards
@@ -128865,7 +128799,6 @@ Effects          :
 Tooltip          : Regenerating $s1% of your normal Mana regeneration while casting spells.
 
 Name             : Riptide (desc=Rank 2) (id=1239242) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Class            : Shaman
 School           : Nature
 Spell Type       : Magic
@@ -128886,10 +128819,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 33.6 (delta=0.1) | Points Per Level: 4.2 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1236794)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 115 | Scaled Value: 115 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1236795)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -128898,7 +128829,6 @@ Variables        : $damagepower=${7.583798+0.471881*$PL+0.036599*$PL*$PL}
 $healpower=${29.888200+0.690312*$PL+0.136267*$PL*$PL}
 
 Name             : Riptide (desc=Rank 3) (id=1239243) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Class            : Shaman
 School           : Nature
 Spell Type       : Magic
@@ -128919,10 +128849,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.1) | Points Per Level: 4.9 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1236797)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 161 | Scaled Value: 161 | Points Per Level: 3.7 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1236798)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -129331,7 +129259,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1239259)  : Direct Heal (10)
                    Base Value: 400 | Scaled Value: 408.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (200 -> 400)
 Description      : Healing for $s1 every $1240732t2 sec. for $1240732d.
 
 Name             : Penance (desc=Rank 3) (id=1240724) [Spell Family (6)] 
@@ -129349,7 +129276,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1239260)  : Direct Heal (10)
                    Base Value: 536 | Scaled Value: 547.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (268 -> 536)
 Description      : Healing for $s1 every $1240733t2 sec. for $1240733d.
 
 Name             : Penance (desc=Rank 2) (id=1240727) [Spell Family (6)] 
@@ -138826,12 +138752,14 @@ Attributes       : Do Not Sheath (18), Can Proc From Procs (122), Aura Points On
 Effects          :
 #1 (id=1269077)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002)
-                   Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44, 47
+Hotfixed         : Affects Spells
 #2 (id=1269078)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Arcane Missile (1308937), Ice Lance (1312002)
-                   Family Flags: 0, 1, 4, 5, 6, 7, 9, 11, 12, 17, 21, 22, 23, 29, 44, 99
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Family Flags: 0, 1, 4, 5, 6, 7, 9, 11, 12, 17, 21, 22, 23, 29, 44, 47, 99
+Hotfixed         : Affects Spells
 #3 (id=1269079)  : Apply Aura (6) | Add Percent Modifier (108): Spell Periodic Amount (22)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 22 | Target: Self (1)
 #4 (id=1345812)  : Apply Aura (6) | Dummy (4)
@@ -138936,7 +138864,6 @@ Effects          :
 Description      : Attempt to dispel the necromantic curse on the Accursed Skull.
 
 Name             : Touch of the Grave (desc=Racial Passive) (id=1260189) [Passive] 
-Hotfixed         : Description
 Class            : Warrior, Paladin, Rogue
 Race             : Undead (0x10)
 School           : Physical
@@ -138952,7 +138879,6 @@ Effects          :
 Description      : Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.
 
 Name             : Touch of the Grave (desc=Racial Passive) (id=1260201) [Passive] 
-Hotfixed         : Description
 Class            : Priest, Mage, Warlock
 Race             : Undead (0x10)
 School           : Physical
@@ -147417,7 +147343,6 @@ Description      : $@spelldesc1295272
 Tooltip          : You are being assisted by Everlook Emergency Services.
 
 Name             : Tessa's Tonic (id=1295688) [Spell Family (13)] 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 35
@@ -149422,6 +149347,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326020)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+#2 (id=1380442)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Demons by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
@@ -149455,6 +149383,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326024)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+#2 (id=1380440)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Beasts by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals (id=1301079) [Spell Family (3), Passive] 
@@ -149498,6 +149429,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326032)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+#2 (id=1380439)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Undead by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 4P Bonus - Healing/Damage (id=1301085) [Spell Family (6), Passive] 
@@ -149531,6 +149465,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326037)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380438)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals (id=1301090) [Spell Family (11), Passive] 
@@ -149541,6 +149478,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326040)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+#2 (id=1380437)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Elementals by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals (id=1301092) [Spell Family (11), Passive] 
@@ -149584,6 +149524,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326046)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380436)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise (id=1301096) [Spell Family (4), Passive] 
@@ -152357,7 +152300,6 @@ Effects          :
 Description      : Open a vial and place on the ground at a high vantage point.
 
 Name             : Steadfast (id=1306749) [Spell Family (10)] 
-Hotfixed         : Tooltip
 School           : Physical
 Spell Type       : None
 Duration         : 10 seconds
@@ -152388,7 +152330,6 @@ Attributes       : Do Not Sheath (18), Suppress Caster Procs (112), Suppress Wea
 Effects          :
 #1 (id=1334310)  : School Damage (2): nature
                    Base Value: 112 | Scaled Value: 112 (delta=0.390244) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (105 -> 112)
 Description      : Strike your ranged target with a Storm Shot for $s1 Nature damage.
 
 Name             : Libram of the Wild Sky (id=1306786) [Spell Family (10), Passive, Hidden] 
@@ -153544,7 +153485,6 @@ Attributes       : Do Not Log (8), Allow Cast While Dead (23), Allow While Mount
 Effects          :
 #1 (id=1335948)  : Apply Aura (6) | Attribute (29)
                    Base Value: 10 | Scaled Value: 10 | Stat: Str | Target: Self (1)
-Hotfixed         : Base Value (8 -> 10)
 Description      : Increases Strength by $s1 while your inventory is full.
 Tooltip          : Strength increased by $s1.
 
@@ -154122,11 +154062,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1338175)  : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 44 | Scaled Value: 44 | Misc Value: 126 | Target: Self (1)
-Hotfixed         : Base Value (25 -> 44)
 #2 (id=1338176)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : Base Value (8 -> 15)
 #3 (id=1338177)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.
@@ -154158,6 +154096,24 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 Description      : Poisons target for $s1 Nature damage every $t1 sec for $d.
 Tooltip          : $s1 Nature damage inflicted every $t1 sec.
+
+Name             : Avatar of Vengeance (id=1309318) 
+School           : Shadow
+Spell Type       : None
+Range            : 100 yards
+Duration         : 10 seconds
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338270)  : Apply Aura (6) | Modify Attack Power (99)
+                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+#2 (id=1338271)  : Apply Aura (6) | Modify Ranged Attack Power (124)
+                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+#3 (id=1338275)  : Apply Aura (6) | Scale% (Stacking) (61)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
+#4 (id=1338276)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 60 | Scaled Value: 60 | Misc Value: 4 | Target: Self (1)
+Description      : Increases Attack Power by $s1 for $d. This effect is doubled against Demons.
+Tooltip          : Attack Power increased by $s1. This effect is doubled against Demons.
 
 Name             : Forsaken Weapons (id=1309369) 
 School           : Physical
@@ -154852,12 +154808,11 @@ Effects          :
 Description      : Slams the opponent, causing weapon damage plus $s1.
 
 Name             : Spearing Strike (id=1310222) [Spell Family (4)] 
-Hotfixed         : Cooldown (20000 -> 15000), Description
 Talent Entry     : Generic [tree=class, row=4, col=1, max_rank=1, req_points=0]
 Class            : Warrior
 School           : Physical
 Spell Type       : Melee
-Resource         : 0 Rage (1) (id=314497)[Hotfixed: Cost (150 -> 0)]
+Resource         : 0 Rage (1) (id=314497)
 Spell Level      : 1
 Range            : 5 yards
 GCD              : 1.5 seconds
@@ -154878,7 +154833,6 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #4 (id=1378967)  : Energize Power (30)
                    Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Resource: rage | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.
 
 Name             : Ranged Crit Bonus +02 (id=1310308) [Passive, Hidden] 
@@ -155454,7 +155408,7 @@ Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 585 Base Mana (0) (id=314535)[Hotfixed: Cost (730 -> 585)]
+Resource         : 585 Base Mana (0) (id=314535)
 Spell Level      : 40 (max 49)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -155659,7 +155613,7 @@ Name             : Light's Vigil (desc=Rank 2) (id=1311590) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 800 Base Mana (0) (id=314549)[Hotfixed: Cost (1000 -> 800)]
+Resource         : 800 Base Mana (0) (id=314549)
 Spell Level      : 50 (max 59)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -155717,7 +155671,7 @@ Name             : Light's Vigil (desc=Rank 3) (id=1311595) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 1070 Base Mana (0) (id=314554)[Hotfixed: Cost (1340 -> 1070)]
+Resource         : 1070 Base Mana (0) (id=314554)
 Spell Level      : 60 (max 69)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -155799,7 +155753,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=1342007)  : Direct Heal (10)
                    Base Value: 274 | Scaled Value: 274 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (137 -> 274)
 Description      : Heals $s1 damage.
 
 Name             : Holy Shock (desc=Rank 1) (id=1311606) [Spell Family (10)] 
@@ -157126,7 +157079,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1350036)  : Direct Heal (10)
                    Base Value: 850 | Scaled Value: 850 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (425 -> 850)
 Description      : Healing for $s1 every $1316992t2 sec for $1316992d.
 
 Name             : Penance (desc=Rank 4) (id=1316992) [Spell Family (6)] 
@@ -158030,10 +157982,8 @@ Attributes       : Passive (6), Do Not Log (8), Allow Cast While Dead (23), Allo
 Effects          :
 #1 (id=1351746)  : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 38 | Scaled Value: 38 | Target: Self (1)
-Hotfixed         : Base Value (36 -> 38)
 #2 (id=1351747)  : Apply Aura (6) | Modify Ranged Attack Power (124)
                    Base Value: 38 | Scaled Value: 38 | Target: Self (1)
-Hotfixed         : Base Value (36 -> 38)
 Description      : +$s1 Attack Power. In Haunted areas, gain an additional $1307199s1 Attack Power.
 
 Name             : Defender of the Timbermaw (id=1318470) [Passive, Hidden] 
@@ -159603,7 +159553,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=1362475)  : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 363 | Scaled Value: 363 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (290 -> 363)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Perfected Form (id=1325508) 
@@ -159805,7 +159754,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -159828,7 +159777,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -159851,7 +159800,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -159874,7 +159823,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -160335,10 +160284,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
 #2 (id=1367619)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 350.0004 | Points Per Level: 5.83334 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (2.91667 -> 5.83334)
 #3 (id=1367620)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (5.75 -> 10)
 Description      : Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 Tooltip          : Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

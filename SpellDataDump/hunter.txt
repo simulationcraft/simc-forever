@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Auto Shot (id=75) [Spell Family (9)] 
 Class            : Hunter
 School           : Physical
@@ -11130,6 +11130,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326024)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+#2 (id=1380440)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Beasts by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 

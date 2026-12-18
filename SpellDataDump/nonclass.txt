@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Death Touch (id=5) 
 School           : Holy
 Spell Type       : None
@@ -19062,7 +19062,6 @@ Effects          :
                    Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Target: Self (1)
 
 Name             : Lesser Arcane Amalgamation (id=15389) 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : None
 Cast Time        : 4 seconds
@@ -19759,7 +19758,6 @@ Attributes       : Do Not Log (8), Unknown (493)
 Effects          :
 #1 (id=693523)   : Open Lock (33)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Gameobject (23) -> Nearby Gameobject (40)
-Hotfixed         : Target 2 (0 -> 40)
 Description      : Freeze a nearby Rookery Egg.
 
 Name             : Disarm (id=15752) 
@@ -26800,7 +26798,6 @@ Effects          :
 Description      : Apply near a Moonkin Stone to bring forth the stone's defender, Lunaclaw.
 
 Name             : Tea with Sugar (id=19199) [Spell Family (13)] 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 55
@@ -28819,7 +28816,6 @@ Effects          :
 Description      : Used on plagued water elementals in Eastern Plaguelands.
 
 Name             : Snowball (id=21343) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 30 yards
@@ -31029,7 +31025,6 @@ Effects          :
 Description      : Removes $m1 poison $leffect:effects;.
 
 Name             : Razorlash Root (id=21955) 
-Hotfixed         : Description, Tooltip
 School           : Nature
 Spell Type       : None
 Duration         : 10 seconds
@@ -52676,7 +52671,6 @@ Effects          :
                    Base Value: 32 | Scaled Value: 32 | Stat: Spi | Target: Self (1)
 
 Name             : Welcoming Campfire (id=1229739) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Cone Angle       : 60 degrees
@@ -52691,7 +52685,6 @@ Effects          :
 Tooltip          : Grants various camp benefits after $d spent sitting near the campfire, based on what additional camp objects are placed near the campfire.
 
 Name             : Camp Benefits (id=1229741) 
-Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Range            : 20 yards
@@ -67585,7 +67578,6 @@ Description      : $@spelldesc1295272
 Tooltip          : You are being assisted by Everlook Emergency Services.
 
 Name             : Tessa's Tonic (id=1295688) [Spell Family (13)] 
-Hotfixed         : Description
 School           : Physical
 Spell Type       : Magic
 Spell Level      : 35
@@ -71337,7 +71329,6 @@ Attributes       : Do Not Sheath (18), Suppress Caster Procs (112), Suppress Wea
 Effects          :
 #1 (id=1334310)  : School Damage (2): nature
                    Base Value: 112 | Scaled Value: 112 (delta=0.390244) | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (105 -> 112)
 Description      : Strike your ranged target with a Storm Shot for $s1 Nature damage.
 
 Name             : Mod Crit Chance At Target Health 06% (id=1306900) [Passive] 
@@ -72455,7 +72446,6 @@ Attributes       : Do Not Log (8), Allow Cast While Dead (23), Allow While Mount
 Effects          :
 #1 (id=1335948)  : Apply Aura (6) | Attribute (29)
                    Base Value: 10 | Scaled Value: 10 | Stat: Str | Target: Self (1)
-Hotfixed         : Base Value (8 -> 10)
 Description      : Increases Strength by $s1 while your inventory is full.
 Tooltip          : Strength increased by $s1.
 
@@ -72978,11 +72968,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1338175)  : Apply Aura (6) | Modify Healing Power (135)
                    Base Value: 44 | Scaled Value: 44 | Misc Value: 126 | Target: Self (1)
-Hotfixed         : Base Value (25 -> 44)
 #2 (id=1338176)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : Base Value (8 -> 15)
 #3 (id=1338177)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.
@@ -73014,6 +73002,24 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 Description      : Poisons target for $s1 Nature damage every $t1 sec for $d.
 Tooltip          : $s1 Nature damage inflicted every $t1 sec.
+
+Name             : Avatar of Vengeance (id=1309318) 
+School           : Shadow
+Spell Type       : None
+Range            : 100 yards
+Duration         : 10 seconds
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338270)  : Apply Aura (6) | Modify Attack Power (99)
+                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+#2 (id=1338271)  : Apply Aura (6) | Modify Ranged Attack Power (124)
+                   Base Value: 60 | Scaled Value: 60 | Target: Self (1)
+#3 (id=1338275)  : Apply Aura (6) | Scale% (Stacking) (61)
+                   Base Value: 20 | Scaled Value: 20 | Target: Self (1)
+#4 (id=1338276)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 60 | Scaled Value: 60 | Misc Value: 4 | Target: Self (1)
+Description      : Increases Attack Power by $s1 for $d. This effect is doubled against Demons.
+Tooltip          : Attack Power increased by $s1. This effect is doubled against Demons.
 
 Name             : Forsaken Weapons (id=1309369) 
 School           : Physical
@@ -75011,10 +75017,8 @@ Attributes       : Passive (6), Do Not Log (8), Allow Cast While Dead (23), Allo
 Effects          :
 #1 (id=1351746)  : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 38 | Scaled Value: 38 | Target: Self (1)
-Hotfixed         : Base Value (36 -> 38)
 #2 (id=1351747)  : Apply Aura (6) | Modify Ranged Attack Power (124)
                    Base Value: 38 | Scaled Value: 38 | Target: Self (1)
-Hotfixed         : Base Value (36 -> 38)
 Description      : +$s1 Attack Power. In Haunted areas, gain an additional $1307199s1 Attack Power.
 
 Name             : Defender of the Timbermaw (id=1318470) [Passive, Hidden] 

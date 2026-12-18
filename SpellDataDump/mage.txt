@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Blizzard (desc=Rank 1) (id=10) [Spell Family (3)] 
 Class            : Mage
 School           : Frost
@@ -318,7 +318,6 @@ Effects          :
 #1 (id=678894)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 211 | Scaled Value: 211 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (162 -> 211)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=678895)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -676,7 +675,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680332)   : Apply Aura (6) | Unknown(97)
                    Base Value: 144 | Scaled Value: 144 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (120 -> 144)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -1223,7 +1221,6 @@ Effects          :
 #1 (id=685051)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 211 | Scaled Value: 211 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (162 -> 211)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=685052)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -1986,7 +1983,6 @@ Effects          :
 #1 (id=687414)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 369 | Scaled Value: 369 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (285 -> 369)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687415)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -2014,7 +2010,6 @@ Effects          :
 #1 (id=686122)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 602 | Scaled Value: 602 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (463 -> 602)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686123)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -2042,7 +2037,6 @@ Effects          :
 #1 (id=686139)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 369 | Scaled Value: 369 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (284 -> 369)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686140)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2069,7 +2063,6 @@ Effects          :
 #1 (id=686192)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 602 | Scaled Value: 602 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (463 -> 602)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=686193)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2123,7 +2116,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687693)   : Apply Aura (6) | Unknown(97)
                    Base Value: 252 | Scaled Value: 252 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (210 -> 252)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2143,7 +2135,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685057)   : Apply Aura (6) | Unknown(97)
                    Base Value: 360 | Scaled Value: 360 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (300 -> 360)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2670,7 +2661,6 @@ Effects          :
 #1 (id=687290)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 768 | Scaled Value: 768 | Misc Value: 0x10 | Target: Self (1)
                    Affected School(s): Frost
-Hotfixed         : Base Value (668 -> 768)
                    Modified By: Frost Warding (11189 effect#3), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687291)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Self (1)
@@ -2873,7 +2863,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687805)   : Apply Aura (6) | Unknown(97)
                    Base Value: 468 | Scaled Value: 468 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (390 -> 468)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -2893,7 +2882,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687748)   : Apply Aura (6) | Unknown(97)
                    Base Value: 518 | Scaled Value: 518 | Value Multiplier: 2 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : Base Value (480 -> 518)
                    Modified By: Mana Shield Absorb Increase (23037 effect#1), S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 Description      : Absorbs $s1 physical damage, draining mana instead.  Drains $e mana per damage absorbed.  Lasts $d.
 Tooltip          : Absorbs physical damage, draining mana instead.
@@ -3208,7 +3196,6 @@ Effects          :
 #1 (id=687910)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 768 | Scaled Value: 768 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Hotfixed         : Base Value (668 -> 768)
                    Modified By: S03 - Item - TAQ - Mage - Arcane 4P Bonus (1213314 effect#1)
 #2 (id=687911)   : Apply Aura (6) | Reflect Spells (74)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 0x4 | Target: Self (1)
@@ -3661,7 +3648,6 @@ Effects          :
 Description      : Increases the duration of your Chill effects by $s1% and reduces the target's speed by an additional $s2%.
 
 Name             : Winter's Chill (id=11180) [Spell Family (3), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(5, 5, 5, 5, 5)]
                  : Effect#2 [op=set, values=(20, 40, 60, 80, 100)]
@@ -3768,8 +3754,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=688557)   : Apply Aura (6) | Add Percent Modifier (108): Spell Generated Threat (2)
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 2 | Target: Self (1)
-                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937)
-                   Family Flags: 11, 12, 18, 21, 29, 66, 103
+                   Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Family Flags: 11, 12, 14, 18, 21, 29, 47, 66, 103
+Hotfixed         : Affects Spells
 #2 (id=688558)   : Apply Aura (6) | Modify Target Resistance (123)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 126 | Target: Self (1)
 Description      : Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
@@ -3804,7 +3791,8 @@ Effects          :
 #1 (id=688625)   : Apply Aura (6) | Add Flat Modifier (107): Spell Penetration (16)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25346), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
-                   Family Flags: 18, 21, 29, 47
+                   Family Flags: 14, 18, 21, 29, 47
+Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Arcane spells by $s1%.
 
 Name             : Arcane Mind (id=11232) [Spell Family (3), Passive, Hidden] 
@@ -3961,7 +3949,6 @@ Effects          :
 #1 (id=688591)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 517 | Scaled Value: 537.4 | Points Per Level: 3.4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (431 -> 517), Points per Level (2.8 -> 3.4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1364979)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -4461,7 +4448,6 @@ Effects          :
 #1 (id=690830)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 650 | Scaled Value: 672.8 | Points Per Level: 3.8 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (542 -> 650), Points per Level (3.2 -> 3.8)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365014)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -4493,7 +4479,6 @@ Effects          :
 #1 (id=690153)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 738 | Scaled Value: 762 | Points Per Level: 4 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Hotfixed         : Base Value (671 -> 738), Points per Level (3.6 -> 4)
                    Modified By: Frost Warding (11189 effect#3)
 #2 (id=1365012)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
@@ -5592,7 +5577,7 @@ GCD              : 1.5 seconds
 Velocity         : 24 yards/sec
 Cooldown         : 3 seconds
 Labels           : 3096
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
@@ -10075,7 +10060,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10098,7 +10083,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10121,7 +10106,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -10144,7 +10129,7 @@ Velocity         : 24 yards/sec
 Cooldown         : 6 seconds
 Category         : 2601 (Type 0x0)
 Category Cooldown: 6 seconds
-Affecting Spells : Accelerant (11069 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Wit's End (1300140 effect#1)
+Affecting Spells : Accelerant (11069 effect#1), Arcane Subtlety (11210 effect#1), Arcane Focus (11222 effect#1), Arcane Mind (11232 effect#2), Improved Channeling (11237 effect#2), Arcane Impact (11242 effect#1), Arcane Geometry (11247 effect#1), Arcane Power (12042 effects: #1, #2), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
 Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
