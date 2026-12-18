@@ -49,6 +49,7 @@ Description      : Roots the target in place and causes $o2 Nature damage over $
 Tooltip          : Rooted. Causes $w2 Nature damage every $t2 sec.
 
 Name             : Thorns (desc=Rank 1) (id=467) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -61,7 +62,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=678994)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Ally (21)
@@ -256,6 +257,7 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 2) (id=782) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -268,7 +270,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679377)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Ally (21)
@@ -376,6 +378,7 @@ The act of shapeshifting frees the caster of Polymorph and Movement Impairing ef
 Tooltip          : Immune to Polymorph effects.  Increases swim speed by $5421s1% and allows underwater breathing.
 
 Name             : Thorns (desc=Rank 3) (id=1075) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -388,7 +391,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679625)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 9 | Scaled Value: 9 | Target: Targeted Ally (21)
@@ -1775,6 +1778,7 @@ Description      : Heals the target for $o1 over $d.
 Tooltip          : Heals $s1 damage every $t1 seconds.
 
 Name             : Thorns (desc=Rank 4) (id=8914) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -1787,7 +1791,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686498)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -2607,6 +2611,7 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 5) (id=9756) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -2619,7 +2624,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687063)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Ally (21)
@@ -3566,6 +3571,7 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 6) (id=9910) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -3578,7 +3584,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687684)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -5326,6 +5332,7 @@ Effects          :
                    Modified By: S03 - Item - T1 - Druid - Guardian 6P Bonus (456332 effect#1)
 
 Name             : Gift of the Wild (desc=Rank 1) (id=21849) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -5340,7 +5347,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=699597)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 324 | Scaled Value: 324 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)
@@ -5367,6 +5374,7 @@ Description      : Gives the Gift of the Wild to all party and raid members, inc
 Tooltip          : Increases armor by $s1, all attributes by $s2 and all resistances by $s3.
 
 Name             : Gift of the Wild (desc=Rank 2) (id=21850) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -5381,7 +5389,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=698280)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 385 | Scaled Value: 385 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)

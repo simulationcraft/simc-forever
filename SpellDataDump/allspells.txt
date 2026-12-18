@@ -590,6 +590,7 @@ Description      : Hurls a fiery ball that causes $s1 Fire damage and an additio
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Frost Armor (desc=Rank 1) (id=168) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -602,7 +603,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685757)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 1 | Target: Self (1)
@@ -1169,6 +1170,7 @@ Description      : Gives $s1 additional armor to party members within $a1 yards.
 Tooltip          : Increases armor by $s1.
 
 Name             : Thorns (desc=Rank 1) (id=467) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -1181,7 +1183,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=678994)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Ally (21)
@@ -1500,6 +1502,7 @@ Description      : Conjures $s1 $lmuffin:muffins;, providing the mage and $ghis:
 Conjured items disappear if logged out for more than 15 minutes.
 
 Name             : Inner Fire (desc=Rank 1) (id=588) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -1514,7 +1517,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679452)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 315 | Scaled Value: 315 | Misc Value: 1 | Target: Self (1)
@@ -1691,6 +1694,7 @@ Description      : Draws on the soul of the party member to shield them, absorbi
 Tooltip          : Absorbs $w1 damage.
 
 Name             : Inner Fire (desc=Rank 3) (id=602) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -1705,7 +1709,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679193)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 720 | Scaled Value: 720 | Misc Value: 1 | Target: Self (1)
@@ -2834,6 +2838,7 @@ Effects          :
 Description      : Attempts to disengage from the target by reducing threat. Disables auto-attack.
 
 Name             : Thorns (desc=Rank 2) (id=782) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -2846,7 +2851,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679377)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Ally (21)
@@ -3491,6 +3496,7 @@ Effects          :
 Description      : Smite an enemy for $s1 Holy damage.
 
 Name             : Inner Fire (desc=Rank 4) (id=1006) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -3505,7 +3511,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685376)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 945 | Scaled Value: 945 | Misc Value: 1 | Target: Self (1)
@@ -3812,6 +3818,7 @@ The act of shapeshifting frees the caster of Polymorph and Movement Impairing ef
 Tooltip          : Immune to Polymorph effects.  Increases swim speed by $5421s1% and allows underwater breathing.
 
 Name             : Thorns (desc=Rank 3) (id=1075) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -3824,7 +3831,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679625)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 9 | Scaled Value: 9 | Target: Targeted Ally (21)
@@ -8215,10 +8222,11 @@ Description      : Regenerate $s1 health every 5 sec for $d.
 Tooltip          : Regenerate $s1 health every 5 sec.
 
 Name             : Troll's Blood Elixir (id=3223) [Spell Family (13)] 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : Magic
 Duration         : 3600 seconds
-Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=681465)   : Apply Aura (6) | Modify Health Regeneration Rate in Combat (161)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
@@ -12425,6 +12433,7 @@ Description      : Increases your Intellect by $s1 and decreases your Stamina by
 Tooltip          : Increased Intellect and decreased Stamina.
 
 Name             : Mage Armor (desc=Rank 1) (id=6117) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -12435,7 +12444,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=683276)   : Apply Aura (6) | Resistance (22)
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 126 | Target: Self (1)
@@ -15153,6 +15162,7 @@ Effects          :
 Description      : Removes 1 negative spell effect from user.  Cleans with the power of lemon.
 
 Name             : Inner Fire (desc=Rank 2) (id=7128) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -15167,7 +15177,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684875)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 495 | Scaled Value: 495 | Misc Value: 1 | Target: Self (1)
@@ -15540,6 +15550,7 @@ Description      : Causes $s1 Holy damage to any creature that strikes a party m
 Tooltip          : Does $s1 Holy damage to anyone who strikes you.
 
 Name             : Frost Armor (desc=Rank 2) (id=7300) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -15552,7 +15563,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685311)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 110 | Scaled Value: 110 | Misc Value: 1 | Target: Self (1)
@@ -15564,6 +15575,7 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Frost Armor (desc=Rank 3) (id=7301) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -15576,7 +15588,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684946)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 200 | Scaled Value: 200 | Misc Value: 1 | Target: Self (1)
@@ -15588,6 +15600,7 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 1) (id=7302) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -15600,7 +15613,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685675)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 290 | Scaled Value: 290 | Misc Value: 1 | Target: Self (1)
@@ -15615,6 +15628,7 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 2) (id=7320) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -15627,7 +15641,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685713)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 380 | Scaled Value: 380 | Misc Value: 1 | Target: Self (1)
@@ -18089,13 +18103,14 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 
 Name             : Fire Power (id=7844) [Spell Family (13)] 
+Hotfixed         : Attributes
 School           : Fire
 Spell Type       : Magic
 Duration         : 3600 seconds
 Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
-Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=685657)   : Apply Aura (6) | Damage Done (13)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x4 | Target: Self (1)
@@ -22546,6 +22561,7 @@ Effects          :
 Description      : Removes the protective enchantments around Morbent Fel.
 
 Name             : Thorns (desc=Rank 4) (id=8914) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -22558,7 +22574,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686498)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -25418,6 +25434,7 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 5) (id=9756) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -25430,7 +25447,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687063)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Ally (21)
@@ -26594,6 +26611,7 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 6) (id=9910) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -26606,7 +26624,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687684)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -27847,6 +27865,7 @@ Description      : Calls down a pillar of fire, burning all enemies within the a
 Tooltip          : $1279990s1 Fire damage every $t3.
 
 Name             : Ice Armor (desc=Rank 3) (id=10219) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -27859,7 +27878,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687610)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 470 | Scaled Value: 470 | Misc Value: 1 | Target: Self (1)
@@ -27874,6 +27893,7 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 4) (id=10220) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -27886,7 +27906,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687584)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 560 | Scaled Value: 560 | Misc Value: 1 | Target: Self (1)
@@ -31598,6 +31618,7 @@ Effects          :
 Description      : Blasts the target for $s1 Shadow damage, but causes a high amount of threat.
 
 Name             : Inner Fire (desc=Rank 5) (id=10951) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -31612,7 +31633,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687259)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 1170 | Scaled Value: 1170 | Misc Value: 1 | Target: Self (1)
@@ -31621,6 +31642,7 @@ Description      : A burst of Holy energy fills the caster, increasing armor by 
 Tooltip          : Increases armor by $w1.
 
 Name             : Inner Fire (desc=Rank 6) (id=10952) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -31635,7 +31657,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688399)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 1395 | Scaled Value: 1395 | Misc Value: 1 | Target: Self (1)
@@ -33507,6 +33529,7 @@ Description      : Hurls an immense fiery boulder that causes $s1 Fire damage an
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Gift of Arthas (desc=Rank 1) (id=11371) 
+Hotfixed         : Attributes
 School           : Nature
 Spell Type       : Magic
 Resource         : 60 Base Mana (0) (id=177650)
@@ -33514,7 +33537,7 @@ GCD              : 1.5 seconds
 Duration         : 3600 seconds
 Proc Chance      : 30%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
-Attributes       : Not Shapeshifted (16), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=688818)   : Apply Aura (6) | Resistance (22)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 32 | Target: Self (1)
@@ -66570,6 +66593,7 @@ Effects          :
 Description      : Purges $s1 harmful magic $leffect:effects; from a friend or $s1 beneficial magic $leffect:effects; from an enemy.  If an effect is devoured, the Felhunter will be healed for $19735s1.
 
 Name             : Blessing of Might (desc=Rank 1) (id=19740) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -66581,7 +66605,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696452)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Ally (21)
@@ -66590,6 +66614,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Wisdom (desc=Rank 1) (id=19742) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -66601,7 +66626,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697650)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -66981,6 +67006,7 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 
 Name             : Blessing of Might (desc=Rank 2) (id=19834) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -66992,7 +67018,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697625)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Ally (21)
@@ -67001,6 +67027,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 3) (id=19835) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67012,7 +67039,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697643)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -67021,6 +67048,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 4) (id=19836) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67032,7 +67060,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697440)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 61 | Scaled Value: 61 | Target: Targeted Ally (21)
@@ -67041,6 +67069,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 5) (id=19837) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67052,7 +67081,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696305)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 83 | Scaled Value: 83 | Target: Targeted Ally (21)
@@ -67061,6 +67090,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 6) (id=19838) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67072,7 +67102,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696446)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | Target: Targeted Ally (21)
@@ -67081,6 +67111,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Wisdom (desc=Rank 2) (id=19850) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67092,7 +67123,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697591)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -67101,6 +67132,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 3) (id=19852) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67112,7 +67144,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697170)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Ally (21)
@@ -67121,6 +67153,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 4) (id=19853) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67132,7 +67165,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697232)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 30 | Scaled Value: 30 | Target: Targeted Ally (21)
@@ -67141,6 +67174,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 5) (id=19854) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -67152,7 +67186,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696703)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Target: Targeted Ally (21)
@@ -69119,6 +69153,7 @@ Description      : When activated, gives your next Flash of Light, Holy Light, o
 Tooltip          : Critical effect chance of next Flash of Light, Holy Light, or Holy Shock spell increased by $s1%.
 
 Name             : Blessing of Kings (id=20217) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -69130,7 +69165,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 24, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696790)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Target: Targeted Ally (21)
@@ -74558,6 +74593,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Self (1)
 
 Name             : Prayer of Fortitude (desc=Rank 1) (id=21562) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -74570,7 +74606,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Improved Power Word: Fortitude (14749 effect#1), Inner Focus (14751 effect#1), Improved Power Word: Fortitude (14767 effect#1)
 Family Flags     : 3
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697664)   : Apply Aura (6) | Attribute (29)
                    Base Value: 56 | Scaled Value: 56 | Stat: Sta | Radius: 100 yards | Target: Raid in Area (56)
@@ -74590,6 +74626,7 @@ Effects          :
 Description      : Damage dealt by Hunter and Warlock pets increased by $s1%.
 
 Name             : Prayer of Fortitude (desc=Rank 2) (id=21564) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -74602,7 +74639,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Improved Power Word: Fortitude (14749 effect#1), Inner Focus (14751 effect#1), Improved Power Word: Fortitude (14767 effect#1)
 Family Flags     : 3
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=698202)   : Apply Aura (6) | Attribute (29)
                    Base Value: 70 | Scaled Value: 70 | Stat: Sta | Radius: 100 yards | Target: Raid in Area (56)
@@ -75342,6 +75379,7 @@ Description      : Change yourself into something more befitting the wintry seas
 Tooltip          : You are a snowman!
 
 Name             : Gift of the Wild (desc=Rank 1) (id=21849) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -75356,7 +75394,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=699597)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 324 | Scaled Value: 324 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)
@@ -75383,6 +75421,7 @@ Description      : Gives the Gift of the Wild to all party and raid members, inc
 Tooltip          : Increases armor by $s1, all attributes by $s2 and all resistances by $s3.
 
 Name             : Gift of the Wild (desc=Rank 2) (id=21850) [Spell Family (7)] 
+Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -75397,7 +75436,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=698280)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 385 | Scaled Value: 385 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)
@@ -76357,6 +76396,7 @@ Effects          :
 Description      : Improves your chance to hit with ranged weapons by ${$s1}.1%.
 
 Name             : Mage Armor (desc=Rank 2) (id=22782) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -76367,7 +76407,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=699444)   : Apply Aura (6) | Resistance (22)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 126 | Target: Self (1)
@@ -76379,6 +76419,7 @@ Description      : Increases your resistance to all magic by $s1 and allows $s2%
 Tooltip          : Resistance to all magic schools increased by $s1 and allows $s2% of your mana regeneration to continue while casting.
 
 Name             : Mage Armor (desc=Rank 3) (id=22783) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -76389,7 +76430,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=699867)   : Apply Aura (6) | Resistance (22)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 126 | Target: Self (1)
@@ -77094,6 +77135,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Nearby Target (38)
 
 Name             : Arcane Brilliance (id=23028) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -77105,7 +77147,7 @@ Duration         : 3600 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Geometry (11247 effect#1)
 Family Flags     : 10
-Attributes       : Not Shapeshifted (16), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=700419)   : Apply Aura (6) | Attribute (29)
                    Base Value: 31 | Scaled Value: 31 | Stat: Int | Radius: 100 yards | Target: Raid in Area (56)
@@ -83582,6 +83624,7 @@ Description      : The warrior shouts, increasing the melee attack power of all 
 Tooltip          : Increases your melee attack power by $w1.
 
 Name             : Blessing of Wisdom (desc=Rank 6) (id=25290) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -83593,7 +83636,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702399)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -83602,6 +83645,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Might (desc=Rank 7) (id=25291) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -83613,7 +83657,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702400)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | Target: Targeted Ally (21)
@@ -84558,6 +84602,7 @@ Description      : Increases all threat generated by $s5%, and all threat genera
 Tooltip          : Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
 
 Name             : Greater Blessing of Might (desc=Rank 1) (id=25782) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -84569,7 +84614,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702992)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -84795,6 +84840,7 @@ Effects          :
 Description      : Reduces your threat to enemy targets within $a1 yards, making them less likely to attack you.
 
 Name             : Greater Blessing of Wisdom (desc=Rank 1) (id=25894) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -84806,7 +84852,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=703996)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Radius: 100 yards | Target: Unknown(153)
@@ -84815,6 +84861,7 @@ Description      : Gives all members of the raid or group that share the same cl
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Greater Blessing of Kings (id=25898) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -84826,7 +84873,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1)
 Family Flags     : 24, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702574)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Radius: 100 yards | Target: Unknown(153)
@@ -84950,6 +84997,7 @@ Effects          :
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -84961,7 +85009,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702419)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -84970,6 +85018,7 @@ Description      : Gives all members of the raid or group that share the same cl
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Greater Blessing of Wisdom (desc=Rank 2) (id=25918) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -84981,7 +85030,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702420)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Radius: 100 yards | Target: Unknown(153)
@@ -87002,10 +87051,11 @@ Effects          :
 Tooltip          : Increases time between attacks by $s1%.
 
 Name             : Elixir of Resistance (id=27652) [Spell Family (13)] 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
-Attributes       : Allow While Sitting (27), No Immunities (29), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=703731)   : Apply Aura (6) | Resistance (22)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 124 | Target: Self (1)
@@ -87203,6 +87253,7 @@ Description      : Combines a Book of Romantic Poetry, a Sheaf of Cards and an U
 Tooltip          : Your Intellect is increased by $m2.
 
 Name             : Prayer of Spirit (desc=Rank 1) (id=27681) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -87215,7 +87266,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Precision (1309957 effect#1)
 Family Flags     : 31, 54
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=701842)   : Apply Aura (6) | Attribute (29)
                    Base Value: 40 | Scaled Value: 40 | Stat: Spi | Radius: 100 yards | Target: Raid in Area (56)
@@ -87223,6 +87274,7 @@ Description      : Power infuses all party and raid members, increasing their Sp
 Tooltip          : Increases Spirit by $s1.
 
 Name             : Prayer of Shadow Protection (id=27683) [Spell Family (6)] 
+Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -87235,7 +87287,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Affinity (15318 effect#1)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=703205)   : Apply Aura (6) | Resistance (22)
                    Base Value: 60 | Scaled Value: 60 | Misc Value: 32 | Radius: 100 yards | Target: Raid in Area (56)
@@ -132979,11 +133031,12 @@ Effects          :
 Description      : $@spelldesc1250889
 
 Name             : Elixir of Cunning (id=1250918) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255219)  : Apply Aura (6) | Attribute (29)
                    Base Value: 25 | Scaled Value: 25 | Stat: Agi | Target: Self (1)
@@ -132993,11 +133046,12 @@ Description      : Drink to gain $s1 Agility and Intellect. Lasts for $d.
 Tooltip          : Agility and Intellect increased by $w1.
 
 Name             : Elixir of the Phalanx (id=1250920) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255227)  : Apply Aura (6) | Increase Health (34)
                    Base Value: 400 | Scaled Value: 400 | Target: Self (1)
@@ -133055,11 +133109,12 @@ Description      : Drink to increase healing done by spells and effects by up to
 Tooltip          : Healing done by spells and effects increased by up to $w1.
 
 Name             : Elixir of Fortitude (id=1250928) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255239)  : Apply Aura (6) | Increase Health (34)
                    Base Value: 200 | Scaled Value: 200 | Target: Self (1)
@@ -133067,11 +133122,12 @@ Description      : Drink to increase your maximum health by $s1. Lasts for $d.
 Tooltip          : Maximum health is increased by $w1.
 
 Name             : Elixir of Greater Fortitude (id=1250931) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255242)  : Apply Aura (6) | Increase Health (34)
                    Base Value: 400 | Scaled Value: 400 | Target: Self (1)
@@ -133093,11 +133149,12 @@ Description      : Drink to restore $s1 health and $s2 mana every 5 sec. Lasts f
 Tooltip          : Regenerate $w1 health and $w2 mana every 5 sec.
 
 Name             : Elixir of the Owl (id=1250940) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255252)  : Apply Aura (6) | Attribute (29)
                    Base Value: 25 | Scaled Value: 25 | Stat: Int | Target: Self (1)
@@ -133133,11 +133190,12 @@ Description      : Drink to regenerate $s1 mana every 5 sec. Lasts for $d.
 Tooltip          : Regenerating $w1 mana every 5 sec.
 
 Name             : Lesser Mageblood Elixir (id=1250944) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255259)  : Apply Aura (6) | Restore Power (85)
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
@@ -133170,11 +133228,12 @@ Description      : Drink to increase spell damage by up to $s1. Lasts for $d.
 Tooltip          : Magical damage dealt by spells and abilities is increased by up to $w1.
 
 Name             : Elixir of Nature Power (id=1250972) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), Include In Advanced Combat Log (72), Aura Is Buff (140), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255298)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 40 | Scaled Value: 40 | Misc Value: 0x8 | Target: Self (1)
@@ -133271,11 +133330,12 @@ Description      : Drink to increase your Strength and Agility by $s1. Lasts for
 Tooltip          : Your Strength and Agility are increased by $w1.
 
 Name             : Elixir of the Grizzly (id=1250986) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 3600 seconds
 Labels           : 4519
-Attributes       : Allow While Sitting (27), No Immunities (29), Aura Points On Client (268), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Include In Advanced Combat Log (72), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1255318)  : Apply Aura (6) | Attribute (29)
                    Base Value: 25 | Scaled Value: 25 | Stat: Str | Target: Self (1)
@@ -146242,6 +146302,7 @@ Effects          :
 Description      : Launch a magic severing bolt at the target, dealing $s1 Physical damage and interrupting the spell being cast for $d.
 
 Name             : Flask of Natural Accuracy (id=1293740) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 7200 seconds
@@ -146249,7 +146310,7 @@ Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
 Proc Chance      : 101%
-Attributes       : Allow While Sitting (27), No Immunities (29), Allow Dead Target (64), Allow Aura While Dead (116), Aura Points On Client (268), Don't Cancel When All Effects are Disabled (353), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Allow Dead Target (64), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Aura Points On Client (268), Don't Cancel When All Effects are Disabled (353), Unknown (493)
 Effects          :
 #1 (id=1314691)  : Apply Aura (6) | Attribute (29)
                    Base Value: 30 | Scaled Value: 30 | Stat: Sta | Target: Self (1)
@@ -146267,6 +146328,7 @@ Tooltip          : Stamina increased by $w1.
 While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain $w2% Hit Chance.
 
 Name             : Flask of Natural Aggression (id=1293741) 
+Hotfixed         : Attributes
 School           : Physical
 Spell Type       : None
 Duration         : 7200 seconds
@@ -146274,7 +146336,7 @@ Cooldown         : 1 seconds
 Category         : 99 (Type 0x0)
 Category Cooldown: 1 seconds
 Proc Chance      : 101%
-Attributes       : Allow While Sitting (27), No Immunities (29), Allow Dead Target (64), Allow Aura While Dead (116), Aura Points On Client (268), Don't Cancel When All Effects are Disabled (353), Unknown (493)
+Attributes       : Allow While Sitting (27), No Immunities (29), Allow Dead Target (64), Include In Advanced Combat Log (72), Allow Aura While Dead (116), Aura Points On Client (268), Don't Cancel When All Effects are Disabled (353), Unknown (493)
 Effects          :
 #1 (id=1314695)  : Apply Aura (6) | Attribute (29)
                    Base Value: 30 | Scaled Value: 30 | Stat: Sta | Target: Self (1)
@@ -153823,6 +153885,18 @@ Effects          :
 Description      : Restores $s1 Mana per 5 sec in Forest and Grassland areas.
 Tooltip          : In a Forest or Grassland area, restoring $s1 Mana every 5 sec.
 
+Name             : Pauldrons of Shattered Summits (id=1308764) 
+School           : Physical
+Spell Type       : None
+Cone Angle       : 60 degrees
+Duration         : Aura (infinite)
+Attributes       : Do Not Log (8), Allow Cast While Dead (23), Allow While Mounted (24), Allow While Sitting (27), Allow While Stealthed (37), Allow Dead Target (64), Allow While Invisible (78), Allow While Not Shapeshifted (caster form) (83), Allow Aura While Dead (116), Allow While Stunned (163), Allow While Fleeing (177), Allow While Confused (178), Allow While Riding Vehicle (204), Allow While Charmed (261), Allow While Banished Aura State (299), Allow While Stunned By Horror Mechanic (342), Allow While Stunned by Stun Mechanic (378), Allow While Feared By Fear Mechanic (417), Unknown (452), Unknown (493)
+Effects          :
+#1 (id=1337473)  : Apply Aura (6) | Attribute (29)
+                   Base Value: 6 | Scaled Value: 6 | Stat: Str | Target: Self (1)
+Description      : Strength increased by $s1 in Mountainous areas.
+Tooltip          : In a Mountainous area, Strength increased by $s1.
+
 Name             : Talusguard (id=1308769) [Passive] 
 School           : Physical
 Spell Type       : None
@@ -154114,6 +154188,58 @@ Effects          :
                    Base Value: 60 | Scaled Value: 60 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Attack Power by $s1 for $d. This effect is doubled against Demons.
 Tooltip          : Attack Power increased by $s1. This effect is doubled against Demons.
+
+Name             : Left Tusk of Umbrinoth (id=1309320) [Passive, Hidden] 
+School           : Physical
+Spell Type       : Magic
+Spell Level      : 60
+Internal Cooldown: 0.1 seconds
+Proc Chance      : 100%
+Proc Flags       : Magic Hostile Spell
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1338279)  : Apply Aura (6) | Proc Trigger Spell (42): Left Tusk of Umbrinoth
+                   Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1309321 | Target: Self (1)
+Description      : Harmful spell casts against Demons have a chance to deal $1309321s1 Shadowflame damage.
+
+Name             : Left Tusk of Umbrinoth (id=1309321) 
+School           : Shadowflame
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Velocity         : 35 yards/sec
+Triggered By     : Left Tusk of Umbrinoth (1309320)
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338280)  : School Damage (2): shadowflame
+                   Base Value: 392 | Scaled Value: 392 (delta=0.123) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Shadowflame damage.
+
+Name             : Right Tusk of Umbrinoth (id=1309322) [Passive, Hidden] 
+School           : Physical
+Spell Type       : Magic
+Spell Level      : 60
+Internal Cooldown: 0.1 seconds
+Proc Chance      : 100%
+Proc Flags       : White Melee, Yellow Melee, White Ranged, Yellow Ranged
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Aura Icon (60), Unknown (493)
+Effects          :
+#1 (id=1338281)  : Apply Aura (6) | Proc Trigger Spell (42): Right Tusk of Umbrinoth
+                   Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1309323 | Target: Self (1)
+Description      : Melee and ranged attacks against Demons have a chance to deal $1309321s1 Shadowflame damage.
+
+Name             : Right Tusk of Umbrinoth (id=1309323) 
+School           : Shadowflame
+Spell Type       : Magic
+Spell Level      : 60
+Range            : 100 yards
+Velocity         : 35 yards/sec
+Triggered By     : Right Tusk of Umbrinoth (1309322)
+Attributes       : Unknown (493)
+Effects          :
+#1 (id=1338282)  : School Damage (2): shadowflame
+                   Base Value: 392 | Scaled Value: 392 (delta=0.25) | Target: Targeted Enemy (6)
+Description      : Deals $s1 Shadowflame damage.
 
 Name             : Forsaken Weapons (id=1309369) 
 School           : Physical

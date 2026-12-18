@@ -1436,6 +1436,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Current Target (25)
 
 Name             : Blessing of Might (desc=Rank 1) (id=19740) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1447,7 +1448,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696452)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Ally (21)
@@ -1456,6 +1457,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Wisdom (desc=Rank 1) (id=19742) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1467,7 +1469,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697650)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -1562,6 +1564,7 @@ Effects          :
 Tooltip          : Complete immunity but unable to move.
 
 Name             : Blessing of Might (desc=Rank 2) (id=19834) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1573,7 +1576,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697625)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Ally (21)
@@ -1582,6 +1585,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 3) (id=19835) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1593,7 +1597,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697643)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -1602,6 +1606,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 4) (id=19836) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1613,7 +1618,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697440)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 61 | Scaled Value: 61 | Target: Targeted Ally (21)
@@ -1622,6 +1627,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 5) (id=19837) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1633,7 +1639,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696305)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 83 | Scaled Value: 83 | Target: Targeted Ally (21)
@@ -1642,6 +1648,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Might (desc=Rank 6) (id=19838) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1653,7 +1660,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696446)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | Target: Targeted Ally (21)
@@ -1662,6 +1669,7 @@ Description      : Places a Blessing on the friendly target, increasing melee at
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Blessing of Wisdom (desc=Rank 2) (id=19850) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1673,7 +1681,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697591)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -1682,6 +1690,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 3) (id=19852) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1693,7 +1702,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697170)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Ally (21)
@@ -1702,6 +1711,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 4) (id=19853) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1713,7 +1723,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697232)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 30 | Scaled Value: 30 | Target: Targeted Ally (21)
@@ -1722,6 +1732,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Wisdom (desc=Rank 5) (id=19854) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -1733,7 +1744,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696703)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Target: Targeted Ally (21)
@@ -2875,6 +2886,7 @@ Description      : When activated, gives your next Flash of Light, Holy Light, o
 Tooltip          : Critical effect chance of next Flash of Light, Holy Light, or Holy Shock spell increased by $s1%.
 
 Name             : Blessing of Kings (id=20217) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -2886,7 +2898,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 24, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696790)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Target: Targeted Ally (21)
@@ -5047,6 +5059,7 @@ Tooltip          : +$s1 Attack Power against Undead.
 Holy damage from spells and effects increased by up to $s2 against Undead.
 
 Name             : Blessing of Wisdom (desc=Rank 6) (id=25290) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5058,7 +5071,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702399)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -5067,6 +5080,7 @@ Description      : Places a Blessing on the friendly target, restoring $s1 mana 
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Blessing of Might (desc=Rank 7) (id=25291) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5078,7 +5092,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702400)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | Target: Targeted Ally (21)
@@ -5264,6 +5278,7 @@ Description      : Increases all threat generated by $s5%, and all threat genera
 Tooltip          : Increases all threat generated by $w5%, and all threat generated by your Holy attacks by an additional $w1%.$?$w2<0[ Reduces damage taken by $w2%.][]
 
 Name             : Greater Blessing of Might (desc=Rank 1) (id=25782) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5275,7 +5290,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702992)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -5284,6 +5299,7 @@ Description      : Gives all members of the raid or group that share the same cl
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Greater Blessing of Wisdom (desc=Rank 1) (id=25894) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5295,7 +5311,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=703996)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Radius: 100 yards | Target: Unknown(153)
@@ -5304,6 +5320,7 @@ Description      : Gives all members of the raid or group that share the same cl
 Tooltip          : Restores $s1 mana every $t1 seconds.
 
 Name             : Greater Blessing of Kings (id=25898) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5315,7 +5332,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1)
 Family Flags     : 24, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702574)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Radius: 100 yards | Target: Unknown(153)
@@ -5413,6 +5430,7 @@ Effects          :
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5424,7 +5442,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702419)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -5433,6 +5451,7 @@ Description      : Gives all members of the raid or group that share the same cl
 Tooltip          : Increases melee attack power by $s1.
 
 Name             : Greater Blessing of Wisdom (desc=Rank 2) (id=25918) [Spell Family (10)] 
+Hotfixed         : Attributes
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
@@ -5444,7 +5463,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702420)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Radius: 100 yards | Target: Unknown(153)
