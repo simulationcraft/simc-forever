@@ -213,6 +213,7 @@ Description      : Hurls a fiery ball that causes $s1 Fire damage and an additio
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Frost Armor (desc=Rank 1) (id=168) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -225,7 +226,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685757)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 1 | Target: Self (1)
@@ -1061,6 +1062,7 @@ Effects          :
 Description      : Increases your damage with Wands by $s1%.
 
 Name             : Mage Armor (desc=Rank 1) (id=6117) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -1071,7 +1073,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=683276)   : Apply Aura (6) | Resistance (22)
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 126 | Target: Self (1)
@@ -1280,6 +1282,7 @@ Effects          :
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Frost Armor (desc=Rank 2) (id=7300) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1292,7 +1295,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685311)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 110 | Scaled Value: 110 | Misc Value: 1 | Target: Self (1)
@@ -1304,6 +1307,7 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Frost Armor (desc=Rank 3) (id=7301) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1316,7 +1320,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684946)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 200 | Scaled Value: 200 | Misc Value: 1 | Target: Self (1)
@@ -1328,6 +1332,7 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 1) (id=7302) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1340,7 +1345,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685675)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 290 | Scaled Value: 290 | Misc Value: 1 | Target: Self (1)
@@ -1355,6 +1360,7 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 2) (id=7320) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1367,7 +1373,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685713)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 380 | Scaled Value: 380 | Misc Value: 1 | Target: Self (1)
@@ -3124,6 +3130,7 @@ Description      : Calls down a pillar of fire, burning all enemies within the a
 Tooltip          : $1279990s1 Fire damage every $t3.
 
 Name             : Ice Armor (desc=Rank 3) (id=10219) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -3136,7 +3143,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687610)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 470 | Scaled Value: 470 | Misc Value: 1 | Target: Self (1)
@@ -3151,6 +3158,7 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 4) (id=10220) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -3163,7 +3171,7 @@ Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken
 Affecting Spells : Frost Channeling (11160 effect#1), Frost Warding (11189 effect#1)
 Family Flags     : 19, 25
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687584)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 560 | Scaled Value: 560 | Misc Value: 1 | Target: Self (1)
@@ -4943,6 +4951,7 @@ Description      : Hurls a fiery ball that causes $s1 Fire damage and an additio
 Tooltip          : $s2 Fire damage every $t2 sec.
 
 Name             : Mage Armor (desc=Rank 2) (id=22782) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -4953,7 +4962,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=699444)   : Apply Aura (6) | Resistance (22)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 126 | Target: Self (1)
@@ -4965,6 +4974,7 @@ Description      : Increases your resistance to all magic by $s1 and allows $s2%
 Tooltip          : Resistance to all magic schools increased by $s1 and allows $s2% of your mana regeneration to continue while casting.
 
 Name             : Mage Armor (desc=Rank 3) (id=22783) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -4975,7 +4985,7 @@ Duration         : 1800 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Shielding (11252 effect#2), S03 - Item - T1 - Mage - Damage 6P Bonus (456402 effect#1)
 Family Flags     : 28
-Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=699867)   : Apply Aura (6) | Resistance (22)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 126 | Target: Self (1)
@@ -5007,6 +5017,7 @@ Description      : Increases Fire damage taken from the Mage by $s1% per stack.
 Tooltip          : Increases Fire damage taken from the Mage by $s1%.
 
 Name             : Arcane Brilliance (id=23028) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -5018,7 +5029,7 @@ Duration         : 3600 seconds
 Labels           : 17: Mage Spells
 Affecting Spells : Arcane Geometry (11247 effect#1)
 Family Flags     : 10
-Attributes       : Not Shapeshifted (16), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=700419)   : Apply Aura (6) | Attribute (29)
                    Base Value: 31 | Scaled Value: 31 | Stat: Int | Radius: 100 yards | Target: Raid in Area (56)
