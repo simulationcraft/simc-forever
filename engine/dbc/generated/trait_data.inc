@@ -470,7 +470,7 @@ static constexpr std::array<trait_data_t, 467> __trait_data_data { {
 } };
 
 // Player trait definition effect entries, wow build 1.60.1.71542
-static constexpr std::array<trait_definition_effect_entry_t, 542> __trait_definition_effect_data { {
+static constexpr std::array<trait_definition_effect_entry_t, 543> __trait_definition_effect_data { {
   { 134186, 0, 0, 85323 },
   { 134186, 1, 0, 87379 },
   { 134186, 2, 0, 129555 },
@@ -1006,6 +1006,7 @@ static constexpr std::array<trait_definition_effect_entry_t, 542> __trait_defini
   { 145370, 0, 0, 112488 },
   { 145863, 1, 0, 125264 },
   { 145864, 0, 0, 125265 },
+  { 145864, 1, 0, 129628 },
   { 145960, 0, 0, 127913 },
   { 145960, 1, 0, 127912 },
   { 145961, 0, 0, 127941 },
