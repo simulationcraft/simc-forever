@@ -1,5 +1,5 @@
-// Spell text, wow build 1.60.1.71427
-static constexpr std::array<spelltext_data_t, 8914> __spelltext_data { {
+// Spell text, wow build 1.60.1.71542
+static constexpr std::array<spelltext_data_t, 8915> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8494,6 +8494,7 @@ static constexpr std::array<spelltext_data_t, 8914> __spelltext_data { {
   { 1309241, "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.", "Healing done increased by up to $s1 and damage done increased by up to $s2.", 0 },
   { 1309283, "Increases movement speed while walking backwards by $s1% for $d1.", "Increases backwards run speed by $s1%.", 0 },
   { 1309315, "Poisons target for $s1 Nature damage every $t1 sec for $d.", "$s1 Nature damage inflicted every $t1 sec.", 0 },
+  { 1309318, "Increases Attack Power by $s1 for $d. This effect is doubled against Demons.", "Attack Power increased by $s1. This effect is doubled against Demons.", 0 },
   { 1309369, "Increases movement speed by $s1% in Silverpine Forest and Hillsbrad Foothills.", "Movement speed increased by $s1%.", 0 },
   { 1309410, "Light the Night Watchman's Torch.", "Holding the Night Watchman's Torch.\r\n\r\nThis effect will end if you enter combat.", 0 },
   { 1309420, "Right Click to summon and dismiss your Pachimara.", 0, 0 },
@@ -8916,31 +8917,11 @@ static constexpr std::array<spelltext_data_t, 8914> __spelltext_data { {
   { 1335846, "Increases damage and healing done by magical spells and effects by up to $s1.", 0, 0 },
 } };
 
-// spelltext hotfix entries, wow build 1.60.1.71427
-static constexpr std::array<hotfix::client_hotfix_entry_t, 20> __spelltext_hotfix_data { {
-  {   10060,  0, "Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.", "Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d." },
-  {   11180,  0, "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times.", "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times. Frostbolt's chance is reduced for ranks with shorter base cast times." },
-  {   12294,  0, "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.", "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d." },
-  {   12317,  0, "Gives you a $h% chance to deal $m1% increased Physical damage for $12880d after being the victim of any damaging attack.", "Gives you a $m2% chance to deal $m1% increased Physical damage after being the victim of any damaging attack, and a $h% chance to deal $m3% increased Physical damage after being the victim of a Critical Strike. Lasts $12880d." },
-  {   15389,  0, "Permanently adds 100 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.", "Permanently adds 150 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot." },
-  {   16178,  0, "Increases the effectiveness of your healing spells by $m1%.", "Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec." },
-  {   19199,  0, "Restores $s1 health and mana.", "Restores $s1 health and $s2 mana." },
-  {   21551,  0, "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.", "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d." },
-  {   21552,  0, "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.", "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d." },
-  {   21553,  0, "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.", "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d." },
-  {   21955,  0, "Restores $o1 health and mana over $d.", "Restores $o1 health and $o2 mana over $d." },
-  {   21955,  1, "Restores $s1 health and mana every $t1 seconds.", "Restores $s1 health and $s2 mana every $t1 seconds." },
-  {  426065,  0, "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within $437063d by ${$m1/-1000}.1 sec.", "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d." },
-  {  437063,  0, "Reduces the cast time of your next Holy Light spell by 1 sec.", "Reduces the cast time of your Holy Light spell." },
-  {  437063,  1, "Reduces the cast time of your next Holy Light spell by ${$w/1000}.1 sec.", "Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec." },
-  { 1260189,  0, "Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.", "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health." },
-  { 1260201,  0, "Your spells and attacks have a $h% chance to drain Health from the target, up to $s1% of your maximum Health.", "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health." },
-  { 1295688,  0, "Restores $s1 mana and health.", "Restores $s1 mana and $s2 health." },
-  { 1306749,  1, "Black Value increased by $s1%.", "Block Value increased by $s1%." },
-  { 1310222,  0, "A brutal attack that deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.", "A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted." },
+// spelltext hotfix entries, wow build 1.60.1.71542
+static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
 } };
 
-// Spell description variables, wow build 1.60.1.71427
+// Spell description variables, wow build 1.60.1.71542
 static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { {
   {      10, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
   {     116, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
@@ -9085,7 +9066,7 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
-// spelldesc_vars hotfix entries, wow build 1.60.1.71427
+// spelldesc_vars hotfix entries, wow build 1.60.1.71542
 static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
 } };
 
