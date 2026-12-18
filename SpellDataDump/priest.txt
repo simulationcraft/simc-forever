@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -21,7 +21,6 @@ Effects          :
 #1 (id=687563)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 57 | Scaled Value: 62 | Points Per Level: 1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (44 -> 57), Points per Level (0.8 -> 1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -228,7 +227,6 @@ Effects          :
 #1 (id=691263)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 112 | Scaled Value: 120 | Points Per Level: 1.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (86 -> 112), Points per Level (1.2 -> 1.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -313,7 +311,6 @@ Effects          :
 #1 (id=686327)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 200 | Scaled Value: 210.5 | Points Per Level: 2.1 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (154 -> 200), Points per Level (1.6 -> 2.1)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -868,7 +865,6 @@ Effects          :
 #1 (id=680737)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 294 | Scaled Value: 307 | Points Per Level: 2.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (226 -> 294), Points per Level (2 -> 2.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -967,7 +963,6 @@ Effects          :
 #1 (id=684533)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 378 | Scaled Value: 393 | Points Per Level: 3 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (291 -> 378), Points per Level (2.3 -> 3)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -994,7 +989,6 @@ Effects          :
 #1 (id=685847)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 478 | Scaled Value: 495 | Points Per Level: 3.4 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (368 -> 478), Points per Level (2.6 -> 3.4)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1548,7 +1542,6 @@ Description      : Fade out, discouraging enemies from attacking you for $d.  Mo
 Tooltip          : Reduced threat level.
 
 Name             : Power Infusion (id=10060) [Spell Family (6)] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Priest
 School           : Holy
@@ -1573,11 +1566,9 @@ Effects          :
 #3 (id=1379273)  : Apply Aura (6) | Modify Healing% Done (136)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 #4 (id=1379274)  : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Hotfixed         : NEW EFFECT
 Description      : Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
 Tooltip          : Spell damage and healing done increased by $s2%.
 
@@ -1825,7 +1816,6 @@ Effects          :
 #1 (id=687788)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 564 | Scaled Value: 582 | Points Per Level: 3.6 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (470 -> 564), Points per Level (3 -> 3.6)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1852,7 +1842,6 @@ Effects          :
 #1 (id=688062)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 680 | Scaled Value: 699.5 | Points Per Level: 3.9 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (591 -> 680), Points per Level (3.4 -> 3.9)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -1879,7 +1868,6 @@ Effects          :
 #1 (id=687799)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 801 | Scaled Value: 822 | Points Per Level: 4.2 | SP Coefficient: 0.1 | Misc Value: 0x7f | Target: Targeted Raid Member (57)
                    Affected School(s): All
-Hotfixed         : Base Value (749 -> 801), Points per Level (3.9 -> 4.2)
                    Modified By: Improved Power Word: Shield (14748 effect#1), Improved Power Word: Shield (24191 effect#1)
 Description      : Draws on the soul of the party member to shield them, absorbing $s1 damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.
 Tooltip          : Absorbs $w1 damage.
@@ -4631,7 +4619,6 @@ Effects          :
                    Base Value: -60 | Scaled Value: -60 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
-Hotfixed         : Base Value (-15 -> -60)
 Description      : Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
 
 Name             : Pain Suppression (id=402004) [Spell Family (6)] 
@@ -4748,7 +4735,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1048638)  : Direct Heal (10)
                    Base Value: 252 | Scaled Value: 259.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (126 -> 252)
 Description      : Healing for $s1 every $402277t2 sec. for $402277d.
 
 Name             : Vampiric Touch (id=402668) [Spell Family (6)] 
@@ -6685,7 +6671,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1239259)  : Direct Heal (10)
                    Base Value: 400 | Scaled Value: 408.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (200 -> 400)
 Description      : Healing for $s1 every $1240732t2 sec. for $1240732d.
 
 Name             : Penance (desc=Rank 3) (id=1240724) [Spell Family (6)] 
@@ -6703,7 +6688,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1239260)  : Direct Heal (10)
                    Base Value: 536 | Scaled Value: 547.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (268 -> 536)
 Description      : Healing for $s1 every $1240733t2 sec. for $1240733d.
 
 Name             : Penance (desc=Rank 2) (id=1240727) [Spell Family (6)] 
@@ -7234,7 +7218,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=1350036)  : Direct Heal (10)
                    Base Value: 850 | Scaled Value: 850 | SP Coefficient: 0.19 | Target: Channel Target (77)
-Hotfixed         : Base Value (425 -> 850)
 Description      : Healing for $s1 every $1316992t2 sec for $1316992d.
 
 Name             : Penance (desc=Rank 4) (id=1316992) [Spell Family (6)] 

@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Vindication (desc=Rank 1) (id=67) 
 Class            : Paladin
 School           : Holy
@@ -5350,7 +5350,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703683)   : Direct Heal (10)
                    Base Value: 768 | Scaled Value: 768 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (384 -> 768)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 3) (id=25911) [Spell Family (10)] 
@@ -5396,7 +5395,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703628)   : Direct Heal (10)
                    Base Value: 552 | Scaled Value: 552 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (276 -> 552)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 2) (id=25914) [Spell Family (10)] 
@@ -5412,7 +5410,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=703629)   : Direct Heal (10)
                    Base Value: 374 | Scaled Value: 374 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (187 -> 374)
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
@@ -6719,7 +6716,6 @@ $@spellicon425609
 $@spelldesc425609
 
 Name             : Infusion of Light (id=426065) [Spell Family (10), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=4, col=2, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-500, -1000)]
 Class            : Paladin
@@ -7294,7 +7290,6 @@ Effects          :
 Tooltip          : Immune to movement impairing effects.
 
 Name             : Infusion of Light (id=437063) [Spell Family (10)] 
-Hotfixed         : Description, Tooltip
 Class            : Paladin
 School           : Physical
 Spell Type       : None
@@ -8684,7 +8679,6 @@ Effects          :
                    Family Flags: 47, 49, 50, 111
 
 Name             : Steadfast (id=1306749) [Spell Family (10)] 
-Hotfixed         : Tooltip
 School           : Physical
 Spell Type       : None
 Duration         : 10 seconds
@@ -8811,7 +8805,7 @@ Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 585 Base Mana (0) (id=314535)[Hotfixed: Cost (730 -> 585)]
+Resource         : 585 Base Mana (0) (id=314535)
 Spell Level      : 40 (max 49)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -9001,7 +8995,7 @@ Name             : Light's Vigil (desc=Rank 2) (id=1311590) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 800 Base Mana (0) (id=314549)[Hotfixed: Cost (1000 -> 800)]
+Resource         : 800 Base Mana (0) (id=314549)
 Spell Level      : 50 (max 59)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -9059,7 +9053,7 @@ Name             : Light's Vigil (desc=Rank 3) (id=1311595) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 1070 Base Mana (0) (id=314554)[Hotfixed: Cost (1340 -> 1070)]
+Resource         : 1070 Base Mana (0) (id=314554)
 Spell Level      : 60 (max 69)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -9141,7 +9135,6 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), 
 Effects          :
 #1 (id=1342007)  : Direct Heal (10)
                    Base Value: 274 | Scaled Value: 274 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (137 -> 274)
 Description      : Heals $s1 damage.
 
 Name             : Holy Shock (desc=Rank 1) (id=1311606) [Spell Family (10)] 
@@ -9771,10 +9764,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
 #2 (id=1367619)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 350.0004 | Points Per Level: 5.83334 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (2.91667 -> 5.83334)
 #3 (id=1367620)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
-Hotfixed         : Points per Level (5.75 -> 10)
 Description      : Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 Tooltip          : Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

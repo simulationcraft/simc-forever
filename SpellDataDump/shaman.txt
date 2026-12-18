@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Block (desc=Passive) (id=107) [Passive] 
 Class            : Warrior, Paladin, Shaman
 School           : Physical
@@ -4146,7 +4146,6 @@ Description      : Increases your armor value from items by $s1%.
 Tooltip          : Increases your armor value from items by $w1%.
 
 Name             : Purification (id=16178) [Spell Family (11), Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=25]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
                  : Effect#2 [op=set, values=(2, 4, 6, 8, 10)]
@@ -4169,7 +4168,6 @@ Effects          :
                    Base Value: -500 | Scaled Value: -500 | Misc Value: 10 | Target: Self (1)
                    Affected Spells: Healing Wave (331), Healing Wave (332), Healing Wave (547), Healing Wave (913), Healing Wave (939), Healing Wave (959), Chain Heal (1064), Healing Wave (8005), Healing Wave (10395), Healing Wave (10396), Chain Heal (10622), Chain Heal (10623), Healing Wave (25357)
                    Family Flags: 6, 8
-Hotfixed         : NEW EFFECT
 Description      : Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.
 
 Name             : Tidal Focus (id=16179) [Spell Family (11), Passive, Hidden] 
@@ -4347,7 +4345,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=693253)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 110 | Scaled Value: 110 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (88 -> 110)
 Description      : $@spelldesc16190
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
@@ -5102,7 +5099,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=694604)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 166 | Scaled Value: 166 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (133 -> 166)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Mana Tide Totem (desc=Rank 3) (id=17359) [Spell Family (11)] 
@@ -5138,7 +5134,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=694758)   : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 246 | Scaled Value: 246 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (197 -> 246)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Stormstrike (id=17364) [Spell Family (11)] 
@@ -6572,7 +6567,6 @@ Effects          :
 Description      : Healed by Earth Shield.
 
 Name             : Riptide (desc=Rank 1) (id=408521) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=30]
 Class            : Shaman
 School           : Nature
@@ -6594,10 +6588,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 29.6 (delta=0.1) | Points Per Level: 3.7 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1072708)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 89 | Scaled Value: 89 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1072709)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -9327,7 +9319,6 @@ Effects          :
 Tooltip          : Regenerating $s1% of your normal Mana regeneration while casting spells.
 
 Name             : Riptide (desc=Rank 2) (id=1239242) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Class            : Shaman
 School           : Nature
 Spell Type       : Magic
@@ -9348,10 +9339,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 33.6 (delta=0.1) | Points Per Level: 4.2 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1236794)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 115 | Scaled Value: 115 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1236795)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -9360,7 +9349,6 @@ Variables        : $damagepower=${7.583798+0.471881*$PL+0.036599*$PL*$PL}
 $healpower=${29.888200+0.690312*$PL+0.136267*$PL*$PL}
 
 Name             : Riptide (desc=Rank 3) (id=1239243) [Spell Family (11)] 
-Hotfixed         : Cooldown (12000 -> 8000), Category Cooldown (12000 -> 8000), Attributes
 Class            : Shaman
 School           : Nature
 Spell Type       : Magic
@@ -9381,10 +9369,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.1) | Points Per Level: 4.9 | SP Coefficient: 0.214 | Target: Targeted Ally (21)
 #2 (id=1236797)  : Apply Aura (6) | Periodic Heal (8): every 3 seconds
                    Base Value: 161 | Scaled Value: 161 | Points Per Level: 3.7 | SP Coefficient: 0.2 | Target: Targeted Ally (21)
-Hotfixed         : SP Coefficient (0.1 -> 0.2)
 #3 (id=1236798)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Targeted Ally (21)
-Hotfixed         : Base Value (25 -> 50)
                    Modified By: S03 - Item - TAQ - Shaman - Restoration 2P Bonus (1213810 effect#1)
 Description      : Heals a friendly target for $o2 over $d, and increases the effectiveness of your Chain Heal casts directly on that target by $s3%.
 Tooltip          : Heals $w2 every $t2 sec.
@@ -9540,6 +9526,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326040)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+#2 (id=1380437)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Elementals by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals (id=1301092) [Spell Family (11), Passive] 
@@ -9705,7 +9694,6 @@ Attributes       : Passive (6), Unknown (493)
 Effects          :
 #1 (id=1362475)  : Apply Party Aura (35) | Periodic Energize Power (24): every 3 seconds
                    Base Value: 363 | Scaled Value: 363 | Radius: 30 yards | Target: Self (1)
-Hotfixed         : Base Value (290 -> 363)
 Tooltip          : Gain $s1 mana every $t1 seconds.
 
 Name             : Ancestral Spirit (desc=Rank 5) (id=1326618) 

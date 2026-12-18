@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71427 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
 Name             : Eye of Kilrogg (desc=Summon) (id=126) 
 Class            : Warlock
 School           : Shadow
@@ -194,7 +194,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=679110)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 12 | Scaled Value: 12 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (10 -> 12)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -311,7 +310,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=680111)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 17 | Scaled Value: 17 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (14 -> 17)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -449,7 +447,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=679278)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 26 | Scaled Value: 26 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (22 -> 26)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 Tooltip          : Drains $s1 health every $t1 second to the caster.
 
@@ -1781,7 +1778,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=685861)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 34 | Scaled Value: 34 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (28 -> 34)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.
@@ -2726,7 +2722,6 @@ Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Loo
 Effects          :
 #1 (id=690580)   : Apply Aura (6) | Periodic Health Leech (53): every 1 seconds
                    Base Value: 43 | Scaled Value: 43 | Value Multiplier: 1 | SP Coefficient: 0.1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (39 -> 43)
 Description      : Transfers $s1 health every $t1 second from the target to the caster. Lasts $d.
 
 Tooltip          : Drains $s1 health every $t1 second to the caster.
