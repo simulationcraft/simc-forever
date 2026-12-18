@@ -7329,6 +7329,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326037)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380438)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (id=1301708) [Spell Family (8), Passive] 

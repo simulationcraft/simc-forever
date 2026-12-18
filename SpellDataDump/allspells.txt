@@ -149426,6 +149426,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326020)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+#2 (id=1380442)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Demons by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
@@ -149459,6 +149462,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326024)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+#2 (id=1380440)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Beasts by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals (id=1301079) [Spell Family (3), Passive] 
@@ -149502,6 +149508,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326032)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+#2 (id=1380439)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Undead by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 4P Bonus - Healing/Damage (id=1301085) [Spell Family (6), Passive] 
@@ -149535,6 +149544,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326037)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380438)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals (id=1301090) [Spell Family (11), Passive] 
@@ -149545,6 +149557,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326040)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+#2 (id=1380437)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Elementals by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals (id=1301092) [Spell Family (11), Passive] 
@@ -149588,6 +149603,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326046)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380436)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise (id=1301096) [Spell Family (4), Passive] 

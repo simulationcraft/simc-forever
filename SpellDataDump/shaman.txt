@@ -9540,6 +9540,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326040)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+#2 (id=1380437)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Elementals by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals (id=1301092) [Spell Family (11), Passive] 

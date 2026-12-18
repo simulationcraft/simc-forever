@@ -10184,6 +10184,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326020)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+#2 (id=1380442)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Demons by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
@@ -10217,6 +10220,9 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326032)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+#2 (id=1380439)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Undead by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (id=1301242) [Spell Family (7), Passive] 
