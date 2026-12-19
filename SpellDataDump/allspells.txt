@@ -38461,7 +38461,8 @@ Description      : Allows your Shield Block ability to block an additional attac
 
 Name             : Iron Will (id=12962) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=3, req_points=0]
-                 : Effect#1 [op=set, values=(5, 10, 15)]
+                 : Effect#1 [op=set, values=(-5, -10, -15)]
+                 : Effect#2 [op=set, values=(-5, -10, -15)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -38469,7 +38470,8 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=691290)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
-                   Base Value: -15 | Scaled Value: -15 | Misc Value: 1 | Target: Self (1)
+                   Base Value: -15 | Scaled Value: -15 | Misc Value: 5 | Target: Self (1)
+Hotfixed         : Misc Value (1 -> 5)
 #2 (id=691291)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 12 | Target: Self (1)
 Description      : Reduces the duration of Stun and Fear effects inflicted on you by $s1%.
