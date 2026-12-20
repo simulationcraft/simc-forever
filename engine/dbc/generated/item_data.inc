@@ -17773,7 +17773,7 @@ static const dbc_item_data_t::stats_t __item_stats_data[17770] = {
 
 // Items, ilevel 0-1300, wow build 1.60.1.71542
 
-static const std::array<dbc_item_data_t, 13752> __item_data_chunk0 { {
+static const std::array<dbc_item_data_t, 13753> __item_data_chunk0 { {
   { "Worn Shortsword",     25, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 7, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Bent Staff",     35, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 17, 2, 10, 0, 2900, 0.400000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Worn Mace",     36, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 4, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
@@ -31353,6 +31353,7 @@ static const std::array<dbc_item_data_t, 13752> __item_data_chunk0 { {
   { "Alliance Outrunner Staff", 285350, 0x00000000, 0x00000004, 0x00, 26, 21, 0, 0, 3, 17, 2, 10, 1, 2500, 0.400000f, 0.000000f, &__item_stats_data[14791], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Foreman's Enforcers", 285351, 0x00000000, 0x00004004, 0x00, 21, 16, 0, 0, 2, 10, 4, 2, 2, 0, 0.000000f, 0.000000f, &__item_stats_data[17497], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Red Wine Glass", 285362, 0x00000000, 0x00004004, 0x00, 1, 0, 0, 0, 1, 23, 4, 0, 0, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Ravenlock's War Horn", 286014, 0x00000000, 0x00004004, 0x00, 65, 60, 0, 0, 4, 12, 4, 0, 1, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Monster - 1H Mace, Barrow Deeps - Red", 286139, 0x00000000, 0x00006004, 0x00, 1, 1, 0, 0, 0, 21, 2, 4, 0, 3300, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Monster - Shield, Paladin", 286140, 0x00000000, 0x00006000, 0x00, 1, 1, 0, 0, 0, 14, 4, 6, 0, 0, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Sword of Mourning", 286408, 0x00000000, 0x00004004, 0x00, 58, 0, 0, 0, 3, 17, 2, 8, 1, 3400, 0.400000f, 0.000000f, &__item_stats_data[17499], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
