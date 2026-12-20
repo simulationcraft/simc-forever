@@ -75392,6 +75392,15 @@ Effects          :
 #1 (id=1352995)  : Create Item (24)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 
+Name             : Summon Ravenlock (id=1319256) 
+School           : Physical
+Spell Type       : None
+Attributes       : Do Not Log (8), Do Not Log Caster (141)
+Effects          :
+#1 (id=1353120)  : Send Event (61)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 107189 | Target: Self (1)
+Description      : Summon Loren Ravenlock to assist you in battle against Umbrinoth.
+
 Name             : Well Fed (id=1319310) 
 School           : Physical
 Spell Type       : None
