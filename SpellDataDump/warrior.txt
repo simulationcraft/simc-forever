@@ -3188,6 +3188,7 @@ Effects          :
 Description      : Increases the critical strike damage bonus of your abilities by $s1%.
 
 Name             : Bastion (id=16538) [Passive, Hidden] 
+Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Warrior
@@ -3201,7 +3202,7 @@ Effects          :
 #1 (id=692437)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Description      : Increases all damage you deal by $s1% while a shield is equipped.
+Description      : Increases all Physical damage you deal by $s1% while a shield is equipped.
 
 Name             : Dummy Trigger (id=18350) [Hidden] 
 Class            : Warrior, Paladin, Warlock
