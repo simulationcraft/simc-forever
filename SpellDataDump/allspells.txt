@@ -153667,11 +153667,12 @@ Effects          :
 Description      : Chance on harmful spellcast to deal $1308132s1 Nature or Arcane damage. Deals $s1 times as much damage to Elves.
 
 Name             : Prism of Duality (id=1308132) 
+Hotfixed         : Attributes
 School           : Arcane
 Spell Type       : Magic
 Spell Level      : 60
 Range            : 100 yards
-Attributes       : Unknown (493)
+Attributes       : Always Line of Sight (185), Unknown (493)
 Effects          :
 #1 (id=1336470)  : School Damage (2): arcane
                    Base Value: 154 | Scaled Value: 154 (delta=0.4) | Target: Targeted Enemy (6)
