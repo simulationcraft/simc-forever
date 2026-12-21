@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71542
-static constexpr std::array<spelltext_data_t, 8920> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -8759,6 +8759,7 @@ static constexpr std::array<spelltext_data_t, 8920> __spelltext_data { {
   { 1318954, "Improves your chance to get a Critical Strike with Melee and Ranged attacks by ${$s1}.1%.", 0, 0 },
   { 1318956, "Improves your chance to get a Critical Strike with Spells by ${$s1}.1%.", 0, 0 },
   { 1319047, "+$s1 Attack Power, doubled against Undead targets.", 0, 0 },
+  { 1319256, "Summon Loren Ravenlock to assist you in battle against Umbrinoth.", 0, 0 },
   { 1319310, "A nutritious meal has made you Well Fed, increasing your Armor.", "Your Armor is increased by $w1. $?a1243969[Experience gained from kills increased by $1243969w1%.][]", 0 },
   { 1319311, "$@spelldesc1129 If you spend at least 10 sec eating you will become well fed and gain $s2 Armor for $1319310d. $@spelldesc1243969", 0, 0 },
   { 1319378, "Inflicts $s1 Arcane damage.", "Inflicts $s1 Arcane damage.", 0 },
