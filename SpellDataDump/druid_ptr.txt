@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.2.71347 PTR
+SimulationCraft 160-01 for World of Warcraft 1.60.2.71567 PTR
 Name             : Demoralizing Roar (desc=Rank 1) (id=99) [Spell Family (7)] 
 Class            : Druid
 School           : Physical
@@ -61,7 +61,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=678994)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Ally (21)
@@ -131,7 +131,7 @@ GCD              : 1.5 seconds
 Category         : 85 (Type 0x0)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 52
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Unknown (454), Unknown (493)
 Effects          :
@@ -228,7 +228,7 @@ GCD              : 1.5 seconds
 Category         : 85 (Type 0x0)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 52
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Unknown (454), Unknown (493)
 Effects          :
@@ -247,7 +247,7 @@ GCD              : 1.5 seconds
 Category         : 85 (Type 0x0)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 52
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Unknown (454), Unknown (493)
 Effects          :
@@ -268,7 +268,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679377)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Ally (21)
@@ -388,7 +388,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679625)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 9 | Scaled Value: 9 | Target: Targeted Ally (21)
@@ -435,7 +435,7 @@ Range            : 5 yards
 GCD              : 1 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -556,7 +556,7 @@ GCD              : 1 seconds
 Duration         : 9 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12, 126
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Completely Blocked (99), DoT Stacking Rule (103), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -582,7 +582,7 @@ GCD              : 1 seconds
 Duration         : 9 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12, 126
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), DoT Stacking Rule (103), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -608,7 +608,7 @@ GCD              : 1 seconds
 Duration         : 9 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12, 126
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), DoT Stacking Rule (103), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -815,7 +815,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 40%
 Stance Mask      : 0x00000001
 Proc Flags       : White Melee, Yellow Melee
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -1118,7 +1118,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 40%
 Stance Mask      : 0x00000001
 Proc Flags       : White Melee, Yellow Melee
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -1630,7 +1630,7 @@ Spell Level      : 10
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -1647,7 +1647,7 @@ Spell Level      : 18
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -1664,7 +1664,7 @@ Spell Level      : 26
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -1787,7 +1787,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686498)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -2180,7 +2180,7 @@ Spell Level      : 34
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -2473,7 +2473,7 @@ Spell Level      : 42
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -2598,7 +2598,7 @@ GCD              : 1.5 seconds
 Category         : 85 (Type 0x0)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 52
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Unknown (454), Unknown (493)
 Effects          :
@@ -2619,7 +2619,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687063)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Ally (21)
@@ -2945,7 +2945,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 40%
 Stance Mask      : 0x00000001
 Proc Flags       : White Melee, Yellow Melee
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -2969,7 +2969,7 @@ Labels           : 21: Druid Spells
 Proc Chance      : 40%
 Stance Mask      : 0x00000001
 Proc Flags       : White Melee, Yellow Melee
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3243,7 +3243,7 @@ Spell Level      : 50
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3260,7 +3260,7 @@ Spell Level      : 58
 Range            : 5 yards
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Item - T2- Druid - Guardian 2P Bonus Maul Effect (467217 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 95
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), On Next Swing (10), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3503,7 +3503,7 @@ GCD              : 1 seconds
 Duration         : 9 seconds
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000001
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#2), Savage Fury (16998 effects: #1, #2), Reduced Claw and Rake Cost (27851 effect#1), Berserk (417141 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effects: #7, #8), S03 - Item - T1 - Druid - Feral 4P Bonus (455872 effect#1), S03 - Item - T2- Druid - Feral 2P Bonus (467207 effects: #1, #2), S03 - Item - T2- Druid - Feral 4P Bonus (467208 effect#1), Genesis (1223081 effect#1), Natural Instinct (1223242 effect#1), Poised (1328827 effect#1)
 Family Flags     : 12, 126
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Completely Blocked (99), DoT Stacking Rule (103), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3557,7 +3557,7 @@ GCD              : 1.5 seconds
 Category         : 85 (Type 0x0)
 Labels           : 21: Druid Spells
 Stance Mask      : 0x00000090
-Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
+Affecting Spells : Clearcasting (16870 effect#1), Ferocity (16934 effect#1), Feral Instinct (16947 effect#2), Savage Fury (16998 effect#1), Reduced Maul and Swipe Cost (28855 effect#1), S03 - Tuning and Overrides Passive - Druid (436895 effect#9), Improved Swipe (439510 effect#1), Animal Fury (1213190 effect#1), Natural Instinct (1223242 effect#1)
 Family Flags     : 11, 52
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Unknown (454), Unknown (493)
 Effects          :
@@ -3578,7 +3578,7 @@ Labels           : 21: Druid Spells
 Stance Mask      : 0x40000002
 Affecting Spells : Improved Thorns (16836 effect#1), Improved Thorns (16839 effect#1), Improved Thorns (16840 effect#1), Moonglow (16845 effect#1), Clearcasting (16870 effect#1), Nature's Grace (16886 effect#2), S03 - Item - T1 - Druid - Balance 2P Bonus (455852 effects: #1, #2)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687684)   : Apply Aura (6) | Damage Shield (15)
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -5340,7 +5340,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=699597)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 324 | Scaled Value: 324 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)
@@ -5381,7 +5381,7 @@ Stance Mask      : 0x40000002
 Proc Flags       : Heartbeat
 Affecting Spells : Nature's Grace (16886 effect#2), Improved Mark of the Wild (17050 effect#1), Improved Mark of the Wild (17051 effect#1), Improved Mark of the Wild (17053 effect#1), Improved Mark of the Wild (17054 effect#1), Improved Mark of the Wild (17055 effect#1)
 Family Flags     : 18
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (493)
 Effects          :
 #1 (id=698280)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 385 | Scaled Value: 385 | Value Multiplier: 1 | Misc Value: 1 | Radius: 100 yards | Target: Raid in Area (56)
@@ -5913,6 +5913,28 @@ Effects          :
                    Family Flags: 5
 Description      : Reduces the casting time of your Healing Touch spell by 0.15 sec.
 
+Name             : Reduced Claw and Rake Cost (id=27851) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Labels           : 21: Druid Spells
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=704563)   : Apply Aura (6) | Add Flat Modifier (107): Spell Resource Cost 1 (14)
+                   Base Value: -2 | Scaled Value: -2 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
+                   Affected Spells: Claw (1082), Rake (1822), Rake (1823), Rake (1824), Claw (3029), Claw (5201), Claw (9849), Claw (9850), Rake (9904)
+                   Family Flags: 12
+Description      : Reduces the energy cost of Claw and Rake by $s1.
+
+Name             : Increased Regrowth Healing (id=27853) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Labels           : 21: Druid Spells
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=704565)   : Apply Aura (6) | Dummy (4)
+                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
+Description      : Increases the initial healing of Regrowth by $s1% when cast on a target affected by your Rejuvenation.
+
 Name             : Healing Touch Refund (id=28847) [Spell Family (7), Passive, Hidden] 
 School           : Physical
 Spell Type       : None
@@ -5938,6 +5960,18 @@ Effects          :
                    Affected Spells: Moonfire (8921), Moonfire (8924), Moonfire (8925), Moonfire (8926), Moonfire (8927), Moonfire (8928), Moonfire (8929), Moonfire (9833), Moonfire (9834), Moonfire (9835)
                    Family Flags: 1
 Description      : Increases the damage of your Moonfire spell by up to $s1.
+
+Name             : Reduced Maul and Swipe Cost (id=28855) [Spell Family (7), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Labels           : 21: Druid Spells
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=705014)   : Apply Aura (6) | Add Flat Modifier (107): Spell Resource Cost 1 (14)
+                   Base Value: -20 | Scaled Value: -20 | SP Coefficient: 1 | Misc Value: 14 | Target: Self (1)
+                   Affected Spells: Swipe (769), Swipe (779), Swipe (780), Maul (6807), Maul (6808), Maul (6809), Maul (8972), Maul (9745), Swipe (9754), Maul (9880), Maul (9881), Swipe (9908)
+                   Family Flags: 11
+Description      : Reduces the Rage cost of Maul and Swipe by $/10;s1.
 
 Name             : Innervate (id=29166) [Spell Family (7)] 
 Class            : Druid
@@ -9519,10 +9553,8 @@ Spell Level      : 1
 Labels           : 3096
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Aura Unique (43), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
-#1 (id=1194764)  : Apply Aura (6) | Unknown(593)
-                   Base Value: -5 | Scaled Value: -5 | Misc Value: 2 | Target: Self (1)
-#2 (id=1194767)  : Apply Aura (6) | Unknown(593)
-                   Base Value: -5 | Scaled Value: -5 | Misc Value: 4 | Target: Self (1)
+#1 (id=1194764)  : Apply Aura (6) | Modify Expertise% (240)
+                   Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : Your melee attacks have $s1% less chance to be Dodged or Parried.
 
 Name             : Soul Engraving (id=1219955) [Hidden] 
@@ -9959,7 +9991,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=1282549)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -5 | Scaled Value: -5 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Earthbind Totem (2484), Searing Totem (3599), Healing Stream Totem (5394), Mana Spring Totem (5675), Stoneclaw Totem (5730), Searing Totem (6363), Searing Totem (6364), Searing Totem (6365), Healing Stream Totem (6375), Healing Stream Totem (6377), Stoneclaw Totem (6390), Stoneclaw Totem (6391), Stoneclaw Totem (6392), Sentry Totem (6495), Stoneskin Totem (8071), Strength of Earth Totem (8075), Tremor Totem (8143), Stoneskin Totem (8154), Stoneskin Totem (8155), Strength of Earth Totem (8160), Strength of Earth Totem (8161), Poison Cleansing Totem (8166), Disease Cleansing Totem (8170), Grounding Totem (8177), Frost Resistance Totem (8181), Fire Resistance Totem (8184), Magma Totem (8190), Flametongue Totem (8227), Flametongue Totem (8249), Windfury Totem (8512), Grace of Air Totem (8835), Stoneskin Totem (10406), Stoneskin Totem (10407), Stoneskin Totem (10408), Stoneclaw Totem (10427), Stoneclaw Totem (10428), Searing Totem (10437), Searing Totem (10438), Strength of Earth Totem (10442), Healing Stream Totem (10462), Healing Stream Totem (10463), Frost Resistance Totem (10478), Frost Resistance Totem (10479), Mana Spring Totem (10495), Mana Spring Totem (10496), Mana Spring Totem (10497), Flametongue Totem (10526), Fire Resistance Totem (10537), Fire Resistance Totem (10538), Magma Totem (10585), Magma Totem (10586), Magma Totem (10587), Nature Resistance Totem (10595), Nature Resistance Totem (10600), Nature Resistance Totem (10601), Windfury Totem (10613), Windfury Totem (10614), Grace of Air Totem (10627), Windwall Totem (15107), Windwall Totem (15111), Windwall Totem (15112), Mana Tide Totem (16190), Flametongue Totem (16387), Mana Tide Totem (17354), Mana Tide Totem (17359), Grace of Air Totem (25359), Strength of Earth Totem (25361), Decoy Totem (425874), Mana Tide Totem (1325256)
+                   Affected Spells: Earthbind Totem (2484), Searing Totem (3599), Healing Stream Totem (5394), Mana Spring Totem (5675), Stoneclaw Totem (5730), Searing Totem (6363), Searing Totem (6364), Searing Totem (6365), Healing Stream Totem (6375), Healing Stream Totem (6377), Stoneclaw Totem (6390), Stoneclaw Totem (6391), Stoneclaw Totem (6392), Sentry Totem (6495), Stoneskin Totem (8071), Strength of Earth Totem (8075), Tremor Totem (8143), Stoneskin Totem (8154), Stoneskin Totem (8155), Strength of Earth Totem (8160), Strength of Earth Totem (8161), Poison Cleansing Totem (8166), Disease Cleansing Totem (8170), Grounding Totem (8177), Frost Resistance Totem (8181), Fire Resistance Totem (8184), Magma Totem (8190), Flametongue Totem (8227), Flametongue Totem (8249), Windfury Totem (8512), Grace of Air Totem (8835), Stoneskin Totem (10406), Stoneskin Totem (10407), Stoneskin Totem (10408), Stoneclaw Totem (10427), Stoneclaw Totem (10428), Searing Totem (10437), Searing Totem (10438), Strength of Earth Totem (10442), Healing Stream Totem (10462), Healing Stream Totem (10463), Frost Resistance Totem (10478), Frost Resistance Totem (10479), Mana Spring Totem (10495), Mana Spring Totem (10496), Mana Spring Totem (10497), Flametongue Totem (10526), Fire Resistance Totem (10537), Fire Resistance Totem (10538), Magma Totem (10585), Magma Totem (10586), Magma Totem (10587), Nature Resistance Totem (10595), Nature Resistance Totem (10600), Nature Resistance Totem (10601), Windfury Totem (10613), Windfury Totem (10614), Grace of Air Totem (10627), Windwall Totem (15107), Windwall Totem (15111), Windwall Totem (15112), Mana Tide Totem (16190), Flametongue Totem (16387), Mana Tide Totem (17354), Mana Tide Totem (17359), Mana Spring Totem (24854), Grace of Air Totem (25359), Strength of Earth Totem (25361), Decoy Totem (425874), Mana Tide Totem (1325256)
                    Family Flags: 3, 4, 12, 19, 29
 Description      : Reduces the mana cost of your totems by $s1%.
 
@@ -10185,6 +10217,8 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326020)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
+#2 (id=1380442)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
 Description      : Increases Attack Power against Demons by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
@@ -10218,6 +10252,8 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326032)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
+#2 (id=1380439)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
 Description      : Increases Attack Power against Undead by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (id=1301242) [Spell Family (7), Passive] 
@@ -10227,7 +10263,7 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Duration (1)
-                   Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Target: Self (1)
+                   Base Value: 4000 | Scaled Value: 4000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Insect Swarm (5570), Insect Swarm (24974), Insect Swarm (24975), Insect Swarm (24976), Insect Swarm (24977)
                    Family Flags: 21
 Description      : Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.
@@ -10293,6 +10329,17 @@ Effects          :
                    Affected Spells: Swiftmend (18562)
                    Family Flags: 33
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000} sec.
+
+Name             : Efficiency - Mana 01 (id=1306650) [Spell Family (7), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 1
+Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
+Effects          :
+#1 (id=1334130)  : Apply Aura (6) | Modify Power Cost% (72)
+                   Base Value: -1 | Scaled Value: -1 | Misc Value: 0x7e | Misc Value 2: 1 | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Reduces the Mana cost of spells by $s1%.
 
 Name             : Living Spirit (id=1309631) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=5, col=10, max_rank=3, req_points=0]

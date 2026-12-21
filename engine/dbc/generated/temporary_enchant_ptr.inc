@@ -1,4 +1,4 @@
-// Temporary item enchants, wow build 1.60.2.71347
+// Temporary item enchants, wow build 1.60.2.71567
 static constexpr std::array<temporary_enchant_entry_t, 317> __ptr_temporary_enchant_data { {
   {  6749,  0,  402857, "anodyne_epiphany"             },
   {  6749,  0,  402857, "aperitive_epiphany"           },

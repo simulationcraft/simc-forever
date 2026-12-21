@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.2.71347 PTR
+SimulationCraft 160-01 for World of Warcraft 1.60.2.71567 PTR
 Name             : Vindication (desc=Rank 1) (id=67) 
 Class            : Paladin
 School           : Holy
@@ -193,7 +193,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -218,7 +218,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -243,7 +243,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -478,7 +478,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -503,7 +503,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -660,7 +660,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -1386,7 +1386,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -1411,7 +1411,7 @@ Cooldown         : 10 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 10 seconds
-Affecting Spells : Benediction (20101 effect#1), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
+Affecting Spells : Benediction (20101 effect#1), Greathelm of the Colossus (1306687 effect#3), Divine Precision (1310904 effect#1), Iron Creed (1311034 effect#1), Sacred Arbiter (1311087 effect#1), Shieldsworn (1328544 effect#1)
 Family Flags     : 111
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), No Aura Icon (60), Include In Advanced Combat Log (72), No Aura Log (202), Unknown (454), Unknown (493)
 Effects          :
@@ -1447,7 +1447,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696452)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Ally (21)
@@ -1467,7 +1467,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697650)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Ally (21)
@@ -1573,7 +1573,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697625)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Ally (21)
@@ -1593,7 +1593,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697643)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -1613,7 +1613,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697440)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 61 | Scaled Value: 61 | Target: Targeted Ally (21)
@@ -1633,7 +1633,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696305)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 83 | Scaled Value: 83 | Target: Targeted Ally (21)
@@ -1653,7 +1653,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696446)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | Target: Targeted Ally (21)
@@ -1673,7 +1673,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697591)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 18 | Scaled Value: 18 | Target: Targeted Ally (21)
@@ -1693,7 +1693,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697170)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 24 | Scaled Value: 24 | Target: Targeted Ally (21)
@@ -1713,7 +1713,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697232)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 30 | Scaled Value: 30 | Target: Targeted Ally (21)
@@ -1733,7 +1733,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696703)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Target: Targeted Ally (21)
@@ -2833,7 +2833,8 @@ Description      : Gives your Flash of Light, Holy Light, and Light's Vigil spel
 Name             : Illumination (id=20210) [Spell Family (10), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=3, col=2, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
-                 : Effect#2 [op=set, values=(10, 20, 30, 40, 50)]
+                 : Effect#2 [op=set, values=(70, 70, 70, 70, 70)]
+                 : Effect#3 [op=set, values=(70, 70, 70, 70, 70)]
 Class            : Paladin
 School           : Physical
 Spell Type       : None
@@ -2885,7 +2886,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 24, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=696790)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Target: Targeted Ally (21)
@@ -5057,7 +5058,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 16, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702399)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
@@ -5077,7 +5078,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1), Enhanced Blessings (435984 effects: #1, #2)
 Family Flags     : 1, 28, 80
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702400)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | Target: Targeted Ally (21)
@@ -5274,7 +5275,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702992)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 112 | Scaled Value: 112 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -5294,7 +5295,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=703996)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 36 | Scaled Value: 36 | Radius: 100 yards | Target: Unknown(153)
@@ -5314,7 +5315,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1)
 Family Flags     : 24, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702574)   : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: -1 | Stat: Str | Stat: Agi | Stat: Sta | Stat: Int | Stat: Spi | Radius: 100 yards | Target: Unknown(153)
@@ -5348,7 +5349,7 @@ Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=703683)   : Direct Heal (10)
-                   Base Value: 384 | Scaled Value: 384 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
+                   Base Value: 768 | Scaled Value: 768 (delta=0.078947) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 3) (id=25911) [Spell Family (10)] 
@@ -5393,7 +5394,7 @@ Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=703628)   : Direct Heal (10)
-                   Base Value: 276 | Scaled Value: 276 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
+                   Base Value: 552 | Scaled Value: 552 (delta=0.075862) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
 Description      : Healed for $s1.
 
 Name             : Holy Shock (desc=Rank 2) (id=25914) [Spell Family (10)] 
@@ -5408,7 +5409,7 @@ Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=703629)   : Direct Heal (10)
-                   Base Value: 187 | Scaled Value: 187 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
+                   Base Value: 374 | Scaled Value: 374 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
 Description      : Healed for $s1.
 
 Name             : Greater Blessing of Might (desc=Rank 2) (id=25916) [Spell Family (10)] 
@@ -5423,7 +5424,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Improved Blessing of Might (20042 effect#1), Improved Blessing of Might (20045 effect#1), Improved Blessing of Might (20046 effect#1), Improved Blessing of Might (20047 effect#1), Improved Blessing of Might (20048 effect#1), Benediction (20101 effect#1)
 Family Flags     : 1, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702419)   : Apply Aura (6) | Modify Attack Power (99)
                    Base Value: 133 | Scaled Value: 133 | SP Coefficient: 1 | Radius: 100 yards | Target: Unknown(153)
@@ -5443,7 +5444,7 @@ Duration         : 3600 seconds
 Labels           : 26: Paladin Spells
 Affecting Spells : Benediction (20101 effect#1), Improved Blessing of Wisdom (20244 effect#1), Improved Blessing of Wisdom (20245 effect#1)
 Family Flags     : 16, 28
-Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Include In Advanced Combat Log (72), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=702420)   : Apply Aura (6) | Periodic Energize Power (24): every 5 seconds
                    Base Value: 40 | Scaled Value: 40 | Radius: 100 yards | Target: Unknown(153)
@@ -5633,6 +5634,7 @@ Cooldown         : 6 seconds
 Category         : 2404 (Type 0x0)
 Labels           : 26: Paladin Spells
 Category Cooldown: 6 seconds
+Affecting Spells : Greathelm of the Colossus (1306687 effect#3)
 Family Flags     : 50
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Bouncy Chain Missiles (146), Do Not Chain To Crowd-Controlled Targets (200), Unknown (493)
 Effects          :
@@ -5663,6 +5665,7 @@ Max Targets      : 5
 GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Cooldown         : 10 seconds
+Affecting Spells : Greathelm of the Colossus (1306687 effect#3)
 Family Flags     : 49
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Skill Increase (36), Include In Advanced Combat Log (72), Treat as Area Effect (175), Unknown (493)
 Effects          :
@@ -6713,7 +6716,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=1104302)  : Apply Aura (6) | Dummy (4)
                    Base Value: -1000 | Scaled Value: -1000 | SP Coefficient: 1 | Target: Self (1)
-Description      : Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within $437063d by ${$m1/-1000}.1 sec.
+Description      : Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d.
 
 Name             : The Art of War (id=426157) [Spell Family (10), Passive, Hidden] 
 Class            : Paladin
@@ -7280,17 +7283,14 @@ School           : Physical
 Spell Type       : None
 Duration         : 15 seconds
 Labels           : 26: Paladin Spells
-Stacks           : 1 initial, 1 maximum
-Proc Chance      : 100%
-Proc Flags       : Magic Heal
 Attributes       : Can Proc From Procs (122), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1128774)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cast Time (10)
                    Base Value: -1000 | Scaled Value: -1000 | SP Coefficient: 1 | Misc Value: 10 | Target: Self (1)
                    Affected Spells: Holy Light (635), Holy Light (639), Holy Light (647), Holy Light (1026), Holy Light (1042), Holy Light (3472), Holy Light (10328), Holy Light (10329), Holy Light (25292), Divine Light (458856)
                    Family Flags: 31
-Description      : Reduces the cast time of your next Holy Light spell by 1 sec.
-Tooltip          : Reduces the cast time of your next Holy Light spell by ${$w/1000}.1 sec.
+Description      : Reduces the cast time of your Holy Light spell.
+Tooltip          : Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec.
 
 Name             : Shield of Righteousness (id=440658) [Spell Family (10)] 
 Class            : Paladin
@@ -8673,6 +8673,21 @@ Effects          :
                    Family Flags: 33
 Description      : Reduces the cooldown of your Swiftmend spell by ${$m1/-1000} sec.
 
+Name             : Greathelm of the Colossus (id=1306687) [Spell Family (10), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 5
+Attributes       : Passive (6), Not Shapeshifted (16), Allow While Sitting (27), No Immunities (29), Unknown (493)
+Effects          :
+#1 (id=1334181)  : Apply Aura (6) | Scale% (Stacking) (61)
+                   Base Value: 10 | Scaled Value: 10 | Target: Self (1)
+#2 (id=1334182)  : Apply Aura (6) | Modify Auto Attack Range (153)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#3 (id=1334183)  : Apply Aura (6) | Add Flat Modifier (107): Spell Range (5)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 5 | Target: Self (1)
+                   Affected Spells: Holy Strike (678), Holy Strike (679), Holy Strike (680), Holy Strike (1866), Holy Strike (2495), Holy Strike (5569), Holy Strike (10332), Holy Strike (10333), Hammer of the Righteous (407632), Divine Storm (407778)
+                   Family Flags: 47, 49, 50, 111
+
 Name             : Steadfast (id=1306749) [Spell Family (10)] 
 School           : Physical
 Spell Type       : None
@@ -8682,7 +8697,7 @@ Attributes       : No Redirection (35), No Reflection (39), Unknown (493)
 Effects          :
 #1 (id=1334282)  : Apply Aura (6) | Modify Block Value% (272)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Target: Self (1)
-Tooltip          : Black Value increased by $s1%.
+Tooltip          : Block Value increased by $s1%.
 
 Name             : Unsealed Wrath (id=1310735) [Spell Family (10), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
@@ -8788,7 +8803,7 @@ Talent Entry     : Generic [tree=class, row=7, col=2, max_rank=1, req_points=0]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 730 Base Mana (0) (id=314535)
+Resource         : 585 Base Mana (0) (id=314535)
 Spell Level      : 40 (max 49)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -8978,7 +8993,7 @@ Name             : Light's Vigil (desc=Rank 2) (id=1311590) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 1000 Base Mana (0) (id=314549)
+Resource         : 800 Base Mana (0) (id=314549)
 Spell Level      : 50 (max 59)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -9036,7 +9051,7 @@ Name             : Light's Vigil (desc=Rank 3) (id=1311595) [Spell Family (10)]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 1340 Base Mana (0) (id=314554)
+Resource         : 1070 Base Mana (0) (id=314554)
 Spell Level      : 60 (max 69)
 Range            : 40 yards
 Cast Time        : 1.5 seconds
@@ -9117,7 +9132,7 @@ Family Flags     : 21, 48
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Not a Proc (105), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1342007)  : Direct Heal (10)
-                   Base Value: 137 | Scaled Value: 137 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
+                   Base Value: 274 | Scaled Value: 274 (delta=0.075472) | SP Coefficient: 0.429 | Target: Targeted Ally (21)
 Description      : Heals $s1 damage.
 
 Name             : Holy Shock (desc=Rank 1) (id=1311606) [Spell Family (10)] 
@@ -9736,7 +9751,6 @@ Talent Entry     : Generic [tree=class, row=4, col=3, max_rank=1, req_points=0]
 Class            : Paladin
 School           : Holy
 Spell Type       : Magic
-Resource         : 8% Base Mana (0) (id=315133)
 Range            : 40 yards
 Max Targets      : 1
 GCD              : 1.5 seconds
@@ -9747,9 +9761,9 @@ Effects          :
 #1 (id=1367618)  : Apply Aura (6) | Periodic Dummy (226): every 1.5 seconds
                    Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
 #2 (id=1367619)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 0 | Scaled Value: 175.0002 | Points Per Level: 2.91667 | Target: Targeted Ally (21)
+                   Base Value: 0 | Scaled Value: 350.0004 | Points Per Level: 5.83334 | Target: Targeted Ally (21)
 #3 (id=1367620)  : Apply Aura (6) | Dummy (4)
-                   Base Value: 0 | Scaled Value: 345 | Points Per Level: 5.75 | Target: Targeted Ally (21)
+                   Base Value: 0 | Scaled Value: 600 | Points Per Level: 10 | Target: Targeted Ally (21)
 Description      : Swear an Oath to protect target ally for $d, increasing the healing of your Holy Light on them by up to $s1, your Flash of Light by up to $s2, and your Holy Shock by up to $s3. Only one Oath of Light may be sworn by the Paladin at any one time.
 Tooltip          : Receives increased healing from the caster's Holy Light by up to $s1, Flash of Light by up to $s2, and Holy Shock by up to $s3.
 

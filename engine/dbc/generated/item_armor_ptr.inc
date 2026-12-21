@@ -1,4 +1,4 @@
-// Item armor values data from ItemArmorQuality.db2, ilevels 1-1300, wow build 1.60.2.71347
+// Item armor values data from ItemArmorQuality.db2, ilevels 1-1300, wow build 1.60.2.71567
 static constexpr std::array<item_armor_quality_data_t, 100> __ptr_item_armor_quality_data { {
   {   1, {  0.900f,  0.950f,  1.000f,  1.100f,  1.200f,  1.200f,  1.200f } },
   {   2, {  0.900f,  0.950f,  1.000f,  1.100f,  1.200f,  1.200f,  1.200f } },
@@ -102,7 +102,7 @@ static constexpr std::array<item_armor_quality_data_t, 100> __ptr_item_armor_qua
   { 100, {  0.900f,  0.950f,  1.000f,  1.100f,  1.200f,  1.200f,  1.200f } },
 } };
 
-// Item armor values data from ItemArmorShield.db2, ilevels 1-1300, wow build 1.60.2.71347
+// Item armor values data from ItemArmorShield.db2, ilevels 1-1300, wow build 1.60.2.71567
 static constexpr std::array<item_armor_shield_data_t, 100> __ptr_item_armor_shield_data { {
   {   1, {       5.00000f,      10.00000f,      16.00000f,      27.00000f,      38.00000f,      38.00000f,      38.00000f } },
   {   2, {      12.00000f,      18.00000f,      25.00000f,      38.00000f,      52.00000f,      52.00000f,      52.00000f } },
@@ -206,7 +206,7 @@ static constexpr std::array<item_armor_shield_data_t, 100> __ptr_item_armor_shie
   { 100, {    2617.00000f,    2790.00000f,    2966.00000f,    3329.00000f,    3708.00000f,    3708.00000f,    3708.00000f } },
 } };
 
-// Item armor values data from ItemArmorTotal.db2, ilevels 1-1300, wow build 1.60.2.71347
+// Item armor values data from ItemArmorTotal.db2, ilevels 1-1300, wow build 1.60.2.71567
 static constexpr std::array<item_armor_total_data_t, 100> __ptr_item_armor_total_data { {
   {   1, {       18.52000f,      108.66000f,      241.63000f,      271.57999f } },
   {   2, {       31.11000f,      137.97000f,      291.17999f,      307.04999f } },
@@ -310,7 +310,7 @@ static constexpr std::array<item_armor_total_data_t, 100> __ptr_item_armor_total
   { 100, {      774.89001f,     1451.51001f,     3239.30005f,     5786.00000f } },
 } };
 
-// Armor location based multipliers, wow build 1.60.2.71347
+// Armor location based multipliers, wow build 1.60.2.71567
 static constexpr std::array<item_armor_location_data_t, 23> __ptr_armor_location_data { {
   {  1, {     0.130f,     0.130f,     0.130f,     0.130f } },
   {  2, {     0.000f,     0.000f,     0.000f,     0.000f } },

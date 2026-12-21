@@ -1,5 +1,5 @@
-// Item effects, wow build 1.60.2.71347
-static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
+// Item effects, wow build 1.60.2.71567
+static constexpr std::array<item_effect_t, 1658> __ptr_item_effect_data { {
   {      0,      0,      0,   0,   0,    0,       0,       0 },
   { 212548, 1241821,      0,   0,   0,    0,      -1,      -1 }, // Stock Ore
   { 213334,  13669,      0,   0,   1,    0,      -1,      -1 }, // Increased Dodge 1
@@ -7,6 +7,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  97072, 1248687,    733,   0,   0,    0,      -1,      -1 }, // Nutritious Food
   {  97235,  12257,    744,   0,   0,    0,  300000,       0 }, // Breath of Fire
   {  98737,  13519,    754,   0,   2,    0,      -1,      -1 }, // Holy Smite
+  {  97070,  17504,    809,   0,   2,    0,      -1,      -1 }, // Rend
   {  97071,  13439,    810,   0,   2,    0,      -1,      -1 }, // Frostbolt
   {  99146,  18104,    811,   0,   2,    0,      -1,      -1 }, // Wrath
   { 238916, 1330855,    867,   0,   1,    0,      -1,      -1 }, // Gloves of Holy Might
@@ -18,15 +19,21 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  97043,  18077,    899,   0,   2,    0,      -1,      -1 }, // Poison
   {  97149,  13524,    934,   0,   2,    0,      -1,      -1 }, // Curse of Stalvan
   {  97150,  18138,    937,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
+  {  97151,  18820,    940,   0,   0,    0,  600000,       0 }, // Insight
+  {  97156,  18799,    942,   1,   1,    0,      -1,      -1 }, // Freeze
   {  97215,    133,    996,   0,   0,    0,      -1,      -1 }, // Fireball
   {  97216,     89,    997,   0,   2,    0,      -1,      -1 }, // Cripple
   {  99138,   7617,   1131,   0,   1,    0,      -1,      -1 }, // Shadow Bolt
   { 233467, 1292652,   1155,   0,   1,    0,      -1,      -1 }, // Resist Sleep 05
+  {  97111,  18815,   1168,   0,   1,    0,      -1,      -1 }, // Drain Life
+  {  97112,  18816,   1168,   1,   1,    0,      -1,      -1 }, // Flamestrike
   {  97279,  18097,   1204,   0,   1,    0,      -1,      -1 }, // The Green Tower
   { 238915, 1325228,   1204,   1,   1,    0,      -1,      -1 }, // The Green Tower
   {  97207,    758,   1254,   0,   0,    0,       0,       0 }, // Firestone
   {  97211,    133,   1258,   0,   0,   24,   30000,   30000 }, // Fireball
+  {  99147,  17148,   1263,   0,   2,    0,      -1,      -1 }, // Brain Hacker
   {  97114,  18208,   1265,   0,   2,    0,      -1,      -1 }, // Poison
+  {  97059,  18831,   1315,   0,   0,    0,  600000,       0 }, // Conjure Lily Root
   {  97060,  13480,   1318,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  97356, 1312438,   1387,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  97365,    835,   1404,   0,   0, 2584,  900000,  900000 }, // Tidal Charm
@@ -47,25 +54,32 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  97202,  18090,   1986,   0,   2,    0,      -1,      -1 }, // Wound
   {  97404,  18091,   2000,   0,   2,    0,      -1,      -1 }, // Arcane Blast
   { 232949, 1292011,   2042,   0,   1,    0,      -1,      -1 }, // Staff of Westfall
+  {  97392,  29639,   2099,   0,   2,    0,      -1,      -1 }, // Flaming Cannonball
   {  97393,  29418,   2101,   0,   1,    0,      -1,      -1 }, // Haste
   {  97412,  14824,   2102,   0,   1,    0,      -1,      -1 }, // Haste
+  {  97455,  18138,   2163,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  97476,  18107,   2164,   0,   2,    0,      -1,      -1 }, // Wound
   {  97422,  18217,   2205,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  97489,  18803,   2243,   0,   2,    0,      -1,      -1 }, // Focus
   {  97330,  13440,   2256,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  97414,  14119,   2263,   0,   2,    0,      -1,      -1 }, // Lightning Bolt
   { 233451, 1292546,   2280,   0,   1,    0,      -1,      -1 }, // Reduce Mechanic Duration - Snare/Root 10
+  {  97423,  17153,   2291,   0,   2,    0,      -1,      -1 }, // Rend
   {  97337,  18199,   2299,   0,   2,    0,      -1,      -1 }, // Fireball
   {  97683,   2831,   2304,   0,   0,    0,    1000,      -1 }, // Armor +8, Stamina +1
   {  97726,   2832,   2313,   0,   0,    0,    1000,      -1 }, // Armor +16, Stamina +2
   {  97559,   2367,   2454,   0,   0, 2593,       0,    3000 }, // Lesser Strength
   {  97265,   2374,   2457,   0,   0, 2593,       0,    3000 }, // Lesser Agility
+  {  97391,  29415,   2662,   0,   1,    0,      -1,      -1 }, // Haste
+  {  97486,  14828,   2663,   0,   1,    0,      -1,      -1 }, // Haste
   { 238936, 1325535,   2801,   0,   1,    0,      -1,      -1 }, // Improving Form
   {  97444,  13744,   2802,   0,   0,    0,  600000,       0 }, // Blazing Emblem
   {  97318,   8913,   2808,   0,   0,    0,      -1,      -1 }, // Sacred Cleansing
   {  97437,  14530,   2820,   0,   0, 2609,  360000,   10000 }, // Speed
+  {  97433, 1316319,   2824,   0,   1,    0,      -1,      -1 }, // Hurricane
   {  97434,  29638,   2825,   0,   2,    0,      -1,      -1 }, // Searing Arrow
   {  97484,  16409,   2912,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
+  {  97493,  16415,   2915,   0,   2,    0,      -1,      -1 }, // Fireball
   {  97820,  13491,   2942,   0,   2,    0,      -1,      -1 }, // Pummel
   { 233466, 1292647,   3078,   0,   2,    0,      -1,      -1 }, // Pierce Heart
   {  97435, 1292155,   3194,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
@@ -227,6 +241,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99103,  11334,   9187,   0,   0, 2593,       0,    3000 }, // Greater Agility
   {  99072,  11405,   9206,   0,   0, 2593,       0,    3000 }, // Greater Strength
   {  98675,  11474,   9264,   0,   0, 2593,       0,    3000 }, // Shadow Power
+  {  98585, 1294430,   9372,   0,   2,    0,      -1,      -1 }, // Rage of Sul'thraze
   {  98353, 1294243,   9379,   0,   2,    0,      -1,      -1 }, // Deflecting
   {  98609,  11654,   9380,   0,   0,    0,      -1,      -1 }, // Call of Sul'thraze
   {  98610,  11657,   9380,   1,   2,    0,      -1,      -1 }, // Jang'thraze
@@ -236,6 +251,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  98611,  12438,   9404,   0,   0, 2466, 1800000, 1800000 }, // Slow Fall
   {  98687,  29644,   9412,   0,   2,    0,      -1,      -1 }, // Fire Blast
   { 238249, 1320726,   9414,   0,   1,    0,      -1,      -1 }, // Increased Feral Combat
+  {  98386,  12731,   9418,   0,   2,    0,      -1,      -1 }, // Strength of Stone
   {  98539, 1293980,   9419,   0,   1,    0,      -1,      -1 }, // Firebolt
   {  99051,  10373,   9425,   0,   2,    0,      -1,      -1 }, // Fatal Wound
   { 233811, 1293881,   9425,   1,   1,    0,      -1,      -1 }, // Pendulum of Doom
@@ -244,8 +260,10 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  98491,  11789,   9452,   0,   1,    0,      -1,      -1 }, // Water Breathing
   {  98498,  11790,   9453,   0,   2,    0,      -1,      -1 }, // Poison Cloud
   { 101978, 1292880,   9458,   0,   1,    0,      -1,      -1 }, // Electrostatic Charge
+  {  98756, 1293005,   9465,   1,   2,    0,      -1,      -1 }, // Puncture Armor
   {  98925, 1294477,   9467,   0,   1,    0,      -1,      -1 }, // Static Electricity
   { 233927,   3742,   9467,   1,   2,    0,      -1,      -1 }, // Gahz'rilla Fang
+  {  98590,  18206,   9475,   0,   2,    0,      -1,      -1 }, // Fatal Wound
   {  98865, 1294339,   9477,   0,   2,    0,      -1,      -1 }, // Farraki Enforcement
   {  98875, 1292573,   9478,   0,   2,    0,      -1,      -1 }, // Wound
   {  98961, 1293005,   9485,   0,   2,    0,      -1,      -1 }, // Puncture Armor
@@ -264,12 +282,19 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  98826,  12534,  10515,   0,   0,    0,      -1,      -1 }, // Flames of Retribution
   {  98827,  12438,  10518,   0,   0, 2466, 1800000, 1800000 }, // Slow Fall
   {  99363,  12561,  10543,   0,   0,    0, 3600000,       0 }, // Fire Protection
+  {  98933,  29646,  10567,   0,   2,    0,      -1,      -1 }, // Quill Shot
   {  99335,  23075,  10576,   0,   0,   94, 3600000,   60000 }, // Mithril Mechanical Dragonling
   { 237883, 1317985,  10576,   1,   1,    0,      -1,      -1 }, // Mithril Mechanical Dragonling
   {  98830,  13237,  10577,   0,   0, 1141,  600000,   10000 }, // Goblin Mortar
   {  98769,  23134,  10587,   0,   0,    0,  600000,       0 }, // Goblin Bomb
   { 237806, 1317483,  10587,   1,   1,    0,      -1,      -1 }, // Goblin Bomb Dispenser
   {  98969,  22641,  10588,   0,   0,    0, 1200000,       0 }, // Reckless Charge
+  {  99011,  13439,  10623,   0,   2,    0,      -1,      -1 }, // Frostbolt
+  {  98847,  27037,  10625,   0,   1,    0,      -1,      -1 }, // Stealth 08
+  { 234963, 1300180,  10625,   1,   0,    0, 1800000,      -1 }, // Stealth
+  {  98920,  12686,  10626,   0,   2,    0,      -1,      -1 }, // Enrage
+  {  98917, 1300209,  10627,   0,   2,    0,      -1,      -1 }, // Bludgeon
+  {  99293, 1300185,  10628,   0,   2,    0,      -1,      -1 }, // Fatal Wound
   {  98732,  13278,  10645,   0,   0, 1141,  300000,   10000 }, // Gnomish Death Ray
   {  98919,  12938,  10696,   1,   0,    0,       0,       0 }, // Fel Curse
   { 102052,  12938,  10697,   1,   0,    0,       0,       0 }, // Fel Curse
@@ -285,14 +310,22 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99243,  13180,  10726,   0,   0,    0, 1800000,       0 }, // Gnomish Mind Control Cap
   {  98825,  13183,  10727,   0,   0, 1141,  300000,   10000 }, // Goblin Dragon Gun
   { 234981, 1300356,  10750,   0,   2,    0,      -1,      -1 }, // Lifeforce
+  { 233767, 1293787,  10758,   0,   2,    0,      -1,      -1 }, // Holy Cleaver
+  { 233765, 1293783,  10760,   0,   1,    0,      -1,      -1 }, // Swine Fists
   {  99292, 1293790,  10761,   0,   2,    0,      -1,      -1 }, // Frostbolt
   {  98833,  18075,  10772,   0,   2,    0,      -1,      -1 }, // Rend
   { 233785, 1293819,  10776,   0,   1,    0,      -1,      -1 }, // Reduce Mechanic Duration - Snare/Root 07
   {  98556,  16413,  10797,   0,   2,    0,      -1,      -1 }, // Fireball
   {  99352,  18088,  10803,   0,   2,    0,      -1,      -1 }, // Corruption
+  {  99353,  18084,  10804,   0,   2,    0,      -1,      -1 }, // Drain Life
   { 234921, 1299869,  10805,   1,   2,    0,      -1,      -1 }, // Corpse Eater
   { 234945, 1300001,  10837,   0,   1,    0,      -1,      -1 }, // Resist Sleep 03
   { 102047, 1249906,  10841,   0,   0,    0,      -1,      -1 }, // Nutritious Drink
+  { 234933, 1299948,  10844,   0,   1,    0,      -1,      -1 }, // Blood Siphon
+  {  98739,  13049,  10847,   0,   2,    0,      -1,      -1 }, // Dragon's Call
+  { 237908, 1318108,  10847,   1,   1,    0,      -1,      -1 }, // Dragon's Call
+  { 101975,  11654,  11086,   0,   0,    0,      -1,      -1 }, // Call of Sul'thraze
+  { 101976,  11657,  11086,   1,   2,    0,      -1,      -1 }, // Jang'thraze
   {  99036,  16408,  11121,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  99125,  13587,  11122,   0,   1,    0,      -1,      -1 }, // Mount Speed
   {  99247,   8397,  11302,   0,   1,    0,      -1,      -1 }, // Uther's Light
@@ -303,6 +336,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99316,  15280,  11607,   0,   2,    0,      -1,      -1 }, // Cleave Armor
   {  99325,  15283,  11608,   0,   2,    0,      -1,      -1 }, // Stunning Blow
   { 235048, 1300754,  11625,   0,   0,    0,  900000,      -1 }, // Enthralled Sphere
+  {  99362,  13526,  11635,   0,   2,    0,      -1,      -1 }, // Corrosive Poison
   {  99329,  15394,  11644,   0,   0,    0,      -1,      -1 }, // Lesser Arcane Amalgamation
   {  99748,  15427,  11663,   0,   0,    0,      -1,      -1 }, // Greater Arcane Amalgamation
   {  99338,  15429,  11664,   0,   0,    0,      -1,      -1 }, // Greater Arcane Amalgamation
@@ -316,14 +350,22 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99055, 1301046,  11684,   0,   1,    0,      -1,      -1 }, // Fury of Forgewright
   { 235051, 1300763,  11702,   0,   0,    0,   30000,      -1 }, // Skinning
   { 235049, 1292574,  11726,   0,   1,    0,      -1,      -1 }, // Resist Fear 04
+  {  99197,  16433,  11744,   0,   2,    0,      -1,      -1 }, // Wound
+  { 235062, 1300781,  11750,   0,   1,    0,      -1,      -1 }, // Ignition
   {  99573,  18086,  11803,   0,   2,    0,      -1,      -1 }, // Firebolt
+  {  99200,  17447,  11808,   0,   0,    0,  300000,       0 }, // Circle of Flame
+  {  99201,  16559,  11809,   0,   2,    0,      -1,      -1 }, // Flame Wrath
   {  99202,  15594,  11810,   0,   1,    0,      -1,      -1 }, // Force of Will
   { 235047, 1300752,  11811,   0,   0,    0,  360000,      -1 }, // Heart of the Mountain
   {  99238,  15600,  11815,   0,   1,    0,      -1,      -1 }, // Hand of Justice
+  { 235063, 1300783,  11816,   0,   2,    0,      -1,      -1 }, // Slaughter
   {  99796,  15602,  11817,   0,   2,    0,      -1,      -1 }, // Lord General's Sword
+  { 102627,  15604,  11819,   0,   0, 2554,  900000,   10000 }, // Second Wind
+  {  99371,  15646,  11832,   0,   0, 2554,  360000,   10000 }, // Burst of Knowledge
   {  99622,   7617,  11861,   0,   1,    0,      -1,      -1 }, // Shadow Bolt
   {  98881,  18089,  11902,   0,   2,    0,      -1,      -1 }, // Lightning Bolt
   { 101640,  15712,  11905,   0,   0, 1141,  180000,   10000 }, // Linken's Boomerang
+  {  99439,  16414,  11920,   0,   2,    0,      -1,      -1 }, // Drain Life
   { 235080, 1300890,  11923,   0,   1,    0,      -1,      -1 }, // Grace of the Seven
   {  99586,  17567,  12185,   0,   0,    0,      -1,      -1 }, // Summon Blood Parrot
   {  99699,  15662,  12243,   0,   2,    0,      -1,      -1 }, // Fireball
@@ -331,7 +373,12 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 102189,  16349,  12344,   0,   0,    0,       0,  180000 }, // Call of Vaelastrasz
   { 102190,  16372,  12344,   1,   1,    0,      -1,      -1 }, // Chromatic Protection
   {  99718,  16197,  12443,   0,   0,    0,      -1,      -1 }, // Empty Charm Pouch
+  {  99684,  14118,  12463,   0,   2,    0,      -1,      -1 }, // Rend
+  { 233966,  10370,  12469,   1,   2,    0,      -1,      -1 }, // Lacerations
+  {  99648,     56,  12528,   0,   2,    0,      -1,      -1 }, // Stun
+  {  99985,  16454,  12531,   0,   2,    0,      -1,      -1 }, // Searing Blast
   { 235093, 1300925,  12556,   0,   1,    0,      -1,      -1 }, // Resist Charm 10
+  {  99886,  16528,  12582,   0,   2,    0,      -1,      -1 }, // Numbing Pain
   {  99654,  16549,  12583,   0,   2,    0,      -1,      -1 }, // Fatal Wound
   {  99558,  16551,  12590,   0,   2,    0,      -1,      -1 }, // Felstriker
   {  99559,  16602,  12592,   0,   2,    0,      -1,      -1 }, // Shahram
@@ -342,10 +389,12 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99114,   7219,  12639,   0,   1,    0,      -1,      -1 }, // Immune to Disarm
   {  99723,  16620,  12641,   0,   1,    0,      -1,      -1 }, // Proc Self Invulnerability
   {  99473,  16623,  12645,   0,   0,    0,      -1,      -1 }, // Thorium Shield Spike
+  { 241629,  16718,  12709,   0,   1,    0,      -1,      -1 }, // Pip's Skinner
   { 101987,  16871,  12769,   0,   2,    0,      -1,      -1 }, // Bleakwood Curse
   {  99585,  16898,  12777,   0,   2,    0,      -1,      -1 }, // Blaze
   { 100590,  16908,  12781,   0,   2,    0,      -1,      -1 }, // Dispel Magic
   {  99501,  16916,  12790,   0,   2,    0,      -1,      -1 }, // Strength of the Champion
+  {  99491, 1300787,  12791,   0,   2,    0,      -1,      -1 }, // Rend
   {  99605,  18082,  12792,   0,   2,    0,      -1,      -1 }, // Fireball
   {  99418,  16921,  12794,   0,   2,    0,      -1,      -1 }, // Chain Lightning
   {  99419,  13318,  12795,   0,   2,    0,      -1,      -1 }, // Rend
@@ -356,6 +405,10 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99493,  16982,  12805,   0,   1,    0,      -1,      -1 }, // Orb of Fire
   { 100650,  17038,  12820,   0,   0,    0,   60000,   60000 }, // Winterfall Firewater
   {  99487,  17670,  12846,   0,   1,    0,      -1,      -1 }, // Argent Dawn Commission
+  { 235273, 1318326,  12930,   0,   1,    0,      -1,      -1 }, // Briarwood Reed
+  { 237932, 1318327,  12930,   1,   1,    0,      -1,      -1 }, // Briarwood Reed
+  { 237933, 1301707,  12930,   2,   1,    0,      -1,      -1 }, // Briarwood Reed
+  {  99695,  17196,  12969,   0,   2,    0,      -1,      -1 }, // Seeping Willow
   {  99811,  14106,  12974,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   {  99235, 1299850,  12992,   0,   2,    0,      -1,      -1 }, // Fireball
   { 101742,  13318,  13016,   0,   2,    0,      -1,      -1 }, // Rend
@@ -367,19 +420,35 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99893,  14126,  13054,   0,   2,    0,      -1,      -1 }, // Wound
   {  99794,  18202,  13057,   0,   2,    0,      -1,      -1 }, // Rend
   {  99433,  16405,  13060,   0,   2,    0,      -1,      -1 }, // Wound
+  {  99208,  17252,  13143,   0,   0,    0, 1800000,       0 }, // Mark of the Dragon Lord
   {  99939,  29647,  13146,   0,   2,    0,      -1,      -1 }, // Flaming Shell
   {  99453,  17275,  13164,   0,   0,    0, 1800000,       0 }, // Heart of the Scale
   {  98849,  17283,  13171,   0,   0, 1141,   90000,   10000 }, // Smokey's Lighter
   {  99678,  18203,  13183,   0,   2,    0,      -1,      -1 }, // Poison
+  {  99819,  17308,  13198,   0,   2,    0,      -1,      -1 }, // Stun
   {  99874,  17315,  13204,   0,   2,    0,      -1,      -1 }, // Puncture Armor
   { 240494,  23930,  13209,   0,   1,    0,      -1,      -1 }, // Seal of the Dawn
+  {  99680, 1308917,  13213,   0,   0, 2554,  480000,   20000 }, // Mother's Watch
   {  99885,  17331,  13218,   0,   2,    0,      -1,      -1 }, // Fang of the Crystal Spider
   {  99989,  17350,  13243,   0,   1,    0,      -1,      -1 }, // Argent Dawn
   { 234744,  17352,  13246,   1,   2,    0,      -1,      -1 }, // Argent Avenger
+  { 235113, 1301127,  13255,   0,   1,    0,      -1,      -1 }, // Increased Hit Chance - Ranged - 03
   {  99430,  18112,  13262,   0,   2,    0,      -1,      -1 }, // Firebolt
+  {  99639,  17407,  13285,   0,   2,    0,      -1,      -1 }, // Wound
   { 100867,  17315,  13286,   0,   2,    0,      -1,      -1 }, // Puncture Armor
   {  99938,  17448,  13315,   0,   0,    0,  360000,       0 }, // Testament of Hope
   {  99583,  17483,  13348,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
+  {  99595,  17490,  13353,   0,   0,   94,  900000,   60000 }, // Summon Skeleton
+  { 234717, 1298517,  13353,   1,   1,    0,      -1,      -1 }, // Book of the Dead
+  {  99564,  17484,  13361,   0,   2,    0,      -1,      -1 }, // Skullforge Brand
+  {  99630,  17495,  13375,   0,   1,    0,      -1,      -1 }, // Crest of Retribution
+  {  99576,  18400,  13379,   0,   0,    0,   60000,       0 }, // Piccolo of the Flaming Fire
+  {  99780,   6251,  13382,   0,   0, 1141,  300000,   10000 }, // Summon Scarlet Cannon
+  { 235041, 1300668,  13382,   1,   1,    0,      -1,      -1 }, // Summon Scarlet Cannon
+  { 234716, 1293068,  13385,   0,   1,    0,      -1,      -1 }, // Stealth 05
+  {  99917,  17500,  13393,   0,   2,    0,      -1,      -1 }, // Malown's Slam
+  { 100105, 1320824,  13399,   0,   2,    0,      -1,      -1 }, // Rend
+  {  99860,  17505,  13401,   0,   2,    0,      -1,      -1 }, // Hand of Timmy
   {  99732,  17506,  13408,   0,   2,    0,      -1,      -1 }, // Soul Breaker
   {  99710,  17528,  13442,   0,   0,    4,       0,  120000 }, // Mighty Rage
   {  99961,  17535,  13447,   0,   0, 2593,       0,    3000 }, // Elixir of the Sages
@@ -387,8 +456,10 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 100002,  17537,  13453,   0,   0, 2593,       0,    3000 }, // Elixir of Brute Force
   {  99513,  17539,  13454,   0,   0, 2593,       0,    3000 }, // Greater Arcane Elixir
   {  99594,  17619,  13503,   0,   1,    0,      -1,      -1 }, // Alchemists Stone
+  {  99626,  17625,  13505,   0,   1,    0,      -1,      -1 }, // Unholy Aura
   { 100368,  17628,  13512,   0,   0, 2593,       0,    3000 }, // Supreme Power
   { 100618,  17629,  13513,   0,   0, 2593,       0,    3000 }, // Chromatic Resistance
+  {  99971, 1299443,  13515,   0,   0, 1141,  300000,   10000 }, // Ramstein's Lightning Bolts
   {  99438,  17623,  13544,   0,   1,    0,      -1,      -1 }, // Visions of the Past
   { 234704, 1298497,  13544,   1,   0, 2554,  300000,   60000 }, // Restore Essence
   { 211405, 1237156,  13602,   0,   0,    0,      -1,      -1 }, // Spellstone
@@ -396,8 +467,10 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99983,  17945,  13699,   0,   0,    0,       0,       0 }, // Firestone
   {  99394,  17947,  13700,   0,   0,    0,       0,       0 }, // Firestone
   {  99396,  17949,  13701,   0,   0,    0,       0,       0 }, // Firestone
+  {  99609,  18264,  13937,   0,   0,    0,  600000,       0 }, // Headmaster's Charge
   { 234682, 1298413,  13952,   0,   1,    0,      -1,      -1 }, // Iceblade Hacker
   { 234683, 1298416,  13952,   1,   2,    0,      -1,      -1 }, // Frostbolt
+  { 100007, 1293654,  13953,   0,   2,    0,      -1,      -1 }, // Silence
   { 234636, 1298230,  13955,   0,   1,    0,      -1,      -1 }, // Stoneform Shoulders
   { 235122, 1298501,  13959,   0,   1,    0,      -1,      -1 }, // Decrease Threat All 01
   { 237976, 1318954,  13965,   0,   1,    0,      -1,      -1 }, // Increased Critical 1 - Melee and Ranged
@@ -413,6 +486,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 234707, 1298508,  14022,   1,   1,    0,      -1,      -1 }, // Barov Peasant Caller
   {  99909,  18308,  14023,   0,   0,   94,  360000,   20000 }, // Death by Peasant
   { 234706, 1298508,  14023,   1,   1,    0,      -1,      -1 }, // Barov Peasant Caller
+  {  99910,  19755,  14024,   0,   2,    0,      -1,      -1 }, // Frightalon
   {  99285,  18364,  14134,   0,   0,    0,  120000,      -1 }, // Cloak of Fire
   {  99880,  18381,  14145,   0,   2,    0,      -1,      -1 }, // Cripple
   {  99905,  18385,  14152,   2,   0,    0,  300000,       0 }, // Replenish Mana
@@ -422,6 +496,9 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   {  99868,  18633,  14531,   0,   2,    0,      -1,      -1 }, // Weakening Disease
   { 100212,  18652,  14541,   0,   2,    0,      -1,      -1 }, // Siphon Health
   {  99859,  18787,  14554,   0,   0, 1141,  900000,   30000 }, // Heaven's Blessing
+  {  99890,  20847,  14557,   0,   1,    0,      -1,      -1 }, // The Lion Horn of Stormwind
+  {  99852, 1298501,  14576,   0,   1,    0,      -1,      -1 }, // Decrease Threat All 01
+  { 234681,  18656,  14576,   1,   2,    0,      -1,      -1 }, // Corruption
   { 100027,  18957,  15107,   1,   0,    0, 1800000,       0 }, // Restore Life
   { 100312,  18957,  15108,   1,   0,    0, 1800000,       0 }, // Restore Life
   { 100143,  22683,  15138,   0,   1,    0,      -1,      -1 }, // Onyxia Scale Cloak
@@ -463,6 +540,9 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 100791,  20631,  16768,   0,   0,    0, 1200000,       0 }, // Furbolg Medicine Pouch
   { 100666,  10256,  16971,   0,   0,   11,       0,      -1 }, // Food
   { 100772,  17511,  17002,   0,   2,    0,      -1,      -1 }, // Poison
+  { 235805, 1305424,  17064,   0,   1,    0,      -1,      -1 }, // Shard of the Scale
+  { 100812,  17490,  17067,   0,   0,   94,  900000,   60000 }, // Summon Skeleton
+  { 235802, 1305405,  17067,   1,   1,    0,      -1,      -1 }, // Ancient Cornerstone Grimoire
   { 100794,  21152,  17073,   0,   2,    0,      -1,      -1 }, // Earthshaker
   { 100797,  21170,  17074,   0,   2,    0,      -1,      -1 }, // Drain Life
   { 100798,  21180,  17074,   1,   0, 1150,      -1,   60000 }, // Summon Thunderstrike
@@ -488,12 +568,20 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 100382,  16407,  17704,   0,   2,    0,      -1,      -1 }, // Frost Blast
   { 100397,  21919,  17705,   0,   2,    0,      -1,      -1 }, // Thrash
   { 100460,  21920,  17708,   0,   0, 2593,       0,    3000 }, // Frost Power
+  { 101560,  21949,  17730,   0,   2,    0,      -1,      -1 }, // Rend
   { 100701,  21951,  17733,   0,   2,    0,       0,      -1 }, // Fist of Stone
   { 101363,  21952,  17738,   0,   2,    0,      -1,      -1 }, // Poison
+  { 233993, 1294786,  17739,   0,   1,    0,      -1,      -1 }, // Resist Charm 05
+  { 100474, 1294777,  17744,   0,   1,    0,      -1,      -1 }, // Reduce Dispel Type Duration - Poison 10
+  { 233992,  21954,  17744,   1,   0,    0,  300000,       0 }, // Dispel Poison
+  { 100778, 1292155,  17752,   0,   2,    0,      -1,      -1 }, // Shadow Bolt
   { 101005,  29655,  17753,   0,   2,    0,      -1,      -1 }, // Keeper's Sting
+  { 236741, 1294769,  17754,   0,   1,    0,      -1,      -1 }, // Increased Hit Chance - Ranged - 01
   { 100788,  21958,  17759,   0,   1,    0,      -1,      -1 }, // Stout Heart
   { 100789,  21956,  17759,   1,   0, 2554,  300000,   10000 }, // Physical Protection
+  { 100572,  21961,  17766,   0,   2,    0,      -1,      -1 }, // Wound
   { 100500,  21969,  17774,   0,   1,    0,      -1,      -1 }, // Mark of the Chosen
+  { 100512,  21978,  17780,   0,   1,    0,      -1,      -1 }, // Engulfing Shadows
   { 100475,  21991,  17782,   0,   1,    0,       0,       0 }, // Talisman of Binding
   { 100807,  21991,  17783,   0,   1,    0,       0,       0 }, // Talisman of Binding
   { 100729,  22564,  17900,   1,   0, 1091,       0,  120000 }, // Recall
@@ -506,6 +594,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 101019,  22563,  17907,   2,   0, 1091,       0,  120000 }, // Recall
   { 101450,  22563,  17908,   2,   0, 1091,       0,  120000 }, // Recall
   { 101194,  22563,  17909,   2,   0, 1091,       0,    1000 }, // Recall
+  { 101278, 1294794,  17943,   0,   1,    0,      -1,      -1 }, // Fist of Stone
   { 235256, 1301625,  18047,   0,   0,    0,  600000,      -1 }, // Flame Walker
   { 233890, 1294255,  18082,   0,   1,    0,      -1,      -1 }, // Ward of Zum'rah
   { 100541,  22586,  18161,   0,   1,    0,      -1,      -1 }, // 5% speed bonus
@@ -521,17 +610,41 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 101026,  22597,  18172,   0,   0,    0,      -1,      -1 }, // Nature Mantle of the Dawn
   { 101078,  22596,  18173,   0,   0,    0,      -1,      -1 }, // Shadow Mantle of the Dawn
   { 100556,  22599,  18182,   0,   0,    0,      -1,      -1 }, // Chromatic Mantle of the Dawn
+  { 101079,  22639,  18202,   0,   2,    0,      -1,      -1 }, // Eskhandar's Rake
+  { 101080,  22640,  18203,   0,   2,    0,      -1,      -1 }, // Eskhandar's Rage
   { 101125,  22725,  18251,   0,   0,    0,    1000,      -1 }, // Core Armor Kit
+  { 235444, 1294769,  18296,   0,   1,    0,      -1,      -1 }, // Increased Hit Chance - Ranged - 01
+  { 235359, 1298505,  18308,   0,   1,    0,      -1,      -1 }, // Decrease Threat All 04
+  { 235367, 1292149,  18313,   0,   1,    0,      -1,      -1 }, // Stealth Detection 05
+  { 235373, 1302190,  18321,   0,   1,    0,      -1,      -1 }, // Demonic Energy
+  { 235358, 1302166,  18324,   0,   2,    0,      -1,      -1 }, // Waveslicer
   { 101497, 1302193,  18326,   0,   1,    0,      -1,      -1 }, // Razor Gauntlets
+  { 235445, 1302362,  18340,   0,   0, 2554,  360000,   30000 }, // Eidolon Ward
+  { 101201,  19786,  18345,   0,   1,    0,      -1,      -1 }, // Resist Silence 07
+  { 101288,  22850,  18348,   0,   2,    0,      -1,      -1 }, // Sanctuary
   { 235396, 1292692,  18351,   0,   1,    0,      -1,      -1 }, // Spell Damage Reduction 05
+  { 101506,  22855,  18354,   0,   1,    0,      -1,      -1 }, // Pimgib's Collar
   { 101189,  22854,  18355,   0,   1,    0,      -1,      -1 }, // Increased Hunter Pet Damage
   { 235432, 1302264,  18370,   0,   0, 2554,  360000,   20000 }, // Vigilant
+  { 235401, 1302205,  18371,   0,   0, 2554,  420000,   10000 }, // Mindtap
+  { 235421, 1302248,  18383,   0,   1,    0,      -1,      -1 }, // Add Arcane Dam - Weap 02
+  { 235433, 1294769,  18388,   0,   1,    0,      -1,      -1 }, // Increased Hit Chance - Ranged - 01
+  { 235434, 1302279,  18388,   1,   2,    0,      -1,      -1 }, // Stoneshatter
   { 235435, 1302341,  18396,   0,   1,    0,      -1,      -1 }, // Carve Mind
   { 100622,  22863,  18410,   0,   2,    0,      -1,      -1 }, // Speed
   { 235446,  24090,  18411,   0,   1,    0,      -1,      -1 }, // Minor Movement Speed
+  { 235439, 1302346,  18425,   0,   1,    0,      -1,      -1 }, // Resist Fear 10
+  { 235438, 1302345,  18463,   0,   1,    0,      -1,      -1 }, // Improved Pick Pocket and Distract 02
+  { 237946, 1318479,  18467,   0,   1,    0,      -1,      -1 }, // Royal Seal of Eldre'Thalas
+  { 237947, 1318480,  18469,   0,   1,    0,      -1,      -1 }, // Royal Seal of Eldre'Thalas
+  { 237945, 1318478,  18470,   0,   1,    0,      -1,      -1 }, // Royal Seal of Eldre'Thalas
+  { 237943, 1318476,  18471,   0,   1,    0,      -1,      -1 }, // Royal Seal of Eldre'Thalas
+  { 237944, 1318477,  18472,   0,   1,    0,      -1,      -1 }, // Royal Seal of Eldre'Thalas
   { 235440, 1302348,  18483,   0,   1,    0,      -1,      -1 }, // Mana Channeling
+  { 235437, 1302344,  18498,   0,   2,    0,      -1,      -1 }, // Hedgecutter
   { 237974, 1318938,  18537,   1,   1,    0,      -1,      -1 }, // Counterattack Lodestone
   { 237975, 1302356,  18537,   2,   0,  109,  480000,   30000 }, // Magnetize
+  { 235441, 1302354,  18538,   0,   2,    0,      -1,      -1 }, // Treant Slayer
   { 101519,  22989,  18582,   1,   0,    0,      -1,      -1 }, // The Breaking
   { 101575,  22990,  18583,   0,   0,    0,      -1,      -1 }, // The Forming
   { 101593,  22999,  18587,   0,   0, 1051,       0, 1800000 }, // Defibrillate
@@ -546,6 +659,8 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 101542,  13442,  18671,   0,   2,    0,      -1,      -1 }, // Firebolt
   { 237633, 1317285,  18706,   0,   1,    0,      -1,      -1 }, // Arena Master
   { 102174,  29414,  18714,   0,   1,    0,      -1,      -1 }, // Haste
+  { 101173,   7219,  18722,   0,   1,    0,      -1,      -1 }, // Immune to Disarm
+  { 235436, 1302343,  18755,   0,   2,    0,      -1,      -1 }, // Xorothian Fire
   { 101600,  23041,  18801,   0,   0, 1031,       0, 1800000 }, // Call Anathema
   { 101601,  23236,  18801,   1,   1,    0,      -1,      -1 }, // Benediction
   { 101333,  23266,  18815,   0,   1,    0,      -1,      -1 }, // Fiery Aura
@@ -628,9 +743,15 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 102726,  24544,  19959,   0,   0, 1141,  180000,   20000 }, // Arcane Potency
   { 102786,  24302,  19971,   0,   0,    0,      -1,      -1 }, // Eternium Fishing Line
   { 101784,  24347,  19979,   0,   0,    0,      -1,      -1 }, // Hook of the Master Angler
+  { 102516, 1300663,  19982,   0,   1,    0,      -1,      -1 }, // Safe Fall 08
   { 102788,  24351,  19986,   0,   1,    0,      -1,      -1 }, // Fear Resistance 4
+  { 102042,  24354,  19990,   0,   0,    0,  300000,       0 }, // Prayer Beads Blessing
+  { 101844,  24352,  19991,   0,   0,    0,  300000,       0 }, // Devilsaur Glare
+  { 101573,  24353,  19992,   0,   0,    0,  600000,      -1 }, // Devilsaur Tooth
   { 101912,  23217,  19998,   1,   1,    0,      -1,      -1 }, // Stealth Detection 10
   { 101732,  24362,  20005,   0,   1,    0,      -1,      -1 }, // Increased 1H Fist Weapons
+  { 102643,  24392,  20035,   0,   1,    0,      -1,      -1 }, // Frosty Zap
+  { 102644,  24389,  20036,   0,   0, 1141,  300000,   10000 }, // Chaos Fire
   { 101581,  23990,  20048,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
   { 102796,  23990,  20049,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
   { 102867,  23990,  20050,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
@@ -695,11 +816,15 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 102661,  23990,  20209,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
   { 102662,  23990,  20210,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
   { 102663,  23990,  20211,   0,   1,    0,      -1,      -1 }, // Item - Minor Run Speed
+  { 101568,  17746,  20255,   0,   1,    0,      -1,      -1 }, // Stealth 06
   { 102490,  24694,  20370,   0,   1,    0,      -1,      -1 }, // Attack Power - Feral (+574)
   { 102310,  24697,  20372,   0,   1,    0,      -1,      -1 }, // Attack Power - Feral (+280)
+  { 103678,  24854,  20503,   0,   0,    0,  600000,      -1 }, // Mana Spring Totem
+  { 235040, 1300667,  20503,   1,   1,    0,      -1,      -1 }, // Mana Spring Totem
   { 102759,  24865,  20512,   0,   0,    0,  300000,      -1 }, // Sanctified Orb
   { 235042, 1300680,  20517,   0,   1,    0,      -1,      -1 }, // Razorsteel
   { 102479,  24884,  20525,   0,   0,    0,  180000,      -1 }, // Earthen Sigil
+  { 102393,  25112,  20534,   0,   0,    0,  900000,      -1 }, // Summon Voidwalker
   { 103508,  24998,  20636,   0,   0,    0,   90000,      -1 }, // Healing of the Ages
   { 103491,  25660,  21023,   0,   0,    0,      -1,      -1 }, // Food
   { 102969,  25688,  21039,   0,   0,    0,      -1,      -1 }, // Narain!
@@ -746,12 +871,19 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 103156,  27561,  22198,   2,   1,    0,      -1,      -1 }, // Silence Trigger
   { 102641,  27571,  22206,   0,   0,    0,  300000,      -1 }, // Cascade of Roses
   { 235107, 1294769,  22207,   0,   1,    0,      -1,      -1 }, // Increased Hit Chance - Ranged - 01
+  { 235050, 1300755,  22257,   0,   1,    0,      -1,      -1 }, // Resist Bleed 10
+  { 237973, 1318931,  22268,   0,   1,    0,      -1,      -1 }, // Draconic Infused Emblem
   { 103126,  27656,  22321,   0,   1,    0,      -1,      -1 }, // Flame Lash
+  { 235336, 1302108,  22332,   0,   1,    0,      -1,      -1 }, // Necromancy
+  { 103193,  27797,  22345,   0,   1,    0,      -1,      -1 }, // Reduced Riptide Cost
   { 102980,  27859,  22395,   0,   1,    0,      -1,      -1 }, // Increased Shock Damage
   { 103330,  27855,  22396,   0,   1,    0,      -1,      -1 }, // Increased Lesser Healing Wave
+  { 102919,  27851,  22397,   0,   1,    0,      -1,      -1 }, // Reduced Claw and Rake Cost
+  { 104066,  27853,  22398,   0,   1,    0,      -1,      -1 }, // Increased Regrowth Healing
   { 104118,  27846,  22399,   0,   1,    0,      -1,      -1 }, // Faster Healing Touch Cast
   { 102945,  27850,  22400,   0,   1,    0,      -1,      -1 }, // Purify and Cleanse Cost Reduced
   { 104157,  27847,  22402,   0,   1,    0,      -1,      -1 }, // Cleanse Cost Reduced
+  { 235015, 1300435,  22458,   0,   1,    0,      -1,      -1 }, // Moonshadow
   { 104206,  28142,  22589,   2,   1,    0,      -1,      -1 }, // Power of the Guardian
   { 104207,  28148,  22589,   3,   0,    0,      -1,      -1 }, // Portal: Karazhan
   { 103913,  28143,  22630,   2,   1,    0,      -1,      -1 }, // Power of the Guardian
@@ -782,6 +914,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 104250,  28779,  23046,   1,   0, 1141,  120000,   20000 }, // Essence of Sapphiron
   { 104252,  28780,  23047,   1,   0,    0,  120000,      -1 }, // The Eye of the Dead
   { 104179,  28854,  23197,   0,   1,    0,      -1,      -1 }, // Improved Moonfire
+  { 104161,  28855,  23198,   0,   1,    0,      -1,      -1 }, // Reduced Maul and Swipe Cost
   { 104162,  28857,  23199,   0,   1,    0,      -1,      -1 }, // Increased Lightning Damage
   { 104176,  28856,  23200,   0,   1,    0,      -1,      -1 }, // Increased Water Shield Charges
   { 104177,  28853,  23201,   0,   1,    0,      -1,      -1 }, // Libram of Divinity
@@ -903,6 +1036,8 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 182406, 435097, 213594,   3,   1,    0,      -1,      -1 }, // Idol of the Heckler
   { 183453, 439959, 217398,   0,   0, 2593,       0,    3000 }, // Lesser Arcane Elixir
   { 183520, 440841, 217727,   0,   1,    0,      -1,      -1 }, // Ward of the Dead
+  { 183856, 443278, 219326,   1,   1,    0,      -1,      -1 }, // Seed of Renewal
+  { 183906, 443632, 219343,   0,   1,    0,      -1,      -1 }, // Filcher's Cowl
   { 183857, 443265, 219345,   1,   0, 1141,  300000,   12000 }, // Infernal Lasso
   { 184193, 446212, 220606,   0,   1,    0,      -1,      -1 }, // Improved Rip
   { 185032,  24090, 220835,   0,   1,    0,      -1,      -1 }, // Minor Movement Speed
@@ -967,6 +1102,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 189504, 461644, 227444,   2,   1,    0,      -1,      -1 }, // [DNT] Idol of the Huntress Setup
   { 188743, 461640, 227444,   3,   1,    0,      -1,      -1 }, // [DNT] Idol of the Huntress
   { 189133, 460963, 227819,   0,   0,    0,      -1,      -1 }, // Blessed Flame Mantle of the Dawn
+  { 235800, 1305400, 228166,   0,   0,    0,      -1,      -1 }, // Key to the Kingdom
   { 189416, 449980, 228175,   0,   1,    0,      -1,      -1 }, // Libram of Holy Alacrity
   { 189417, 461295, 228176,   0,   1,    0,      -1,      -1 }, // Totem of Thunder
   { 191767, 459608, 231532,   0,   1,    0,      -1,      -1 }, // Hamstring Rage Reduction
@@ -1186,6 +1322,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 233835, 1294063, 268873,   1,   0,   94,  300000,   20000 }, // Defender of the Barkskin
   { 234347, 1318323, 269741,   0,   1,    0,      -1,      -1 }, // Scented Runewood Brooch
   { 237930, 1296664, 269741,   1,   0,    0,  300000,      -1 }, // Irresistible Scent
+  { 238808, 1324578, 270095,   0,   1,    0,      -1,      -1 }, // Resist Fear 02
   { 231488, 1287561, 270225,   0,   1,    0,      -1,      -1 }, // Stolen Power
   { 237886, 1318002, 270225,   1,   1,    0,      -1,      -1 }, // Stolen Power
   { 231489, 1287571, 270226,   0,   0, 1141,  300000,   15000 }, // Monkey Business
@@ -1194,6 +1331,7 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 231516, 1318004, 270276,   0,   1,    0,      -1,      -1 }, // Stolen Power
   { 237887, 1318003, 270276,   1,   1,    0,      -1,      -1 }, // Stolen Power
   { 238285, 1322303, 271217,   0,   0,    0,      -1,      -1 }, // Corpse Chopper
+  { 231854, 1289404, 271718,   0,   1,    0,      -1,      -1 }, // (DNT) Linken' Boots of Iron
   { 237915, 1318131, 271903,   0,   1,    0,      -1,      -1 }, // Enriched Seal
   { 237916, 1318132, 271903,   1,   1,    0,      -1,      -1 }, // Enriched Seal
   { 237464, 1316057, 271904,   0,   1,    0,      -1,      -1 }, // Volunteer's Lucky Seal
@@ -1333,6 +1471,9 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 233889, 1294234, 274484,   1,   0,    0,      -1,      -1 }, // Aspects of Doom
   { 234011, 1294939, 274603,   0,   1,    0,      -1,      -1 }, // Dreadfrost Saber
   { 234017, 1295064, 274608,   0,   1,    0,      -1,      -1 }, // Maw of Min'loth
+  { 234016, 1295039, 274609,   0,   0, 1141,  300000,   10000 }, // Serpentbane
+  { 234049, 1295233, 274615,   1,   0,    0,      -1,      -1 }, // Heart of the Primeval
+  { 233955, 1294617, 274641,   0,   0,    0,  420000,      -1 }, // Theka's Last Breath
   { 233957, 1294644, 274647,   0,   1,    0,      -1,      -1 }, // Blood Sacrifice
   { 233958, 1294646, 274648,   0,   1,    0,      -1,      -1 }, // The Desert Rose
   { 233963, 1294668, 274651,   0,   1,    0,      -1,      -1 }, // Proc Self Energize 88
@@ -1368,18 +1509,60 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 234864, 1299440, 276337,   0,   0,    0,  300000,      -1 }, // Demonbane
   { 234878, 1299631, 276419,   0,   2,    0,      -1,      -1 }, // Smite
   { 234959, 1300128, 276631,   0,   1,    0,      -1,      -1 }, // Frostburn
+  { 234960, 1300141, 276632,   0,   1,    0,      -1,      -1 }, // Wit's End
   { 236443, 1308777, 276742,   0,   1,    0,      -1,      -1 }, // Shield Spike
   { 237304, 1314784, 276743,   0,   1,    0,      -1,      -1 }, // Fingerbreaker Stamp
+  { 237371, 1315190, 276744,   0,   0,   94,  900000,   15000 }, // Zarla's Snack Pouch
+  { 237909, 1318104, 276744,   1,   1,    0,      -1,      -1 }, // Zarla's Snack Pouch
   { 235044, 1300739, 276782,   0,   0,    0,  600000,  600000 }, // Signal Jurgens
   { 235045, 1300740, 276782,   1,   1,    0,      -1,      -1 }, // Signal Jurgens
   { 235108,  23217, 276877,   0,   1,    0,      -1,      -1 }, // Stealth Detection 10
   { 235115, 1301167, 276895,   0,   0,    0,      -1,      -1 }, // Transformative Cocoon
   { 237457, 1316049, 276895,   1,   1,    0,      -1,      -1 }, // Transformative Cocoon
   { 235407, 1302229, 277518,   0,   0,    0,      -1,      -1 }, // Eat
+  { 235443, 1302359, 277559,   0,   0,    0,  420000,      -1 }, // Forbidden Magic
   { 235545, 1302833, 277844,   0,   0, 2609,  600000,   10000 }, // Mirage Mirror
   { 235565, 1302874, 277910,   0,   0,    0,      -1,      -1 }, // Mysticbloom Seed
   { 237632, 1317283, 277910,   1,   1,    0,      -1,      -1 }, // Mysticbloom Seed
   { 235579, 1302968, 277950,   0,   1,    0,      -1,      -1 }, // Wastewanderer Rations
+  { 235937,  16908, 278202,   0,   2,    0,      -1,      -1 }, // Dispel Magic
+  { 235938, 1306158, 278203,   0,   1,    0,      -1,      -1 }, // Moonwoven
+  { 236372, 1308118, 278208,   0,   0,    0,  360000,      -1 }, // Seed of Eternity
+  { 235933, 1306076, 278211,   0,   1,    0,      -1,      -1 }, // Grovewalker
+  { 236064, 1306676, 278216,   0,   1,    0,      -1,      -1 }, // Bulwark of Lost Seasons
+  { 236058, 1306622, 278217,   0,   2,    0,      -1,      -1 }, // Rotcleaver
+  { 236109, 1306765, 278219,   0,   2,    0,      -1,      -1 }, // Storm Shot
+  { 236126, 1306933, 278224,   0,   2,    0,      -1,      -1 }, // Yjn'raathma, Sword of the Still Wind
+  { 235956, 1306362, 278236,   0,   1,    0,      -1,      -1 }, // Resist Snare/Root 15
+  { 236055, 1306607, 278237,   0,   1,    0,      -1,      -1 }, // Reduce Dispel Type Duration - Disease 15
+  { 236062, 1306650, 278238,   0,   1,    0,      -1,      -1 }, // Efficiency - Mana 01
+  { 236063, 1306672, 278250,   0,   1,    0,      -1,      -1 }, // Sporebloom
+  { 236061, 1306632, 278253,   0,   1,    0,      -1,      -1 }, // Fallen Grove Walker
+  { 236068, 1306686, 278258,   0,   1,    0,      -1,      -1 }, // Greathelm of the Colossus
+  { 236069, 1306687, 278258,   1,   1,    0,      -1,      -1 }, // Greathelm of the Colossus
+  { 236066, 1306681, 278264,   0,   1,    0,      -1,      -1 }, // Increased Off Hand Hit 02
+  { 236075, 1306699, 278268,   0,   1,    0,      -1,      -1 }, // Living Granite
+  { 236373, 1308128, 278304,   0,   1,    0,      -1,      -1 }, // Prism of Duality
+  { 236125, 1306908, 278316,   0,   1,    0,      -1,      -1 }, // Froststrider
+  { 236135, 1307199, 278433,   0,   1,    0,      -1,      -1 }, // Loop of Lingering Echoes
+  { 237934, 1318328, 278433,   1,   1,    0,      -1,      -1 }, // Loop of Lingering Echoes
+  { 236134, 1294786, 278436,   0,   1,    0,      -1,      -1 }, // Resist Charm 05
+  { 236237, 1307760, 278452,   1,   1,    0,      -1,      -1 }, // Warplate of Burden
+  { 236239, 1307792, 278476,   0,   1,    0,      -1,      -1 }, // Bark of the Scale
+  { 236345, 1308022, 278480,   0,   1,    0,      -1,      -1 }, // Foreststalker
+  { 235835, 1305732, 278551,   0,   1,    0,      -1,      -1 }, // Matron's Call
+  { 236421, 1308516, 278611,   0,   1,    0,      -1,      -1 }, // Bitter Cold
+  { 236422, 1308511, 278611,   1,   1,    0,      -1,      -1 }, // Bitter Cold
+  { 236407, 1308351, 278656,   0,   1,    0,      -1,      -1 }, // Snowrunners
+  { 236408, 1308352, 278656,   1,   1,    0,      -1,      -1 }, // Snowrunners
+  { 236446, 1308843, 278661,   0,   2,    0,      -1,      -1 }, // Hexcalibur
+  { 236441, 1308769, 278920,   0,   1,    0,      -1,      -1 }, // Talusguard
+  { 236442, 1308770, 278920,   1,   1,    0,      -1,      -1 }, // Talusguard
+  { 236448, 1298502, 278929,   0,   1,    0,      -1,      -1 }, // Decrease Threat All 02
+  { 236444, 1308816, 278930,   0,   1,    0,      -1,      -1 }, // Stillwater Striders
+  { 236452, 1294777, 278936,   0,   1,    0,      -1,      -1 }, // Reduce Dispel Type Duration - Poison 10
+  { 236454,  17330, 278939,   1,   0, 2554,  180000,   10000 }, // Hanging Thread
+  { 236455, 1308939, 278963,   0,   1,    0,      -1,      -1 }, // Totem of Elders
   { 235972, 1306433, 279247,   0,   1,    0,      -1,      -1 }, // Holy Shield Block Value Increase
   { 235971, 1306429, 279248,   0,   1,    0,      -1,      -1 }, // Holy Shock Critical Chance Increase
   { 235973, 1306448, 279249,   0,   1,    0,      -1,      -1 }, // Lesser Healing Wave Crit Chance
@@ -1387,15 +1570,25 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 235976, 1306483, 279251,   0,   1,    0,      -1,      -1 }, // Lacerate Mangle Reset Chance
   { 235966, 1306907, 279258,   0,   0,    0,    1000,      -1 }, // Wild Leather Armor Kit
   { 236115, 1306816, 279480,   0,   2,    0,      -1,      -1 },
+  { 236424, 1292684, 279493,   0,   1,    0,      -1,      -1 }, // Increase Threat All 02
+  { 236395, 1308250, 279519,   0,   0,    0, 1800000,      -1 }, // Gift of Cenarius
   { 236700, 1309967, 279852,   0,   2,    0,      -1,      -1 },
+  { 238127, 1320330, 279863,   0,   1,    0,      -1,      -1 }, // Black Horn Necklace
+  { 238128, 1320332, 279863,   1,   1,    0,      -1,      -1 }, // Black Horn Necklace
   { 236518, 1309315, 279876,   0,   2,    0,      -1,      -1 }, // Poison
   { 236425, 1308520, 279891,   0,   1,    0,      -1,      -1 }, // Guidance of Ursoc
   { 236426, 1308531, 279892,   0,   1,    0,      -1,      -1 }, // Wisdom of Ursol
   { 238284, 1322295, 279895,   0,   2,    0,      -1,      -1 }, // Firebolt
+  { 238248, 1320726, 280016,   0,   1,    0,      -1,      -1 }, // Increased Feral Combat
   { 236825, 1311505, 280032,   0,   1,    0,      -1,      -1 },
+  { 237439, 1315844, 280060,   0,   0, 2554,  300000,   15000 }, // Lucky Shovelnose Snout
   { 237440, 1315849, 280065,   0,   0, 2554,  300000,   20000 }, // Behemoth Bone
   { 240493, 1297442, 280068,   0,   1,    0,      -1,      -1 }, // Increased Fist Weapons 01
+  { 236650, 1315878, 280071,   0,   0, 1141,  300000,   30000 }, // Flamebreak Talisman
+  { 236623, 1309551, 280074,   0,   0, 2609,  300000,   20000 }, // Scalding Flamehoof
   { 236622, 1309550, 280080,   0,   1,    0,      -1,      -1 }, // Claymore of Two Moons
+  { 236621, 1301126, 280081,   0,   1,    0,      -1,      -1 }, // Resist Fear 08
+  { 236311, 1307940, 280206,   0,   2,    0,      -1,      -1 }, // Light in the Dark
   { 236374,  12883, 280310,   0,   0,    0,       0,       0 }, // Longsight
   { 236375,  12883, 280311,   0,   0,    0,       0,       0 }, // Longsight
   { 236376,  12883, 280312,   0,   0,    0,       0,       0 }, // Longsight
@@ -1404,21 +1597,28 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 236612, 1309539, 280605,   0,   1,    0,      -1,      -1 }, // Tidebringer's Claw
   { 236575, 1309442, 280607,   0,   1,    0,      -1,      -1 }, // Storm's Grasp
   { 236652, 1309685, 280766,   0,   0,    0,      -1,      -1 }, // Satchel of Potions
+  { 240619, 1320726, 280988,   0,   1,    0,      -1,      -1 }, // Increased Feral Combat
   { 236730, 1299095, 281060,   0,   1,    0,      -1,      -1 }, // Fair Game!
   { 236731, 1312745, 281060,   1,   0,    0,    3000,      -1 }, // BB Shot
+  { 236863, 1311895, 281598,   0,   1,    0,      -1,      -1 }, // Hyjal Speed
   { 236887, 1312176, 281665,   0,   2,    0,      -1,      -1 }, // Forge Blast
   { 237041, 1312955, 282080,   0,   1,    0,      -1,      -1 }, // Thorns
   { 237170, 1314011, 282551,   0,   2,    0,      -1,      -1 }, // Wound
   { 237171, 1314040, 282561,   0,   2,    0,      -1,      -1 }, // Burning Shell
+  { 237173, 1314069, 282632,   0,   2,    0,      -1,      -1 }, // Fire Blast
   { 237210, 1314305, 282703,   0,   2,    0,      -1,      -1 }, // Puncture
   { 237215, 1314412, 282778,   1,   0, 1153,  300000,  120000 }, // Renewing Flame
+  { 238256, 1321504, 284042,   0,   0,    0,  180000,      -1 },
+  { 237337, 1314888, 284050,   0,   2,    0,      -1,      -1 }, // Poison Sting
   { 237391, 1315339, 284193,   0,   1,    0,      -1,      -1 }, // Moon's Touch
+  { 237410, 1315557, 284231,   1,   0,    0,  900000,      -1 }, // Charm
   { 237429, 1330916, 284262,   0,   1,    0,      -1,      -1 }, // Howler's Cry
   { 237431, 1315778, 284266,   0,   1,    0,      -1,      -1 }, // Mount Speed
   { 237456, 1316039, 284386,   0,   2,    0,      -1,      -1 }, // Fire Blast
   { 237542, 1316346, 284587,   0,   2,    0,      -1,      -1 }, // Sliced Ankle
   { 237589, 1316865, 284667,   0,   2,    0,      -1,      -1 }, // Immolate
   { 237617, 1316928, 284699,   0,   1,    0,      -1,      -1 }, // Underwater Breathing
+  { 237796, 1317446, 285066,   0,   1,    0,      -1,      -1 }, // Ooze Covered Miner
   { 237809, 1317486, 285089,   0,   1,    0,      -1,      -1 }, // Swamp Speed
   { 237812, 1317583, 285102,   0,   2,    0,      -1,      -1 }, // Poison
   { 237894, 1318034, 285275,   0,   1,    0,      -1,      -1 }, // Small Satchel of Bombs
@@ -1432,8 +1632,16 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 238143, 1320498, 286537,   0,   2,    0,      -1,      -1 }, // Thunderstomp
   { 238145,   1133, 286541,   0,   0,    0,  600000,      -1 }, // Drink
   { 238154, 1320579, 286556,   0,   0, 2554,  300000,   10000 }, // Desert Winds
+  { 238189,  11789, 286646,   0,   1,    0,      -1,      -1 }, // Water Breathing
+  { 238191, 1320925, 286650,   0,   2,    0,      -1,      -1 }, // Ablaze
   { 238224,  29418, 286734,   0,   1,    0,      -1,      -1 }, // Haste
   { 238814, 1324686, 286982,   0,   1,    0,      -1,      -1 }, // Unearthed Barrier
+  { 238834, 1324752, 286998,   0,   1,    0,      -1,      -1 }, // Water Breathing
+  { 238815, 1324687, 287005,   0,   2,    0,      -1,      -1 }, // Dismember
+  { 238864, 1314065, 287010,   0,   1,    0,      -1,      -1 }, // Mount Speed
+  { 238877, 1324981, 287025,   0,   1,    0,      -1,      -1 }, // Disenchanter
+  { 238889, 1308520, 287043,   0,   1,    0,      -1,      -1 }, // Guidance of Ursoc
+  { 238901, 1325180, 287045,   0,   0,    0,  120000,      -1 }, // Sift Soil
   { 239392,  21152, 288900,   0,   2,    0,      -1,      -1 }, // Earthshaker
   { 239393,  21185, 288901,   0,   1,    0,      -1,      -1 }, // Spinal Reaper
   { 239394,  21170, 288903,   0,   2,    0,      -1,      -1 }, // Drain Life
@@ -1452,188 +1660,214 @@ static constexpr std::array<item_effect_t, 1450> __ptr_item_effect_data { {
   { 239668,  22850, 289302,   0,   2,    0,      -1,      -1 }, // Sanctuary
 } };
 
-static const std::array<uint16_t, 1450> __ptr_item_effect_id_index { {
-      0,    15,    27,     7,     4,   794,    12,    14,
-     26,    16,    17,    10,    37,    38,    40,    44,
-     24,    25,    18,    19,    32,    33,     5,    42,
-     43,    39,    59,    30,    31,   795,   796,    22,
-     36,    84,    62,    52,    55,    81,    74,    82,
-     71,    72,    28,    29,    78,    47,    45,    48,
-     53,    50,    64,    68,    63,    61,    49,    65,
-     51,   101,    70,    90,    91,    58,   102,    86,
-     88,    93,    96,    69,    76,   125,    73,    56,
-    103,   104,    85,    79,    80,    94,    57,   122,
-    123,   169,   159,   170,   121,   140,   127,    66,
-    111,   110,   120,   131,   108,   100,   117,   107,
-    118,    99,   105,   126,    89,   106,    97,    98,
-     92,   208,   209,   174,   178,   144,   190,   143,
-    172,   167,   162,   177,   176,   187,   146,   200,
-    142,   150,   175,   147,   173,   216,   129,   141,
-    128,   171,   151,   155,   168,   156,   133,   160,
-    130,   164,   158,   157,   134,   220,   239,   273,
-    204,   252,   227,   180,   197,   230,   199,   194,
-    183,   254,   213,   231,   241,   242,   232,   219,
-    236,   288,   207,   205,   192,   193,   222,   217,
-    215,   228,   229,   233,   211,   181,   188,   166,
-    226,   195,   234,   223,   184,   179,   270,   277,
-      6,   132,   153,   267,   260,   165,   312,   283,
-    261,   262,   266,   278,   286,   191,   369,   297,
-    246,   255,   247,   322,   206,   271,   244,   196,
-    198,   201,   221,   202,   203,   248,   269,   274,
-    240,   259,   253,   293,   307,   310,   237,   313,
-    362,   250,   225,   352,   258,   224,   214,   339,
-    294,   152,    20,   296,     8,   299,   336,   298,
-    135,   317,   359,   136,   357,   319,   282,   295,
-    308,   309,   413,   285,   311,   300,   301,   249,
-    303,   264,   212,   305,   289,   276,   263,   279,
-    257,   335,   119,   394,   395,    35,   347,   348,
-    349,   376,   366,    41,   389,   368,   337,   338,
-    341,   355,   353,   345,   385,   392,   417,   333,
-    334,   316,   379,   343,   325,   386,   346,   321,
-    327,   360,   332,   370,   326,   381,   330,   340,
-    380,   304,   365,   320,   356,   361,   363,   421,
-    419,   371,   414,   373,   350,   364,   415,   416,
-    409,   411,   378,   367,   403,   382,   407,   393,
-    374,   383,   384,   431,   428,   422,   433,   451,
-    458,   459,   443,   441,   424,   420,   426,   434,
-    427,     3,   425,   423,   429,   510,   418,   448,
-    351,   457,   387,   446,   485,   486,   512,   256,
-    487,   452,   471,   494,   493,   508,   509,   306,
-    498,   520,   442,   344,   477,   388,   527,   354,
-    440,   461,   436,   437,   444,   488,   449,   450,
-    476,   496,   479,   462,   491,   492,   460,   463,
-    464,   465,   495,   453,   497,   454,   377,   473,
-    474,   480,   481,   549,   555,   572,   513,   514,
-    490,   478,   503,   563,   516,   518,   565,   583,
-    567,   519,   515,   573,   541,   482,   475,   521,
-    210,   597,   472,   524,   505,   511,   456,   499,
-    408,   539,   540,   580,   466,   501,   502,   438,
-    439,   467,   548,    11,   468,   469,   489,   447,
-    500,   445,   517,   504,   542,   535,   536,   483,
-    484,   522,   578,   532,   543,   605,   634,   671,
-    533,   631,   594,   534,   546,   547,   638,   665,
-    323,   672,   673,   674,   687,   688,   667,   668,
-    609,   689,   691,   603,   611,   630,   587,   669,
-    358,   670,   622,   642,   627,   588,   614,   584,
-    585,   455,   586,   576,   537,   643,   557,   589,
-    470,   629,   553,   554,   556,   570,   538,   592,
-    243,   342,   552,   606,   575,   559,   292,   568,
-    569,   272,   561,   581,   582,   598,   599,   600,
-    602,   560,   571,   566,   550,   564,   551,   577,
-    562,   545,   430,   558,   596,   328,   329,   591,
-    593,   654,   607,   617,   620,   637,   639,   619,
-    696,   616,   636,   660,   612,   662,   432,   711,
-    608,   710,   663,   664,   699,   695,   684,   686,
-    650,   644,   645,   590,   681,   683,   659,   604,
-    744,   661,   692,   693,   694,   651,   615,   682,
-    653,   610,   621,   623,   624,   649,   640,   625,
-    647,   697,   690,   676,   677,   595,   678,   641,
-    626,   628,   632,   646,   655,   656,   657,   648,
-    658,   675,   618,   679,   652,   633,   635,   713,
-    729,   789,   716,   736,   737,   750,   702,   747,
-    740,   741,   715,   746,   731,   717,   743,   730,
-    787,   718,   735,   738,   739,   775,   748,   734,
-    785,   774,   703,   704,   705,   706,   707,   708,
-    685,   701,   712,   700,   720,   601,   680,   719,
-    732,   733,   709,   786,   797,   798,   799,   772,
-    770,   754,   755,   756,   757,   758,   759,   760,
-    792,   793,   791,   749,   773,   751,   782,   771,
-    783,   784,   781,   752,   753,   800,   801,   776,
-    779,   780,   777,   778,   768,   767,   769,   788,
-    790,   766,   761,   764,   765,   742,   762,   763,
-    802,   803,   804,   805,   806,   807,   808,   809,
-    810,   811,   812,   813,   814,   815,   816,   817,
-    818,   819,   820,   821,   822,   823,   824,   825,
-    826,   827,   828,   829,   830,   831,   832,   833,
-    834,   835,   836,   837,   838,   839,   840,   841,
-    842,   843,   844,   845,   846,   847,   848,   849,
-    850,   851,   852,   854,   855,   856,   857,   858,
-    859,   860,   861,   862,   863,   864,   865,   866,
-    867,   868,   869,   870,   871,   872,   873,   874,
-    875,   876,   877,   878,   879,   880,   881,   882,
-    883,   884,   885,   886,   887,   888,   889,   890,
-    891,   892,   893,   894,   895,   896,   897,   898,
-    899,   900,   901,   902,   903,   904,   910,   911,
-    912,   913,   914,   908,   909,   907,   905,   906,
-    915,   916,   917,   918,   919,   920,   923,   924,
-    929,   930,   931,   932,   933,   934,   935,   936,
+static const std::array<uint16_t, 1658> __ptr_item_effect_id_index { {
+      0,    16,    33,    34,     7,     8,     4,   927,
+     13,    15,    25,    26,    32,    17,    18,    19,
+     11,    20,    44,    45,    47,    51,    29,    30,
+     21,    22,    39,    40,     5,    49,    50,    46,
+     69,    37,    38,   928,   929,    27,    43,    98,
+     74,    61,    65,    95,    88,    96,    85,    86,
+     35,    36,    92,    70,    54,    55,    52,    56,
+     62,    59,    64,    76,    77,    82,    75,    73,
+     57,    58,    78,    71,    60,    79,   115,    84,
+    104,   105,    68,   116,   100,   102,   107,   110,
+     83,    90,   139,    87,    66,   117,   118,    99,
+     93,    94,   108,    67,   136,   137,   183,   173,
+    184,   135,   154,   141,    80,   125,   124,   134,
+    145,   122,   114,   131,   121,   132,   113,   119,
+    140,   103,   120,   111,   112,   106,   222,   223,
+    188,   192,   158,   204,   157,   186,   181,   176,
+    191,   190,   201,   160,   214,   156,   164,   189,
+    161,   187,   230,   143,   155,   142,   185,   165,
+    169,   182,   170,   147,   174,   144,   178,   172,
+    171,   148,   234,   255,   298,   218,   270,   242,
+    194,   211,   251,   245,   213,   208,   197,   272,
+    227,   246,   257,   258,   247,   233,   252,   315,
+    221,   219,   241,   206,   207,   263,   236,   231,
+    229,   243,   244,   248,   225,   195,   202,   180,
+    240,   209,   249,   237,   198,   193,   295,   302,
+      6,   322,   146,   167,   260,   286,   278,   179,
+    346,   308,   279,   280,   285,   303,   313,   205,
+    290,   423,   330,   264,   273,   265,   363,   220,
+    293,   296,   292,   261,   282,   210,   212,   215,
+    235,   216,   217,   266,   288,   299,   256,   289,
+    277,   271,   326,   341,   344,   253,   347,   415,
+    268,   239,   401,   276,   238,   228,   386,   327,
+    166,    23,   329,     9,    31,   332,   383,   331,
+    149,   350,   353,   354,   355,   420,   412,   150,
+    410,   357,   307,   328,   342,   343,   487,   312,
+    294,   345,   333,   334,   267,   337,   283,   226,
+    339,   316,   317,   301,   336,   281,   361,   304,
+    275,   382,   133,   465,   466,    42,   396,   397,
+    398,   433,   419,    48,   460,   365,   422,   384,
+    385,   388,   404,   394,   402,   393,   454,   463,
+    491,   380,   381,   440,   352,   442,   437,   391,
+    367,   455,   438,   395,   467,   362,   456,   369,
+    441,   434,   375,   413,   379,   424,   428,   373,
+    408,   368,   450,   372,   387,   449,   338,   443,
+    418,   359,   409,   414,   425,   416,   497,   495,
+    448,   493,   426,   488,   429,   378,   496,   399,
+    417,   489,   490,   482,   484,   486,   446,   436,
+    421,   476,   451,   459,   480,   464,   376,   430,
+    452,   453,   470,   508,   505,   499,   510,   528,
+    535,   536,   447,   520,   518,   501,   494,   503,
+    511,   504,     3,   502,   500,   506,   599,   492,
+    525,   400,   534,   457,   523,   565,   566,   601,
+    274,   567,   529,   551,   572,   582,   580,   581,
+    597,   598,   340,   586,   609,   579,   519,   392,
+    557,   458,   631,   403,   517,   538,   513,   514,
+    521,   569,   526,   527,   556,   584,   559,   539,
+    574,   577,   578,   537,   543,   544,   545,   583,
+    541,   530,   585,   531,   435,   553,   554,   560,
+    561,   664,   670,   687,   602,   603,   575,   558,
+    591,   678,   605,   607,   680,   698,   682,   608,
+    610,   611,   604,   688,   654,   562,   555,   612,
+    224,   712,   659,   552,   624,   593,   600,   620,
+    533,   587,   481,   652,   653,   695,   546,   589,
+    590,   594,   515,   621,   516,   547,   663,    12,
+    548,   549,   570,   524,   588,   522,   606,   592,
+    655,   648,   649,   563,   564,   618,   623,   693,
+    645,   656,   720,   568,   755,   816,   792,   747,
+    646,   752,   709,   647,   661,   662,   759,   786,
+    364,   793,   794,   795,   808,   809,   788,   789,
+    724,   810,   812,   718,   726,   749,   702,   790,
+    411,   791,   737,   763,   742,   703,   729,   699,
+    700,   532,   701,   746,   691,   650,   764,   672,
+    704,   550,   748,   668,   669,   671,   685,   651,
+    707,   324,   325,   259,   390,   667,   721,   690,
+    674,   745,   320,   683,   684,   297,   676,   696,
+    697,   713,   714,   715,   717,   675,   686,   681,
+    665,   679,   666,   692,   677,   658,   507,   673,
+    711,   370,   371,   706,   708,   775,   722,   732,
+    735,   758,   760,   734,   818,   731,   757,   781,
+    727,   824,   783,   509,   836,   723,   835,   784,
+    785,   823,   817,   805,   807,   771,   743,   765,
+    766,   705,   802,   804,   780,   719,   360,   869,
+    750,   751,   782,   813,   814,   815,   772,   730,
+    803,   774,   725,   736,   738,   739,   770,   761,
+    740,   768,   821,   811,   797,   798,   710,   799,
+    762,   741,   744,   753,   767,   776,   777,   778,
+    769,   779,   796,   733,   800,   773,   754,   756,
+    838,   854,   878,   922,   841,   861,   862,   881,
+    827,   876,   865,   866,   840,   873,   856,   842,
+    868,   875,   855,   920,   843,   860,   863,   864,
+    907,   877,   859,   918,   906,   828,   829,   830,
+    831,   832,   833,   806,   826,   837,   825,   845,
+    716,   801,   844,   857,   858,   834,   919,   819,
+    930,   931,   932,   904,   902,   886,   887,   888,
+    889,   890,   891,   892,   925,   926,   924,   879,
+    880,   905,   882,   914,   915,   903,   916,   917,
+    913,   884,   885,   933,   934,   908,   911,   912,
+    909,   910,   900,   899,   901,   921,   923,   898,
+    893,   896,   897,   867,   894,   895,   935,   936,
     937,   938,   939,   940,   941,   942,   943,   944,
     945,   946,   947,   948,   949,   950,   951,   952,
     953,   954,   955,   956,   957,   958,   959,   960,
-    961,   962,   963,   965,   921,   966,   967,   968,
-    964,   853,   969,   970,   971,   972,   973,   974,
-    975,   976,   977,   978,   979,   980,   981,   982,
-    983,   984,   985,   986,   987,   988,   989,   990,
-    991,   992,   993,   994,   995,   996,   997,   998,
-    999,  1022,  1023,  1017,  1018,  1012,  1013,  1006,
-   1007,  1001,  1002,  1025,  1026,  1027,  1028,  1029,
-   1030,  1031,  1032,  1033,  1034,  1000,  1005,  1010,
-   1015,  1020,  1004,  1009,  1011,  1016,  1021,  1003,
-   1008,  1014,  1019,  1024,  1035,  1036,  1037,  1038,
-   1039,  1061,  1086,  1090,  1091,  1092,  1093,  1094,
-   1069,  1071,  1044,  1046,  1040,  1041,  1042,  1043,
-   1045,  1047,  1048,  1049,  1050,  1051,  1052,  1053,
-   1054,  1055,  1056,  1057,  1058,  1059,  1060,  1062,
-   1063,  1064,  1065,  1066,  1067,  1068,  1070,  1072,
-   1073,  1074,  1075,  1076,  1077,  1078,  1079,  1080,
-   1081,  1082,  1083,  1084,  1085,  1087,  1088,  1089,
-   1095,  1096,  1097,  1098,  1099,  1100,  1101,  1102,
-   1103,  1106,  1104,  1105,  1107,  1108,  1109,  1110,
-   1111,   391,     1,  1112,  1113,  1114,     2,  1115,
-   1116,  1117,  1118,  1119,  1120,  1121,  1122,  1123,
-   1124,  1125,  1126,  1127,  1128,  1129,  1130,  1131,
-   1132,  1133,  1134,  1135,  1136,  1137,  1138,  1139,
-   1140,  1141,  1142,  1143,  1144,  1145,  1146,  1147,
-   1148,  1149,  1150,  1153,  1154,  1156,  1155,  1157,
-   1158,  1159,  1160,  1161,  1162,  1163,  1164,  1165,
-   1166,  1167,  1168,  1173,  1174,  1175,  1176,  1177,
-   1178,  1169,  1170,  1171,  1172,  1179,  1181,  1180,
-   1186,  1188,  1189,  1191,   401,   405,  1210,  1211,
-   1212,  1213,  1214,  1215,  1216,  1217,  1218,  1219,
-   1220,  1221,  1222,  1223,  1224,  1225,  1226,  1227,
-   1228,  1229,  1230,  1231,  1232,  1233,  1234,  1235,
-   1236,  1237,  1238,  1239,  1240,  1241,  1242,  1243,
-   1244,  1245,  1246,  1247,  1248,  1249,  1250,  1251,
+    961,   962,   963,   964,   965,   966,   967,   968,
+    969,   970,   971,   972,   973,   974,   975,   976,
+    977,   978,   979,   980,   981,   982,   983,   984,
+    985,   987,   988,   989,   990,   991,   992,   993,
+    994,   995,   996,   997,   998,   999,  1000,  1001,
+   1002,  1003,  1004,  1005,  1006,  1007,  1008,  1009,
+   1010,  1011,  1012,  1013,  1014,  1015,  1016,  1017,
+   1018,  1019,  1020,  1021,  1022,  1023,  1024,  1025,
+   1026,  1027,  1028,  1029,  1030,  1031,  1032,  1033,
+   1034,  1035,  1036,  1038,  1037,  1039,  1045,  1046,
+   1047,  1048,  1049,  1043,  1044,  1042,  1040,  1041,
+   1050,  1051,  1052,  1053,  1054,  1055,  1058,  1059,
+   1064,  1065,  1066,  1067,  1068,  1069,  1070,  1071,
+   1072,  1073,  1074,  1075,  1076,  1077,  1078,  1079,
+   1080,  1081,  1082,  1083,  1084,  1085,  1086,  1087,
+   1088,  1089,  1090,  1091,  1092,  1093,  1094,  1095,
+   1096,  1097,  1098,  1100,  1056,  1101,  1103,  1104,
+   1099,   986,  1105,  1106,  1107,  1108,  1109,  1110,
+   1111,  1112,  1113,  1114,  1115,  1116,  1117,  1118,
+   1119,  1120,  1121,  1122,  1123,  1124,  1125,  1126,
+   1127,  1128,  1129,  1130,  1131,  1132,  1133,  1134,
+   1135,  1158,  1159,  1153,  1154,  1148,  1149,  1142,
+   1143,  1137,  1138,  1161,  1162,  1163,  1164,  1165,
+   1166,  1167,  1168,  1169,  1170,  1136,  1141,  1146,
+   1151,  1156,  1140,  1145,  1147,  1152,  1157,  1139,
+   1144,  1150,  1155,  1160,  1171,  1172,  1173,  1174,
+   1175,  1197,  1222,  1226,  1227,  1228,  1229,  1230,
+   1205,  1207,  1180,  1182,  1176,  1177,  1178,  1179,
+   1181,  1183,  1184,  1185,  1186,  1187,  1188,  1189,
+   1190,  1191,  1192,  1193,  1194,  1195,  1196,  1198,
+   1199,  1200,  1201,  1202,  1203,  1204,  1206,  1208,
+   1209,  1210,  1211,  1212,  1213,  1214,  1215,  1216,
+   1217,  1218,  1219,  1220,  1221,  1223,  1224,  1225,
+   1231,  1232,  1233,  1234,  1235,  1236,  1237,  1238,
+   1239,  1242,  1240,  1241,  1243,  1244,  1245,  1246,
+   1247,   462,     1,  1248,  1249,  1250,     2,  1251,
    1252,  1253,  1254,  1255,  1256,  1257,  1258,  1259,
-   1260,  1261,  1262,   116,   145,  1267,  1268,  1269,
-   1270,    13,   124,   115,   112,   113,    46,  1271,
-   1272,   138,   139,   137,    83,    34,  1273,  1274,
-   1275,  1276,  1277,  1278,  1279,  1280,  1281,  1282,
-   1283,  1284,  1285,  1286,  1287,  1288,  1289,  1290,
-     54,  1292,  1293,  1294,  1295,  1296,  1297,    67,
-     21,  1298,  1299,  1300,  1301,   161,  1263,    75,
-   1264,  1266,   251,  1302,   148,   149,  1303,  1304,
-   1265,   182,  1305,  1306,  1307,  1308,  1309,  1310,
-   1311,  1312,  1313,  1314,    77,  1315,  1316,  1317,
-    186,   185,   189,  1322,  1323,  1318,  1319,  1320,
-   1321,   287,  1324,   238,  1183,  1325,  1326,  1327,
-   1328,  1329,  1330,   507,   245,  1333,  1334,  1335,
-   1331,  1332,  1336,  1337,  1339,  1338,  1341,  1342,
-   1343,  1345,  1349,  1352,  1347,  1351,  1350,  1346,
-   1348,  1353,  1184,  1354,  1355,  1356,  1357,  1358,
-   1359,  1360,  1361,  1362,  1363,   398,   396,   397,
-    390,   406,   412,   410,   375,  1364,  1365,  1366,
-    290,   291,  1367,   284,   698,  1370,  1371,   318,
-    302,   315,   314,   324,   331,   745,  1372,  1373,
-    399,   506,   523,  1375,   525,   526,   529,   528,
-   1376,  1377,   928,   927,   925,   926,  1379,   922,
-   1385,  1381,  1380,  1382,  1384,  1383,  1386,  1396,
-   1397,  1398,  1399,  1389,  1390,  1368,  1388,  1152,
-   1151,  1400,  1402,  1401,  1395,  1403,  1387,  1404,
-   1405,  1392,  1406,   109,  1407,  1408,  1409,  1410,
-   1411,  1369,  1412,  1413,  1414,  1393,   723,   724,
-   1344,   727,   728,  1415,  1374,  1208,  1209,  1198,
-   1199,  1202,  1203,  1196,  1197,    95,  1416,  1417,
-   1418,  1378,   544,   275,   218,   725,   726,   721,
-    722,   280,   281,   268,  1419,  1420,    87,   265,
-    579,  1190,  1187,  1192,  1421,  1422,  1423,   666,
-   1200,  1201,  1424,  1206,  1207,  1204,  1205,  1194,
-   1195,  1425,  1426,  1427,  1340,   574,  1185,   435,
-    714,  1182,   404,   530,   531,   400,   402,  1291,
-   1428,  1429,  1430,  1431,  1432,   235,   163,  1391,
-   1193,   114,   154,  1433,    23,     9,    60,  1434,
-   1435,  1436,  1437,  1438,  1439,  1440,  1441,  1442,
-   1443,  1444,  1445,  1446,  1447,  1448,  1449,  1394,
-    372,   613,
+   1260,  1261,  1262,  1263,  1264,  1265,  1266,  1267,
+   1268,  1269,  1270,  1271,  1272,  1273,  1274,  1275,
+   1276,  1277,  1278,  1279,  1280,  1281,  1282,  1283,
+   1284,  1285,  1286,  1289,  1290,  1292,  1291,  1293,
+   1294,  1295,  1296,  1297,  1298,  1299,  1300,  1301,
+   1302,  1303,  1304,  1309,  1310,  1311,  1312,  1313,
+   1314,  1305,  1306,  1307,  1308,  1315,  1317,  1316,
+   1323,  1325,  1326,  1328,   474,   478,  1331,  1348,
+   1349,  1350,  1351,  1352,  1353,  1354,  1355,  1356,
+   1357,  1358,  1359,  1360,  1361,  1362,  1363,  1364,
+   1365,  1366,  1367,  1368,  1369,  1370,  1371,  1372,
+   1373,  1374,  1375,  1376,  1377,  1378,  1379,  1380,
+   1381,  1382,  1383,  1384,  1385,  1386,  1387,  1388,
+   1389,  1390,  1391,  1392,  1393,  1394,  1395,  1396,
+   1397,  1398,  1399,  1400,   130,   159,  1405,  1406,
+   1407,  1408,    14,   138,   129,   126,   127,    53,
+   1409,  1410,   152,   153,   151,    97,    41,  1411,
+   1412,  1413,  1414,  1415,  1416,  1417,  1418,  1419,
+   1420,  1421,  1422,  1423,  1424,  1425,  1426,  1427,
+   1428,    63,  1430,  1431,  1432,  1433,  1434,  1435,
+     81,    24,  1436,  1437,  1438,  1439,   175,  1401,
+     89,  1402,  1404,   269,  1440,   162,   163,  1441,
+   1442,  1403,   196,  1443,  1444,  1445,  1446,  1447,
+   1448,  1449,  1450,  1451,  1452,    91,  1453,  1454,
+   1455,   200,   199,   203,  1460,  1461,  1456,  1457,
+   1458,  1459,   311,   310,   314,  1462,   254,  1319,
+   1463,  1464,  1465,  1466,  1467,  1468,   596,   262,
+   1473,  1474,  1475,  1476,   374,   573,   571,  1469,
+   1471,  1470,  1472,  1477,  1478,  1480,  1479,  1482,
+   1483,  1484,  1486,  1490,  1493,  1488,  1492,  1491,
+   1487,  1489,  1494,  1320,  1495,  1496,  1497,  1498,
+   1499,  1500,  1501,  1502,  1503,  1504,   471,   498,
+    468,   469,   461,   479,   485,   483,   445,   439,
+    431,  1505,  1506,  1507,   318,   321,   319,  1508,
+   1509,   291,   309,   883,   820,   444,   822,  1514,
+   1515,   356,   335,   349,   871,   348,   351,   358,
+    366,   377,   870,  1516,   432,  1517,   472,   595,
+    405,   874,   617,   614,   615,   616,   622,   626,
+   1519,   627,   625,   628,   629,   630,   660,   641,
+    634,   633,   640,   644,  1520,   613,   619,   632,
+   1521,  1522,  1063,  1062,  1060,  1061,  1524,  1102,
+    542,   540,  1550,  1528,  1525,  1526,  1533,  1057,
+   1568,  1564,  1563,  1565,  1567,  1566,  1534,  1530,
+   1537,  1535,  1536,  1529,  1540,  1538,  1539,  1541,
+   1531,  1569,  1543,  1532,  1546,  1544,  1547,  1548,
+   1588,  1549,  1527,  1542,  1589,  1590,  1591,  1592,
+   1571,  1553,  1554,  1551,  1552,  1570,  1576,  1577,
+   1556,  1557,  1510,  1559,  1555,  1558,  1560,  1561,
+   1562,  1575,  1288,  1287,  1593,  1595,  1594,  1587,
+   1586,  1585,  1584,  1596,  1572,  1598,  1599,   576,
+   1580,  1600,  1601,   123,  1602,  1603,  1604,  1605,
+   1606,  1607,  1511,  1609,  1512,  1610,  1611,  1612,
+   1613,  1581,  1582,   848,   849,  1485,   852,   853,
+   1614,  1518,  1346,  1347,  1336,  1337,  1340,  1341,
+   1334,  1335,   109,  1615,  1616,  1617,  1523,   657,
+    300,   232,   850,   851,   846,   847,  1618,   305,
+    306,   287,  1619,  1620,   101,   284,   694,  1327,
+   1324,  1329,  1621,  1622,  1623,   787,  1338,  1339,
+    323,  1513,  1624,  1344,  1345,  1342,  1343,  1332,
+   1333,  1625,  1626,  1627,  1481,   689,  1321,   512,
+    406,   407,  1545,   839,   638,   639,   637,   635,
+    636,  1318,   477,   872,   642,   643,   473,   475,
+   1429,  1628,  1573,  1574,  1629,  1630,  1631,  1632,
+   1633,  1634,  1579,   250,  1608,   177,  1578,  1330,
+    128,   168,  1322,  1635,  1637,  1636,  1638,  1639,
+   1640,  1641,    28,    10,    72,  1642,  1643,  1644,
+   1645,  1646,  1647,  1648,  1649,  1650,  1651,  1652,
+   1653,  1654,  1655,  1656,  1657,  1583,   427,   728,
+   1597,   389,
 } };
 

@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.2.71347 PTR
+SimulationCraft 160-01 for World of Warcraft 1.60.2.71567 PTR
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -158,7 +158,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679452)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 315 | Scaled Value: 315 | Misc Value: 1 | Target: Self (1)
@@ -330,7 +330,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679193)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 720 | Scaled Value: 720 | Misc Value: 1 | Target: Self (1)
@@ -349,6 +349,7 @@ Cast Time        : 3 seconds
 GCD              : 1.5 seconds
 Duration         : 60 seconds
 Labels           : 18: Priest Spells
+                 : 7691
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Charm
@@ -514,7 +515,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685376)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 945 | Scaled Value: 945 | Misc Value: 1 | Target: Self (1)
@@ -1138,7 +1139,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=684875)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 495 | Scaled Value: 495 | Misc Value: 1 | Target: Self (1)
@@ -1563,7 +1564,13 @@ Effects          :
 #2 (id=688357)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Targeted Ally (21)
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
-Description      : Infuses the target with power, increasing their spell damage and healing done by $s2% for $d.
+#3 (id=1379273)  : Apply Aura (6) | Modify Healing% Done (136)
+                   Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+#4 (id=1379274)  : Apply Aura (6) | Modify Damage Done% (79)
+                   Base Value: 20 | Scaled Value: 20 | SP Coefficient: 1 | Misc Value: 0x7e | Target: Self (1)
+                   Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
+Description      : Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.
 Tooltip          : Spell damage and healing done increased by $s2%.
 
 Name             : Abolish Disease Effect (id=10872) [Hidden] 
@@ -1927,6 +1934,7 @@ Cast Time        : 3 seconds
 GCD              : 1.5 seconds
 Duration         : 60 seconds
 Labels           : 18: Priest Spells
+                 : 7691
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Charm
@@ -1953,6 +1961,7 @@ Cast Time        : 3 seconds
 GCD              : 1.5 seconds
 Duration         : 60 seconds
 Labels           : 18: Priest Spells
+                 : 7691
 Proc Chance      : 101%
 Stance Mask      : 0x08000000
 Mechanic         : Charm
@@ -2289,7 +2298,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687259)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 1170 | Scaled Value: 1170 | Misc Value: 1 | Target: Self (1)
@@ -2312,7 +2321,7 @@ Stance Mask      : 0x08000000
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken
 Affecting Spells : Mental Agility (14520 effect#1), Improved Inner Fire (14747 effects: #1, #2), Inner Focus (14751 effect#1)
 Family Flags     : 1
-Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688399)   : Apply Aura (6) | Modify Armor (674)
                    Base Value: 1395 | Scaled Value: 1395 | Misc Value: 1 | Target: Self (1)
@@ -2737,10 +2746,7 @@ Description      : Holy power infuses the target, increasing their Spirit by $s1
 Tooltip          : Increases Spirit by $s1.
 
 Name             : Holy Specialization (id=14889) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=8, col=10, max_rank=5, req_points=0]
-                 : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
-                 : Effect#2 [op=set, values=(1, 2, 3, 4, 5)]
-                 : Generic [tree=class, row=1, col=7, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=7, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(1, 2, 3, 4, 5)]
 Class            : Priest
 School           : Physical
@@ -2941,7 +2947,7 @@ Effects          :
 Description      : Causes an explosion of holy light around the caster, causing $s1 Holy damage to all enemy targets within $a1 yards and healing all party members within $23455a1 yards for $23455s1. These effects cause no threat.
 
 Name             : Shadow Weaving (id=15257) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=4, col=12, max_rank=3, req_points=0]
+Talent Entry     : Generic [tree=class, row=4, col=11, max_rank=3, req_points=0]
                  : Effect#1 [op=set, values=(33, 67, 100)]
 Class            : Priest
 School           : Physical
@@ -2973,7 +2979,7 @@ Effects          :
 Tooltip          : Taking $w1% increased Shadow damage from the caster.
 
 Name             : Darkness (id=15259) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=6, col=12, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Priest
 School           : Physical
@@ -3190,7 +3196,7 @@ Effects          :
 Tooltip          : Stunned.
 
 Name             : Spirit Tap (id=15270) [Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=1, col=12, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(20, 40, 60, 80, 100)]
 Class            : Priest
 School           : Physical
@@ -3247,7 +3253,7 @@ Effects          :
 Description      : Decreases the cooldown of your Fade ability by $/1000;s1 sec.
 
 Name             : Improved Shadow Word: Pain (id=15275) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=2, col=12, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=2, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(3000, 6000)]
 Class            : Priest
 School           : Physical
@@ -3262,7 +3268,7 @@ Effects          :
 Description      : Increases the duration of your Shadow Word: Pain spell by ${$s1/1000} sec.
 
 Name             : Vampiric Embrace (id=15286) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=4, col=11, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=4, col=10, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : Magic
@@ -3341,7 +3347,7 @@ Effects          :
 Description      : Gives your Shadow damage spells a $h% chance to stun the target for $15269d.
 
 Name             : Blackout (desc=Rank 5) (id=15326) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=5, req_points=0]
+Talent Entry     : Generic [tree=class, row=1, col=10, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Priest
 School           : Physical
@@ -3356,7 +3362,7 @@ Effects          :
 Description      : Gives your Shadow damage spells a $m1% chance to stun the target for $15269d.
 
 Name             : Improved Psychic Scream (id=15392) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=3, col=11, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=10, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-2000, -4000)]
 Class            : Priest
 School           : Physical
@@ -3371,7 +3377,7 @@ Effects          :
 Description      : Reduces the cooldown of your Psychic Scream spell by $/1000;s1 sec.
 
 Name             : Mind Flay (desc=Rank 1) (id=15407) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=3, col=12, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=11, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : Magic
@@ -3435,7 +3441,7 @@ Each time Holy Fire deals damage, you have a 5% chance for your next Holy Nova t
 
 
 Name             : Shadowform (id=15473) [Spell Family (6)] 
-Talent Entry     : Generic [tree=class, row=7, col=11, max_rank=1, req_points=0]
+Talent Entry     : Generic [tree=class, row=7, col=10, max_rank=1, req_points=0]
 Class            : Priest
 School           : Shadow
 Spell Type       : None
@@ -3625,7 +3631,7 @@ Description      : Assault the target's mind with Shadow energy, causing $o1 Sha
 Tooltip          : $w1 Shadow damage every $t1 sec. Movement speed slowed by $w2%.
 
 Name             : Shadow Reach (id=17322) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=2, col=13, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=2, col=12, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(10, 20)]
 Class            : Priest
 School           : Physical
@@ -3882,7 +3888,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Improved Power Word: Fortitude (14749 effect#1), Inner Focus (14751 effect#1), Improved Power Word: Fortitude (14767 effect#1)
 Family Flags     : 3
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=697664)   : Apply Aura (6) | Attribute (29)
                    Base Value: 56 | Scaled Value: 56 | Stat: Sta | Radius: 100 yards | Target: Raid in Area (56)
@@ -3903,7 +3909,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Improved Power Word: Fortitude (14749 effect#1), Inner Focus (14751 effect#1), Improved Power Word: Fortitude (14767 effect#1)
 Family Flags     : 3
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=698202)   : Apply Aura (6) | Attribute (29)
                    Base Value: 70 | Scaled Value: 70 | Stat: Sta | Radius: 100 yards | Target: Raid in Area (56)
@@ -4106,7 +4112,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effects: #1, #2), Holy Precision (1309957 effect#1)
 Family Flags     : 31, 54
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=701842)   : Apply Aura (6) | Attribute (29)
                    Base Value: 40 | Scaled Value: 40 | Stat: Spi | Radius: 100 yards | Target: Raid in Area (56)
@@ -4126,7 +4132,7 @@ Labels           : 18: Priest Spells
 Stance Mask      : 0x08000000
 Affecting Spells : Mental Agility (14520 effect#1), Inner Focus (14751 effect#1), Shadow Affinity (15318 effect#1)
 Family Flags     : 8
-Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
+Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Only On Player (104), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=703205)   : Apply Aura (6) | Resistance (22)
                    Base Value: 60 | Scaled Value: 60 | Misc Value: 32 | Radius: 100 yards | Target: Raid in Area (56)
@@ -4539,7 +4545,7 @@ Range            : 30 yards
 GCD              : 1.5 seconds
 Cooldown         : 12 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Unknown (493)
 Effects          :
@@ -4611,7 +4617,7 @@ Effects          :
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
 #2 (id=1048188)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
-                   Base Value: -15 | Scaled Value: -15 | Misc Value: 14 | Target: Self (1)
+                   Base Value: -60 | Scaled Value: -60 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (592), Power Word: Shield (600), Power Word: Shield (3747), Power Word: Shield (6065), Power Word: Shield (6066), Power Word: Shield (10898), Power Word: Shield (10899), Power Word: Shield (10900), Power Word: Shield (10901)
                    Family Flags: 0
 Description      : Reduces the cooldown on your Power Word: Shield spell by ${$m1/-1000} sec and reduces its mana cost by $s2%.
@@ -4729,7 +4735,7 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1048638)  : Direct Heal (10)
-                   Base Value: 126 | Scaled Value: 133.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 252 | Scaled Value: 259.83 | Points Per Level: 0.87 | SP Coefficient: 0.19 | Target: Channel Target (77)
 Description      : Healing for $s1 every $402277t2 sec. for $402277d.
 
 Name             : Vampiric Touch (id=402668) [Spell Family (6)] 
@@ -6650,7 +6656,7 @@ Effects          :
 Description      : Increases the damage and healing of your instant cast spells by $s1%.
 
 Name             : Improved Mind Flay (id=1225139) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=3, col=13, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=3, col=12, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(18, 35)]
 Class            : Priest
 School           : Physical
@@ -6719,7 +6725,7 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1239259)  : Direct Heal (10)
-                   Base Value: 200 | Scaled Value: 208.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 400 | Scaled Value: 408.82 | Points Per Level: 0.98 | SP Coefficient: 0.19 | Target: Channel Target (77)
 Description      : Healing for $s1 every $1240732t2 sec. for $1240732d.
 
 Name             : Penance (desc=Rank 3) (id=1240724) [Spell Family (6)] 
@@ -6736,7 +6742,7 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1239260)  : Direct Heal (10)
-                   Base Value: 268 | Scaled Value: 279.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 536 | Scaled Value: 547.43 | Points Per Level: 1.27 | SP Coefficient: 0.19 | Target: Channel Target (77)
 Description      : Healing for $s1 every $1240733t2 sec. for $1240733d.
 
 Name             : Penance (desc=Rank 2) (id=1240727) [Spell Family (6)] 
@@ -7054,17 +7060,17 @@ Effects          :
                    Family Flags: 37, 55
 Description      : Reduces the cooldown of your Penance and Prayer of Mending spells by ${$m1/-1000} sec.
 
-Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague (id=1301706) [Spell Family (6), Passive] 
+Name             : 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (id=1301706) [Spell Family (6), Passive] 
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advanced Combat Log (72), Unknown (493)
 Effects          :
 #1 (id=1326932)  : Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)
-                   Base Value: -60000 | Scaled Value: -60000 | Misc Value: 11 | Target: Self (1)
-                   Affected Spells: Devouring Plague (2944), Devouring Plague (19276), Devouring Plague (19277), Devouring Plague (19278), Devouring Plague (19279), Devouring Plague (19280)
-                   Family Flags: 100
-Description      : Reduces the cooldown of your Devouring Plague spell by ${$m1/-1000} sec.
+                   Base Value: -3000 | Scaled Value: -3000 | Misc Value: 11 | Target: Self (1)
+                   Affected Spells: Shadow Word: Death (401955), Shadow Word: Death (1309595), Shadow Word: Death (1309633), Shadow Word: Death (1309635), Shadow Word: Death (1309636), Early Demise (1310076)
+                   Family Flags: 33
+Description      : Reduces the cooldown of your Shadow Word: Death spell by ${$m1/-1000} sec.
 
 Name             : Shadow Word: Death (desc=Rank 1) (id=1309595) [Spell Family (6)] 
 Class            : Priest
@@ -7079,7 +7085,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7104,7 +7110,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7129,7 +7135,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7154,7 +7160,7 @@ Category         : 1169 (Type 0x0)
 Labels           : 18: Priest Spells
 Category Cooldown: 18 seconds
 Stance Mask      : 0x08000000
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow While Not Shapeshifted (caster form) (83), Aura Points On Client (268), Unknown (454), Unknown (493)
 Effects          :
@@ -7167,7 +7173,7 @@ Effects          :
 Description      : A word of dark binding that inflicts $s1 Shadow damage to the target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to $s3% of your maximum health.
 
 Name             : Devouring Contagion (id=1309950) [Spell Family (6), Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=5, col=12, max_rank=2, req_points=0]
+Talent Entry     : Generic [tree=class, row=5, col=11, max_rank=2, req_points=0]
                  : Effect#1 [op=set, values=(-25, -50)]
                  : Effect#2 [op=set, values=(5, 10)]
 Class            : Priest
@@ -7225,7 +7231,7 @@ Class            : Priest
 School           : Physical
 Spell Type       : None
 Labels           : 18: Priest Spells
-Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2)
+Affecting Spells : Inner Focus (14751 effect#1), Shadow Focus (15260 effect#1), Shadow Affinity (15318 effect#1), Shadowform (15473 effect#5), Shadow Reach (17322 effect#1), Force of Will (18544 effects: #1, #2), Force of Will (18547 effects: #1, #2), Force of Will (18548 effects: #1, #2), Force of Will (18549 effects: #1, #2), Force of Will (18550 effects: #1, #2), Despair (431670 effect#2), S03 - Item - T2 - Priest - Shadow 2P Bonus (467604 effect#1), Twin Disciplines (1225132 effect#1), Eureka! (1259823 effects: #1, #2), 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death (1301706 effect#1)
 Family Flags     : 33
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
 Effects          :
@@ -7249,7 +7255,7 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Do Not Display Range (126), Do Not Display Duration (170), Do Not Display Cast Time (441), Unknown (493), Unknown (516)
 Effects          :
 #1 (id=1350036)  : Direct Heal (10)
-                   Base Value: 425 | Scaled Value: 425 | SP Coefficient: 0.19 | Target: Channel Target (77)
+                   Base Value: 850 | Scaled Value: 850 | SP Coefficient: 0.19 | Target: Channel Target (77)
 Description      : Healing for $s1 every $1316992t2 sec for $1316992d.
 
 Name             : Penance (desc=Rank 4) (id=1316992) [Spell Family (6)] 

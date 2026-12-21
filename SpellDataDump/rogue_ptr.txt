@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.2.71347 PTR
+SimulationCraft 160-01 for World of Warcraft 1.60.2.71567 PTR
 Name             : Backstab (desc=Rank 1) (id=53) [Spell Family (8)] 
 Class            : Rogue
 School           : Physical
@@ -105,7 +105,7 @@ Category         : 22 (Type 0x0)
 Labels           : 20: Rogue Spells
 Category Cooldown: 30 seconds
 Mechanic         : Distract
-Affecting Spells : Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Improved Pick Pocket and Distract 01 (1291987 effect#1), Poised (1328826 effect#1)
+Affecting Spells : Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Improved Pick Pocket and Distract 01 (1291987 effect#1), Improved Pick Pocket and Distract 02 (1302345 effect#1), Poised (1328826 effect#1)
 Family Flags     : 12
 Attributes       : Is Ability (4), Do Not Sheath (18), Heartbeat Resist (30), Allow While Stealthed (37), Only Peaceful Targets (40), No Threat (42), No AutoCast (AI) (49), Not an Action (92), Suppress Target Procs (113), Not an Attack (194), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Aura Interrupt   : Hostile Action Received (0), Damage (1)
@@ -514,7 +514,7 @@ Spell Level      : 30
 Range            : 5 yards
 Cast Time        : 2 seconds
 Labels           : 20: Rogue Spells
-Affecting Spells : Carnage (432275 effect#1), Improved Pick Pocket and Distract 01 (1291987 effect#1)
+Affecting Spells : Carnage (432275 effect#1), Improved Pick Pocket and Distract 01 (1291987 effect#1), Improved Pick Pocket and Distract 02 (1302345 effect#1)
 Family Flags     : 31
 Attributes       : Is Ability (4), Not Shapeshifted (16), Allow While Stealthed (37), No AutoCast (AI) (49), Unknown (454), Unknown (493)
 Effects          :
@@ -7289,6 +7289,16 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : Reduces damage from falling.
 
+Name             : Safe Fall 08 (id=1300663) [Spell Family (8), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 52
+Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Unknown (493)
+Effects          :
+#1 (id=1325419)  : Apply Aura (6) | Reduce Fall Damage (144)
+                   Base Value: 8 | Scaled Value: 8 | Target: Self (1)
+Description      : Reduces damage from falling.
+
 Name             : 1.60.0 - Item - Tier 1 - Rogue 2P Bonus - Hit (id=1300956) [Spell Family (8), Passive] 
 School           : Physical
 Spell Type       : None
@@ -7321,6 +7331,8 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326037)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380438)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (id=1301708) [Spell Family (8), Passive] 
@@ -7334,6 +7346,17 @@ Effects          :
                    Affected Spells: Eviscerate (2098), Eviscerate (6760), Eviscerate (6761), Eviscerate (6762), Eviscerate (8623), Eviscerate (8624), Eviscerate (11299), Eviscerate (11300), Eviscerate (31016), Death Mark (1316709), Death Mark (1325756), Death Mark (1325757), Death Mark (1325758)
                    Family Flags: 17, 66
 Description      : Reduces the cost of your Eviscerate and Death Mark abilities by $s1 Energy.
+
+Name             : Improved Pick Pocket and Distract 02 (id=1302345) [Spell Family (8), Passive, Hidden] 
+School           : Physical
+Spell Type       : None
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
+Effects          :
+#1 (id=1327909)  : Apply Aura (6) | Add Percent Modifier (108): Spell Penetration (16)
+                   Base Value: 2 | Scaled Value: 2 | Misc Value: 16 | Target: Self (1)
+                   Affected Spells: Distract (1725), Disarm Trap (1842)
+                   Family Flags: 12, 31
+Description      : Increases the chance your Pick Pocket and Distract abilities are successful by $s1%.
 
 Name             : Improved Expose Armor (id=1310697) 
 Class            : Rogue

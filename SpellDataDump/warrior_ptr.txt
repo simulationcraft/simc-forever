@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.2.71347 PTR
+SimulationCraft 160-01 for World of Warcraft 1.60.2.71567 PTR
 Name             : Defensive Stance (id=71) [Spell Family (4)] 
 Class            : Warrior
 School           : Physical
@@ -37,7 +37,7 @@ Category         : 88 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 12 seconds
 Stance Mask      : 0x00030000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 11
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -56,7 +56,7 @@ Spell Level      : 1
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -113,7 +113,7 @@ Spell Level      : 8
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -130,7 +130,7 @@ Spell Level      : 16
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -189,7 +189,7 @@ Category Cooldown: 60 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00020000
 Mechanic         : Disarm
-Affecting Spells : Improved Disarm (12313 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Disarm (12313 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 9
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -214,7 +214,7 @@ Labels           : 25: Warrior Spells
 Category Cooldown: 120 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 27
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -238,7 +238,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -256,7 +256,7 @@ Spell Level      : 20
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 22
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -344,7 +344,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Pushback (207), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -361,7 +361,7 @@ Spell Level      : 24
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -384,7 +384,7 @@ Category         : 88 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 12 seconds
 Stance Mask      : 0x00030000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 11
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -409,7 +409,7 @@ Category         : 88 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 12 seconds
 Stance Mask      : 0x00030000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 11
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -433,7 +433,7 @@ Category         : 891 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x00040000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Improved Whirlwind (1310315 effect#1)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#4), Improved Whirlwind (1310315 effect#1)
 Family Flags     : 31, 34
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Unknown (454), Unknown (493)
 Effects          :
@@ -453,7 +453,7 @@ Duration         : 15 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 1
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -710,7 +710,7 @@ GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Suppress Target Procs (113), Always Hit (114), Combat Feedback When Usable (137), Suppress Weapon Procs (151), Unknown (454), Unknown (493)
 Effects          :
@@ -829,7 +829,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -851,7 +851,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -873,7 +873,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -896,7 +896,7 @@ Category         : 88 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x00040000
-Affecting Spells : Improved Pummel (12288 effects: #1, #2), Improved Pummel (12707 effects: #1, #2), Improved Pummel (12708 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Pummel (12288 effects: #1, #2), Improved Pummel (12707 effects: #1, #2), Improved Pummel (12708 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 3
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -920,7 +920,7 @@ Category         : 88 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 10 seconds
 Stance Mask      : 0x00040000
-Affecting Spells : Improved Pummel (12288 effects: #1, #2), Improved Pummel (12707 effects: #1, #2), Improved Pummel (12708 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Pummel (12288 effects: #1, #2), Improved Pummel (12707 effects: #1, #2), Improved Pummel (12708 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 3
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Show Mechanic as Combat Text (213), Unknown (454), Unknown (493)
 Effects          :
@@ -944,7 +944,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -972,7 +972,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -1014,7 +1014,7 @@ Spell Level      : 30
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 22
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1034,7 +1034,7 @@ Duration         : 15 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 1
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1057,7 +1057,7 @@ Duration         : 15 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Improved Hamstring (24428 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 1
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1104,7 +1104,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -1155,7 +1155,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00010000
-Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 2
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Combat Feedback When Usable (137), Unknown (454), Unknown (471), Unknown (493)
 Effects          :
@@ -1175,7 +1175,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stacks           : 5 maximum
 Proc Chance      : 101%
-Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 14
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Aura Never Bounces (148), Taps immediately (215), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1201,7 +1201,7 @@ Labels           : 25: Warrior Spells
 Category Cooldown: 120 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 27
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1228,7 +1228,7 @@ Labels           : 25: Warrior Spells
 Category Cooldown: 120 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 27
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1251,7 +1251,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stacks           : 5 maximum
 Proc Chance      : 101%
-Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 14
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Aura Never Bounces (148), Taps immediately (215), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1276,7 +1276,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00010000
-Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 2
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Combat Feedback When Usable (137), Unknown (454), Unknown (471), Unknown (493)
 Effects          :
@@ -1398,7 +1398,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stacks           : 5 maximum
 Proc Chance      : 101%
-Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 14
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Aura Never Bounces (148), Taps immediately (215), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1422,7 +1422,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Pushback (207), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -1565,7 +1565,7 @@ Spell Level      : 32
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1582,7 +1582,7 @@ Spell Level      : 40
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1599,7 +1599,7 @@ Spell Level      : 48
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1616,7 +1616,7 @@ Spell Level      : 56
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1637,7 +1637,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1659,7 +1659,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1681,7 +1681,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00030000
 Mechanic         : Bleed
-Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1)
+Affecting Spells : Improved Rend (12286 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Blood Frenzy (412507 effects: #1, #2, #3), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 5
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Taps immediately (215), Periodic Can Crit (265), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1786,7 +1786,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00010000
-Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 2
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Combat Feedback When Usable (137), Unknown (454), Unknown (471), Unknown (493)
 Effects          :
@@ -1809,7 +1809,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00010000
-Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Overpower (12290 effect#1), Improved Overpower (12963 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Taste for Blood (426969 effect#1), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 2
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Combat Feedback When Usable (137), Unknown (454), Unknown (471), Unknown (493)
 Effects          :
@@ -1829,7 +1829,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stacks           : 5 maximum
 Proc Chance      : 101%
-Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 14
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Aura Never Bounces (148), Taps immediately (215), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1851,7 +1851,7 @@ Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed M
 Labels           : 25: Warrior Spells
 Stacks           : 5 maximum
 Proc Chance      : 101%
-Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Improved Sunder Armor (12308 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Devastate (403195 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 14
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Aura Never Bounces (148), Taps immediately (215), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -1875,7 +1875,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -1902,7 +1902,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -1929,7 +1929,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Pushback (207), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -1951,7 +1951,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Pushback (207), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -1968,7 +1968,7 @@ Spell Level      : 40
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 22
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -1985,7 +1985,7 @@ Spell Level      : 50
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 22
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -2204,7 +2204,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -2213,7 +2213,9 @@ Effects          :
                    Affected School(s): All
 #2 (id=689350)   : Normalized Weapon Damage (121)
                    Base Value: 85 | Scaled Value: 85 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Description      : A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+#3 (id=1378984)  : Weapon Damage% (31)
+                   Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Improved Tactical Mastery (id=12295) [Spell Family (4), Passive, Hidden] 
@@ -2411,17 +2413,23 @@ Description      : Reduces the cooldown of your Disarm ability by $/1000;s1 secs
 Name             : Enrage (id=12317) [Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=3, col=8, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
+                 : Effect#2 [op=set, values=(30, 30, 30, 30, 30)]
+                 : Effect#3 [op=set, values=(5, 10, 15, 20, 25)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Spell Level      : 1
-Proc Chance      : 30%
+Proc Chance      : 100%
 Proc Flags       : White Melee Taken, Yellow Melee Taken, White Ranged Taken, Yellow Ranged Taken, Generic Hostile Spell Taken, Magic Hostile Spell Taken
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=689612)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gives you a $h% chance to deal $m1% increased Physical damage for $12880d after being the victim of any damaging attack.
+#2 (id=1378915)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 30 | Scaled Value: 30 | Target: Self (1)
+#3 (id=1378916)  : Apply Aura (6) | Dummy (4)
+                   Base Value: 0 | Scaled Value: 0 | Target: Self (1)
+Description      : Gives you a $m2% chance to deal $m1% increased Physical damage after being the victim of any damaging attack, and a $h% chance to deal $m3% increased Physical damage after being the victim of a Critical Strike. Lasts $12880d.
 
 Name             : Improved Battle Shout (desc=Rank 1) (id=12318) [Spell Family (4), Passive, Hidden] 
 Class            : Warrior
@@ -2753,7 +2761,7 @@ Cooldown         : 45 seconds
 Labels           : 25: Warrior Spells
 Proc Chance      : 101%
 Mechanic         : Stun
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 26
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Show Mechanic as Combat Text (213), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -2936,7 +2944,7 @@ Duration         : 12 seconds
 Category         : 21 (Type 0x0)
 Labels           : 25: Warrior Spells
 Family Flags     : 49
-Attributes       : Aura Points On Client (268), Unknown (493)
+Attributes       : Aura Never Bounces (148), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=687846)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x1 | Target: Self (1)
@@ -2994,8 +3002,9 @@ Effects          :
 Description      : Allows your Shield Block ability to block an additional attack and increases the duration by $/1000;S2 second.
 
 Name             : Iron Will (id=12962) [Passive, Hidden] 
-Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=5, req_points=0]
-                 : Effect#1 [op=set, values=(3, 6, 9, 12, 15)]
+Talent Entry     : Generic [tree=class, row=1, col=11, max_rank=3, req_points=0]
+                 : Effect#1 [op=set, values=(-5, -10, -15)]
+                 : Effect#2 [op=set, values=(-5, -10, -15)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
@@ -3003,7 +3012,7 @@ Spell Level      : 1
 Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=691290)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
-                   Base Value: -15 | Scaled Value: -15 | Misc Value: 1 | Target: Self (1)
+                   Base Value: -15 | Scaled Value: -15 | Misc Value: 5 | Target: Self (1)
 #2 (id=691291)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 12 | Target: Self (1)
 Description      : Reduces the duration of Stun and Fear effects inflicted on you by $s1%.
@@ -3181,7 +3190,7 @@ Effects          :
 #1 (id=692437)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Description      : Increases all damage you deal by $s1% while a shield is equipped.
+Description      : Increases all Physical damage you deal by $s1% while a shield is equipped.
 
 Name             : Dummy Trigger (id=18350) [Hidden] 
 Class            : Warrior, Paladin, Warlock
@@ -3456,7 +3465,7 @@ Labels           : 25: Warrior Spells
 Category Cooldown: 120 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 27
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3483,7 +3492,7 @@ Labels           : 25: Warrior Spells
 Category Cooldown: 120 seconds
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 27
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Completely Blocked (99), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3503,7 +3512,7 @@ Spell Level      : 60
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Cleave (12329 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 22
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Chain From Caster (76), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -3603,7 +3612,7 @@ Resource         : 0.1 Rage (1) (id=185461)
 Spell Level      : 1
 Range            : 100 yards
 Labels           : 25: Warrior Spells
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Not a Proc (105), Unknown (493)
 Effects          :
@@ -3621,7 +3630,7 @@ GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Suppress Target Procs (113), Always Hit (114), Combat Feedback When Usable (137), Suppress Weapon Procs (151), Unknown (454), Unknown (493)
 Effects          :
@@ -3642,7 +3651,7 @@ GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Suppress Target Procs (113), Always Hit (114), Combat Feedback When Usable (137), Suppress Weapon Procs (151), Unknown (454), Unknown (493)
 Effects          :
@@ -3663,7 +3672,7 @@ GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Suppress Target Procs (113), Always Hit (114), Combat Feedback When Usable (137), Suppress Weapon Procs (151), Unknown (454), Unknown (493)
 Effects          :
@@ -3684,7 +3693,7 @@ GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
 Stance Mask      : 0x00050000
-Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Improved Execute (20502 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sudden Death (440114 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Suppress Target Procs (113), Always Hit (114), Combat Feedback When Usable (137), Suppress Weapon Procs (151), Unknown (454), Unknown (493)
 Effects          :
@@ -3721,7 +3730,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3730,7 +3739,9 @@ Effects          :
                    Affected School(s): All
 #2 (id=698835)   : Normalized Weapon Damage (121)
                    Base Value: 110 | Scaled Value: 110 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Description      : A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+#3 (id=1378985)  : Weapon Damage% (31)
+                   Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Mortal Strike (desc=Rank 3) (id=21552) [Spell Family (4)] 
@@ -3747,7 +3758,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3756,7 +3767,9 @@ Effects          :
                    Affected School(s): All
 #2 (id=698864)   : Normalized Weapon Damage (121)
                    Base Value: 135 | Scaled Value: 135 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Description      : A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+#3 (id=1378986)  : Weapon Damage% (31)
+                   Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Mortal Strike (desc=Rank 4) (id=21553) [Spell Family (4)] 
@@ -3773,7 +3786,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
@@ -3782,7 +3795,9 @@ Effects          :
                    Affected School(s): All
 #2 (id=697710)   : Normalized Weapon Damage (121)
                    Base Value: 160 | Scaled Value: 160 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Description      : A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
+#3 (id=1378988)  : Weapon Damage% (31)
+                   Base Value: 150 | Scaled Value: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Description      : A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.
 Tooltip          : Healing effects reduced by $s1%.
 
 Name             : Hamstring Rage Reduction (desc=Rank 1) (id=22778) [Spell Family (4), Passive, Hidden] 
@@ -3876,7 +3891,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 42
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3902,7 +3917,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 42
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3928,7 +3943,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 42
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3954,7 +3969,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Enrage (427066 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 42
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -3981,7 +3996,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 32
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -4004,7 +4019,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 32
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -4027,7 +4042,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 32
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -4050,7 +4065,7 @@ Cooldown         : 6 seconds
 Category         : 971 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 6 seconds
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Sword and Board (426979 effect#1), Enrage (427066 effect#1), S03 - Item - ZG - Warrior - Gladiator 3P Bonus (468452 effect#1), S03 - Item - TAQ - Warrior - Tank 4P Bonus (1214162 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 25, 32
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Unknown (454), Unknown (493)
 Effects          :
@@ -4065,7 +4080,7 @@ School           : Physical
 Spell Type       : None
 Duration         : Aura (infinite)
 Proc Chance      : 101%
-Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Hamstring Rage Reduction (22778 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Hamstring Rage Reduction (459608 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 1
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
@@ -4084,7 +4099,7 @@ Spell Level      : 60
 Range            : 5 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
 Labels           : 25: Warrior Spells
-Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Heroic Strike (12282 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 6
 Attributes       : On Next Swing (No Damage) (2), Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (454), Unknown (493)
 Effects          :
@@ -4106,7 +4121,7 @@ Category         : 65 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 5 seconds
 Stance Mask      : 0x00020000
-Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Revenge (12797 effect#1), Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Echoes of Defensive Stance (457699 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 10
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Combat Feedback When Usable (137), Unknown (454), Unknown (493)
 Effects          :
@@ -4267,7 +4282,7 @@ GCD              : 1.5 seconds
 Cooldown         : 30 seconds
 Labels           : 25: Warrior Spells
 Proc Chance      : 101%
-Affecting Spells : Impale (16493 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Impale (16493 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 40
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
@@ -4299,7 +4314,7 @@ Spell Level      : 1
 Range            : 50000 yards
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear, One Hand
 Proc Chance      : 101%
-Affecting Spells : Impale (16493 effect#1), Gladiator Stance Shield Passive (413479 effect#3)
+Affecting Spells : Impale (16493 effect#1), Gladiator Stance Shield Passive (413479 effect#3), Greathelm of the Colossus (1306686 effect#3)
 Triggered By     : Devastate (403195)
 Family Flags     : 38
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No Active Defense (21), Not a Proc (105), Do Not Display Range (126), No Attack Miss (249), Unknown (493)
@@ -5475,7 +5490,7 @@ Spell Level      : 1
 Range            : 5 yards
 GCD              : 1.5 seconds
 Requires weapon  : Two-handed Axe, Two-handed Mace, Polearm, Two-handed Sword, Staff, Two-Hand
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 64
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Discount Power On Miss (59), Include In Advanced Combat Log (72), Requires Main-Hand Weapon (106), Unknown (493)
 Effects          :
@@ -6229,7 +6244,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), No Pushback (207), Doesn't Reset Swing Timer if Instant (217), Unknown (454), Unknown (493)
 Effects          :
@@ -6420,6 +6435,8 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Include In Advan
 Effects          :
 #1 (id=1326046)  : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
+#2 (id=1380436)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
+                   Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise (id=1301096) [Spell Family (4), Passive] 
@@ -6456,6 +6473,27 @@ Effects          :
                    Family Flags: 51
 Description      : Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.
 
+Name             : Greathelm of the Colossus (id=1306686) [Spell Family (4), Passive] 
+School           : Physical
+Spell Type       : None
+Spell Level      : 5
+Stance Mask      : 0x00070000
+Attributes       : Passive (6), Not Shapeshifted (16), Allow While Sitting (27), No Immunities (29), Unknown (493)
+Effects          :
+#1 (id=1334178)  : Apply Aura (6) | Scale% (Stacking) (61)
+                   Base Value: 10 | Scaled Value: 10 | Target: Self (1)
+#2 (id=1334179)  : Apply Aura (6) | Modify Auto Attack Range (153)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+#3 (id=1334180)  : Apply Aura (6) | Add Flat Modifier (107): Spell Range (5)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 5 | Target: Self (1)
+                   Affected Spells: Shield Bash (72), Heroic Strike (78), Heroic Strike (284), Heroic Strike (285), Disarm (676), Mocking Blow (694), Rend (772), Cleave (845), Slam (1464), Heroic Strike (1608), Shield Bash (1671), Shield Bash (1672), Hamstring (1715), Execute (5308), Rend (6546), Rend (6547), Rend (6548), Pummel (6552), Pummel (6554), Revenge (6572), Revenge (6574), Cleave (7369), Hamstring (7372), Hamstring (7373), Revenge (7379), Overpower (7384), Sunder Armor (7386), Mocking Blow (7400), Mocking Blow (7402), Sunder Armor (7405), Overpower (7887), Sunder Armor (8380), Slam (8820), Heroic Strike (11564), Heroic Strike (11565), Heroic Strike (11566), Heroic Strike (11567), Rend (11572), Rend (11573), Rend (11574), Overpower (11584), Overpower (11585), Sunder Armor (11596), Sunder Armor (11597), Revenge (11600), Revenge (11601), Slam (11604), Slam (11605), Cleave (11608), Cleave (11609), Mortal Strike (12294), Concussion Blow (12809), Mocking Blow (20559), Mocking Blow (20560), Cleave (20569), Execute (20647), Execute (20658), Execute (20660), Execute (20661), Execute (20662), Mortal Strike (21551), Mortal Strike (21552), Mortal Strike (21553), Bloodthirst (23881), Bloodthirst (23892), Bloodthirst (23893), Bloodthirst (23894), Shield Slam (23922), Shield Slam (23923), Shield Slam (23924), Shield Slam (23925), Improved Hamstring (24428), Heroic Strike (25286), Revenge (25288), Victory Rush (402927), Devastate (403196), Quick Strike (429765), Slam (1240193), Slam (1310196), Slam (1310197), Slam (1310198), Slam (1310199), Slam (1310200), Spearing Strike (1310222)
+                   Family Flags: 1, 2, 3, 5, 6, 9, 10, 11, 14, 21, 22, 25, 26, 27, 29, 38, 40, 64
+#4 (id=1334279)  : Apply Aura (6) | Add Flat Modifier (107): Spell Radius (6)
+                   Base Value: 1 | Scaled Value: 1 | Misc Value: 6 | Target: Self (1)
+                   Affected Spells: Whirlwind (1680)
+                   Family Flags: 34
+Description      : Increases melee attack range by $s2 yds.
+
 Name             : Tactical Mastery (id=1310185) [Spell Family (4), Passive] 
 Class            : Warrior
 School           : Physical
@@ -6482,7 +6520,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Do Not Reset Combat Timers (81), Requires Main-Hand Weapon (106), No Pushback (207), Unknown (493)
 Effects          :
@@ -6504,7 +6542,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Do Not Reset Combat Timers (81), Requires Main-Hand Weapon (106), No Pushback (207), Unknown (493)
 Effects          :
@@ -6526,7 +6564,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Do Not Reset Combat Timers (81), Requires Main-Hand Weapon (106), No Pushback (207), Unknown (493)
 Effects          :
@@ -6548,7 +6586,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Do Not Reset Combat Timers (81), Requires Main-Hand Weapon (106), No Pushback (207), Unknown (493)
 Effects          :
@@ -6570,7 +6608,7 @@ Cooldown         : 15 seconds
 Category         : 2412 (Type 0x0)
 Labels           : 25: Warrior Spells
 Category Cooldown: 15 seconds
-Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Improved Slam (12862 effects: #1, #2, #3), Impale (16493 effect#1), Focused Rage (29787 effect#1), Precise Timing (402922 effects: #1, #2), Blood Surge (413399 effects: #1, #2), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 21
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Do Not Reset Combat Timers (81), Requires Main-Hand Weapon (106), No Pushback (207), Unknown (493)
 Effects          :
@@ -6583,16 +6621,16 @@ Talent Entry     : Generic [tree=class, row=4, col=1, max_rank=1, req_points=0]
 Class            : Warrior
 School           : Physical
 Spell Type       : Melee
-Resource         : 15 Rage (1) (id=314497)
+Resource         : 0 Rage (1) (id=314497)
 Spell Level      : 1
 Range            : 5 yards
 GCD              : 1.5 seconds
 Requires weapon  : One-handed Axe, Two-handed Axe, One-handed Mace, Two-handed Mace, Polearm, One-handed Sword, Two-handed Sword, Staff, Fist Weapon, Dagger, Spear
-Cooldown         : 20 seconds
+Cooldown         : 15 seconds
 Labels           : 25: Warrior Spells
 Proc Chance      : 101%
 Stance Mask      : 0x00010000
-Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2)
+Affecting Spells : Impale (16493 effect#1), Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - T2 - Warrior - Damage 4P Bonus (468235 effect#1), Eureka! (1259813 effects: #1, #2), Greathelm of the Colossus (1306686 effect#3)
 Family Flags     : 64
 Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), Initiates Combat (Enables Auto-Attack) (41), Discount Power On Miss (59), Requires Main-Hand Weapon (106), Unknown (493)
 Effects          :
@@ -6602,7 +6640,9 @@ Effects          :
                    Base Value: 75 | Scaled Value: 0.75 | SP Coefficient: 1 | Target: Targeted Enemy (6)
 #3 (id=1339768)  : Dummy (3)
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Description      : A brutal attack that deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.
+#4 (id=1378967)  : Energize Power (30)
+                   Base Value: 150 | Scaled Value: 150 | SP Coefficient: 1 | Resource: rage | Target: Self (1)
+Description      : A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.
 
 Name             : Improved Whirlwind (id=1310315) [Spell Family (4), Passive, Hidden] 
 Talent Entry     : Generic [tree=class, row=6, col=5, max_rank=2, req_points=25]
