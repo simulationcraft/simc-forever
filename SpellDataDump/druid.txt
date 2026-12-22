@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Demoralizing Roar (desc=Rank 1) (id=99) [Spell Family (7)] 
 Class            : Druid
 School           : Physical
@@ -49,7 +49,6 @@ Description      : Roots the target in place and causes $o2 Nature damage over $
 Tooltip          : Rooted. Causes $w2 Nature damage every $t2 sec.
 
 Name             : Thorns (desc=Rank 1) (id=467) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -257,7 +256,6 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 2) (id=782) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -378,7 +376,6 @@ The act of shapeshifting frees the caster of Polymorph and Movement Impairing ef
 Tooltip          : Immune to Polymorph effects.  Increases swim speed by $5421s1% and allows underwater breathing.
 
 Name             : Thorns (desc=Rank 3) (id=1075) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -1778,7 +1775,6 @@ Description      : Heals the target for $o1 over $d.
 Tooltip          : Heals $s1 damage every $t1 seconds.
 
 Name             : Thorns (desc=Rank 4) (id=8914) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -2611,7 +2607,6 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 5) (id=9756) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -3571,7 +3566,6 @@ Effects          :
 Description      : Swipe $x1 nearby enemies, inflicting $s1 damage.
 
 Name             : Thorns (desc=Rank 6) (id=9910) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -5332,7 +5326,6 @@ Effects          :
                    Modified By: S03 - Item - T1 - Druid - Guardian 6P Bonus (456332 effect#1)
 
 Name             : Gift of the Wild (desc=Rank 1) (id=21849) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -5374,7 +5367,6 @@ Description      : Gives the Gift of the Wild to all party and raid members, inc
 Tooltip          : Increases armor by $s1, all attributes by $s2 and all resistances by $s3.
 
 Name             : Gift of the Wild (desc=Rank 2) (id=21850) [Spell Family (7)] 
-Hotfixed         : Attributes
 Class            : Druid
 School           : Nature
 Spell Type       : Magic
@@ -10194,7 +10186,6 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
 #2 (id=1380442)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 4 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Demons by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise (id=1301076) [Spell Family (7), Passive] 
@@ -10230,7 +10221,6 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
 #2 (id=1380439)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 32 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Undead by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm (id=1301242) [Spell Family (7), Passive] 

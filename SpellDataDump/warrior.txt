@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Defensive Stance (id=71) [Spell Family (4)] 
 Class            : Warrior
 School           : Physical
@@ -2575,7 +2575,6 @@ Effects          :
 Description      : Reduces the cooldown of your Challenging Shout ability by $/60000;s1 mins.
 
 Name             : Death Wish (id=12328) [Spell Family (4)] 
-Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=5, col=6, max_rank=1, req_points=0]
 Class            : Warrior
 School           : Physical
@@ -3024,7 +3023,6 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=691290)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 5 | Target: Self (1)
-Hotfixed         : Misc Value (1 -> 5)
 #2 (id=691291)   : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 12 | Target: Self (1)
 Description      : Reduces the duration of Stun and Fear effects inflicted on you by $s1%.
@@ -3189,7 +3187,6 @@ Effects          :
 Description      : Increases the critical strike damage bonus of your abilities by $s1%.
 
 Name             : Bastion (id=16538) [Passive, Hidden] 
-Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Warrior
@@ -6439,7 +6436,6 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
 #2 (id=1380436)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise (id=1301096) [Spell Family (4), Passive] 
@@ -6828,7 +6824,6 @@ Effects          :
 Description      : ${$s1/10} Rage generated.
 
 Name             : Reckless Swings (id=1329555) [Spell Family (4)] 
-Hotfixed         : GCD (1000 -> 1500)
 Talent Entry     : Generic [tree=class, row=4, col=6, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(50, 50)]
 Class            : Warrior

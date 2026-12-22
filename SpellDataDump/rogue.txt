@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Backstab (desc=Rank 1) (id=53) [Spell Family (8)] 
 Class            : Rogue
 School           : Physical
@@ -69,7 +69,6 @@ Effects          :
 Description      : Allows one-hand and off-hand weapons to be equipped in the off-hand.
 
 Name             : Garrote (desc=Rank 1) (id=703) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -1459,7 +1458,6 @@ Description      : Causes $s1 damage, stops your attack, and incapacitates the t
 Tooltip          : Incapacitated.
 
 Name             : Garrote (desc=Rank 2) (id=8631) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -1483,7 +1481,6 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 3) (id=8632) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -1507,7 +1504,6 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 4) (id=8633) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -2454,7 +2450,6 @@ Description      : Causes $s1 damage, stops your attack, and incapacitates the t
 Tooltip          : Incapacitated.
 
 Name             : Garrote (desc=Rank 5) (id=11289) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -2478,7 +2473,6 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 6) (id=11290) [Spell Family (8)] 
-Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -4151,7 +4145,6 @@ Attributes       : Unknown (493)
 Effects          :
 #1 (id=691319)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.25 -> 0)
 Tooltip          : Target takes $s1 nature damage every $t1 seconds.
 
 Name             : Vigor (id=14983) [Spell Family (8), Passive, Hidden] 
@@ -7338,7 +7331,6 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
 #2 (id=1380438)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 64 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Humanoids by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark (id=1301708) [Spell Family (8), Passive] 
