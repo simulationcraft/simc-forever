@@ -1,4 +1,4 @@
-// Set bonus data, wow build 1.60.1.71542
+// Set bonus data, wow build 1.60.1.71619
 static constexpr std::array<item_set_bonus_t, 83> __set_bonus_data { {
   // SetBonusName                               , OptName                       , Tier        , EnumID, SetID, Bns, Cls, SpellID, ItemIDs
   { "Grovekeeper Raiment"                       , "grovekeeper_raiment"         , "GROVEKEEPER_RAIMENT",      0,  2112,   2,  11, 1300943, { 280977, 280976, 280974, 280965, 280971, 280967,  0 } },

@@ -1,4 +1,4 @@
-// Spell text, wow build 1.60.1.71542
+// Spell text, wow build 1.60.1.71619
 static constexpr std::array<spelltext_data_t, 8923> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
@@ -8925,14 +8925,11 @@ static constexpr std::array<spelltext_data_t, 8923> __spelltext_data { {
   { 1337178, "Heal your target for $s1.", 0, "Rank 2" },
 } };
 
-// spelltext hotfix entries, wow build 1.60.1.71542
-static constexpr std::array<hotfix::client_hotfix_entry_t, 3> __spelltext_hotfix_data { {
-  {   15822,  0, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 1200 health and 1200 mana.", "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana." },
-  {   16538,  0, "Increases all damage you deal by $s1% while a shield is equipped.", "Increases all Physical damage you deal by $s1% while a shield is equipped." },
-  {   24360,  0, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 2100 health and 2100 mana.", "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana." },
+// spelltext hotfix entries, wow build 1.60.1.71619
+static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
 } };
 
-// Spell description variables, wow build 1.60.1.71542
+// Spell description variables, wow build 1.60.1.71619
 static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { {
   {      10, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
   {     116, "$power=${13.828124+0.018012*$PL+0.044141*$PL*$PL}\r\n$healpower=${38.258376+0.904195*$PL+0.161311*$PL*$PL}\r\n$frostdamage1=$?s11151[${1.02}][${1.0}]\r\n$frostdamage2=$?s12952[${1.04}][${$<frostdamage1>}]\r\n$frostdamage=$?s12953[${1.06}][${$<frostdamage2>}]" },
@@ -9077,7 +9074,7 @@ static constexpr std::array<spelldesc_vars_data_t, 141> __spelldesc_vars_data { 
   { 1325758, "$ratio=${12}\r\n$maxAP=${0.04}\r\n$attackP=${((($MW+$mw)-($MWB+$mwb))*7)/$MWS}\r\n$coup=$?s14162[${($14162s1/100+1)*1.5}][${1.5}]" },
 } };
 
-// spelldesc_vars hotfix entries, wow build 1.60.1.71542
+// spelldesc_vars hotfix entries, wow build 1.60.1.71619
 static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelldesc_vars_hotfix_data { {
 } };
 
