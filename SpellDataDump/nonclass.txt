@@ -31838,10 +31838,12 @@ School           : Physical
 Spell Type       : None
 Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Unknown (493)
 Effects          :
-#1 (id=699498)   : Apply Aura (6) | Modify Melee Auto Attack Speed% (319)
-                   Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Self (1)
-#2 (id=699499)   : Apply Aura (6) | Modify Ranged Haste% (140)
-                   Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Self (1)
+#1 (id=699498)   : Apply Aura (6) | Modify Ranged and Melee Auto Attack Speed% (342)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Hotfixed         : Sub Type (319 -> 342), SP Coefficient (1 -> 0)
+#2 (id=699499)   : Apply Aura (6) | Modify Spell Haste (65)
+                   Base Value: 1 | Scaled Value: 1 | Target: Self (1)
+Hotfixed         : Sub Type (140 -> 65), SP Coefficient (1 -> 0)
 
 Name             : Arcanum of Focus (id=22843) [Passive, Hidden] 
 School           : Nature
