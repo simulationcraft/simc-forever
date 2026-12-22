@@ -20160,12 +20160,12 @@ School           : Fire
 Spell Type       : Magic
 Spell Level      : 1
 Cone Angle       : 60 degrees
-Proc Chance      : 101%
 Triggered By     : Dragonbreath Chili (15852)
 Attributes       : No Redirection (35), No Reflection (39), Retain Item Cast (95), Unknown (493)
 Effects          :
 #1 (id=694522)   : School Damage (2): fire
-                   Base Value: 65 | Scaled Value: 65 (delta=0.123077) | SP Coefficient: 1 | Radius: 10 yards | Target: Enemies in Cone (24)
+                   Base Value: 65 | Scaled Value: 65 (delta=0.123077) | Radius: 10 yards | Target: Enemies in Cone (24)
+Hotfixed         : SP Coefficient (1 -> 0)
 
 Name             : Dragonbreath Chili (id=15852) 
 School           : Physical
@@ -33600,12 +33600,12 @@ Name             : Arcane Detonation (id=23722)
 School           : Arcane
 Spell Type       : Magic
 Range            : 100 yards
-Proc Chance      : 101%
 Triggered By     : Arcane Infused (23721)
 Attributes       : No Redirection (35), No Reflection (39), Unknown (493)
 Effects          :
 #1 (id=701166)   : School Damage (2): arcane
-                   Base Value: 200 | Scaled Value: 200 (delta=0.15) | SP Coefficient: 1 | Radius: 8 yards | Target: At Enemy (53) -> at Enemy in Area (16)
+                   Base Value: 200 | Scaled Value: 200 (delta=0.15) | Radius: 0 - 8 yards | Target: At Enemy (53) -> at Enemy in Area (16)
+Hotfixed         : SP Coefficient (1 -> 0)
 
 Name             : Mind Quickening (id=23723) 
 School           : Arcane

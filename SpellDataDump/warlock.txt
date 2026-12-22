@@ -6586,7 +6586,8 @@ Family Flags     : 0
 Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=879401)   : School Damage (2): shadow
-                   Base Value: 52 | Scaled Value: 56.5 (delta=0.153846) | Points Per Level: 0.9 | Value Multiplier: 1 | SP Coefficient: 0.56 | Target: Targeted Enemy (6)
+                   Base Value: 52 | Scaled Value: 56.5 (delta=0.153846) | Points Per Level: 0.9 | Value Multiplier: 1 | Target: Targeted Enemy (6)
+Hotfixed         : SP Coefficient (0.56 -> 0)
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Haunt (desc=Rank 1) (id=403501) [Spell Family (5)] 

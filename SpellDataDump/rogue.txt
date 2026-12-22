@@ -4150,7 +4150,8 @@ Family Flags     : 16
 Attributes       : Unknown (493)
 Effects          :
 #1 (id=691319)   : Apply Aura (6) | Periodic Damage (3): nature every 3 seconds
-                   Base Value: 15 | Scaled Value: 15 | SP Coefficient: 0.25 | Target: Targeted Enemy (6)
+                   Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
+Hotfixed         : SP Coefficient (0.25 -> 0)
 Tooltip          : Target takes $s1 nature damage every $t1 seconds.
 
 Name             : Vigor (id=14983) [Spell Family (8), Passive, Hidden] 
