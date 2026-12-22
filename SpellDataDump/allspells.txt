@@ -142655,6 +142655,7 @@ Effects          :
 Description      : Remove fel taint and stolen energies from the target.
 
 Name             : Volley (desc=Rank 3) (id=1279715) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -142664,12 +142665,13 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292220)  : School Damage (2): arcane
                    Base Value: 112 | Scaled Value: 112 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 2) (id=1279719) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -142679,12 +142681,13 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292228)  : School Damage (2): arcane
                    Base Value: 91 | Scaled Value: 91 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 1) (id=1279721) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -142694,12 +142697,13 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292230)  : School Damage (2): arcane
                    Base Value: 70 | Scaled Value: 70 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 6) (id=1279949) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142709,12 +142713,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292576)  : School Damage (2): frost
                    Base Value: 146 | Scaled Value: 146 | Points Per Level: 0.4 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 1) (id=1279976) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142724,12 +142729,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292623)  : School Damage (2): frost
                    Base Value: 24 | Scaled Value: 24.5 | Points Per Level: 0.1 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 2) (id=1279977) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142739,12 +142745,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292624)  : School Damage (2): frost
                    Base Value: 42 | Scaled Value: 43 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 3) (id=1279978) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142754,12 +142761,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292625)  : School Damage (2): frost
                    Base Value: 62 | Scaled Value: 63 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 4) (id=1279979) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142769,12 +142777,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292626)  : School Damage (2): frost
                    Base Value: 87 | Scaled Value: 88.5 | Points Per Level: 0.3 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 5) (id=1279980) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -142784,7 +142793,7 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292627)  : School Damage (2): frost
                    Base Value: 114 | Scaled Value: 115.5 | Points Per Level: 0.3 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
