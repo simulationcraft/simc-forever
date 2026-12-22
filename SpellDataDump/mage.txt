@@ -5481,6 +5481,7 @@ Description      : Launches a bolt of frost at the enemy, causing $s2 Frost dama
 Tooltip          : Movement slowed by $s1%.
 
 Name             : Arcane Blast (id=400573) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : None
@@ -5491,7 +5492,7 @@ Stacks           : 4 maximum
 Proc Chance      : 101%
 Affecting Spells : Arcane Subtlety (11210 effect#1), S03 - Item - TAQ - Mage - Arcane 2P Bonus (1213312 effect#1)
 Family Flags     : 66
-Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Aura Points On Client (268), Unknown (493)
+Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Unknown (493)
 Effects          :
 #1 (id=1045737)  : Apply Aura (6) | Unknown(174)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 126 | Misc Value 2: 3 | Target: Self (1)

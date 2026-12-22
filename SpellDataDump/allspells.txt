@@ -91783,6 +91783,7 @@ $@spellicon399985
 $@spelldesc399985
 
 Name             : Arcane Blast (id=400573) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : None
@@ -91793,7 +91794,7 @@ Stacks           : 4 maximum
 Proc Chance      : 101%
 Affecting Spells : Arcane Subtlety (11210 effect#1), S03 - Item - TAQ - Mage - Arcane 2P Bonus (1213312 effect#1)
 Family Flags     : 66
-Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Aura Points On Client (268), Unknown (493)
+Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Unknown (493)
 Effects          :
 #1 (id=1045737)  : Apply Aura (6) | Unknown(174)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 126 | Misc Value 2: 3 | Target: Self (1)
@@ -160802,13 +160803,14 @@ Effects          :
 Description      : ${$s1/10} Rage generated.
 
 Name             : Reckless Swings (id=1329555) [Spell Family (4)] 
+Hotfixed         : GCD (1500 -> 1000)
 Talent Entry     : Generic [tree=class, row=4, col=6, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(50, 50)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Resource         : 25% Health (-2) (id=315180)
-GCD              : 1.5 seconds
+GCD              : 1 seconds
 Duration         : 8 seconds
 Cooldown         : 15 seconds
 Labels           : 25: Warrior Spells
