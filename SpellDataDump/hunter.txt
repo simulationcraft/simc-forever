@@ -11254,6 +11254,7 @@ Effects          :
 Description      : Increases the damage of your Serpent Sting ability by $s1%, reduces the cooldown of your Viper Sting ability by ${$m2/-1000} sec, and increases the duration of your Scorpid Sting ability by ${$m3/1000} sec.
 
 Name             : Sniper Shot (desc=Rank 1) (id=1310687) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Talent Entry     : Generic [tree=class, row=7, col=6, max_rank=1, req_points=30]
 Class            : Hunter
 School           : Physical
@@ -11267,7 +11268,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged
@@ -11317,6 +11320,7 @@ Description      : Follows a successful block, dodge or parry.
 Tooltip          : Mongoose Bite activated.
 
 Name             : Sniper Shot (desc=Rank 2) (id=1310785) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11329,7 +11333,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged
@@ -11347,6 +11353,7 @@ Description      : A long-range shot that deals ranged damage plus $s1 and incre
 Tooltip          : Shot range increased by $s2.
 
 Name             : Sniper Shot (desc=Rank 3) (id=1310786) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11359,7 +11366,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged
