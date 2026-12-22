@@ -1,5 +1,5 @@
 // Spell text, wow build 1.60.1.71542
-static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
+static constexpr std::array<spelltext_data_t, 8923> __spelltext_data { {
   {       5, "Instantly Kills the target.  I hope you feel good about yourself now.....", 0, 0 },
   {      10, "Ice shards pelt the target area doing ${$1279976m1*$d*$<frostdamage>} Frost damage over $d.", "$1279976s1 Frost damage every $t3 $lsecond:seconds;.", "Rank 1" },
   {      17, "Draws on the soul of the party member to shield them, absorbing $?a14748[${$s1*(1+$14748s1/100)}][$s1] damage.  Lasts $d.  While the shield holds, spellcasting will not be interrupted by damage.  Once shielded, the target cannot be shielded again for $6788d.", "Absorbs $w1 damage.", "Rank 1" },
@@ -2810,7 +2810,7 @@ static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
   {   15819, "+$s1 Attack Power.", 0, 0 },
   {   15820, "+$s1 Attack Power.", 0, 0 },
   {   15821, "+$s1 Attack Power.", 0, 0 },
-  {   15822, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 1200 health and 1200 mana.", "Dreamless Sleep.", 0 },
+  {   15822, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.", "Dreamless Sleep.", 0 },
   {   15823, "+$s1 Attack Power.", 0, 0 },
   {   15824, "+$s1 Attack Power.", 0, 0 },
   {   15825, "+$s1 Attack Power.", 0, 0 },
@@ -2931,7 +2931,7 @@ static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
   {   16513, "Increases the damage dealt by your poisons by $m1% and gives your poisons an additional $m3% chance to resist dispel effects.", 0, 0 },
   {   16528, "Inflicts numbing pain that deals $m1 Nature damage every $t1 sec and increases time between target's attacks by $s2% for $d.", "Deals $s1 Nature damage every $t1 seconds.\r\nIncreases time between attacks by $s2%.", 0 },
   {   16537, "Cures $s1 poison $leffect:effects;.", 0, 0 },
-  {   16538, "Increases all damage you deal by $s1% while a shield is equipped.", 0, 0 },
+  {   16538, "Increases all Physical damage you deal by $s1% while a shield is equipped.", 0, 0 },
   {   16549, "Delivers a fatal wound for $s1 Physical damage. Deals $s2% increased damage to targets below $s3% health.", 0, 0 },
   {   16551, "All attacks are guaranteed to land and will be critical strikes for the next $d.", "Chance to critically strike increased by $s1% and chance to hit increased by $s2%.", 0 },
   {   16559, "Shoots a ring of fire dealing $s1 Fire damage to all nearby enemies, and envelops the caster with a Fire Shield for $16560d.", 0, 0 },
@@ -4499,7 +4499,7 @@ static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
   {   24353, "Reduces the Mana cost of your next Revive Pet cast within $d by $s1%.", "Mana cost of Revive Pet reduced by $s1%.", 0 },
   {   24354, "Heal your target for $s1. Usable while Silenced.", "Heals $s1.", 0 },
   {   24355, "Restores $s1% of your mana per second for $d.  Must remain seated while drinking.", "Restores $s1% of your mana per second.", 0 },
-  {   24360, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 2100 health and 2100 mana.", "Dreamless Sleep.", 0 },
+  {   24360, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.", "Dreamless Sleep.", 0 },
   {   24361, "Regenerate $s1 health every 5 sec for $d.", "Regenerate $s1 health every 5 sec.", 0 },
   {   24363, "Regenerate $s1 mana per 5 sec for $d.", "Regenerate $s1 mana per 5 sec.", 0 },
   {   24364, "Makes you immune to Stun and Movement Impairing effects for the next $d.  Also removes existing Stun and Movement Impairing effects.", "Free Action.", 0 },
@@ -8921,10 +8921,15 @@ static constexpr std::array<spelltext_data_t, 8921> __spelltext_data { {
   { 1334727, 0, "$s2 Fire damage every $t2 seconds.", "Rank 1" },
   { 1335843, "+$s1 Attack Power.", 0, 0 },
   { 1335846, "Increases damage and healing done by magical spells and effects by up to $s1.", 0, 0 },
+  { 1337177, "Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.", "$s2 Fire damage every $t2 seconds.", "Rank 1" },
+  { 1337178, "Heal your target for $s1.", 0, "Rank 2" },
 } };
 
 // spelltext hotfix entries, wow build 1.60.1.71542
-static constexpr std::array<hotfix::client_hotfix_entry_t, 0> __spelltext_hotfix_data { {
+static constexpr std::array<hotfix::client_hotfix_entry_t, 3> __spelltext_hotfix_data { {
+  {   15822,  0, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 1200 health and 1200 mana.", "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana." },
+  {   16538,  0, "Increases all damage you deal by $s1% while a shield is equipped.", "Increases all Physical damage you deal by $s1% while a shield is equipped." },
+  {   24360,  0, "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals 2100 health and 2100 mana.", "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana." },
 } };
 
 // Spell description variables, wow build 1.60.1.71542

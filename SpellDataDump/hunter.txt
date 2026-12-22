@@ -10788,6 +10788,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 102176
 
 Name             : Volley (desc=Rank 3) (id=1279715) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -10797,12 +10798,13 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292220)  : School Damage (2): arcane
                    Base Value: 112 | Scaled Value: 112 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 2) (id=1279719) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -10812,12 +10814,13 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292228)  : School Damage (2): arcane
                    Base Value: 91 | Scaled Value: 91 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 1) (id=1279721) [Spell Family (9)] 
+Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -10827,7 +10830,7 @@ Labels           : 23: Hunter Spells
 Proc Chance      : 101%
 Affecting Spells : Efficiency (19416 effect#1), Barrage (19461 effect#1), Mortal Shots (19485 effect#1), Hawk Eye (19498 effect#1), Improved Volley (440520 effects: #1, #2, #3, #5)
 Family Flags     : 13
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Suppress Weapon Procs (151), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292230)  : School Damage (2): arcane
                    Base Value: 70 | Scaled Value: 70 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
@@ -11254,6 +11257,7 @@ Effects          :
 Description      : Increases the damage of your Serpent Sting ability by $s1%, reduces the cooldown of your Viper Sting ability by ${$m2/-1000} sec, and increases the duration of your Scorpid Sting ability by ${$m3/1000} sec.
 
 Name             : Sniper Shot (desc=Rank 1) (id=1310687) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Talent Entry     : Generic [tree=class, row=7, col=6, max_rank=1, req_points=30]
 Class            : Hunter
 School           : Physical
@@ -11267,7 +11271,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged
@@ -11317,6 +11323,7 @@ Description      : Follows a successful block, dodge or parry.
 Tooltip          : Mongoose Bite activated.
 
 Name             : Sniper Shot (desc=Rank 2) (id=1310785) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11329,7 +11336,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged
@@ -11347,6 +11356,7 @@ Description      : A long-range shot that deals ranged damage plus $s1 and incre
 Tooltip          : Shot range increased by $s2.
 
 Name             : Sniper Shot (desc=Rank 3) (id=1310786) [Spell Family (9)] 
+Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11359,7 +11369,9 @@ Velocity         : 60 yards/sec
 Duration         : 10 seconds
 Requires weapon  : Bow, Gun, Crossbow
 Cooldown         : 15 seconds
+Category         : 2630 (Type 0x0)
 Labels           : 23: Hunter Spells
+Category Cooldown: 15 seconds
 Stacks           : 3 initial, 3 maximum
 Proc Chance      : 100%
 Proc Flags       : White Ranged, Yellow Ranged

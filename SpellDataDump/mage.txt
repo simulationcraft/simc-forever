@@ -158,7 +158,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679020)   : School Damage (2): fire
-                   Base Value: 18 | Scaled Value: 18.8 (delta=0.444444) | Points Per Level: 0.2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 20 | Scaled Value: 20.8 (delta=0.444444) | Points Per Level: 0.2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (18 -> 20)
 #2 (id=679021)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -182,7 +183,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679022)   : School Damage (2): fire
-                   Base Value: 32 | Scaled Value: 33.2 (delta=0.368421) | Points Per Level: 0.3 | SP Coefficient: 0.571 | Target: Targeted Enemy (6)
+                   Base Value: 36 | Scaled Value: 37.2 (delta=0.368421) | Points Per Level: 0.3 | SP Coefficient: 0.571 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (32 -> 36)
 #2 (id=679023)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -206,7 +208,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679024)   : School Damage (2): fire
-                   Base Value: 51 | Scaled Value: 53.4 (delta=0.31746) | Points Per Level: 0.6 | SP Coefficient: 0.714 | Target: Targeted Enemy (6)
+                   Base Value: 58 | Scaled Value: 60.8 (delta=0.31746) | Points Per Level: 0.7 | SP Coefficient: 0.714 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (51 -> 58), Points per Level (0.6 -> 0.7)
 #2 (id=679025)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -771,7 +774,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681340)   : School Damage (2): fire
-                   Base Value: 28 | Scaled Value: 31 (delta=0.285714) | Points Per Level: 0.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 31 | Scaled Value: 34.5 (delta=0.285714) | Points Per Level: 0.7 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (28 -> 31), Points per Level (0.6 -> 0.7)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 2) (id=2137) [Spell Family (3)] 
@@ -791,7 +795,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681230)   : School Damage (2): fire
-                   Base Value: 58 | Scaled Value: 63 (delta=0.21875) | Points Per Level: 1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 63 | Scaled Value: 68.5 (delta=0.21875) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (58 -> 63), Points per Level (1 -> 1.1)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 3) (id=2138) [Spell Family (3)] 
@@ -811,7 +816,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680641)   : School Damage (2): fire
-                   Base Value: 100 | Scaled Value: 107 (delta=0.208696) | Points Per Level: 1.4 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 109 | Scaled Value: 116.5 (delta=0.208696) | Points Per Level: 1.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (100 -> 109), Points per Level (1.4 -> 1.5)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Counterspell (id=2139) [Spell Family (3)] 
@@ -850,7 +856,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681289)   : School Damage (2): fire
-                   Base Value: 39 | Scaled Value: 42.2 (delta=0.20339) | Points Per Level: 0.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 44 | Scaled Value: 47.6 (delta=0.20339) | Points Per Level: 0.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (39 -> 44), Points per Level (0.8 -> 0.9)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Fireball (desc=Rank 4) (id=3140) [Spell Family (3)] 
@@ -871,7 +878,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=682174)   : School Damage (2): fire
-                   Base Value: 77 | Scaled Value: 80.6 (delta=0.32) | Points Per Level: 0.9 | SP Coefficient: 0.857 | Target: Targeted Enemy (6)
+                   Base Value: 87 | Scaled Value: 91 (delta=0.32) | Points Per Level: 1 | SP Coefficient: 0.857 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (77 -> 87), Points per Level (0.9 -> 1)
 #2 (id=682175)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1244,7 +1252,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=684878)   : School Damage (2): arcane
-                   Base Value: 24 | Scaled Value: 24.8 | Points Per Level: 0.2 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 27 | Scaled Value: 27.8 | Points Per Level: 0.2 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (24 -> 27)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 2) (id=7269) [Spell Family (3)] 
@@ -1261,7 +1270,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=684879)   : School Damage (2): arcane
-                   Base Value: 34 | Scaled Value: 35.2 | Points Per Level: 0.3 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 38 | Scaled Value: 39.2 | Points Per Level: 0.3 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (34 -> 38)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 3) (id=7270) [Spell Family (3)] 
@@ -1278,7 +1288,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=684897)   : School Damage (2): arcane
-                   Base Value: 47 | Scaled Value: 48.6 | Points Per Level: 0.4 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 53 | Scaled Value: 55 | Points Per Level: 0.5 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (47 -> 53), Points per Level (0.4 -> 0.5)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Frost Armor (desc=Rank 2) (id=7300) [Spell Family (3)] 
@@ -1456,7 +1467,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687382)   : School Damage (2): fire
-                   Base Value: 120 | Scaled Value: 125.6 (delta=0.294479) | Points Per Level: 1.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 136 | Scaled Value: 142.4 (delta=0.294479) | Points Per Level: 1.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (120 -> 136), Points per Level (1.4 -> 1.6)
 #2 (id=687383)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1480,7 +1492,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687531)   : School Damage (2): fire
-                   Base Value: 153 | Scaled Value: 160.2 (delta=0.284483) | Points Per Level: 1.8 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 173 | Scaled Value: 181 (delta=0.284483) | Points Per Level: 2 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (153 -> 173), Points per Level (1.8 -> 2)
 #2 (id=687532)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1504,7 +1517,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688105)   : School Damage (2): fire
-                   Base Value: 187 | Scaled Value: 196.2 (delta=0.271186) | Points Per Level: 2.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 211 | Scaled Value: 221.4 (delta=0.271186) | Points Per Level: 2.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (187 -> 211), Points per Level (2.3 -> 2.6)
 #2 (id=688106)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1617,7 +1631,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686800)   : School Damage (2): fire
-                   Base Value: 163 | Scaled Value: 172 (delta=0.183784) | Points Per Level: 1.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 178 | Scaled Value: 188 (delta=0.183784) | Points Per Level: 2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (163 -> 178), Points per Level (1.8 -> 2)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 5) (id=8413) [Spell Family (3)] 
@@ -1637,7 +1652,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685533)   : School Damage (2): fire
-                   Base Value: 236 | Scaled Value: 247 (delta=0.180451) | Points Per Level: 2.2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 257 | Scaled Value: 269 (delta=0.180451) | Points Per Level: 2.4 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (236 -> 257), Points per Level (2.2 -> 2.4)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Arcane Missiles (desc=Rank 4) (id=8416) [Spell Family (3)] 
@@ -1696,7 +1712,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=685495)   : School Damage (2): arcane
-                   Base Value: 95 | Scaled Value: 97.8 | Points Per Level: 0.7 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 107 | Scaled Value: 110.2 | Points Per Level: 0.8 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (95 -> 107), Points per Level (0.7 -> 0.8)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 4) (id=8419) [Spell Family (3)] 
@@ -1713,7 +1730,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=686303)   : School Damage (2): arcane
-                   Base Value: 66 | Scaled Value: 68.4 | Points Per Level: 0.6 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 75 | Scaled Value: 77.8 | Points Per Level: 0.7 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (66 -> 75), Points per Level (0.6 -> 0.7)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Flamestrike (desc=Rank 3) (id=8422) [Spell Family (3)] 
@@ -1859,7 +1877,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685577)   : School Damage (2): fire
-                   Base Value: 55 | Scaled Value: 59 (delta=0.188235) | Points Per Level: 1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 62 | Scaled Value: 66.4 (delta=0.188235) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (55 -> 62), Points per Level (1 -> 1.1)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 3) (id=8445) [Spell Family (3)] 
@@ -1877,7 +1896,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=693174)   : School Damage (2): fire
-                   Base Value: 69 | Scaled Value: 73 (delta=0.181818) | Points Per Level: 1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 77 | Scaled Value: 81.4 (delta=0.181818) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (69 -> 77), Points per Level (1 -> 1.1)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 4) (id=8446) [Spell Family (3)] 
@@ -1895,7 +1915,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686512)   : School Damage (2): fire
-                   Base Value: 93 | Scaled Value: 97.8 (delta=0.178082) | Points Per Level: 1.2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 104 | Scaled Value: 109.2 (delta=0.178082) | Points Per Level: 1.3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (93 -> 104), Points per Level (1.2 -> 1.3)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Dampen Magic (desc=Rank 2) (id=8450) [Spell Family (3)] 
@@ -2338,7 +2359,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688074)   : School Damage (2): fire
-                   Base Value: 235 | Scaled Value: 243.8 (delta=0.262295) | Points Per Level: 2.2 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 266 | Scaled Value: 276 (delta=0.262295) | Points Per Level: 2.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (235 -> 266), Points per Level (2.2 -> 2.5)
 #2 (id=688075)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 8 | Scaled Value: 8 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2362,7 +2384,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687977)   : School Damage (2): fire
-                   Base Value: 300 | Scaled Value: 309.6 (delta=0.253898) | Points Per Level: 2.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 339 | Scaled Value: 349.8 (delta=0.253898) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (300 -> 339), Points per Level (2.4 -> 2.7)
 #2 (id=687978)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2386,7 +2409,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687995)   : School Damage (2): fire
-                   Base Value: 374 | Scaled Value: 384.8 (delta=0.247232) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 423 | Scaled Value: 435.4 (delta=0.247232) | Points Per Level: 3.1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (374 -> 423), Points per Level (2.7 -> 3.1)
 #2 (id=687996)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2410,7 +2434,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687078)   : School Damage (2): fire
-                   Base Value: 451 | Scaled Value: 451 (delta=0.241379) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 510 | Scaled Value: 510 (delta=0.241379) | Points Per Level: 3.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (451 -> 510), Points per Level (3 -> 3.4)
 #2 (id=687079)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2928,7 +2953,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687932)   : School Damage (2): fire
-                   Base Value: 331 | Scaled Value: 344 (delta=0.170799) | Points Per Level: 2.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 361 | Scaled Value: 375 (delta=0.170799) | Points Per Level: 2.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (331 -> 361), Points per Level (2.6 -> 2.8)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 7) (id=10199) [Spell Family (3)] 
@@ -2948,7 +2974,8 @@ Family Flags     : 1
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687737)   : School Damage (2): fire
-                   Base Value: 438 | Scaled Value: 453 (delta=0.165957) | Points Per Level: 3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 477 | Scaled Value: 493.5 (delta=0.165957) | Points Per Level: 3.3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (438 -> 477), Points per Level (3 -> 3.3)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Arcane Explosion (desc=Rank 5) (id=10201) [Spell Family (3)] 
@@ -2998,7 +3025,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688773)   : School Damage (2): fire
-                   Base Value: 116 | Scaled Value: 121.6 (delta=0.169492) | Points Per Level: 1.4 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 130 | Scaled Value: 136.4 (delta=0.169492) | Points Per Level: 1.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (116 -> 130), Points per Level (1.4 -> 1.6)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 6) (id=10206) [Spell Family (3)] 
@@ -3016,7 +3044,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688294)   : School Damage (2): fire
-                   Base Value: 150 | Scaled Value: 156 (delta=0.178082) | Points Per Level: 1.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 168 | Scaled Value: 174.8 (delta=0.178082) | Points Per Level: 1.7 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (150 -> 168), Points per Level (1.5 -> 1.7)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 7) (id=10207) [Spell Family (3)] 
@@ -3034,7 +3063,8 @@ Family Flags     : 4, 30
 Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688313)   : School Damage (2): fire
-                   Base Value: 178 | Scaled Value: 181.4 (delta=0.165354) | Points Per Level: 1.7 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 199 | Scaled Value: 202.8 (delta=0.165354) | Points Per Level: 1.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (178 -> 199), Points per Level (1.7 -> 1.9)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Arcane Missiles (desc=Rank 6) (id=10211) [Spell Family (3)] 
@@ -3283,7 +3313,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=688949)   : School Damage (2): arcane
-                   Base Value: 130 | Scaled Value: 133.2 | Points Per Level: 0.8 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 147 | Scaled Value: 150.6 | Points Per Level: 0.9 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (130 -> 147), Points per Level (0.8 -> 0.9)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 7) (id=10274) [Spell Family (3)] 
@@ -3300,7 +3331,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=688969)   : School Damage (2): arcane
-                   Base Value: 171 | Scaled Value: 174.6 | Points Per Level: 0.9 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 193 | Scaled Value: 197 | Points Per Level: 1 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (171 -> 193), Points per Level (0.9 -> 1)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Accelerant (id=11069) [Spell Family (3), Passive, Hidden] 
@@ -3315,7 +3347,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=688786)   : Apply Aura (6) | Add Flat Modifier (107): Spell Cast Time (10)
                    Base Value: -500 | Scaled Value: -500 | Misc Value: 10 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Arcane Barrage (400610), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Arcane Barrage (400610), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 44, 47
 Description      : Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by $/1000;S1 sec.
 
@@ -3385,7 +3417,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=689874)   : Apply Aura (6) | Add Percent Modifier (108): Spell Pushback (9)
                    Base Value: 70 | Scaled Value: 70 | Misc Value: 9 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Living Bomb (400613), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (436517), Chronostatic Preservation (443369), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Living Bomb (400613), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (436517), Chronostatic Preservation (443369), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 2, 4, 22, 44, 49, 72, 82, 110
 #2 (id=689875)   : Apply Aura (6) | Threat (10)
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 4 | Target: Self (1)
@@ -3435,7 +3467,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=689269)   : Apply Aura (6) | Add Flat Modifier (107): Spell Range (5)
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 5 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Felfire (24530), Fireball (25306), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (436517), Chronostatic Preservation (443369), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Felfire (24530), Fireball (25306), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (436517), Chronostatic Preservation (443369), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 22, 44, 49, 72, 82, 110
 Description      : Increases the range of your Fire spells by $s1 yards.
 
@@ -3507,7 +3539,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=688553)   : Apply Aura (6) | Add Flat Modifier (107): Spell Critical Chance (7)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 7 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 22, 23, 44
 Description      : Increases the critical strike chance of your Fire spells by $s1%.
 
@@ -3931,7 +3963,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688602)   : School Damage (2): fire
-                   Base Value: 110 | Scaled Value: 116 (delta=0.280488) | Points Per Level: 1.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 122 | Scaled Value: 128.8 (delta=0.280488) | Points Per Level: 1.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (110 -> 122), Points per Level (1.5 -> 1.7)
 #2 (id=688603)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 11 | Scaled Value: 11 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4015,15 +4048,15 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=685179)   : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 12, 17, 21, 22, 23, 29, 44, 47
 #2 (id=685180)   : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44, 47
 #3 (id=685181)   : Apply Aura (6) | Add Percent Modifier (108): Spell Periodic Amount (22)
                    Base Value: 30 | Scaled Value: 30 | SP Coefficient: 1 | Misc Value: 22 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fireball (3140), Blizzard (6141), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Blizzard (10185), Blizzard (10186), Blizzard (10187), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Blizzard (10), Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fireball (3140), Blizzard (6141), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Blizzard (10185), Blizzard (10186), Blizzard (10187), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 2, 7, 22
 Description      : For the next $d, your spells deal $s1% more damage while costing $s2% more mana to cast.
 Tooltip          : Increased damage and mana cost for your spells.
@@ -4046,7 +4079,7 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Cooldown On Event 
 Effects          :
 #1 (id=690049)   : Apply Aura (6) | Add Percent Modifier (108): Spell Cast Time (10)
                    Base Value: -100 | Scaled Value: -100 | Misc Value: 10 | Target: Self (1)
-                   Affected Spells: Frostbolt (116), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Conjure Food (587), Conjure Food (597), Conjure Mana Agate (759), Frostbolt (837), Conjure Food (990), Flamestrike (2120), Flamestrike (2121), Scorch (2948), Fireball (3140), Conjure Mana Jade (3552), Conjure Water (5504), Conjure Water (5505), Conjure Water (5506), Conjure Water (6127), Conjure Food (6129), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Conjure Mana Citrine (10053), Conjure Mana Ruby (10054), Conjure Water (10138), Conjure Water (10139), Conjure Water (10140), Conjure Food (10144), Conjure Food (10145), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Bounty of the Harvest (24006), Frostbolt (25304), Fireball (25306), Conjure Food (28612), Frostbolt (350025), Arcane Blast (400574), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (443369), Conjure Water (468766), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Frostbolt (116), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Conjure Food (587), Conjure Food (597), Conjure Mana Agate (759), Frostbolt (837), Conjure Food (990), Flamestrike (2120), Flamestrike (2121), Scorch (2948), Fireball (3140), Conjure Mana Jade (3552), Conjure Water (5504), Conjure Water (5505), Conjure Water (5506), Conjure Water (6127), Conjure Food (6129), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Conjure Mana Citrine (10053), Conjure Mana Ruby (10054), Conjure Water (10138), Conjure Water (10139), Conjure Water (10140), Conjure Food (10144), Conjure Food (10145), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Bounty of the Harvest (24006), Frostbolt (25304), Fireball (25306), Conjure Food (28612), Frostbolt (350025), Arcane Blast (400574), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Chronostatic Preservation (436516), Chronostatic Preservation (443369), Conjure Water (468766), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 30
 Description      : When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.
 Tooltip          : Your next Mage spell with a casting time less than 10 sec will be an instant cast spell.
@@ -4162,7 +4195,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689909)   : School Damage (2): fire
-                   Base Value: 134 | Scaled Value: 144.2 (delta=0.269231) | Points Per Level: 1.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 149 | Scaled Value: 160.4 (delta=0.269231) | Points Per Level: 1.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (134 -> 149), Points per Level (1.7 -> 1.9)
 #2 (id=689910)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 14 | Scaled Value: 14 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4186,7 +4220,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689757)   : School Damage (2): fire
-                   Base Value: 191 | Scaled Value: 203.6 (delta=0.247423) | Points Per Level: 2.1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 212 | Scaled Value: 225.8 (delta=0.247423) | Points Per Level: 2.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (191 -> 212), Points per Level (2.1 -> 2.3)
 #2 (id=689758)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 19 | Scaled Value: 19 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4210,7 +4245,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688596)   : School Damage (2): fire
-                   Base Value: 245 | Scaled Value: 259.4 (delta=0.240642) | Points Per Level: 2.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 272 | Scaled Value: 288.2 (delta=0.240642) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (245 -> 272), Points per Level (2.4 -> 2.7)
 #2 (id=688597)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 25 | Scaled Value: 25 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4234,7 +4270,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689667)   : School Damage (2): fire
-                   Base Value: 311 | Scaled Value: 327.2 (delta=0.234273) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 345 | Scaled Value: 363 (delta=0.234273) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (311 -> 345), Points per Level (2.7 -> 3)
 #2 (id=689668)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 31 | Scaled Value: 31 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4258,7 +4295,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689956)   : School Damage (2): fire
-                   Base Value: 394 | Scaled Value: 412 (delta=0.22575) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 437 | Scaled Value: 456.8 (delta=0.22575) | Points Per Level: 3.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (394 -> 437), Points per Level (3 -> 3.3)
 #2 (id=689957)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 38 | Scaled Value: 38 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4282,7 +4320,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689958)   : School Damage (2): fire
-                   Base Value: 481 | Scaled Value: 501.4 (delta=0.222222) | Points Per Level: 3.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 534 | Scaled Value: 556.8 (delta=0.222222) | Points Per Level: 3.8 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (481 -> 534), Points per Level (3.4 -> 3.8)
 #2 (id=689959)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 46 | Scaled Value: 46 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4304,7 +4343,7 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=689319)   : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Spellfrost Bolt (412532), Arcane Surge (425124), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Spellfrost Bolt (412532), Arcane Surge (425124), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44, 47, 49, 70, 82, 92, 110, 115
 Tooltip          : Your next damage spell has its mana cost reduced by $/10;s1%.
 
@@ -4577,11 +4616,11 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=692455)   : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 12, 17, 21, 22, 23, 29, 44, 47
 #2 (id=692456)   : Apply Aura (6) | Add Percent Modifier (108): Spell Periodic Amount (22)
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Misc Value: 22 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fireball (3140), Blizzard (6141), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Blizzard (10185), Blizzard (10186), Blizzard (10187), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Blizzard (10), Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fireball (3140), Blizzard (6141), Fireball (8400), Fireball (8401), Fireball (8402), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Blizzard (10185), Blizzard (10186), Blizzard (10187), Flamestrike (10215), Flamestrike (10216), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Pyroblast (18809), Fireball (25306), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 2, 7, 22
 #3 (id=692457)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 1 | Target: Self (1)
@@ -4867,7 +4906,8 @@ Family Flags     : 22, 30
 Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=691706)   : School Damage (2): fire
-                   Base Value: 583 | Scaled Value: 583 (delta=0.216687) | Points Per Level: 4.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 647 | Scaled Value: 647 (delta=0.216687) | Points Per Level: 5.1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (583 -> 647), Points per Level (4.6 -> 5.1)
 #2 (id=691707)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 53 | Scaled Value: 53 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -5213,7 +5253,8 @@ Family Flags     : 0, 30
 Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=701692)   : School Damage (2): fire
-                   Base Value: 483 | Scaled Value: 483 (delta=0.241888) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 546 | Scaled Value: 546 (delta=0.241888) | Points Per Level: 3.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (483 -> 546), Points per Level (3 -> 3.4)
 #2 (id=701693)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -5254,7 +5295,8 @@ Family Flags     : 21
 Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial Threat (86), Not a Proc (105), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=702760)   : School Damage (2): arcane
-                   Base Value: 209 | Scaled Value: 209 | Points Per Level: 1 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+                   Base Value: 236 | Scaled Value: 236 | Points Per Level: 1.1 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (209 -> 236), Points per Level (1 -> 1.1)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Lunar Invititation (id=26373) [Spell Family (3)] 
@@ -5360,7 +5402,7 @@ Attributes       : Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=702646)   : Apply Aura (6) | Add Flat Modifier (107): Spell Critical Chance (7)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 7 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 22, 23, 44
 Description      : Increases critical strike chance from Fire damage spells by $s1%.
 Tooltip          : Increases critical strike chance from Fire damage spells by $s1%.
@@ -5489,11 +5531,13 @@ Effects          :
                    Base Value: -40 | Scaled Value: -40 | Mechanic: Snare | Target: Targeted Enemy (6)
                    Modified By: Permafrost (11175 effect#2)
 #2 (id=879400)   : School Damage (2): frost
-                   Base Value: 33 | Scaled Value: 35.8 (delta=0.121212) | Points Per Level: 0.7 | SP Coefficient: 0.269 | Target: Targeted Enemy (6)
+                   Base Value: 33 | Scaled Value: 35.8 (delta=0.121212) | Points Per Level: 0.7 | Target: Targeted Enemy (6)
+Hotfixed         : SP Coefficient (0.269 -> 0)
 Description      : Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.
 Tooltip          : Movement slowed by $s1%.
 
 Name             : Arcane Blast (id=400573) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : None
@@ -5504,7 +5548,7 @@ Stacks           : 4 maximum
 Proc Chance      : 101%
 Affecting Spells : Arcane Subtlety (11210 effect#1), S03 - Item - TAQ - Mage - Arcane 2P Bonus (1213312 effect#1)
 Family Flags     : 66
-Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Unknown (493)
+Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1045737)  : Apply Aura (6) | Unknown(174)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 126 | Misc Value 2: 3 | Target: Self (1)
@@ -5532,7 +5576,8 @@ Family Flags     : 29, 30
 Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1045739)  : School Damage (2): arcane
-                   Base Value: 32 | Scaled Value: 36 (delta=0.15102) | Points Per Level: 0.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 36 | Scaled Value: 40.8 (delta=0.15102) | Points Per Level: 0.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (32 -> 36), Points per Level (0.5 -> 0.6)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Missile Barrage (id=400588) [Spell Family (3), Passive] 
@@ -5916,11 +5961,11 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Ignore Line of Sig
 Effects          :
 #1 (id=1046017)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Fireball (1337177)
                    Family Flags: 0, 44, 70, 110
 #2 (id=1046018)  : Apply Aura (6) | Add Percent Modifier (108): Spell Cast Time (10)
                    Base Value: -10000 | Scaled Value: -10000 | Misc Value: 10 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fireball (25306), Frostfire Bolt (401502), Spellfrost Bolt (412532), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Fireball (1337177)
                    Family Flags: 0, 44, 70, 110
 Description      : Your next Fireball, Spellfrost Bolt, Balefire Bolt, or Frostfire Bolt spell is instant and costs no mana.
 Tooltip          : Your next Fireball, Spellfrost Bolt, Balefire Bolt, or Frostfire Bolt spell is instant and costs no mana.
@@ -7327,7 +7372,7 @@ Attributes       : Is Ability (4), Passive (6), Do Not Sheath (18), Include In A
 Effects          :
 #1 (id=1079595)  : Apply Aura (6) | Add Percent Modifier (108): Spell Critical Bonus Multiplier (15)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 15 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400614), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Spellfrost Bolt (412532), Molten Armor (428743), Balefire Bolt (428878), Frozen Orb (440809), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Frost Nova (6131), Blizzard (6141), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8418), Arcane Missiles (8419), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Arcane Missiles (10273), Arcane Missiles (10274), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25346), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400614), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Spellfrost Bolt (412532), Molten Armor (428743), Balefire Bolt (428878), Frozen Orb (440809), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Arcane Missile (1308937), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 12, 17, 21, 22, 23, 29, 35, 38, 44, 47, 48, 70, 78, 110
 Description      : Increases critical strike damage bonus of all spells by $s1%.
 
@@ -9302,7 +9347,7 @@ Attributes       : Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=1194931)  : Apply Aura (6) | Add Flat Modifier (107): Spell Critical Chance (7)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 7 | Target: Self (1)
-                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Living Bomb (400614), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990)
+                   Affected Spells: Fireball (133), Fireball (143), Fireball (145), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Fireball (8400), Fireball (8401), Fireball (8402), Fire Blast (8412), Fire Blast (8413), Flamestrike (8422), Flamestrike (8423), Scorch (8444), Scorch (8445), Scorch (8446), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Fire Blast (10197), Fire Blast (10199), Scorch (10205), Scorch (10206), Scorch (10207), Flamestrike (10215), Flamestrike (10216), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Fireball (25306), Living Bomb (400614), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 22, 23, 44, 48, 82, 110
 Tooltip          : Increases the critical strike chance of your next Fire damage spell by $s1%.
 
@@ -9477,7 +9522,8 @@ Family Flags     : 29, 30
 Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1237645)  : School Damage (2): arcane
-                   Base Value: 78 | Scaled Value: 84.4 (delta=0.15102) | Points Per Level: 0.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 89 | Scaled Value: 96.2 (delta=0.15102) | Points Per Level: 0.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (78 -> 89), Points per Level (0.8 -> 0.9)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 3) (id=1239697) [Spell Family (3)] 
@@ -9495,7 +9541,8 @@ Family Flags     : 29, 30
 Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1237646)  : School Damage (2): arcane
-                   Base Value: 101 | Scaled Value: 109 (delta=0.15102) | Points Per Level: 1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 115 | Scaled Value: 123.8 (delta=0.15102) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (101 -> 115), Points per Level (1 -> 1.1)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 4) (id=1239699) [Spell Family (3)] 
@@ -9513,7 +9560,8 @@ Family Flags     : 29, 30
 Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1237648)  : School Damage (2): arcane
-                   Base Value: 168 | Scaled Value: 178.4 (delta=0.15102) | Points Per Level: 1.3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 192 | Scaled Value: 204 (delta=0.15102) | Points Per Level: 1.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (168 -> 192), Points per Level (1.3 -> 1.5)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 5) (id=1239700) [Spell Family (3)] 
@@ -9531,7 +9579,8 @@ Family Flags     : 29, 30
 Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1237649)  : School Damage (2): arcane
-                   Base Value: 236 | Scaled Value: 236 (delta=0.15102) | Points Per Level: 1.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+                   Base Value: 269 | Scaled Value: 269 (delta=0.15102) | Points Per Level: 1.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (236 -> 269), Points per Level (1.6 -> 1.8)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Ice Lance (desc=Rank 3) (id=1240044) [Spell Family (3)] 
@@ -9647,6 +9696,7 @@ Effects          :
 Description      : Deals $s1 Frost damage to an enemy target. Deals $s2% increased damage to Frozen targets.
 
 Name             : Blizzard (desc=Rank 6) (id=1279949) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9656,12 +9706,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292576)  : School Damage (2): frost
                    Base Value: 146 | Scaled Value: 146 | Points Per Level: 0.4 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 1) (id=1279976) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9671,12 +9722,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292623)  : School Damage (2): frost
                    Base Value: 24 | Scaled Value: 24.5 | Points Per Level: 0.1 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 2) (id=1279977) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9686,12 +9738,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292624)  : School Damage (2): frost
                    Base Value: 42 | Scaled Value: 43 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 3) (id=1279978) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9701,12 +9754,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292625)  : School Damage (2): frost
                    Base Value: 62 | Scaled Value: 63 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 4) (id=1279979) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9716,12 +9770,13 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292626)  : School Damage (2): frost
                    Base Value: 87 | Scaled Value: 88.5 | Points Per Level: 0.3 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 5) (id=1279980) [Spell Family (3)] 
+Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9731,7 +9786,7 @@ Labels           : 17: Mage Spells
 Proc Chance      : 101%
 Affecting Spells : Piercing Ice (11151 effects: #1, #2), Frost Channeling (11160 effect#1), Ice Shards (11207 effect#1), Ice Barrier (11426 effects: #2, #3), Arcane Power (12042 effects: #1, #2, #3), Clearcasting (12536 effect#1), Ice Barrier (13031 effects: #2, #3), Ice Barrier (13032 effects: #2, #3), Ice Barrier (13033 effects: #2, #3), Arcane Instability (15058 effects: #1, #2), Arctic Reach (16757 effect#1), Spell Power (412322 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1), Frigid Power (1326891 effects: #1, #2)
 Family Flags     : 7, 19
-Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
+Attributes       : No Redirection (35), No Reflection (39), Active Threat (94), Do Not Display Range (126), Allow Cast While Casting (135), Not In Spellbook (143), Do Not Display Duration (170), Always AOE Line of Sight (186), Aura Points On Client (268), Do Not Log Aura Refresh (291), Allow Cast While Channeling (308), Allow Class Ability Procs (416), Unknown (493)
 Effects          :
 #1 (id=1292627)  : School Damage (2): frost
                    Base Value: 114 | Scaled Value: 115.5 | Points Per Level: 0.3 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
@@ -9927,7 +9982,7 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Unknown (493)
 Effects          :
 #1 (id=1324666)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 14 | Target: Self (1)
-                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Spellfrost Bolt (412532), Arcane Surge (425124), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
+                   Affected Spells: Blizzard (10), Frostbolt (116), Cone of Cold (120), Frost Nova (122), Fireball (133), Fireball (143), Fireball (145), Frostbolt (205), Frostbolt (837), Frost Nova (865), Arcane Explosion (1449), Flamestrike (2120), Flamestrike (2121), Fire Blast (2136), Fire Blast (2137), Fire Blast (2138), Scorch (2948), Fireball (3140), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Frost Nova (6131), Blizzard (6141), Frostbolt (7322), Fireball (8400), Fireball (8401), Fireball (8402), Frostbolt (8406), Frostbolt (8407), Frostbolt (8408), Fire Blast (8412), Fire Blast (8413), Arcane Missiles (8416), Arcane Missiles (8417), Flamestrike (8422), Flamestrike (8423), Blizzard (8427), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Scorch (8444), Scorch (8445), Scorch (8446), Cone of Cold (8492), Fireball (10148), Fireball (10149), Fireball (10150), Fireball (10151), Cone of Cold (10159), Cone of Cold (10160), Cone of Cold (10161), Frostbolt (10179), Frostbolt (10180), Frostbolt (10181), Blizzard (10185), Blizzard (10186), Blizzard (10187), Fire Blast (10197), Fire Blast (10199), Arcane Explosion (10201), Arcane Explosion (10202), Scorch (10205), Scorch (10206), Scorch (10207), Arcane Missiles (10211), Arcane Missiles (10212), Flamestrike (10215), Flamestrike (10216), Frost Nova (10230), Blast Wave (11113), Pyroblast (11366), Pyroblast (12505), Pyroblast (12522), Pyroblast (12523), Pyroblast (12524), Pyroblast (12525), Pyroblast (12526), Blast Wave (13018), Blast Wave (13019), Blast Wave (13020), Blast Wave (13021), Pyroblast (18809), Felfire (24530), Frostbolt (25304), Fireball (25306), Arcane Missiles (25345), Frostbolt (350025), Arcane Blast (400574), Arcane Barrage (400610), Living Bomb (400613), Fire Blast (400616), Fire Blast (400618), Fire Blast (400619), Fire Blast (400620), Fire Blast (400621), Fire Blast (400622), Fire Blast (400623), Ice Lance (400640), Frostfire Bolt (401502), Living Flame (401556), Living Flame (401558), Spellfrost Bolt (412532), Arcane Surge (425124), Balefire Bolt (428878), Frostfire Bolt (1237312), Frostfire Bolt (1237313), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Ice Lance (1240044), Ice Lance (1240045), Ice Lance (1240046), Ice Lance (1240047), Blizzard (1279949), Blizzard (1279976), Blizzard (1279977), Blizzard (1279978), Blizzard (1279979), Blizzard (1279980), Flamestrike (1279983), Flamestrike (1279985), Flamestrike (1279987), Flamestrike (1279988), Flamestrike (1279989), Flamestrike (1279990), Ice Lance (1312002), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082), Fireball (1337177)
                    Family Flags: 0, 1, 2, 4, 5, 6, 7, 9, 11, 12, 17, 22, 23, 29, 44, 47, 49, 70, 82, 92, 110, 115
 Tooltip          : Your next damage spell has its mana cost reduced by $/10;s1%.
 
@@ -10076,7 +10131,8 @@ Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1363789)  : School Damage (2): arcane
-                   Base Value: 120 | Scaled Value: 134 (delta=0.201005) | Points Per Level: 1.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 143 | Scaled Value: 160 (delta=0.201005) | Points Per Level: 1.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (120 -> 143), Points per Level (1.4 -> 1.7)
 #2 (id=1363790)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10099,7 +10155,8 @@ Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1363791)  : School Damage (2): arcane
-                   Base Value: 187 | Scaled Value: 212.3 (delta=0.201005) | Points Per Level: 2.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 223 | Scaled Value: 252.7 (delta=0.201005) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (187 -> 223), Points per Level (2.3 -> 2.7)
 #2 (id=1363792)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10122,7 +10179,8 @@ Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1363793)  : School Damage (2): arcane
-                   Base Value: 300 | Scaled Value: 326.4 (delta=0.201005) | Points Per Level: 2.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 357 | Scaled Value: 388.9 (delta=0.201005) | Points Per Level: 2.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (300 -> 357), Points per Level (2.4 -> 2.9)
 #2 (id=1363794)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10145,7 +10203,8 @@ Family Flags     : 30, 47
 Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=1363795)  : School Damage (2): arcane
-                   Base Value: 451 | Scaled Value: 451 (delta=0.201005) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+                   Base Value: 537 | Scaled Value: 537 (delta=0.201005) | Points Per Level: 3.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
+Hotfixed         : Base Value (451 -> 537), Points per Level (3 -> 3.6)
 #2 (id=1363796)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10182,4 +10241,29 @@ Effects          :
 #1 (id=1367715)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 Description      : Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy.
+
+Name             : Fireball (desc=Rank 1) (id=1337177) [Spell Family (3)] 
+Hotfixed         : NEW SPELL
+School           : Fire
+Spell Type       : Magic
+Spell Level      : 1 (max 5)
+Range            : 35 yards
+Cast Time        : 1.5 seconds
+GCD              : 1.5 seconds
+Velocity         : 24 yards/sec
+Duration         : 4 seconds
+Labels           : 17: Mage Spells
+Proc Chance      : 101%
+Affecting Spells : Accelerant (11069 effect#1), Burning Soul (11083 effect#1), Flame Throwing (11100 effect#1), Critical Mass (11115 effect#1), Arcane Power (12042 effects: #1, #2, #3), Presence of Mind (12043 effect#1), Clearcasting (12536 effect#1), Arcane Instability (15058 effects: #1, #2), Combustion (28682 effect#1), Fireball! (400730 effects: #1, #2), Spell Power (412322 effect#1), Fire Blast (1213317 effect#1), Eureka! (1259817 effects: #1, #2), Wit's End (1300140 effect#1)
+Family Flags     : 0, 30
+Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Effects          :
+#1 (id=1380548)  : School Damage (2): fire
+                   Base Value: 18 | Scaled Value: 18.8 (delta=0.444444) | Points Per Level: 0.2 | Target: Targeted Enemy (6)
+Hotfixed         : NEW EFFECT
+#2 (id=1380549)  : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
+                   Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
+Hotfixed         : NEW EFFECT
+Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
+Tooltip          : $s2 Fire damage every $t2 seconds.
 

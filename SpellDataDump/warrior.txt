@@ -2575,6 +2575,7 @@ Effects          :
 Description      : Reduces the cooldown of your Challenging Shout ability by $/60000;s1 mins.
 
 Name             : Death Wish (id=12328) [Spell Family (4)] 
+Hotfixed         : Attributes
 Talent Entry     : Generic [tree=class, row=5, col=6, max_rank=1, req_points=0]
 Class            : Warrior
 School           : Physical
@@ -2587,7 +2588,7 @@ Cooldown         : 180 seconds
 Labels           : 25: Warrior Spells
 Affecting Spells : Focused Rage (29787 effect#1), Gladiator Stance Shield Passive (413479 effect#3), S03 - Item - TAQ - Warrior - Damage 2P Bonus (1214159 effect#1)
 Family Flags     : 45, 49
-Attributes       : Is Ability (4), Do Not Sheath (18), Aura Is Debuff (26), Allow While Sitting (27), Immunity Purges Effect (47), Immunity to Hostile & Friendly Effects (48), Unknown (493)
+Attributes       : Is Ability (4), Do Not Sheath (18), Aura Is Debuff (26), Allow While Sitting (27), Immunity Purges Effect (47), Immunity to Hostile & Friendly Effects (48), Aura Required by Client (262), Aura Points On Client (268), Nameplate Personal Buffs/Debuffs (423), Unknown (493)
 Effects          :
 #1 (id=690203)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 0x1 | Target: Self (1)
@@ -3188,6 +3189,7 @@ Effects          :
 Description      : Increases the critical strike damage bonus of your abilities by $s1%.
 
 Name             : Bastion (id=16538) [Passive, Hidden] 
+Hotfixed         : Description
 Talent Entry     : Generic [tree=class, row=6, col=11, max_rank=5, req_points=0]
                  : Effect#1 [op=set, values=(2, 4, 6, 8, 10)]
 Class            : Warrior
@@ -3201,7 +3203,7 @@ Effects          :
 #1 (id=692437)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Description      : Increases all damage you deal by $s1% while a shield is equipped.
+Description      : Increases all Physical damage you deal by $s1% while a shield is equipped.
 
 Name             : Dummy Trigger (id=18350) [Hidden] 
 Class            : Warrior, Paladin, Warlock
@@ -6826,13 +6828,14 @@ Effects          :
 Description      : ${$s1/10} Rage generated.
 
 Name             : Reckless Swings (id=1329555) [Spell Family (4)] 
+Hotfixed         : GCD (1000 -> 1500)
 Talent Entry     : Generic [tree=class, row=4, col=6, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(50, 50)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Resource         : 25% Health (-2) (id=315180)
-GCD              : 1 seconds
+GCD              : 1.5 seconds
 Duration         : 8 seconds
 Cooldown         : 15 seconds
 Labels           : 25: Warrior Spells
