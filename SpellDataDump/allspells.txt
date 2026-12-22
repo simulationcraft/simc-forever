@@ -2319,6 +2319,7 @@ Description      : Physical damage caused by the target is reduced by $s1 for $d
 Tooltip          : Physical damage done reduced by $w1.
 
 Name             : Garrote (desc=Rank 1) (id=703) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -2332,7 +2333,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=679355)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 28 | Scaled Value: 28 | Target: Targeted Enemy (6)
@@ -21561,6 +21562,7 @@ Description      : Causes $s1 damage, stops your attack, and incapacitates the t
 Tooltip          : Incapacitated.
 
 Name             : Garrote (desc=Rank 2) (id=8631) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -21574,7 +21576,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686233)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Enemy (6)
@@ -21584,6 +21586,7 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 3) (id=8632) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -21597,7 +21600,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686321)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 55 | Scaled Value: 55 | Target: Targeted Enemy (6)
@@ -21607,6 +21610,7 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 4) (id=8633) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -21620,7 +21624,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687351)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 70 | Scaled Value: 70 | Target: Targeted Enemy (6)
@@ -32874,6 +32878,7 @@ Description      : Causes $s1 damage, stops your attack, and incapacitates the t
 Tooltip          : Incapacitated.
 
 Name             : Garrote (desc=Rank 5) (id=11289) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -32887,7 +32892,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689763)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 87 | Scaled Value: 87 | Target: Targeted Enemy (6)
@@ -32897,6 +32902,7 @@ Description      : Garrote the enemy, causing $o1 damage over $d, increased by y
 Tooltip          : $s1 damage every $t1 seconds.
 
 Name             : Garrote (desc=Rank 6) (id=11290) [Spell Family (8)] 
+Hotfixed         : Attributes
 Class            : Rogue
 School           : Physical
 Spell Type       : Melee
@@ -32910,7 +32916,7 @@ Stance Mask      : 0x20000000
 Mechanic         : Bleed
 Affecting Spells : Opportunity (14057 effect#2), Dirty Deeds (14082 effect#1), Hemorrhage (16511 effect#3), Honor Among Thieves (432266 effect#1), Carnage (432275 effect#1), Clearcasting (457342 effect#1), Clearcasting (467735 effect#1), Poised (1328826 effect#1), Blood Splatter (1329256 effect#2), Ghostly Strike (1329326 effect#1)
 Family Flags     : 8
-Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
+Attributes       : Is Ability (4), Not Shapeshifted (16), Only Stealthed (17), Do Not Sheath (18), No Active Defense (21), Initiates Combat (Enables Auto-Attack) (41), Require All Targets (58), Discount Power On Miss (59), Initiate Combat Post-Cast (Enables Auto-Attack) (84), Aura Never Bounces (148), Show Mechanic as Combat Text (213), Periodic Can Crit (265), Nameplate Personal Buffs/Debuffs (423), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=689794)   : Apply Aura (6) | Periodic Damage (3): physical every 3 seconds
                    Base Value: 109 | Scaled Value: 109 | Target: Targeted Enemy (6)
