@@ -60471,12 +60471,12 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=695159)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 #2 (id=695160)   : Trigger Spell (64): Blessed Sunfruit Juice
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 18141 | Target: Self (1)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking. Also increases your Spirit by $18141s1 for $18141d.
@@ -79076,12 +79076,12 @@ Cooldown         : 1 seconds
 Category         : 59 (Type 0x0)
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=700182)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 #2 (id=700183)   : Trigger Spell (64): Alterac Spring Water
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 23697 | Target: Self (1)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking. Also increases your Spirit by $18141s1 for $18141d.
@@ -84363,13 +84363,13 @@ Duration         : 30 seconds
 Cooldown         : 1 seconds
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Warsong Gulch Enriched Ration (23540), Arathi Basin Enriched Ration (24411), Enriched Manna Biscuit (1226814), Darkspear Islands Enriched Ration (1290861)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #2 (id=702817)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s2 mana per second.
 
 Name             : Food (id=25700) 
@@ -84396,13 +84396,13 @@ Spell Type       : Magic
 Spell Level      : 10
 Duration         : 21 seconds
 Labels           : 5360
-Proc Chance      : 101%
 Triggered By     : Brain Food (25692)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=698149)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 75 | Scaled Value: 75 | Target: Self (1)
+                   Base Value: 94 | Scaled Value: 94 | Target: Self (1)
+Hotfixed         : Base Value (75 -> 94)
 Description      : Restores $o1 mana over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -84832,13 +84832,13 @@ Spell Type       : Magic
 Spell Level      : 10
 Duration         : 21 seconds
 Labels           : 5360
-Proc Chance      : 101%
 Triggered By     : Brain Food (25693)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=703604)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 210 | Scaled Value: 210 | Target: Self (1)
+                   Base Value: 263 | Scaled Value: 263 | Target: Self (1)
+Hotfixed         : Base Value (210 -> 263)
 Description      : Restores $o1 mana over $d.  Must remain seated while eating.
 Tooltip          : Restores $/5;s1 mana per second.
 
@@ -84864,12 +84864,12 @@ Spell Type       : None
 Spell Level      : 10
 Duration         : 21 seconds
 Labels           : 5360
-Proc Chance      : 101%
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=702953)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 300 | Scaled Value: 300 | Target: Self (1)
+                   Base Value: 375 | Scaled Value: 375 | Target: Self (1)
+Hotfixed         : Base Value (300 -> 375)
 #2 (id=702954)   : Apply Aura (6) | Periodic Trigger Spell (23): Well Fed every 10 seconds
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Trigger Spell: 25941 | Target: Self (1)
 Tooltip          : Restores $/5;s1 mana per second.
@@ -85564,13 +85564,13 @@ Duration         : 30 seconds
 Cooldown         : 1 seconds
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Alterac Manna Biscuit (23692)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #2 (id=703967)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s2 mana per second.
 
 Name             : Dim Sum (id=26263) 
@@ -86116,13 +86116,13 @@ Duration         : 30 seconds
 Cooldown         : 1 seconds
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Essence Mango (24384)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #2 (id=703462)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 735 | Scaled Value: 735 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 919 | Scaled Value: 919 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (735 -> 919)
 Tooltip          : Restores $/5;s2 mana per second.
 
 Name             : Festival Dress (id=26403) 
@@ -86340,13 +86340,13 @@ Duration         : 30 seconds
 Cooldown         : 1 seconds
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Warsong Gulch Field Ration (23542), Arathi Basin Field Ration (24409), Darkspear Islands Field Ration (1290860)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #2 (id=703552)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 367 | Scaled Value: 367 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 459 | Scaled Value: 459 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (367 -> 459)
 Tooltip          : Restores $/5;s2 mana per second.
 
 Name             : Food (id=26474) 
@@ -86372,13 +86372,13 @@ Duration         : 30 seconds
 Cooldown         : 1 seconds
 Labels           : 5360
 Category Cooldown: 1 seconds
-Proc Chance      : 101%
 Triggered By     : Warsong Gulch Iron Ration (23541), Arathi Basin Iron Ration (24410), Darkspear Islands Iron Ration (1290859)
 Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only Peaceful) (28), Unknown (493)
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #2 (id=703517)   : Apply Aura (6) | Restore Power (85)
-                   Base Value: 551 | Scaled Value: 551 | SP Coefficient: 1 | Target: Self (1)
+                   Base Value: 689 | Scaled Value: 689 | SP Coefficient: 1 | Target: Self (1)
+Hotfixed         : Base Value (551 -> 689)
 Tooltip          : Restores $/5;s2 mana per second.
 
 Name             : Badge of the Swarmguard (id=26480) 
@@ -117830,7 +117830,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1170269)  : Apply Aura (6) | Restore Power (85)
-                   Base Value: 1103 | Scaled Value: 1103 | Target: Self (1)
+                   Base Value: 1379 | Scaled Value: 1379 | Target: Self (1)
+Hotfixed         : Base Value (1103 -> 1379)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s2 mana per second.
 
@@ -160995,7 +160996,8 @@ Attributes       : Do Not Log (8), Allow While Sitting (27), Not In Combat (Only
 Aura Interrupt   : Under Water (7), Standing (18)
 Effects          :
 #1 (id=1371030)  : Apply Aura (6) | Restore Power (85)
-                   Base Value: 489 | Scaled Value: 489 | Target: Self (1)
+                   Base Value: 611 | Scaled Value: 611 | Target: Self (1)
+Hotfixed         : Base Value (489 -> 611)
 Description      : Restores $o1 mana over $d.  Must remain seated while drinking.
 Tooltip          : Restores $/5;s1 mana per second.
 
