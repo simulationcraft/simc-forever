@@ -800,6 +800,7 @@ struct retribution_aura_damage_t : public paladin_spell_t
     background = true;
     may_miss = may_dodge = may_block = may_crit = may_glance = may_parry = false;  // TOCHECK
 
+    // TODO: Ret Aura damage is scaling with SP somehow
     if ( data().ok() )
       base_dd_min = base_dd_max = data().effectN( 1 ).base_value();
   }
