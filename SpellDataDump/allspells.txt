@@ -91794,7 +91794,7 @@ Stacks           : 4 maximum
 Proc Chance      : 101%
 Affecting Spells : Arcane Subtlety (11210 effect#1), S03 - Item - TAQ - Mage - Arcane 2P Bonus (1213312 effect#1)
 Family Flags     : 66
-Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Unknown (493)
+Attributes       : Do Not Sheath (18), Aura Is Debuff (26), No Threat (42), Not an Action (92), Suppress Caster Procs (112), Suppress Target Procs (113), No Cast Log (128), Allow Cast While Casting (135), Suppress Weapon Procs (151), Aura Points On Client (268), Unknown (493)
 Effects          :
 #1 (id=1045737)  : Apply Aura (6) | Unknown(174)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 126 | Misc Value 2: 3 | Target: Self (1)
@@ -101084,6 +101084,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#21 (id=1381060) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#22 (id=1381061) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381062) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381063) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381064) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381065) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381066) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381067) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Improved Swipe (id=415452) [Spell Family (7), Passive] 
 School           : Physical
@@ -102557,6 +102581,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#22 (id=1381081) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381082) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381083) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381084) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381085) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381086) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381087) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#29 (id=1381088) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Combine Map Pieces (id=416288) 
 School           : Physical
@@ -160803,14 +160851,14 @@ Effects          :
 Description      : ${$s1/10} Rage generated.
 
 Name             : Reckless Swings (id=1329555) [Spell Family (4)] 
-Hotfixed         : GCD (1500 -> 1000)
+Hotfixed         : GCD (1000 -> 1500)
 Talent Entry     : Generic [tree=class, row=4, col=6, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(50, 50)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Resource         : 25% Health (-2) (id=315180)
-GCD              : 1 seconds
+GCD              : 1.5 seconds
 Duration         : 8 seconds
 Cooldown         : 15 seconds
 Labels           : 25: Warrior Spells
@@ -161024,4 +161072,37 @@ Effects          :
 #1 (id=1380550)  : Direct Heal (10)
                    Base Value: 94 | Scaled Value: 97.5 (delta=0.179487) | Points Per Level: 0.7 | Value Multiplier: 1 | Target: Targeted Ally (21)
 Description      : Heal your target for $s1.
+
+Name             : Warlock Pet Scaling (id=1337545) [Spell Family (9), Passive, Hidden] 
+Hotfixed         : NEW SPELL
+Class            : Warlock
+School           : Physical
+Spell Type       : None
+Labels           : 19: Warlock Spells
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Ignore Caster & Target Restrictions (124), Aura Never Bounces (148), Owner Power Scaling (153), Unknown (493)
+Effects          :
+#1 (id=1381094)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#2 (id=1381095)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#3 (id=1381096)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#4 (id=1381097)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#5 (id=1381098)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#6 (id=1381099)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#7 (id=1381100)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#8 (id=1381101)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 

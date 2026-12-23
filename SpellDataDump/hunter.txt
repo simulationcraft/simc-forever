@@ -7749,6 +7749,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#21 (id=1381060) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#22 (id=1381061) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381062) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381063) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381064) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381065) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381066) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381067) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Engrave Helm - Catlike Reflexes (id=416083) 
 Class            : Hunter
@@ -7946,6 +7970,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#22 (id=1381081) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381082) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381083) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381084) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381085) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381086) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381087) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#29 (id=1381088) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Adder Pheromone (id=416861) [Spell Family (9)] 
 School           : Physical
@@ -11630,4 +11678,37 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
+
+Name             : Warlock Pet Scaling (id=1337545) [Spell Family (9), Passive, Hidden] 
+Hotfixed         : NEW SPELL
+Class            : Warlock
+School           : Physical
+Spell Type       : None
+Labels           : 19: Warlock Spells
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Ignore Caster & Target Restrictions (124), Aura Never Bounces (148), Owner Power Scaling (153), Unknown (493)
+Effects          :
+#1 (id=1381094)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#2 (id=1381095)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#3 (id=1381096)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#4 (id=1381097)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#5 (id=1381098)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#6 (id=1381099)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#7 (id=1381100)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#8 (id=1381101)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 

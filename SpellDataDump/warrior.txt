@@ -6824,14 +6824,14 @@ Effects          :
 Description      : ${$s1/10} Rage generated.
 
 Name             : Reckless Swings (id=1329555) [Spell Family (4)] 
-Hotfixed         : GCD (1500 -> 1000)
+Hotfixed         : GCD (1000 -> 1500)
 Talent Entry     : Generic [tree=class, row=4, col=6, max_rank=1, req_points=0]
                  : Effect#1 [op=set, values=(50, 50)]
 Class            : Warrior
 School           : Physical
 Spell Type       : None
 Resource         : 25% Health (-2) (id=315180)
-GCD              : 1 seconds
+GCD              : 1.5 seconds
 Duration         : 8 seconds
 Cooldown         : 15 seconds
 Labels           : 25: Warrior Spells
