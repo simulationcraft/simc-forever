@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Blizzard (desc=Rank 1) (id=10) [Spell Family (3)] 
 Class            : Mage
 School           : Frost
@@ -159,7 +159,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=679020)   : School Damage (2): fire
                    Base Value: 20 | Scaled Value: 20.8 (delta=0.444444) | Points Per Level: 0.2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (18 -> 20)
 #2 (id=679021)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -184,7 +183,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=679022)   : School Damage (2): fire
                    Base Value: 36 | Scaled Value: 37.2 (delta=0.368421) | Points Per Level: 0.3 | SP Coefficient: 0.571 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (32 -> 36)
 #2 (id=679023)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -209,14 +207,12 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=679024)   : School Damage (2): fire
                    Base Value: 58 | Scaled Value: 60.8 (delta=0.31746) | Points Per Level: 0.7 | SP Coefficient: 0.714 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (51 -> 58), Points per Level (0.6 -> 0.7)
 #2 (id=679025)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 2 | Scaled Value: 2 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
 Tooltip          : $s2 Fire damage every $t2 seconds.
 
 Name             : Frost Armor (desc=Rank 1) (id=168) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -775,7 +771,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681340)   : School Damage (2): fire
                    Base Value: 31 | Scaled Value: 34.5 (delta=0.285714) | Points Per Level: 0.7 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (28 -> 31), Points per Level (0.6 -> 0.7)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 2) (id=2137) [Spell Family (3)] 
@@ -796,7 +791,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681230)   : School Damage (2): fire
                    Base Value: 63 | Scaled Value: 68.5 (delta=0.21875) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (58 -> 63), Points per Level (1 -> 1.1)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 3) (id=2138) [Spell Family (3)] 
@@ -817,7 +811,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=680641)   : School Damage (2): fire
                    Base Value: 109 | Scaled Value: 116.5 (delta=0.208696) | Points Per Level: 1.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (100 -> 109), Points per Level (1.4 -> 1.5)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Counterspell (id=2139) [Spell Family (3)] 
@@ -857,7 +850,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=681289)   : School Damage (2): fire
                    Base Value: 44 | Scaled Value: 47.6 (delta=0.20339) | Points Per Level: 0.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (39 -> 44), Points per Level (0.8 -> 0.9)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Fireball (desc=Rank 4) (id=3140) [Spell Family (3)] 
@@ -879,7 +871,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=682174)   : School Damage (2): fire
                    Base Value: 87 | Scaled Value: 91 (delta=0.32) | Points Per Level: 1 | SP Coefficient: 0.857 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (77 -> 87), Points per Level (0.9 -> 1)
 #2 (id=682175)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 3 | Scaled Value: 3 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1070,7 +1061,6 @@ Effects          :
 Description      : Increases your damage with Wands by $s1%.
 
 Name             : Mage Armor (desc=Rank 1) (id=6117) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -1253,7 +1243,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=684878)   : School Damage (2): arcane
                    Base Value: 27 | Scaled Value: 27.8 | Points Per Level: 0.2 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (24 -> 27)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 2) (id=7269) [Spell Family (3)] 
@@ -1271,7 +1260,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=684879)   : School Damage (2): arcane
                    Base Value: 38 | Scaled Value: 39.2 | Points Per Level: 0.3 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (34 -> 38)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 3) (id=7270) [Spell Family (3)] 
@@ -1289,11 +1277,9 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=684897)   : School Damage (2): arcane
                    Base Value: 53 | Scaled Value: 55 | Points Per Level: 0.5 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (47 -> 53), Points per Level (0.4 -> 0.5)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Frost Armor (desc=Rank 2) (id=7300) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1318,7 +1304,6 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Frost Armor (desc=Rank 3) (id=7301) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1343,7 +1328,6 @@ Description      : Increases Armor by $s1.  If an enemy strikes the caster, they
 Tooltip          : Increases Armor by $s1 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 1) (id=7302) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1371,7 +1355,6 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 2) (id=7320) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -1468,7 +1451,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=687382)   : School Damage (2): fire
                    Base Value: 136 | Scaled Value: 142.4 (delta=0.294479) | Points Per Level: 1.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (120 -> 136), Points per Level (1.4 -> 1.6)
 #2 (id=687383)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1493,7 +1475,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=687531)   : School Damage (2): fire
                    Base Value: 173 | Scaled Value: 181 (delta=0.284483) | Points Per Level: 2 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (153 -> 173), Points per Level (1.8 -> 2)
 #2 (id=687532)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1518,7 +1499,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=688105)   : School Damage (2): fire
                    Base Value: 211 | Scaled Value: 221.4 (delta=0.271186) | Points Per Level: 2.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (187 -> 211), Points per Level (2.3 -> 2.6)
 #2 (id=688106)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -1632,7 +1612,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686800)   : School Damage (2): fire
                    Base Value: 178 | Scaled Value: 188 (delta=0.183784) | Points Per Level: 2 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (163 -> 178), Points per Level (1.8 -> 2)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 5) (id=8413) [Spell Family (3)] 
@@ -1653,7 +1632,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685533)   : School Damage (2): fire
                    Base Value: 257 | Scaled Value: 269 (delta=0.180451) | Points Per Level: 2.4 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (236 -> 257), Points per Level (2.2 -> 2.4)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Arcane Missiles (desc=Rank 4) (id=8416) [Spell Family (3)] 
@@ -1713,7 +1691,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=685495)   : School Damage (2): arcane
                    Base Value: 107 | Scaled Value: 110.2 | Points Per Level: 0.8 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (95 -> 107), Points per Level (0.7 -> 0.8)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 4) (id=8419) [Spell Family (3)] 
@@ -1731,7 +1708,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=686303)   : School Damage (2): arcane
                    Base Value: 75 | Scaled Value: 77.8 | Points Per Level: 0.7 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (66 -> 75), Points per Level (0.6 -> 0.7)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Flamestrike (desc=Rank 3) (id=8422) [Spell Family (3)] 
@@ -1878,7 +1854,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=685577)   : School Damage (2): fire
                    Base Value: 62 | Scaled Value: 66.4 (delta=0.188235) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (55 -> 62), Points per Level (1 -> 1.1)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 3) (id=8445) [Spell Family (3)] 
@@ -1897,7 +1872,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=693174)   : School Damage (2): fire
                    Base Value: 77 | Scaled Value: 81.4 (delta=0.181818) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (69 -> 77), Points per Level (1 -> 1.1)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 4) (id=8446) [Spell Family (3)] 
@@ -1916,7 +1890,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=686512)   : School Damage (2): fire
                    Base Value: 104 | Scaled Value: 109.2 (delta=0.178082) | Points Per Level: 1.3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (93 -> 104), Points per Level (1.2 -> 1.3)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Dampen Magic (desc=Rank 2) (id=8450) [Spell Family (3)] 
@@ -2360,7 +2333,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=688074)   : School Damage (2): fire
                    Base Value: 266 | Scaled Value: 276 (delta=0.262295) | Points Per Level: 2.5 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (235 -> 266), Points per Level (2.2 -> 2.5)
 #2 (id=688075)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 8 | Scaled Value: 8 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2385,7 +2357,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=687977)   : School Damage (2): fire
                    Base Value: 339 | Scaled Value: 349.8 (delta=0.253898) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (300 -> 339), Points per Level (2.4 -> 2.7)
 #2 (id=687978)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2410,7 +2381,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=687995)   : School Damage (2): fire
                    Base Value: 423 | Scaled Value: 435.4 (delta=0.247232) | Points Per Level: 3.1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (374 -> 423), Points per Level (2.7 -> 3.1)
 #2 (id=687996)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 12 | Scaled Value: 12 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2435,7 +2405,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=687078)   : School Damage (2): fire
                    Base Value: 510 | Scaled Value: 510 (delta=0.241379) | Points Per Level: 3.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (451 -> 510), Points per Level (3 -> 3.4)
 #2 (id=687079)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 14 | Scaled Value: 14 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -2954,7 +2923,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687932)   : School Damage (2): fire
                    Base Value: 361 | Scaled Value: 375 (delta=0.170799) | Points Per Level: 2.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (331 -> 361), Points per Level (2.6 -> 2.8)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Fire Blast (desc=Rank 7) (id=10199) [Spell Family (3)] 
@@ -2975,7 +2943,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=687737)   : School Damage (2): fire
                    Base Value: 477 | Scaled Value: 493.5 (delta=0.165957) | Points Per Level: 3.3 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (438 -> 477), Points per Level (3 -> 3.3)
 Description      : Blasts the enemy for $s1 Fire damage.
 
 Name             : Arcane Explosion (desc=Rank 5) (id=10201) [Spell Family (3)] 
@@ -3026,7 +2993,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688773)   : School Damage (2): fire
                    Base Value: 130 | Scaled Value: 136.4 (delta=0.169492) | Points Per Level: 1.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (116 -> 130), Points per Level (1.4 -> 1.6)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 6) (id=10206) [Spell Family (3)] 
@@ -3045,7 +3011,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688294)   : School Damage (2): fire
                    Base Value: 168 | Scaled Value: 174.8 (delta=0.178082) | Points Per Level: 1.7 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (150 -> 168), Points per Level (1.5 -> 1.7)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Scorch (desc=Rank 7) (id=10207) [Spell Family (3)] 
@@ -3064,7 +3029,6 @@ Attributes       : Not Shapeshifted (16), Unknown (454), Unknown (493)
 Effects          :
 #1 (id=688313)   : School Damage (2): fire
                    Base Value: 199 | Scaled Value: 202.8 (delta=0.165354) | Points Per Level: 1.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (178 -> 199), Points per Level (1.7 -> 1.9)
 Description      : Scorch the enemy for $s1 Fire damage.
 
 Name             : Arcane Missiles (desc=Rank 6) (id=10211) [Spell Family (3)] 
@@ -3160,7 +3124,6 @@ Description      : Calls down a pillar of fire, burning all enemies within the a
 Tooltip          : $1279990s1 Fire damage every $t3.
 
 Name             : Ice Armor (desc=Rank 3) (id=10219) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -3188,7 +3151,6 @@ Description      : Increases Armor by $s1 and frost resistance by $s3.   If an e
 Tooltip          : Increases Armor by $s1, Frost resistance by $s3 and may slow attackers.
 
 Name             : Ice Armor (desc=Rank 4) (id=10220) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -3314,7 +3276,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=688949)   : School Damage (2): arcane
                    Base Value: 147 | Scaled Value: 150.6 | Points Per Level: 0.9 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (130 -> 147), Points per Level (0.8 -> 0.9)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Arcane Missiles (desc=Rank 7) (id=10274) [Spell Family (3)] 
@@ -3332,7 +3293,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=688969)   : School Damage (2): arcane
                    Base Value: 193 | Scaled Value: 197 | Points Per Level: 1 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (171 -> 193), Points per Level (0.9 -> 1)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Accelerant (id=11069) [Spell Family (3), Passive, Hidden] 
@@ -3796,7 +3756,6 @@ Effects          :
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 2 | Target: Self (1)
                    Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25345), Arcane Missiles (25346), Arcane Blast (400573), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
                    Family Flags: 11, 12, 14, 18, 21, 29, 47, 66, 103
-Hotfixed         : Affects Spells
 #2 (id=688558)   : Apply Aura (6) | Modify Target Resistance (123)
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 126 | Target: Self (1)
 Description      : Reduces your target's resistance to all your spells by $s2 and reduces the threat caused by your Arcane spells by $s1%.
@@ -3832,7 +3791,6 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 16 | Target: Self (1)
                    Affected Spells: Sleep (700), Sleep (1090), Arcane Explosion (1449), Counterspell (2139), Arcane Missiles (5143), Arcane Missiles (5144), Arcane Missiles (5145), Arcane Missile (7268), Arcane Missiles (7269), Arcane Missiles (7270), Arcane Missiles (8416), Arcane Missiles (8417), Arcane Missiles (8418), Arcane Missiles (8419), Arcane Explosion (8437), Arcane Explosion (8438), Arcane Explosion (8439), Arcane Explosion (10201), Arcane Explosion (10202), Arcane Missiles (10211), Arcane Missiles (10212), Arcane Missiles (10273), Arcane Missiles (10274), Arcane Missiles (25346), Arcane Blast (400574), Arcane Barrage (400610), Molten Armor (428741), Arcane Blast (1239696), Arcane Blast (1239697), Arcane Blast (1239699), Arcane Blast (1239700), Arcane Missile (1308937), Arcane Wrath (1326079), Arcane Wrath (1326080), Arcane Wrath (1326081), Arcane Wrath (1326082)
                    Family Flags: 14, 18, 21, 29, 47
-Hotfixed         : Affects Spells
 Description      : Improves your chance to hit with Arcane spells by $s1%.
 
 Name             : Arcane Mind (id=11232) [Spell Family (3), Passive, Hidden] 
@@ -3964,7 +3922,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=688602)   : School Damage (2): fire
                    Base Value: 122 | Scaled Value: 128.8 (delta=0.280488) | Points Per Level: 1.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (110 -> 122), Points per Level (1.5 -> 1.7)
 #2 (id=688603)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 11 | Scaled Value: 11 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4196,7 +4153,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=689909)   : School Damage (2): fire
                    Base Value: 149 | Scaled Value: 160.4 (delta=0.269231) | Points Per Level: 1.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (134 -> 149), Points per Level (1.7 -> 1.9)
 #2 (id=689910)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 14 | Scaled Value: 14 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4221,7 +4177,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=689757)   : School Damage (2): fire
                    Base Value: 212 | Scaled Value: 225.8 (delta=0.247423) | Points Per Level: 2.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (191 -> 212), Points per Level (2.1 -> 2.3)
 #2 (id=689758)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 19 | Scaled Value: 19 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4246,7 +4201,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=688596)   : School Damage (2): fire
                    Base Value: 272 | Scaled Value: 288.2 (delta=0.240642) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (245 -> 272), Points per Level (2.4 -> 2.7)
 #2 (id=688597)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 25 | Scaled Value: 25 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4271,7 +4225,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=689667)   : School Damage (2): fire
                    Base Value: 345 | Scaled Value: 363 (delta=0.234273) | Points Per Level: 3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (311 -> 345), Points per Level (2.7 -> 3)
 #2 (id=689668)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 31 | Scaled Value: 31 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4296,7 +4249,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=689956)   : School Damage (2): fire
                    Base Value: 437 | Scaled Value: 456.8 (delta=0.22575) | Points Per Level: 3.3 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (394 -> 437), Points per Level (3 -> 3.3)
 #2 (id=689957)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 38 | Scaled Value: 38 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4321,7 +4273,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=689958)   : School Damage (2): fire
                    Base Value: 534 | Scaled Value: 556.8 (delta=0.222222) | Points Per Level: 3.8 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (481 -> 534), Points per Level (3.4 -> 3.8)
 #2 (id=689959)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 46 | Scaled Value: 46 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4907,7 +4858,6 @@ Attributes       : Not Shapeshifted (16), Periodic Can Crit (265), Nameplate Per
 Effects          :
 #1 (id=691706)   : School Damage (2): fire
                    Base Value: 647 | Scaled Value: 647 (delta=0.216687) | Points Per Level: 5.1 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (583 -> 647), Points per Level (4.6 -> 5.1)
 #2 (id=691707)   : Apply Aura (6) | Periodic Damage (3): fire every 3 seconds
                    Base Value: 53 | Scaled Value: 53 | SP Coefficient: 0.15 | Target: Targeted Enemy (6)
 Description      : Hurls an immense fiery boulder that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -4991,7 +4941,6 @@ Description      : Hurls a fiery ball that causes $s1 Fire damage and an additio
 Tooltip          : $s2 Fire damage every $t2 sec.
 
 Name             : Mage Armor (desc=Rank 2) (id=22782) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -5014,7 +4963,6 @@ Description      : Increases your resistance to all magic by $s1 and allows $s2%
 Tooltip          : Resistance to all magic schools increased by $s1 and allows $s2% of your mana regeneration to continue while casting.
 
 Name             : Mage Armor (desc=Rank 3) (id=22783) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -5057,7 +5005,6 @@ Description      : Increases Fire damage taken from the Mage by $s1% per stack.
 Tooltip          : Increases Fire damage taken from the Mage by $s1%.
 
 Name             : Arcane Brilliance (id=23028) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Arcane
 Spell Type       : Magic
@@ -5254,7 +5201,6 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=701692)   : School Damage (2): fire
                    Base Value: 546 | Scaled Value: 546 (delta=0.241888) | Points Per Level: 3.4 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (483 -> 546), Points per Level (3 -> 3.4)
 #2 (id=701693)   : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 15 | Scaled Value: 15 | Target: Targeted Enemy (6)
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
@@ -5296,7 +5242,6 @@ Attributes       : Not Shapeshifted (16), Ignore Line of Sight (66), No Initial 
 Effects          :
 #1 (id=702760)   : School Damage (2): arcane
                    Base Value: 236 | Scaled Value: 236 | Points Per Level: 1.1 | SP Coefficient: 0.286 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (209 -> 236), Points per Level (1 -> 1.1)
 Description      : Launches an Arcane Missile at the enemy, causing $s1 Arcane damage.
 
 Name             : Lunar Invititation (id=26373) [Spell Family (3)] 
@@ -5532,7 +5477,6 @@ Effects          :
                    Modified By: Permafrost (11175 effect#2)
 #2 (id=879400)   : School Damage (2): frost
                    Base Value: 33 | Scaled Value: 35.8 (delta=0.121212) | Points Per Level: 0.7 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.269 -> 0)
 Description      : Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.
 Tooltip          : Movement slowed by $s1%.
 
@@ -5577,7 +5521,6 @@ Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unkn
 Effects          :
 #1 (id=1045739)  : School Damage (2): arcane
                    Base Value: 36 | Scaled Value: 40.8 (delta=0.15102) | Points Per Level: 0.6 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (32 -> 36), Points per Level (0.5 -> 0.6)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Missile Barrage (id=400588) [Spell Family (3), Passive] 
@@ -9523,7 +9466,6 @@ Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unkn
 Effects          :
 #1 (id=1237645)  : School Damage (2): arcane
                    Base Value: 89 | Scaled Value: 96.2 (delta=0.15102) | Points Per Level: 0.9 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (78 -> 89), Points per Level (0.8 -> 0.9)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 3) (id=1239697) [Spell Family (3)] 
@@ -9542,7 +9484,6 @@ Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unkn
 Effects          :
 #1 (id=1237646)  : School Damage (2): arcane
                    Base Value: 115 | Scaled Value: 123.8 (delta=0.15102) | Points Per Level: 1.1 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (101 -> 115), Points per Level (1 -> 1.1)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 4) (id=1239699) [Spell Family (3)] 
@@ -9561,7 +9502,6 @@ Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unkn
 Effects          :
 #1 (id=1237648)  : School Damage (2): arcane
                    Base Value: 192 | Scaled Value: 204 (delta=0.15102) | Points Per Level: 1.5 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (168 -> 192), Points per Level (1.3 -> 1.5)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Arcane Blast (desc=Rank 5) (id=1239700) [Spell Family (3)] 
@@ -9580,7 +9520,6 @@ Attributes       : Do Not Sheath (18), Include In Advanced Combat Log (72), Unkn
 Effects          :
 #1 (id=1237649)  : School Damage (2): arcane
                    Base Value: 269 | Scaled Value: 269 (delta=0.15102) | Points Per Level: 1.8 | SP Coefficient: 0.429 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (236 -> 269), Points per Level (1.6 -> 1.8)
 Description      : Blasts the target with energy, dealing $s1 Arcane damage. Each time you cast Arcane Blast, you gain $400573s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d from time of initial application.
 
 Name             : Ice Lance (desc=Rank 3) (id=1240044) [Spell Family (3)] 
@@ -9696,7 +9635,6 @@ Effects          :
 Description      : Deals $s1 Frost damage to an enemy target. Deals $s2% increased damage to Frozen targets.
 
 Name             : Blizzard (desc=Rank 6) (id=1279949) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9712,7 +9650,6 @@ Effects          :
                    Base Value: 146 | Scaled Value: 146 | Points Per Level: 0.4 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 1) (id=1279976) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9728,7 +9665,6 @@ Effects          :
                    Base Value: 24 | Scaled Value: 24.5 | Points Per Level: 0.1 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 2) (id=1279977) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9744,7 +9680,6 @@ Effects          :
                    Base Value: 42 | Scaled Value: 43 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 3) (id=1279978) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9760,7 +9695,6 @@ Effects          :
                    Base Value: 62 | Scaled Value: 63 | Points Per Level: 0.2 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 4) (id=1279979) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -9776,7 +9710,6 @@ Effects          :
                    Base Value: 87 | Scaled Value: 88.5 | Points Per Level: 0.3 | SP Coefficient: 0.042 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Blizzard (desc=Rank 5) (id=1279980) [Spell Family (3)] 
-Hotfixed         : Attributes
 Class            : Mage
 School           : Frost
 Spell Type       : Magic
@@ -10132,7 +10065,6 @@ Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), U
 Effects          :
 #1 (id=1363789)  : School Damage (2): arcane
                    Base Value: 143 | Scaled Value: 160 (delta=0.201005) | Points Per Level: 1.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (120 -> 143), Points per Level (1.4 -> 1.7)
 #2 (id=1363790)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10156,7 +10088,6 @@ Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), U
 Effects          :
 #1 (id=1363791)  : School Damage (2): arcane
                    Base Value: 223 | Scaled Value: 252.7 (delta=0.201005) | Points Per Level: 2.7 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (187 -> 223), Points per Level (2.3 -> 2.7)
 #2 (id=1363792)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10180,7 +10111,6 @@ Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), U
 Effects          :
 #1 (id=1363793)  : School Damage (2): arcane
                    Base Value: 357 | Scaled Value: 388.9 (delta=0.201005) | Points Per Level: 2.9 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (300 -> 357), Points per Level (2.4 -> 2.9)
 #2 (id=1363794)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10204,7 +10134,6 @@ Attributes       : Not Shapeshifted (16), Include In Advanced Combat Log (72), U
 Effects          :
 #1 (id=1363795)  : School Damage (2): arcane
                    Base Value: 537 | Scaled Value: 537 (delta=0.201005) | Points Per Level: 3.6 | SP Coefficient: 1 | Target: Targeted Enemy (6)
-Hotfixed         : Base Value (451 -> 537), Points per Level (3 -> 3.6)
 #2 (id=1363796)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
 Description      : Launches a projectile of pure Arcane energy at the enemy target, causing $s1 Arcane damage. This spell gains additional Spell Damage equal to $s2% of your maximum Mana.
@@ -10243,7 +10172,6 @@ Effects          :
 Description      : Your Ferocious Bite ability no longer converts extra Energy into damage, but still deals extra damage based on your excess Energy.
 
 Name             : Fireball (desc=Rank 1) (id=1337177) [Spell Family (3)] 
-Hotfixed         : NEW SPELL
 School           : Fire
 Spell Type       : Magic
 Spell Level      : 1 (max 5)
@@ -10260,10 +10188,8 @@ Attributes       : Not Shapeshifted (16), Aura Never Bounces (148), Periodic Can
 Effects          :
 #1 (id=1380548)  : School Damage (2): fire
                    Base Value: 18 | Scaled Value: 18.8 (delta=0.444444) | Points Per Level: 0.2 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 #2 (id=1380549)  : Apply Aura (6) | Periodic Damage (3): fire every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
-Hotfixed         : NEW EFFECT
 Description      : Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.
 Tooltip          : $s2 Fire damage every $t2 seconds.
 

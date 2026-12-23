@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Power Word: Shield (desc=Rank 1) (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -144,7 +144,6 @@ Description      : Fade out, discouraging enemies from attacking you for $d.
 Tooltip          : Reduced threat level.
 
 Name             : Inner Fire (desc=Rank 1) (id=588) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -317,7 +316,6 @@ Description      : Draws on the soul of the party member to shield them, absorbi
 Tooltip          : Absorbs $w1 damage.
 
 Name             : Inner Fire (desc=Rank 3) (id=602) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -503,7 +501,6 @@ Effects          :
 Description      : Smite an enemy for $s1 Holy damage.
 
 Name             : Inner Fire (desc=Rank 4) (id=1006) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -1127,7 +1124,6 @@ Effects          :
 Tooltip          : Restore $s1 health every $t1 sec.
 
 Name             : Inner Fire (desc=Rank 2) (id=7128) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -2287,7 +2283,6 @@ Effects          :
 Description      : Blasts the target for $s1 Shadow damage, but causes a high amount of threat.
 
 Name             : Inner Fire (desc=Rank 5) (id=10951) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -2311,7 +2306,6 @@ Description      : A burst of Holy energy fills the caster, increasing armor by 
 Tooltip          : Increases armor by $w1.
 
 Name             : Inner Fire (desc=Rank 6) (id=10952) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -3881,7 +3875,6 @@ Effects          :
 Description      : Brings a dead player back to life with $s1 health and $q1 mana.  Cannot be cast when in combat.
 
 Name             : Prayer of Fortitude (desc=Rank 1) (id=21562) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -3903,7 +3896,6 @@ Description      : Power infuses all party and raid members, increasing their St
 Tooltip          : Increases Stamina by $s1.
 
 Name             : Prayer of Fortitude (desc=Rank 2) (id=21564) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -4107,7 +4099,6 @@ Effects          :
 Description      : A powerful prayer that heals the target and their party for $s1. Party members must be within $a1 yards of target.
 
 Name             : Prayer of Spirit (desc=Rank 1) (id=27681) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -4128,7 +4119,6 @@ Description      : Power infuses all party and raid members, increasing their Sp
 Tooltip          : Increases Spirit by $s1.
 
 Name             : Prayer of Shadow Protection (id=27683) [Spell Family (6)] 
-Hotfixed         : Attributes
 Class            : Priest
 School           : Holy
 Spell Type       : Magic
@@ -7445,10 +7435,9 @@ Effects          :
 Description      : Each time you heal a target other than yourself with Flash Heal, you are healed for $s1% as much. This healing generates no threat.
 
 Name             : Lesser Heal (desc=Rank 2) (id=1337178) [Spell Family (6)] 
-Hotfixed         : NEW SPELL
 School           : Holy
 Spell Type       : Magic
-Resource         : 45 Base Mana (0) (id=315387)[Hotfixed: NEW POWER]
+Resource         : 45 Base Mana (0) (id=315387)
 Spell Level      : 4 (max 9)
 Range            : 40 yards
 Cast Time        : 2 seconds
@@ -7461,6 +7450,5 @@ Attributes       : Not Shapeshifted (16), Allow While Not Shapeshifted (caster f
 Effects          :
 #1 (id=1380550)  : Direct Heal (10)
                    Base Value: 94 | Scaled Value: 97.5 (delta=0.179487) | Points Per Level: 0.7 | Value Multiplier: 1 | Target: Targeted Ally (21)
-Hotfixed         : NEW EFFECT
 Description      : Heal your target for $s1.
 

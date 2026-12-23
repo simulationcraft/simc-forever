@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Auto Shot (id=75) [Spell Family (9)] 
 Class            : Hunter
 School           : Physical
@@ -7749,6 +7749,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #20 (id=1377932) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#21 (id=1381060) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#22 (id=1381061) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381062) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381063) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381064) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381065) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381066) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381067) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Engrave Helm - Catlike Reflexes (id=416083) 
 Class            : Hunter
@@ -7946,6 +7970,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#22 (id=1381081) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381082) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381083) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381084) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381085) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381086) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381087) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#29 (id=1381088) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Adder Pheromone (id=416861) [Spell Family (9)] 
 School           : Physical
@@ -10788,7 +10836,6 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 102176
 
 Name             : Volley (desc=Rank 3) (id=1279715) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -10804,7 +10851,6 @@ Effects          :
                    Base Value: 112 | Scaled Value: 112 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 2) (id=1279719) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -10820,7 +10866,6 @@ Effects          :
                    Base Value: 91 | Scaled Value: 91 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 
 Name             : Volley (desc=Rank 1) (id=1279721) [Spell Family (9)] 
-Hotfixed         : Attributes
 Class            : Hunter
 School           : Arcane
 Spell Type       : Ranged
@@ -11135,7 +11180,6 @@ Effects          :
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
 #2 (id=1380440)  : Apply Aura (6) | Modify Ranged Attack Power vs Race (131)
                    Base Value: 36 | Scaled Value: 36 | Misc Value: 1 | Target: Self (1)
-Hotfixed         : NEW EFFECT
 Description      : Increases Attack Power against Beasts by $s1.
 
 Name             : 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick (id=1301252) [Spell Family (9), Passive] 
@@ -11257,7 +11301,6 @@ Effects          :
 Description      : Increases the damage of your Serpent Sting ability by $s1%, reduces the cooldown of your Viper Sting ability by ${$m2/-1000} sec, and increases the duration of your Scorpid Sting ability by ${$m3/1000} sec.
 
 Name             : Sniper Shot (desc=Rank 1) (id=1310687) [Spell Family (9)] 
-Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Talent Entry     : Generic [tree=class, row=7, col=6, max_rank=1, req_points=30]
 Class            : Hunter
 School           : Physical
@@ -11323,7 +11366,6 @@ Description      : Follows a successful block, dodge or parry.
 Tooltip          : Mongoose Bite activated.
 
 Name             : Sniper Shot (desc=Rank 2) (id=1310785) [Spell Family (9)] 
-Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11356,7 +11398,6 @@ Description      : A long-range shot that deals ranged damage plus $s1 and incre
 Tooltip          : Shot range increased by $s2.
 
 Name             : Sniper Shot (desc=Rank 3) (id=1310786) [Spell Family (9)] 
-Hotfixed         : Cooldown (15000 -> 0), Category Cooldown (0 -> 15000), Category (0 -> 2630)
 Class            : Hunter
 School           : Physical
 Spell Type       : Ranged
@@ -11637,4 +11678,37 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Radius: 10 yards | Target: at Dynamic Enemy in Area (28)
                    Modified By: Clever Traps (19239 effect#2)
 Tooltip          : $s2 Fire damage every $t2 seconds.
+
+Name             : Warlock Pet Scaling (id=1337545) [Spell Family (9), Passive, Hidden] 
+Hotfixed         : NEW SPELL
+Class            : Warlock
+School           : Physical
+Spell Type       : None
+Labels           : 19: Warlock Spells
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Ignore Caster & Target Restrictions (124), Aura Never Bounces (148), Owner Power Scaling (153), Unknown (493)
+Effects          :
+#1 (id=1381094)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#2 (id=1381095)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#3 (id=1381096)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#4 (id=1381097)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#5 (id=1381098)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#6 (id=1381099)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#7 (id=1381100)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#8 (id=1381101)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 

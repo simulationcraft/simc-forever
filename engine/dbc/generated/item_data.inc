@@ -17777,7 +17777,7 @@ static const dbc_item_data_t::stats_t __item_stats_data[17776] = {
   { 139, 13947, 0.000000f },
 };
 
-// Items, ilevel 0-1300, wow build 1.60.1.71542
+// Items, ilevel 0-1300, wow build 1.60.1.71619
 
 static const std::array<dbc_item_data_t, 13755> __item_data_chunk0 { {
   { "Worn Shortsword",     25, 0x00000000, 0x00006000, 0x00, 2, 1, 0, 0, 1, 21, 2, 7, 0, 1900, 0.600000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
@@ -29763,7 +29763,7 @@ static const std::array<dbc_item_data_t, 13755> __item_data_chunk0 { {
   { "Illegible Dogtags", 274384, 0x00000000, 0x00002004, 0x00, 58, 0, 0, 0, 2, 2, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[14123], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Abomination Chain", 274385, 0x00000000, 0x00000004, 0x00, 42, 37, 0, 0, 3, 2, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[14126], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Toy Soldier", 274386, 0x00080000, 0x00002004, 0x00, 58, 0, 0, 0, 2, 12, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[14130], 1, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
-  { "Swiftfeather Arrow", 274387, 0x00000000, 0x00406004, 0x00, 65, 60, 0, 0, 4, 24, 6, 2, 0, 3000, 1.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Swiftfeather Arrow", 274387, 0x00000000, 0x00406004, 0x00, 65, 60, 0, 0, 4, 24, 6, 2, 0, 3000, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Swiftstrike Shot", 274388, 0x00000000, 0x00406004, 0x00, 65, 60, 0, 0, 4, 24, 6, 3, 0, 3000, 0.000000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Barkskin Baubles", 274417, 0x00008000, 0x00002000, 0x00, 58, 53, 0, 0, 3, 23, 4, 0, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[14131], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Burrow Barricade", 274418, 0x00008000, 0x00002000, 0x00, 58, 53, 0, 0, 3, 14, 4, 6, 1, 0, 0.000000f, 0.000000f, &__item_stats_data[14135], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },

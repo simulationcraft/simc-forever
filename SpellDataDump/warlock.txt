@@ -1,4 +1,4 @@
-SimulationCraft 160-01 for World of Warcraft 1.60.1.71542 Live
+SimulationCraft 160-01 for World of Warcraft 1.60.1.71619 Live
 Name             : Eye of Kilrogg (desc=Summon) (id=126) 
 Class            : Warlock
 School           : Shadow
@@ -6587,7 +6587,6 @@ Attributes       : Not Shapeshifted (16), Unknown (493)
 Effects          :
 #1 (id=879401)   : School Damage (2): shadow
                    Base Value: 52 | Scaled Value: 56.5 (delta=0.153846) | Points Per Level: 0.9 | Value Multiplier: 1 | Target: Targeted Enemy (6)
-Hotfixed         : SP Coefficient (0.56 -> 0)
 Description      : Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.
 
 Name             : Haunt (desc=Rank 1) (id=403501) [Spell Family (5)] 
@@ -7837,6 +7836,30 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 126 | Target: Self (1)
 #21 (id=1377933) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: -17 | Scaled Value: -17 | Target: Self (1)
+#22 (id=1381081) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#23 (id=1381082) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#24 (id=1381083) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#25 (id=1381084) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#26 (id=1381085) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#27 (id=1381086) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#28 (id=1381087) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#29 (id=1381088) : Apply Aura (6) | Modify Melee Attack Power vs Race (102)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
 Name             : Demonic Grace (id=425463) [Spell Family (5)] 
 Class            : Warlock
@@ -10171,4 +10194,37 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc1225228
 Tooltip          : $@spellaura1225228
+
+Name             : Warlock Pet Scaling (id=1337545) [Spell Family (9), Passive, Hidden] 
+Hotfixed         : NEW SPELL
+Class            : Warlock
+School           : Physical
+Spell Type       : None
+Labels           : 19: Warlock Spells
+Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Log (8), Ignore Caster & Target Restrictions (124), Aura Never Bounces (148), Owner Power Scaling (153), Unknown (493)
+Effects          :
+#1 (id=1381094)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#2 (id=1381095)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#3 (id=1381096)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#4 (id=1381097)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 8 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#5 (id=1381098)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 16 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#6 (id=1381099)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 64 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#7 (id=1381100)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 256 | Target: Self (1)
+Hotfixed         : NEW EFFECT
+#8 (id=1381101)  : Apply Aura (6) | Modify Spell Damage vs Race (180)
+                   Base Value: 0 | Scaled Value: 0 | Misc Value: 32 | Target: Self (1)
+Hotfixed         : NEW EFFECT
 
