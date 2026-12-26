@@ -2117,7 +2117,10 @@ void action_t::assess_damage( result_amount_type rt, action_state_t* state )
   player->assessor_out_damage.execute( rt, state );
 
   // TODO: Should part of this move to assessing, priority_iteration_damage for example?
-  if ( state->result_raw > 0 || result_is_miss( state->result ) )
+  // Zero-damage direct hits of harmful actions (Rip, Rend, Sunder Armor: damage in ticks or elsewhere) are recorded
+  // too, so the Hit/Miss/Dodge percentages are over all attempts instead of only over the avoided ones.
+  if ( state->result_raw > 0 || result_is_miss( state->result ) ||
+       ( harmful && rt == result_amount_type::DMG_DIRECT && result_is_hit( state->result ) ) )
   {
     if ( sim->fight_style == FIGHT_STYLE_DUNGEON_SLICE || sim->fight_style == FIGHT_STYLE_DUNGEON_ROUTE )
     {

@@ -1632,6 +1632,8 @@ namespace unique_gear
   {
     may_miss = may_dodge = may_parry = may_block = harmful = false;
     target = player;
+    // The gains below are this action's own: the generic energize parsed from the same effect would grant them twice
+    energize_type = action_energize::NONE;
 
     for ( size_t i = 1; i <= data().effect_count(); i++ )
     {
@@ -1891,6 +1893,10 @@ void unique_gear::register_special_effects()
   register_special_effect( 63604, generic::enable_all_item_effects );
   register_special_effect( { 8515, 10609, 10612 }, generic::windfury_totem );
   register_special_effect( { 8230, 8250, 10521, 15036 }, generic::flametongue_totem );
+
+  /* Procs whose game data states 100% and no rate */
+  // Heart of Wyrmthalak (22321): Flame Lash is 1.95 PPM on the attacking weapon's speed (WoWSims override)
+  register_special_effect( 27656, "1.95ppm" );
 }
 
 void unique_gear::unregister_special_effects()
