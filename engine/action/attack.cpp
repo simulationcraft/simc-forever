@@ -209,7 +209,7 @@ void attack_t::attack_table_t::build_table( double miss_chance, double dodge_cha
 
   assert( crit_chance >= 0 && crit_chance <= 1.0 );
 
-  double sum = miss_chance + dodge_chance + parry_chance + block_chance + crit_chance + crush_chance;
+  double sum = miss_chance + dodge_chance + parry_chance + glance_chance + block_chance + crit_chance + crush_chance;
 
   // Only recalculate attack table if the stats have changed
   if ( attack_table_sum == sum )
