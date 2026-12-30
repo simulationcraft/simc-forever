@@ -312,7 +312,7 @@ result_e attack_t::calculate_result( action_state_t* s ) const
   double dodge = may_dodge ? dodge_chance( composite_expertise(), s->target ) : 0;
   double parry =
       may_parry && player->position() == POSITION_FRONT ? parry_chance( composite_expertise(), s->target ) : 0;
-  double glance = may_glance ? glance_chance( delta_level ) : 0;
+  double glance = may_glance && s->target->is_enemy() ? glance_chance( delta_level ) : 0;
   double block =
       may_block && s->target_block_value && player->position() == POSITION_FRONT && s->target->is_block_eligible( s )
           ? block_chance( s->target )
