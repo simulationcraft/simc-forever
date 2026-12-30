@@ -201,15 +201,15 @@ double attack_t::composite_expertise() const
   return base_attack_expertise + player->cache.attack_expertise();
 }
 
-void attack_t::attack_table_t::build_table( double miss_chance, double dodge_chance, double parry_chance,
-                                            double glance_chance, double crit_chance, sim_t* sim )
+void attack_t::attack_table_t::build_table( double miss_chance, double dodge_chance, double parry_chance, double glance_chance,
+                                            double block_chance, double crit_chance, double crush_chance, sim_t* sim )
 {
-  sim->print_debug( "attack_t::build_table: miss={} dodge={} parry={} glance={} crit={}", miss_chance, dodge_chance,
-                    parry_chance, glance_chance, crit_chance );
+  sim->print_debug( "attack_t::build_table: miss={} dodge={} parry={} glance={} block={} crit={} crush_chance={}", miss_chance, dodge_chance,
+                    parry_chance, glance_chance, block_chance, crit_chance, crush_chance );
 
   assert( crit_chance >= 0 && crit_chance <= 1.0 );
 
-  double sum = miss_chance + dodge_chance + parry_chance + crit_chance;
+  double sum = miss_chance + dodge_chance + parry_chance + block_chance + crit_chance + crush_chance;
 
   // Only recalculate attack table if the stats have changed
   if ( attack_table_sum == sum )
@@ -261,6 +261,16 @@ void attack_t::attack_table_t::build_table( double miss_chance, double dodge_cha
     results[ num_results ] = RESULT_GLANCE;
     num_results++;
   }
+  if ( block_chance > 0 && total < limit )
+  {
+    total += block_chance;
+    if ( total > limit )
+      total = limit;
+
+    chances[ num_results ] = total;
+    results[ num_results ] = RESULT_BLOCK;
+    num_results++;
+  }
   if ( crit_chance > 0 && total < limit )
   {
     total += crit_chance;
@@ -269,6 +279,16 @@ void attack_t::attack_table_t::build_table( double miss_chance, double dodge_cha
 
     chances[ num_results ] = total;
     results[ num_results ] = RESULT_CRIT;
+    num_results++;
+  }
+  if ( crush_chance > 0 && total < limit )
+  {
+    total += crush_chance;
+    if ( total > limit )
+      total = limit;
+
+    chances[ num_results ] = total;
+    results[ num_results ] = RESULT_CRUSH;
     num_results++;
   }
   if ( total < 1.0 )
@@ -288,17 +308,22 @@ result_e attack_t::calculate_result( action_state_t* s ) const
 
   int delta_level = s->target->level() - player->level();
 
-  double miss = may_miss ? miss_chance( composite_hit(), s->target ) : 0;
+  double miss  = may_miss ? miss_chance( composite_hit(), s->target ) : 0;
   double dodge = may_dodge ? dodge_chance( composite_expertise(), s->target ) : 0;
   double parry =
-    may_parry && player->position() == POSITION_FRONT ? parry_chance( composite_expertise(), s->target ) : 0;
-  double crit = may_crit ? std::max( s->composite_crit_chance() + s->target->cache.crit_avoidance(), 0.0 ) : 0;
+      may_parry && player->position() == POSITION_FRONT ? parry_chance( composite_expertise(), s->target ) : 0;
+  double glance = may_glance ? glance_chance( delta_level ) : 0;
+  double block =
+      may_block && s->target_block_value && player->position() == POSITION_FRONT && s->target->is_block_eligible( s )
+          ? block_chance( s->target )
+          : 0;
+  double crit  = may_crit ? std::max( s->composite_crit_chance() + s->target->cache.crit_avoidance(), 0.0 ) : 0;
+  double crush = may_crush && player->is_enemy() ? crush_chance( delta_level ) : 0;
 
   // Specials are 2-roll calculations, so only pass crit chance to
   // build_table for non-special attacks
 
-  attack_table.build_table( miss, dodge, parry, may_glance ? glance_chance( delta_level ) : 0.0,
-                            !special ? std::min( 1.0, crit ) : 0.0, sim );
+  attack_table.build_table( miss, dodge, parry, glance, block, !special ? std::min( 1.0, crit ) : 0.0, crush, sim );
 
   if ( attack_table.num_results == 1 )
   {
@@ -453,6 +478,25 @@ double melee_attack_t::glance_chance( int delta_level ) const
   return glance;
 }
 
+double melee_attack_t::block_chance( player_t* t ) const
+{
+  // TODO Forever - look at in detail, this is mostly groundwork
+
+  // only players can block
+  if ( t->is_enemy() )
+  {
+    return 0.0;
+  }
+
+  return t->cache.block();
+}
+
+double melee_attack_t::crush_chance( int /* delta_level */ ) const
+{
+  // TODO Forever - implement actual crush chance for tanks
+  return 0.0;
+}
+
 proc_types melee_attack_t::proc_type() const
 {
   if ( s_data->ok() )
@@ -485,6 +529,7 @@ ranged_attack_t::ranged_attack_t( util::string_view token, player_t* p, const sp
 {
   // ranged attacks cannot be blocked, dodged, or parried
   // TODO Forever: Fairly certain ranged attacks can't be glancing but this needs a bit more verification
+  // TODO Forever: ranged attacks can be blocked
   may_block = may_parry = may_dodge = may_glance = false;
 
   ap_type = attack_power_type::RANGED;

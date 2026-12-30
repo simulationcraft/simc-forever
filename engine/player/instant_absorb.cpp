@@ -31,7 +31,7 @@ double instant_absorb_t::consume( const action_state_t* s )
 
   if ( amount > 0 )
   {
-    absorb_stats->add_result( amount, 0, result_amount_type::ABSORB, RESULT_HIT, BLOCK_RESULT_UNBLOCKED, player );
+    absorb_stats->add_result( amount, 0, result_amount_type::ABSORB, RESULT_HIT, player );
     absorb_stats->add_execute( timespan_t::zero(), player );
     absorb_gain->add( RESOURCE_HEALTH, amount, 0 );
 

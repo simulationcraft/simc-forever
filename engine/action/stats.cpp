@@ -92,57 +92,18 @@ void stats_t::reset()
   last_execute = timespan_t::min();
 }
 
-full_result_e stats_t::translate_result( result_e result, block_result_e block_result )
-{
-  full_result_e fulltype = FULLTYPE_NONE;
-  switch ( result )
-  {
-    case RESULT_MISS:   fulltype=FULLTYPE_MISS; break;
-    case RESULT_DODGE:  fulltype=FULLTYPE_DODGE; break;
-    case RESULT_PARRY:  fulltype=FULLTYPE_PARRY; break;
-    case RESULT_GLANCE: fulltype=FULLTYPE_GLANCE; break;
-    case RESULT_CRIT:   fulltype=FULLTYPE_CRIT; break;
-    case RESULT_HIT:    fulltype=FULLTYPE_HIT; break;
-    case RESULT_MAX:    fulltype=FULLTYPE_MAX; break;
-    default:            fulltype=FULLTYPE_NONE;
-  }
-
-  switch ( result )
-  {
-    case RESULT_GLANCE:
-    case RESULT_CRIT:
-    case RESULT_HIT:
-    {
-      switch ( block_result )
-      {
-      case BLOCK_RESULT_CRIT_BLOCKED:
-        fulltype--;
-        SC_FALLTHROUGH;
-      case BLOCK_RESULT_BLOCKED:
-        fulltype--;
-        break;
-      default:
-        break;
-      }
-    }
-    default: break;
-  }
-  return fulltype;
-}
-
 // stats_t::add_result ======================================================
 
 void stats_t::add_result( double act_amount,
                           double tot_amount,
                           result_amount_type dmg_type,
                           result_e result,
-                          block_result_e block_result,
                           player_t* /* target */ )
 {
   stats_results_t* r = nullptr;
   if ( dmg_type == result_amount_type::DMG_DIRECT || dmg_type == result_amount_type::HEAL_DIRECT || dmg_type == result_amount_type::ABSORB )
   {
-    r = &( direct_results[ translate_result( result, block_result ) ] );
+    r = &( direct_results[ result ] );
   }
   else
   {
@@ -460,10 +421,6 @@ void stats_t::merge( const stats_t& other )
   for ( result_e i = RESULT_NONE; i < RESULT_MAX; ++i )
   {
     tick_results[ i ].merge( other.tick_results[ i ] );
-  }
-
-  for ( full_result_e i = FULLTYPE_NONE; i < FULLTYPE_MAX; i++ )
-  {
     direct_results[ i ].merge( other.direct_results[ i ] );
   }
 
@@ -475,21 +432,15 @@ void stats_t::merge( const stats_t& other )
 
 bool stats_t::has_direct_amount_results() const
 {
-  return (
-      direct_results[ FULLTYPE_HIT ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_HIT_BLOCK ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_HIT_CRITBLOCK ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_GLANCE ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_GLANCE_BLOCK ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_GLANCE_CRITBLOCK ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_CRIT ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_CRIT_BLOCK ].actual_amount.mean() > 0 ||
-      direct_results[ FULLTYPE_CRIT_CRITBLOCK ].actual_amount.mean() > 0 );
+  return direct_results[ RESULT_HIT ].actual_amount.mean() > 0 ||
+         direct_results[ RESULT_GLANCE ].actual_amount.mean() > 0 ||
+         direct_results[ RESULT_CRIT ].actual_amount.mean() > 0 ||
+         direct_results[ RESULT_BLOCK ].actual_amount.mean() > 0 ||
+         direct_results[ RESULT_CRUSH ].actual_amount.mean() > 0;
 }
 
 bool stats_t::has_tick_amount_results() const
 {
-  return (
-      tick_results[ RESULT_HIT ].actual_amount.mean() > 0 ||
-     tick_results[ RESULT_CRIT ].actual_amount.mean() > 0 );
+  return ( tick_results[ RESULT_HIT ].actual_amount.mean() > 0 ||
+           tick_results[ RESULT_CRIT ].actual_amount.mean() > 0 );
 }

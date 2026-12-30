@@ -53,31 +53,22 @@ enum merge_stat : uint8_t
 
 bool has_avoidance( const std::array<stats_t::stats_results_t, RESULT_MAX>& s )
 {
-  return ( s[ RESULT_MISS ].count.mean() + s[ RESULT_DODGE ].count.mean() +
-           s[ RESULT_PARRY ].count.mean() ) > 0;
+  return ( s[ RESULT_MISS ].count.mean() + s[ RESULT_DODGE ].count.mean() + s[ RESULT_PARRY ].count.mean() ) > 0;
 }
 
-bool has_avoidance( const std::array<stats_t::stats_results_t, FULLTYPE_MAX>& s )
+bool has_block( const std::array<stats_t::stats_results_t, RESULT_MAX>& s )
 {
-  return ( s[ FULLTYPE_MISS ].count.mean() + s[ FULLTYPE_DODGE ].count.mean() +
-           s[ FULLTYPE_PARRY ].count.mean() ) > 0;
+  return s[ RESULT_BLOCK ].count.mean() > 0;
 }
 
-bool has_block( const std::array<stats_t::stats_results_t, FULLTYPE_MAX>& s )
+bool has_glance( const std::array<stats_t::stats_results_t, RESULT_MAX>& s )
 {
-  return ( s[ FULLTYPE_HIT_BLOCK ].count.mean() +
-           s[ FULLTYPE_HIT_CRITBLOCK ].count.mean() +
-           s[ FULLTYPE_GLANCE_BLOCK ].count.mean() +
-           s[ FULLTYPE_GLANCE_CRITBLOCK ].count.mean() +
-           s[ FULLTYPE_CRIT_BLOCK ].count.mean() +
-           s[ FULLTYPE_CRIT_CRITBLOCK ].count.mean() ) > 0;
+  return s[ RESULT_GLANCE ].count.mean() > 0;
 }
 
-bool has_glance( const std::array<stats_t::stats_results_t, FULLTYPE_MAX>& s )
+bool has_crush( const std::array<stats_t::stats_results_t, RESULT_MAX>& s )
 {
-  return s[ FULLTYPE_GLANCE ].count.mean() > 0 ||
-         s[ FULLTYPE_GLANCE_BLOCK ].count.mean() > 0 ||
-         s[ FULLTYPE_GLANCE_CRITBLOCK ].count.mean() > 0;
+  return s[ RESULT_CRUSH ].count.mean() > 0;
 }
 
 bool player_has_tick_results( const player_t& p, unsigned stats_mask )
@@ -404,7 +395,6 @@ void collect_compound_stats( std::unique_ptr<stats_t>& compound_stats, const sta
 void print_html_action_summary( report::sc_html_stream& os, unsigned stats_mask, int result_type, const stats_t& s,
                                 const player_t& p, uint8_t merge_flags )
 {
-  using full_result_t = std::array<stats_t::stats_results_t, FULLTYPE_MAX>;
   using result_t = std::array<stats_t::stats_results_t, RESULT_MAX>;
 
   const auto& dr = s.direct_results;
@@ -439,8 +429,8 @@ void print_html_action_summary( report::sc_html_stream& os, unsigned stats_mask,
 
       double compound_critpct = result_type == 1
                                   ? pct_value<result_t, result_e>( compound_tr, { RESULT_CRIT } )
-                                  : pct_value<full_result_t, full_result_e>(
-                                      compound_dr, { FULLTYPE_CRIT, FULLTYPE_CRIT_BLOCK, FULLTYPE_CRIT_CRITBLOCK } );
+                                  : pct_value<result_t, result_e>(
+                                      compound_dr, { RESULT_CRIT } );
       critpct_str = fmt::format( "&#160;({:.1f}%)", compound_critpct );
     }
 
@@ -469,40 +459,33 @@ void print_html_action_summary( report::sc_html_stream& os, unsigned stats_mask,
   os.format( "<td>{:.0Lf}</td><td>{:.0Lf}</td><td>{:.0Lf}</td>",
     result_type == 1
       ? mean_value<result_t, result_e>( tr, { RESULT_HIT } )
-      : mean_value<full_result_t, full_result_e>( dr, { FULLTYPE_HIT, FULLTYPE_HIT_BLOCK, FULLTYPE_HIT_CRITBLOCK } ),
+      : mean_value<result_t, result_e>( dr, { RESULT_HIT } ),
     result_type == 1
       ? mean_value<result_t, result_e>( tr, { RESULT_CRIT } )
-      : mean_value<full_result_t, full_result_e>( dr, { FULLTYPE_CRIT, FULLTYPE_CRIT_BLOCK, FULLTYPE_CRIT_CRITBLOCK } ),
+      : mean_value<result_t, result_e>( dr, { RESULT_CRIT } ),
     result_type == 1
       ? mean_damage( tr )
       : mean_damage( dr ) );
 
   // Crit%
   os.format( "<td>{:.1f}%{}</td>",
-    result_type == 1
-      ? pct_value<result_t, result_e>( tr, { RESULT_CRIT } )
-      : pct_value<full_result_t, full_result_e>( dr, { FULLTYPE_CRIT, FULLTYPE_CRIT_BLOCK, FULLTYPE_CRIT_CRITBLOCK } ),
-    critpct_str );
+             result_type == 1 ? pct_value<result_t, result_e>( tr, { RESULT_CRIT } )
+                              : pct_value<result_t, result_e>( dr, { RESULT_CRIT } ),
+             critpct_str );
 
   if ( player_has_avoidance( p, stats_mask ) )
     os.format( "<td>{:.1f}%</td>",  // direct_results Avoid%
-      result_type == 1
-        ? pct_value<result_t, result_e>( tr, { RESULT_MISS, RESULT_DODGE, RESULT_PARRY } )
-        : pct_value<full_result_t, full_result_e>( dr, { FULLTYPE_MISS, FULLTYPE_DODGE, FULLTYPE_PARRY } ) );
+               result_type == 1 ? pct_value<result_t, result_e>( tr, { RESULT_MISS, RESULT_DODGE, RESULT_PARRY } )
+                                : pct_value<result_t, result_e>( dr, { RESULT_MISS, RESULT_DODGE, RESULT_PARRY } ) );
 
   if ( player_has_glance( p, stats_mask ) )
     os.format( "<td>{:.1f}%</td>",  // direct_results Glance%
-      result_type == 1
-        ? pct_value<result_t, result_e>( tr, { RESULT_GLANCE } )
-        : pct_value<full_result_t, full_result_e>( dr, { FULLTYPE_GLANCE, FULLTYPE_GLANCE_BLOCK, FULLTYPE_GLANCE_CRITBLOCK } ) );
+               result_type == 1 ? pct_value<result_t, result_e>( tr, { RESULT_GLANCE } )
+                                : pct_value<result_t, result_e>( dr, { RESULT_GLANCE } ) );
 
   if ( player_has_block( p, stats_mask ) )
     os.format( "<td>{:.1f}%</td>",  // direct_results Block%
-      result_type == 1
-        ? 0
-        : pct_value<full_result_t, full_result_e>(dr,
-          { FULLTYPE_HIT_BLOCK, FULLTYPE_HIT_CRITBLOCK, FULLTYPE_GLANCE_BLOCK,
-            FULLTYPE_GLANCE_CRITBLOCK, FULLTYPE_CRIT_BLOCK, FULLTYPE_CRIT_CRITBLOCK } ) );
+               result_type == 1 ? 0 : pct_value<result_t, result_e>( dr, { RESULT_BLOCK } ) );
 
   if ( show_uppct )
     os.format( "<td>{}</td>", uppct_str );
@@ -767,7 +750,7 @@ void print_html_action_info( report::sc_html_stream& os, unsigned stats_mask, co
          << "<th>Mitigated</th>"
          << "</tr>\n";
 
-      for ( full_result_e i = FULLTYPE_MAX; --i >= FULLTYPE_NONE; )
+      for ( result_e i = RESULT_MAX; --i >= RESULT_NONE; )
       {
         if ( !s.direct_results[ i ].count.mean() )
           continue;
@@ -786,7 +769,7 @@ void print_html_action_info( report::sc_html_stream& os, unsigned stats_mask, co
                    "<td>{:.0Lf}</td>"
                    "<td>{:.0Lf}</td>"
                    "<td>{:.2f}%</td></tr>\n",
-                   util::full_result_type_string( i ),
+                   util::result_type_string( i ),
                    s.direct_results[ i ].pct,
                    s.direct_results[ i ].count.mean(),
                    s.direct_results[ i ].count.min(),

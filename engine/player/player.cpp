@@ -7810,7 +7810,7 @@ void player_t::target_mitigation( school_e, result_amount_type dmg_type, action_
     }
 
     // Block is a flat damage reduction applied after armor. This is the TBC/Vanilla behavior;
-    if ( s->block_result == BLOCK_RESULT_BLOCKED )
+    if ( s->result == RESULT_BLOCK )
     {
       double block_value = s->target_block_value;
       double blocked = std::min( s->result_amount, block_value );

@@ -355,16 +355,12 @@ void stats_to_json( JsonOutput root, const std::vector<stats_t*>& stats_list, in
 
     add_non_zero( node, "num_direct_results", s->num_direct_results );
 
-    for ( full_result_e r = FULLTYPE_NONE; r < FULLTYPE_MAX; ++r )
+    for ( result_e r = RESULT_NONE; r < RESULT_MAX; ++r )
     {
       if ( s->direct_results[ r ].count.sum() != 0 )
       {
-        to_json( node[ "direct_results" ][ util::full_result_type_string( r ) ], s->direct_results[ r ] );
+        to_json( node[ "direct_results" ][ util::result_type_string( r ) ], s->direct_results[ r ] );
       }
-    }
-
-    for ( result_e r = RESULT_NONE; r < RESULT_MAX; ++r )
-    {
       if ( s->tick_results[ r ].count.sum() != 0 )
       {
         to_json( node[ "tick_results" ][ util::result_type_string( r ) ], s->tick_results[ r ] );

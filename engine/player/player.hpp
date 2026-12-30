@@ -1030,8 +1030,9 @@ public:
   virtual void cost_reduction_loss( school_e school, double amount, action_t* a = nullptr );
   virtual void collect_resource_timeline_information();
 
-  virtual block_result_e target_block_resolution( const action_state_t* ) const
-  { return BLOCK_RESULT_UNBLOCKED; }
+  /// Determines if the given action state can be blocked, not if it will be blocked.
+  /// This should primarily check the type of the action and the school of the action.
+  virtual bool is_block_eligible( const action_state_t* ) const { return false; }
   virtual void assess_damage( school_e, result_amount_type, action_state_t* );
   virtual void target_mitigation( school_e, result_amount_type, action_state_t* );
   virtual void assess_damage_imminent_pre_absorb( school_e, result_amount_type, action_state_t* );

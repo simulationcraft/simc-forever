@@ -31,7 +31,6 @@ struct action_state_t : private noncopyable
   // Execution results
   result_amount_type           result_type;
   result_e        result;
-  block_result_e  block_result;
   double          result_raw;             // Base result value, without crit/glance etc.
   double          result_total;           // Total unmitigated result, including crit bonus, glance penalty, etc.
   double          result_mitigated;       // Result after mitigation / resist.

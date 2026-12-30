@@ -71,7 +71,7 @@ public:
     void datacollection_begin();
     void datacollection_end();
   };
-  std::array<stats_results_t,FULLTYPE_MAX> direct_results;
+  std::array<stats_results_t,RESULT_MAX> direct_results;
   std::array<stats_results_t,RESULT_MAX> tick_results;
 
   // Reporting only
@@ -91,8 +91,7 @@ public:
 
   void add_child( stats_t* child );
   void consume_resource( resource_e resource_type, double resource_amount );
-  full_result_e translate_result( result_e result, block_result_e block_result );
-  void add_result( double act_amount, double tot_amount, result_amount_type dmg_type, result_e result, block_result_e block_result, player_t* target );
+  void add_result( double act_amount, double tot_amount, result_amount_type dmg_type, result_e result, player_t* target );
   void add_execute( timespan_t time, player_t* target );
   void add_tick   ( timespan_t time, player_t* target );
   void add_refresh( player_t* target );

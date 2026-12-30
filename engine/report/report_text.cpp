@@ -50,39 +50,39 @@ void print_action( std::ostream& os, stats_t* s, size_t max_name_length,
   if ( s->num_direct_results.mean() > 0 )
   {
     fmt::print( os, "  Miss={:5.2f}%",
-        s->direct_results[ FULLTYPE_MISS ].pct );
+        s->direct_results[ RESULT_MISS ].pct );
   }
 
-  if ( s->direct_results[ FULLTYPE_HIT ].actual_amount.sum() > 0 )
+  if ( s->direct_results[ RESULT_HIT ].actual_amount.sum() > 0 )
   {
     fmt::print( os, "  Hit={:6.0f}|{:6.0f}|{:6.0f}",
-        s->direct_results[ FULLTYPE_HIT ].actual_amount.mean(),
-        s->direct_results[ FULLTYPE_HIT ].actual_amount.min(),
-        s->direct_results[ FULLTYPE_HIT ].actual_amount.max() );
+        s->direct_results[ RESULT_HIT ].actual_amount.mean(),
+        s->direct_results[ RESULT_HIT ].actual_amount.min(),
+        s->direct_results[ RESULT_HIT ].actual_amount.max() );
   }
-  if ( s->direct_results[ FULLTYPE_CRIT ].actual_amount.sum() > 0 )
+  if ( s->direct_results[ RESULT_CRIT ].actual_amount.sum() > 0 )
   {
     fmt::print( os, "  Crit={:6.0f}|{:6.0f}|{:6.0f}|{:5.2f}%",
-        s->direct_results[ FULLTYPE_CRIT ].actual_amount.mean(),
-        s->direct_results[ FULLTYPE_CRIT ].actual_amount.min(),
-        s->direct_results[ FULLTYPE_CRIT ].actual_amount.max(),
-        s->direct_results[ FULLTYPE_CRIT ].pct );
+        s->direct_results[ RESULT_CRIT ].actual_amount.mean(),
+        s->direct_results[ RESULT_CRIT ].actual_amount.min(),
+        s->direct_results[ RESULT_CRIT ].actual_amount.max(),
+        s->direct_results[ RESULT_CRIT ].pct );
   }
-  if ( s->direct_results[ FULLTYPE_GLANCE ].actual_amount.sum() > 0 )
+  if ( s->direct_results[ RESULT_GLANCE ].actual_amount.sum() > 0 )
   {
     fmt::print( os, "  Glance={:6.0f}|{:5.2f}%",
-        s->direct_results[ FULLTYPE_GLANCE ].actual_amount.mean(),
-        s->direct_results[ FULLTYPE_GLANCE ].pct );
+        s->direct_results[ RESULT_GLANCE ].actual_amount.mean(),
+        s->direct_results[ RESULT_GLANCE ].pct );
   }
-  if ( s->direct_results[ FULLTYPE_DODGE ].count.sum() > 0 )
+  if ( s->direct_results[ RESULT_DODGE ].count.sum() > 0 )
   {
     fmt::print( os, "  Dodge={:5.2f}%",
-                   s->direct_results[ FULLTYPE_DODGE ].pct );
+                   s->direct_results[ RESULT_DODGE ].pct );
   }
-  if ( s->direct_results[ FULLTYPE_PARRY ].count.sum() > 0 )
+  if ( s->direct_results[ RESULT_PARRY ].count.sum() > 0 )
   {
     fmt::print( os, "  Parry={:5.2f}%",
-                   s->direct_results[ FULLTYPE_PARRY ].pct );
+                   s->direct_results[ RESULT_PARRY ].pct );
   }
 
   if ( s->num_ticks.sum() > 0 )
