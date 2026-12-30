@@ -110,7 +110,7 @@ public:
 
   void parse_action_effects( action_t* );
   void parse_action_target_effects( action_t* );
-  block_result_e target_block_resolution( const action_state_t* ) const override;
+  bool is_block_eligible( const action_state_t* ) const override;
 
   void init_special_effects() override;
   void create_actions() override;
@@ -803,7 +803,7 @@ struct retribution_aura_damage_t : public paladin_spell_t
     if ( data().ok() )
     {
       base_dd_min = base_dd_max = data().effectN( 1 ).base_value();
-      spell_power_mod.direct = 0.06;
+      spell_power_mod.direct    = 0.06;
     }
   }
 };
@@ -1339,23 +1339,23 @@ void paladin_t::assess_damage( school_e school, result_amount_type type, action_
     active.retribution_aura->execute_on_target( s->action->player );
   }
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.redoubt->check() )
+  if ( s->result == RESULT_BLOCK && buff.redoubt->check() )
     buff.redoubt->decrement();
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.holy_shield->check() )
+  if ( s->result == RESULT_BLOCK && buff.holy_shield->check() )
   {
     buff.holy_shield->decrement();
     active.holy_shield->execute_on_target( s->action->player );
   }
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.reckoning->ok() && cooldown.reckoning_icd->up() )
+  if ( s->result == RESULT_BLOCK && talent.reckoning->ok() && cooldown.reckoning_icd->up() )
   {
     buff.reckoning->trigger();
     cooldown.reckoning_icd->start( talent.reckoning->internal_cooldown() );
   }
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
-       cooldown.shield_specialization_icd->up() && rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
+  if ( s->result == RESULT_BLOCK && talent.shield_specialization->ok() && cooldown.shield_specialization_icd->up() &&
+       rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
   {
     resource_gain(
         resource_e::RESOURCE_MANA,
@@ -1776,23 +1776,12 @@ void paladin_t::parse_action_target_effects( action_t* action )
   assert( _a );
 }
 
-// TODO: Verify
-// This is mostly yoinked from Warrior in the Midnight branch of simc
-block_result_e paladin_t::target_block_resolution( const action_state_t* s ) const
+bool paladin_t::is_block_eligible( const action_state_t* s ) const
 {
-  // Only direct physical attacks may be blocked
-  if ( s->result_type == result_amount_type::DMG_DIRECT && s->action->get_school() == SCHOOL_PHYSICAL &&
-       s->action->type == ACTION_ATTACK )
-  {
-    auto block_chance = cache.block();
-
-    if ( rng().roll( block_chance ) )
-    {
-      return block_result_e::BLOCK_RESULT_BLOCKED;
-    }
-  }
-
-  return block_result_e::BLOCK_RESULT_UNBLOCKED;
+  // Only direct physical damage is blockable
+  // TODO: Support spell block from talent
+  return s->result_type == result_amount_type::DMG_DIRECT && s->action->get_school() == SCHOOL_PHYSICAL &&
+       s->action->type == ACTION_ATTACK;
 }
 
 void paladin_t::create_cooldowns()

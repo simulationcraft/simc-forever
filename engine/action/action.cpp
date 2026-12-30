@@ -395,6 +395,7 @@ action_t::action_t( action_e ty, util::string_view token, player_t* p, const spe
     may_glance(),
     may_block( true ),
     may_crit(),
+    may_crush(),
     tick_may_crit(),
     tick_zero(),
     tick_on_application(),
@@ -1778,26 +1779,6 @@ player_t* action_t::find_target_by_number( int number ) const
   return nullptr;
 }
 
-// action_t::calculate_block_result =========================================
-
-block_result_e action_t::calculate_block_result( action_state_t* s ) const
-{
-  // target_block_value is only set by enemy actions that damage players
-  if ( may_block && s->target_block_value && result_is_hit( s->result ) && player->position() == POSITION_FRONT &&
-       s->result != RESULT_NONE )
-  {
-    // Blocks also get a their own roll, and glances/crits can be blocked.
-    auto block_result = s->target->target_block_resolution( s );
-
-    if ( sim->debug )
-      sim->print_debug( "{} block result for {} is {}", *player, *this, block_result );
-
-    return block_result;
-  }
-
-  return BLOCK_RESULT_UNBLOCKED;
-}
-
 // action_t::execute ========================================================
 
 void action_t::execute()
@@ -1866,7 +1847,6 @@ void action_t::execute()
         snapshot_internal( s, snapshot_flags & STATE_TARGET, pre_execute_state->result_type );
       }
       s->result       = calculate_result( s );
-      s->block_result = calculate_block_result( s );
 
       s->result_amount = calculate_direct_amount( s );
 
@@ -1887,7 +1867,6 @@ void action_t::execute()
     if ( !pre_execute_state )
       snapshot_state( s, amount_type( s ) );
     s->result       = calculate_result( s );
-    s->block_result = calculate_block_result( s );
 
     s->result_amount = calculate_direct_amount( s );
 
@@ -2140,9 +2119,7 @@ void action_t::record_data( action_state_t* data )
   if ( !stats )
     return;
 
-  stats->add_result( data->result_amount, data->result_total, report_amount_type( data ), data->result,
-                     ( may_block || player->position() != POSITION_BACK ) ? data->block_result : BLOCK_RESULT_UNKNOWN,
-                     data->target );
+  stats->add_result( data->result_amount, data->result_total, report_amount_type( data ), data->result, data->target );
 }
 
 // Should be called only by foreground action executions (i.e., Player-Ready event calls

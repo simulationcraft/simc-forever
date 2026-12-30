@@ -3811,7 +3811,7 @@ double absorb_buff_t::consume( double amount, action_state_t* state )
   amount = std::min( amount, current_value );
 
   if ( absorb_source )
-    absorb_source->add_result( amount, 0, result_amount_type::ABSORB, RESULT_HIT, BLOCK_RESULT_UNBLOCKED, player );
+    absorb_source->add_result( amount, 0, result_amount_type::ABSORB, RESULT_HIT, player );
 
   if ( absorb_gain )
     absorb_gain->add( RESOURCE_HEALTH, amount, 0 );

@@ -66,7 +66,7 @@ void absorb_t::assess_damage(result_amount_type  /*heal_type*/, action_state_t* 
       s->result);
   }
 
-  stats->add_result(0.0, s->result_total, result_amount_type::ABSORB, s->result, s->block_result, s->target);
+  stats->add_result(0.0, s->result_total, result_amount_type::ABSORB, s->result, s->target);
 }
 
 result_amount_type absorb_t::amount_type(const action_state_t*, bool) const

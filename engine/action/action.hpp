@@ -228,7 +228,7 @@ public:
   bool initialized;
 
   /// Self explanatory.
-  bool may_hit, may_miss, may_dodge, may_parry, may_glance, may_block, may_crit, tick_may_crit;
+  bool may_hit, may_miss, may_dodge, may_parry, may_glance, may_block, may_crit, may_crush, tick_may_crit;
 
   /// Whether or not the ability/dot ticks immediately on usage.
   bool tick_zero;
@@ -772,8 +772,6 @@ public:
     return RESULT_UNKNOWN;
   }
 
-  virtual block_result_e calculate_block_result( action_state_t* s ) const;
-
   virtual double calculate_direct_amount( action_state_t* state ) const;
 
   virtual double calculate_tick_amount( action_state_t* state, double multiplier ) const;
@@ -814,6 +812,12 @@ public:
   { return 0; }
 
   virtual double glance_chance( int /* delta_level */ ) const
+  { return 0; }
+
+  virtual double block_chance( player_t* /* target */ ) const
+  { return 0; }
+
+  virtual double crush_chance( int /* delta_level */ ) const
   { return 0; }
 
   virtual double total_crit_bonus( const action_state_t* /* state */ ) const; // Check if we want to move this into the stateless system.
@@ -1141,9 +1145,9 @@ public:
             r == RESULT_PARRY );
   }
 
-  static bool result_is_block( block_result_e r )
+  static bool result_is_block( result_e r )
   {
-    return( r == BLOCK_RESULT_BLOCKED || r == BLOCK_RESULT_CRIT_BLOCKED );
+    return r == RESULT_BLOCK;
   }
 
   static bool has_direct_damage_effect( const spell_data_t& );

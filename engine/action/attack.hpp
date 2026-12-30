@@ -68,7 +68,7 @@ private:
     }
 
     void build_table( double miss_chance, double dodge_chance, double parry_chance, double glance_chance,
-                      double crit_chance, sim_t* );
+                      double block_chance, double crit_chance, double crush_chance, sim_t* );
   };
 
   mutable attack_table_t attack_table;
@@ -85,6 +85,8 @@ struct melee_attack_t : public attack_t
   void init() override;
   double parry_chance( double /* expertise */, player_t* t ) const override;
   double glance_chance( int delta_level ) const override;
+  double block_chance( player_t* t ) const override;
+  double crush_chance( int delta_level ) const override;
 
   proc_types proc_type() const override;
 };

@@ -65,7 +65,7 @@ struct warrior_t final : public parse_player_effects_t
   void activate() override;
   void assess_damage( school_e, result_amount_type, action_state_t* ) override;
   void parse_action_effects( action_t* );
-  block_result_e target_block_resolution( const action_state_t* ) const override;
+  bool is_block_eligible( const action_state_t* ) const override;
 
   warrior_td_t* get_target_data( player_t* target ) const override;
 
@@ -1576,23 +1576,11 @@ void warrior_t::parse_action_effects( action_t* action )
   // TODO: parse action-affecting warrior buffs here as they are implemented.
 }
 
-// TODO: Verify
-// This is mostly yoinked from Warrior in the Midnight branch of simc
-block_result_e warrior_t::target_block_resolution( const action_state_t* s ) const
+bool warrior_t::is_block_eligible( const action_state_t* s ) const
 {
-  // Only direct physical attacks may be blocked
-  if ( s->result_type == result_amount_type::DMG_DIRECT && s->action->get_school() == SCHOOL_PHYSICAL &&
-       s->action->type == ACTION_ATTACK )
-  {
-    auto block_chance = cache.block();
-
-    if ( rng().roll( block_chance ) )
-    {
-      return block_result_e::BLOCK_RESULT_BLOCKED;
-    }
-  }
-
-  return block_result_e::BLOCK_RESULT_UNBLOCKED;
+  // Only direct physical damage is blockable
+  return s->result_type == result_amount_type::DMG_DIRECT && s->action->get_school() == SCHOOL_PHYSICAL &&
+       s->action->type == ACTION_ATTACK;
 }
 
 action_t* warrior_t::create_action( util::string_view name, util::string_view options_str )
@@ -1667,7 +1655,7 @@ void warrior_t::assess_damage( school_e school, result_amount_type type, action_
   parse_player_effects_t::assess_damage( school, type, s );
 
   if ( s->result == RESULT_DODGE || s->result == RESULT_PARRY ||
-       s->block_result == BLOCK_RESULT_BLOCKED )
+       s->result == RESULT_BLOCK )
     buff.revenge_available->trigger();
 
   if ( ( s->result == RESULT_DODGE || s->result == RESULT_PARRY ) && talent.master_of_defense->ok() &&
@@ -1678,10 +1666,10 @@ void warrior_t::assess_damage( school_e school, result_amount_type type, action_
                    gain.master_of_defense );
   }
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && buff.shield_block->check() )
+  if ( s->result == RESULT_BLOCK && buff.shield_block->check() )
     buff.shield_block->decrement();
 
-  if ( s->block_result == BLOCK_RESULT_BLOCKED && talent.shield_specialization->ok() &&
+  if ( s->result == RESULT_BLOCK && talent.shield_specialization->ok() &&
        rng().roll( talent.shield_specialization->effectN( 2 ).percent() ) )
   {
     resource_gain( RESOURCE_RAGE,
