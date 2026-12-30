@@ -73,7 +73,9 @@ void SC_ImportThread::importWidget()
   std::string cpp_s  = realm.toUtf8().constData();
   std::string cpp_c  = character.toUtf8().constData();
   std::string cpp_sp = spec.toUtf8().constData();
-  player             = bcp_api::download_player( sim.get(), cpp_r, cpp_s, cpp_c, cpp_sp );
+  // The Forever fork of bcp_api::download_player() takes (region, name, talents): no realm argument.
+  ( void ) cpp_s;
+  player             = bcp_api::download_player( sim.get(), cpp_r, cpp_c, cpp_sp );
 }
 
 void SC_ImportThread::run()

@@ -477,8 +477,7 @@ void SC_OptionsTab::createBuffsDebuffsTab()
                   buffsLayout, buffsButtonGroup );
   appendCheckBox( tr( "Battle Shout" ), "override.battle_shout", tr( "Battle Shout" ), buffsLayout, buffsButtonGroup );
   appendCheckBox( tr( "Mark of the Wild" ), "override.mark_of_the_wild", tr( "Mark of the Wild" ), buffsLayout, buffsButtonGroup );
-  appendCheckBox( tr( "Skyfury" ), "override.skyfury", tr( "Skyfury" ),
-                  buffsLayout, buffsButtonGroup );
+  // Forever: no Skyfury override (Midnight only)
   buffsLayout->addStretch( 1 );
 
   QGroupBox* buffsGroupBox = new QGroupBox( tr( "Buffs" ) );  // Buff Widget
@@ -494,10 +493,7 @@ void SC_OptionsTab::createBuffsDebuffsTab()
   appendCheckBox( tr( "Bleeding" ), "override.bleeding", tr( "Rip\nRupture" ), debuffsLayout, debuffsButtonGroup );
   appendCheckBox( tr( "Mortal Wounds" ), "override.mortal_wounds", tr( "Healing Debuff" ), debuffsLayout,
                   debuffsButtonGroup );
-  appendCheckBox( tr( "Chaos Brand" ), "override.chaos_brand", tr( "Chaos Brand\nMagic damage debuff" ), debuffsLayout,
-                  debuffsButtonGroup );
-  appendCheckBox( tr( "Mystic Touch" ), "override.mystic_touch", tr( "Mystic Touch\nPhysical damage debuff" ),
-                  debuffsLayout, debuffsButtonGroup );
+  // Forever: no Chaos Brand / Mystic Touch overrides (Midnight only)
   debuffsLayout->addStretch( 1 );
 
   QGroupBox* debuffsGroupBox = new QGroupBox( tr( "Debuffs" ) );  // Debuff Widget
