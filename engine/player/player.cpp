@@ -2246,7 +2246,8 @@ void player_t::create_special_effects()
     };
   };
 
-  if ( sim->overrides.flametongue_totem )
+  // The two totems do not stack: under Windfury Totem, Flametongue Totem does nothing (as WoWSims)
+  if ( sim->overrides.flametongue_totem && !sim->overrides.windfury_totem )
     raid_procs( { 8230, 8250, 10521, 15036 } );
 
   if ( sim->overrides.windfury_totem )
@@ -6961,6 +6962,30 @@ void player_t::recalculate_resource_max( resource_e resource_type, gain_t* sourc
 
 role_e player_t::primary_role() const
 {
+  // Forever has no specializations, so imports (addon export has an empty `role=`) leave the role unset. Without a
+  // role no stat scale factors (intellect, spell power, attack power, ...) are calculated and the Pawn string only
+  // has crit/haste. Fall back to the typical role of the class for players; an explicit `role=` always wins.
+  if ( role == ROLE_NONE && !is_pet() && !is_enemy() )
+  {
+    switch ( type )
+    {
+      case MAGE:
+      case PRIEST:
+      case WARLOCK:
+        return ROLE_SPELL;
+      case HUNTER:
+      case ROGUE:
+      case WARRIOR:
+        return ROLE_ATTACK;
+      case DRUID:
+      case PALADIN:
+      case SHAMAN:
+        return ROLE_HYBRID;
+      default:
+        break;
+    }
+  }
+
   return role;
 }
 

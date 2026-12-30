@@ -1514,7 +1514,7 @@ void print_html_stats( report::sc_html_stream& os, const player_t& p )
                  "<td>{:.2f}% ({:.0f})</td>"
                  "<td>{:.2f}%</td>"
                  "<td>{:.0f}</td></tr>\n",
-                 100 * ( 1 / buffed_stats.attack_haste - 1 ),  // Melee/Spell haste have been merged into a single stat.
+                 100 * ( buffed_stats.attack_haste != 0 ? 1 / buffed_stats.attack_haste - 1 : 0 ),  // Melee/Spell haste have been merged into a single stat.
                  buffed_stats.melee_haste_rating,
                  100 * ( 1 / p.composite_melee_haste() - 1 ),
                  p.composite_melee_haste_rating() );
@@ -1533,11 +1533,11 @@ void print_html_stats( report::sc_html_stream& os, const player_t& p )
                  "<td>{:.2f}% ({:.0f})</td>"
                  "<td>{:.2f}%</td>"
                  "<td>{:.0f}</td></tr>\n",
-                 100 * ( 1 / buffed_stats.attack_haste - 1 ),
+                 100 * ( buffed_stats.attack_haste != 0 ? 1 / buffed_stats.attack_haste - 1 : 0 ),
                  buffed_stats.melee_haste_rating,
                  100 * ( 1 / p.composite_melee_haste() - 1 ),
                  p.composite_melee_haste_rating(),
-                 100 * ( 1 / buffed_stats.spell_haste - 1 ),
+                 100 * ( buffed_stats.spell_haste != 0 ? 1 / buffed_stats.spell_haste - 1 : 0 ),
                  buffed_stats.spell_haste_rating,
                  100 * ( 1 / p.composite_spell_haste() - 1 ),
                  p.composite_spell_haste_rating() );
@@ -1551,7 +1551,7 @@ void print_html_stats( report::sc_html_stream& os, const player_t& p )
                  "<td>{:.2f}%</td>"
                  "<td>{:.0f}</td>"
                  "</tr>\n",
-                 100 * ( 1 / buffed_stats.spell_cast_speed - 1 ),
+                 100 * ( buffed_stats.spell_cast_speed != 0 ? 1 / buffed_stats.spell_cast_speed - 1 : 0 ),
                  100 * ( 1 / p.composite_spell_cast_speed() - 1 ),
                  p.composite_spell_haste_rating() );
     }
@@ -1564,7 +1564,7 @@ void print_html_stats( report::sc_html_stream& os, const player_t& p )
                  "<td>{:.2f}%</td>"
                  "<td>{:.0f}</td>"
                  "</tr>\n",
-                 100 * ( 1 / buffed_stats.auto_attack_speed - 1 ),
+                 100 * ( buffed_stats.auto_attack_speed != 0 ? 1 / buffed_stats.auto_attack_speed - 1 : 0 ),
                  100 * ( 1 / p.composite_melee_auto_attack_speed() - 1 ),
                  p.composite_melee_haste_rating() );
     }

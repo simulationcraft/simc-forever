@@ -1102,8 +1102,8 @@ void save_output_data( profile_set_t& profileset, const player_t* parent_player,
                      ? buffed_stats.melee_haste_rating
                      : buffed_stats.spell_haste_rating ) );
 
-    double attack_haste_pct = 1 / buffed_stats.attack_haste - 1;
-    double spell_haste_pct = 1 / buffed_stats.spell_haste - 1;
+    double attack_haste_pct = buffed_stats.attack_haste != 0 ? 1 / buffed_stats.attack_haste - 1 : 0;
+    double spell_haste_pct = buffed_stats.spell_haste != 0 ? 1 / buffed_stats.spell_haste - 1 : 0;
     profileset.output_data().haste_pct( attack_haste_pct > spell_haste_pct ? attack_haste_pct : spell_haste_pct );
 
     // tertiary stats
