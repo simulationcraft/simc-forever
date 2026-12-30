@@ -527,10 +527,9 @@ ranged_attack_t::ranged_attack_t( util::string_view token, player_t* p )
 ranged_attack_t::ranged_attack_t( util::string_view token, player_t* p, const spell_data_t* s )
   : attack_t( token, p, s )
 {
-  // ranged attacks cannot be blocked, dodged, or parried
+  // ranged attacks cannot be dodged or parried
   // TODO Forever: Fairly certain ranged attacks can't be glancing but this needs a bit more verification
-  // TODO Forever: ranged attacks can be blocked
-  may_block = may_parry = may_dodge = may_glance = false;
+  may_parry = may_dodge = may_glance = false;
 
   ap_type = attack_power_type::RANGED;
 }
